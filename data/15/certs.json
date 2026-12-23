@@ -1,0 +1,472 @@
+[
+ {
+  "id": "oekotex100",
+  "name": "OEKO-TEX® STANDARD 100",
+  "kind": "product",
+  "asks": [
+   "japan",
+   "eu",
+   "us",
+   "uk"
+  ],
+  "what": {
+   "zh": "成品或面辅料的有害物质检测认证：按婴幼儿 / 贴身 / 不贴身 / 装饰四个等级测几百种物质，过了发证书、可以挂标。",
+   "en": "Harmful-substance testing of finished goods or materials in four product classes; certificate and label.",
+   "ja": "有害物質試験認証。4つの製品クラスで試験し、証書とラベル。"
+  },
+  "factory": {
+   "zh": "最省事的是直接用已经有 OEKO-TEX 证书的面料、辅料（问供应商要证书号，在官网核），成衣再整体申请。",
+   "en": "Easiest: source certified fabrics/trims (verify the certificate number online), then certify the garment.",
+   "ja": "認証済み生地・副資材を使い（番号を公式サイトで確認）、製品で申請。"
+  },
+  "cost": {
+   "zh": "几千到上万元人民币一年，看款数和检测量（估算）",
+   "en": "Roughly CNY thousands to tens of thousands per year (estimate)",
+   "ja": "年間数千〜数万元（概算）"
+  },
+  "time": {
+   "zh": "约 2–6 周",
+   "en": "About 2–6 weeks",
+   "ja": "約2〜6週間"
+  },
+  "sources": [
+   {
+    "title": "OEKO-TEX STANDARD 100",
+    "url": "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100"
+   }
+  ],
+  "unverified": [
+   "费用和周期是行业经验值，以检测机构报价为准"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "gots",
+  "name": "GOTS（Global Organic Textile Standard）",
+  "kind": "eco",
+  "asks": [
+   "japan",
+   "eu",
+   "us",
+   "uk"
+  ],
+  "what": {
+   "zh": "有机纺织品标准：有机纤维至少 70%（「organic」标签要 95%），还管化学品、废水和社会责任，整条链每一环都要认证（交易证书 TC）。",
+   "en": "Organic textile standard: ≥70% organic fiber (≥95% for “organic” grade), plus chemical, environmental and social criteria; every stage certified, with transaction certificates.",
+   "ja": "オーガニック繊維 70%以上（organic 表示は 95%以上）、化学・環境・社会基準。各工程の認証と取引証明書。"
+  },
+  "factory": {
+   "zh": "我们工厂也要被认证（年审），每批货要从上游拿到 TC，原料要分开存放、能追溯。",
+   "en": "The factory itself must be certified (annual audit); keep segregation and get TCs per shipment.",
+   "ja": "工場自体の認証（年次監査）、原料の分別管理と TC が必要。"
+  },
+  "cost": {
+   "zh": "年审几万元人民币起（估算）",
+   "en": "From roughly CNY tens of thousands per year (estimate)",
+   "ja": "年間数万元〜（概算）"
+  },
+  "time": {
+   "zh": "首次 2–3 个月",
+   "en": "First time 2–3 months",
+   "ja": "初回2〜3か月"
+  },
+  "sources": [
+   {
+    "title": "Global Organic Textile Standard",
+    "url": "https://global-standard.org/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "grs",
+  "name": "GRS / RCS（Textile Exchange 回收标准）",
+  "kind": "eco",
+  "asks": [
+   "eu",
+   "us",
+   "japan",
+   "uk"
+  ],
+  "what": {
+   "zh": "回收料（再生涤纶、再生尼龙等）声明的认证。GRS 至少 20% 回收料并有社会、环境、化学要求；RCS 只验证回收含量。",
+   "en": "Certifies recycled-content claims. GRS: ≥20% recycled plus social/environmental/chemical criteria; RCS: content only.",
+   "ja": "再生素材の認証。GRS は再生含有 20%以上＋社会・環境基準、RCS は含有量のみ。"
+  },
+  "factory": {
+   "zh": "要写「再生涤纶 xx%」就得有 GRS/RCS 链条和交易证书，不然是虚假宣传。",
+   "en": "Needed to claim “recycled polyester xx%” with a certified chain and TCs.",
+   "ja": "「再生ポリエステル xx%」と言うには認証チェーンと TC が必要。"
+  },
+  "cost": {
+   "zh": "年审几万元人民币（估算）",
+   "en": "Roughly CNY tens of thousands per year (estimate)",
+   "ja": "年間数万元（概算）"
+  },
+  "time": {
+   "zh": "2–3 个月",
+   "en": "2–3 months",
+   "ja": "2〜3か月"
+  },
+  "sources": [
+   {
+    "title": "Textile Exchange standards",
+    "url": "https://textileexchange.org/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "bluesign",
+  "name": "bluesign®",
+  "kind": "eco",
+  "asks": [
+   "eu",
+   "us",
+   "japan"
+  ],
+  "what": {
+   "zh": "化学品管理体系：从染化料源头控制，户外运动品牌（尤其欧美、日本户外）常要求面料是 bluesign 认可的。",
+   "en": "Chemical management from the input stage; often required by outdoor brands.",
+   "ja": "化学物質管理システム。アウトドアブランドで要求されることが多い。"
+  },
+  "factory": {
+   "zh": "一般是面料厂要拿；成衣厂用 bluesign 面料并保留证明即可。",
+   "en": "Usually the mill’s job; garment makers keep proof of bluesign fabrics.",
+   "ja": "主に生地工場が取得。縫製工場は証明を保管。"
+  },
+  "cost": {
+   "zh": "看系统合作级别，不便宜（估算）",
+   "en": "Not cheap; depends on partnership level (estimate)",
+   "ja": "契約形態による（概算）"
+  },
+  "time": {
+   "zh": "数月",
+   "en": "Months",
+   "ja": "数か月"
+  },
+  "sources": [
+   {
+    "title": "bluesign",
+    "url": "https://www.bluesign.com/"
+   }
+  ],
+  "unverified": [
+   "费用没核到公开价"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "bsci",
+  "name": "amfori BSCI",
+  "kind": "social",
+  "asks": [
+   "eu",
+   "uk"
+  ],
+  "what": {
+   "zh": "欧洲零售商常用的社会责任审核：工时、工资、童工、安全、环境等，审核结果分 A–E。",
+   "en": "Social compliance audit widely used by European retailers; rated A–E.",
+   "ja": "欧州小売が多用する社会監査、A〜E 評価。"
+  },
+  "factory": {
+   "zh": "由客户（amfori 会员）邀请审核；要准备工时工资记录、消防、宿舍等。工时记录造假是最大风险。",
+   "en": "Audited on invitation of an amfori member; prepare payroll, hours, fire safety. Falsified records are the biggest risk.",
+   "ja": "amfori 会員の招待で監査。勤怠・賃金・消防等を準備。"
+  },
+  "cost": {
+   "zh": "审核费约一两万元人民币一次（估算）",
+   "en": "Audit fee about CNY 10–20k each (estimate)",
+   "ja": "1回1〜2万元程度（概算）"
+  },
+  "time": {
+   "zh": "准备 1–2 个月",
+   "en": "1–2 months to prepare",
+   "ja": "準備1〜2か月"
+  },
+  "sources": [
+   {
+    "title": "amfori",
+    "url": "https://www.amfori.org/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "smeta",
+  "name": "Sedex SMETA",
+  "kind": "social",
+  "asks": [
+   "uk",
+   "eu",
+   "us",
+   "japan"
+  ],
+  "what": {
+   "zh": "Sedex 平台上的社会责任审核（2 支柱 / 4 支柱），英国零售商和一些日本客户会要。",
+   "en": "Social audit on the Sedex platform (2- or 4-pillar); common with UK retailers and some Japanese buyers.",
+   "ja": "Sedex の社会監査（2/4 Pillar）。英国小売や一部日本企業。"
+  },
+  "factory": {
+   "zh": "工厂要注册 Sedex 会员，审核报告上传平台给客户看。",
+   "en": "Factory registers on Sedex and shares reports with buyers.",
+   "ja": "工場が Sedex 登録し報告書を共有。"
+  },
+  "cost": {
+   "zh": "会员年费 + 审核费（估算）",
+   "en": "Membership + audit fee (estimate)",
+   "ja": "年会費＋監査費（概算）"
+  },
+  "time": {
+   "zh": "1–2 个月",
+   "en": "1–2 months",
+   "ja": "1〜2か月"
+  },
+  "sources": [
+   {
+    "title": "Sedex SMETA",
+    "url": "https://www.sedex.com/solutions/smeta-audit/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "wrap",
+  "name": "WRAP",
+  "kind": "social",
+  "asks": [
+   "us"
+  ],
+  "what": {
+   "zh": "美国服装业常见的工厂社会责任认证，12 条原则，金 / 银 / 白金证书。",
+   "en": "Common US apparel factory certification; 12 principles, gold/silver/platinum.",
+   "ja": "米国アパレルで一般的な工場認証。"
+  },
+  "factory": {
+   "zh": "工厂自己申请，自评 + 审核机构审核。",
+   "en": "Factory applies, self-assesses, then is audited.",
+   "ja": "工場が申請し自己評価・監査。"
+  },
+  "cost": {
+   "zh": "注册费 + 审核费（估算）",
+   "en": "Registration + audit fee (estimate)",
+   "ja": "登録料＋監査費（概算）"
+  },
+  "time": {
+   "zh": "2–3 个月",
+   "en": "2–3 months",
+   "ja": "2〜3か月"
+  },
+  "sources": [
+   {
+    "title": "WRAP",
+    "url": "https://wrapcompliance.org/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "uflpa",
+  "name": "UFLPA（美国维吾尔强迫劳动预防法）",
+  "kind": "law",
+  "asks": [
+   "us"
+  ],
+  "what": {
+   "zh": "2022-06-21 起：全部或部分在新疆生产、或和清单上的实体有关的货，默认是强迫劳动产品，CBP 可以扣货，除非进口商拿出「清楚且令人信服」的反证。棉是重点。",
+   "en": "Since 2022-06-21, goods made wholly or partly in Xinjiang or by listed entities are presumed forced-labor goods and can be detained unless rebutted with clear and convincing evidence. Cotton is a focus.",
+   "ja": "2022年6月21日から、新疆産等は強制労働産品と推定され、明確かつ説得力ある反証がない限り留置。綿が重点。"
+  },
+  "factory": {
+   "zh": "棉制品要能从纱、布追到棉花产地：纱厂、布厂的采购单、发票、物流单、产地证明，最好有同位素检测。客户会要这套追溯包。",
+   "en": "Keep a traceability pack from fiber to garment: POs, invoices, transport docs, origin proof; isotope testing helps.",
+   "ja": "綿は原綿まで遡れる書類（発注書・請求書・輸送書類・産地証明、同位体検査）を用意。"
+  },
+  "cost": {
+   "zh": "追溯文件整理是内部工作量；同位素检测每次几千元（估算）",
+   "en": "Mostly internal work; isotope tests a few thousand CNY each (estimate)",
+   "ja": "書類整備は社内作業。同位体検査は数千元（概算）"
+  },
+  "time": {
+   "zh": "出货前就要备好",
+   "en": "Ready before shipment",
+   "ja": "出荷前に準備"
+  },
+  "sources": [
+   {
+    "title": "CBP: Uyghur Forced Labor Prevention Act",
+    "url": "https://www.cbp.gov/trade/forced-labor/UFLPA"
+   }
+  ],
+  "unverified": [
+   "检测费是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "eu-flr",
+  "name": "欧盟强迫劳动产品禁令 (EU) 2024/3015",
+  "kind": "law",
+  "asks": [
+   "eu"
+  ],
+  "what": {
+   "zh": "禁止在欧盟市场投放或出口用强迫劳动生产的产品；2027-12-14 起适用。由主管机关调查，认定后要撤出市场。",
+   "en": "Bans products made with forced labour from the EU market; applies from 2027-12-14.",
+   "ja": "強制労働産品の EU 市場流通を禁止、2027年12月14日から適用。"
+  },
+  "factory": {
+   "zh": "现在就开始做供应链尽调和追溯记录，跟 UFLPA 那套材料基本可以共用。",
+   "en": "Start supply-chain due diligence and traceability now; largely reusable from UFLPA work.",
+   "ja": "今からサプライチェーンのデューデリジェンスを。UFLPA 書類と共用可。"
+  },
+  "cost": {
+   "zh": "内部工作量为主",
+   "en": "Mainly internal work",
+   "ja": "主に社内作業"
+  },
+  "time": {
+   "zh": "2027-12-14 前",
+   "en": "Before 2027-12-14",
+   "ja": "2027年12月14日まで"
+  },
+  "sources": [
+   {
+    "title": "EUR-Lex: Regulation (EU) 2024/3015",
+    "url": "https://eur-lex.europa.eu/eli/reg/2024/3015/oj"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "cpsia",
+  "name": "CPSIA（美国儿童产品安全）",
+  "kind": "law",
+  "asks": [
+   "us"
+  ],
+  "what": {
+   "zh": "12 岁及以下儿童用品：要 CPSC 认可实验室的第三方检测、儿童产品证书（CPC）、永久追溯标签；有涂层、金属件的要测铅等。",
+   "en": "Children’s products (12 and under): CPSC-accepted lab testing, Children’s Product Certificate, tracking labels; lead limits for coatings/substrates.",
+   "ja": "12歳以下の子供用品：認定試験所での試験、CPC、トラッキングラベル、鉛規制。"
+  },
+  "factory": {
+   "zh": "童装订单开工前就问清客户谁出 CPC；追溯标签内容（批号、生产日期、工厂）要在吊牌/洗标上。",
+   "en": "For kidswear, agree who issues the CPC; put batch/date/factory on the tracking label.",
+   "ja": "子供服は CPC の発行者を事前確認、トラッキング情報をラベルに。"
+  },
+  "cost": {
+   "zh": "每款检测几千元起（估算）",
+   "en": "From a few thousand CNY per style (estimate)",
+   "ja": "1型数千元〜（概算）"
+  },
+  "time": {
+   "zh": "1–2 周",
+   "en": "1–2 weeks",
+   "ja": "1〜2週間"
+  },
+  "sources": [
+   {
+    "title": "CPSC: Children’s Products",
+    "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/childrens-products"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "prop65",
+  "name": "加州 65 号提案（Prop 65）",
+  "kind": "law",
+  "asks": [
+   "us"
+  ],
+  "what": {
+   "zh": "加州要求含清单化学品（如某些邻苯、铅）且可能接触的产品给警示；服装上常见的是 PVC 印花、配件里的邻苯和铅。",
+   "en": "California requires warnings for listed chemicals; for apparel, phthalates/lead in PVC prints and trims are common issues.",
+   "ja": "カリフォルニア州、対象化学物質の警告表示。PVC プリントや付属のフタル酸・鉛に注意。"
+  },
+  "factory": {
+   "zh": "避免 PVC 印花和含铅配件；客户一般要供应商签保证书。",
+   "en": "Avoid PVC prints and leaded trims; sign the brand’s compliance guarantee.",
+   "ja": "PVC・鉛含有部材を避ける。"
+  },
+  "cost": {
+   "zh": "检测按需（估算）",
+   "en": "Testing as needed (estimate)",
+   "ja": "必要に応じ試験（概算）"
+  },
+  "time": {
+   "zh": "—",
+   "en": "—",
+   "ja": "—"
+  },
+  "sources": [
+   {
+    "title": "California Prop 65",
+    "url": "https://www.p65warnings.ca.gov/"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "reach",
+  "name": "REACH（欧盟化学品法规）",
+  "kind": "law",
+  "asks": [
+   "eu",
+   "uk"
+  ],
+  "what": {
+   "zh": "欧盟化学品总法规。服装主要碰到附件 XVII 的限制（偶氮、镍、CMR 等）和 SVHC 告知义务。",
+   "en": "EU chemicals regulation; for apparel mainly Annex XVII restrictions and SVHC communication.",
+   "ja": "EU 化学物質規則。附属書 XVII の制限と SVHC 情報伝達。"
+  },
+  "factory": {
+   "zh": "跟染厂要 RSL（限用物质清单）符合声明；大货抽测偶氮、镍、甲醛等。",
+   "en": "Get RSL declarations from dye houses; test bulk for azo, nickel, formaldehyde.",
+   "ja": "染工場から RSL 適合宣言、量産品を抜き取り試験。"
+  },
+  "cost": {
+   "zh": "每次测试几百到几千元（估算）",
+   "en": "A few hundred to thousands CNY per test (estimate)",
+   "ja": "1回数百〜数千元（概算）"
+  },
+  "time": {
+   "zh": "1–2 周",
+   "en": "1–2 weeks",
+   "ja": "1〜2週間"
+  },
+  "sources": [
+   {
+    "title": "ECHA: Substances restricted under REACH",
+    "url": "https://echa.europa.eu/substances-restricted-under-reach"
+   }
+  ],
+  "unverified": [
+   "费用是估算"
+  ],
+  "checked": "2026-12-22"
+ }
+]

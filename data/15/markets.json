@@ -1,0 +1,357 @@
+[
+ {
+  "id": "japan",
+  "name": {
+   "zh": "日本",
+   "en": "Japan",
+   "ja": "日本"
+  },
+  "law": {
+   "zh": "家庭用品品质表示法 + 纤维制品品质表示规程（消费者厅）",
+   "en": "Household Goods Quality Labeling Act + Textile Products Labeling Rules (Consumer Affairs Agency)",
+   "ja": "家庭用品品質表示法・繊維製品品質表示規程（消費者庁）"
+  },
+  "must": [
+   {
+    "zh": "组成（纤维名称 + 百分比）：用规程里的「指定用语」，比例从大到小写",
+    "en": "Fiber composition with % using the designated terms, largest first",
+    "ja": "組成表示：指定用語で混用率を大きい順に"
+   },
+   {
+    "zh": "家庭洗涤等处理方法：用 JIS L 0001 的洗涤符号（2016-12-01 起，和 ISO 3758 一致）",
+    "en": "Care instructions with JIS L 0001 symbols (since 2016-12-01, aligned with ISO 3758)",
+    "ja": "家庭洗濯等取扱い方法：JIS L 0001 の記号（2016年12月1日から、ISO 3758 と整合）"
+   },
+   {
+    "zh": "需要的话加「附记用语」，比如「漂白剂不可」「洗涤网使用」这类注意事项",
+    "en": "Supplementary notes where needed (e.g. “use a laundry net”)",
+    "ja": "必要に応じて付記用語（「洗濯ネット使用」など）"
+   },
+   {
+    "zh": "表示者名称 + 联系方式（地址或电话）：一般是日本的品牌 / 进口商，不是我们工厂",
+    "en": "Name and contact (address or phone) of the labeler — usually the Japanese brand/importer, not the factory",
+    "ja": "表示者名と連絡先（住所または電話番号）：通常は日本のブランド・輸入者"
+   }
+  ],
+  "lang": {
+   "zh": "日文（组成可以用指定用语的片假名 / 汉字写法）",
+   "en": "Japanese",
+   "ja": "日本語"
+  },
+  "origin": {
+   "zh": "原产国不是这部法律强制的，但写了就不能写错：虚假原产地按景品表示法处理（「原産国の不当表示」告示）。日本客户几乎都会要求写「中国製」。",
+   "en": "Origin is not required by this Act, but a false origin breaches the Premiums and Representations Act; Japanese buyers almost always ask for “中国製”.",
+   "ja": "原産国表示はこの法律の義務ではないが、虚偽表示は景品表示法（原産国告示）違反。実務上はほぼ「中国製」と表示。"
+  },
+  "chem": [
+   {
+    "zh": "有害物质含有家庭用品规制法：婴幼儿（24 个月以下）纤维制品的甲醛按 16 µg/g 以下（2016 年改的测法），内衣、袜子等直接接触皮肤的 75 µg/g 以下",
+    "en": "Act on Control of Household Products Containing Harmful Substances: formaldehyde ≤16 µg/g for infant textiles (≤24 months), ≤75 µg/g for underwear and other skin-contact items",
+    "ja": "有害物質を含有する家庭用品の規制に関する法律：ホルムアルデヒドは乳幼児用（24か月以下）16 µg/g 以下、下着など 75 µg/g 以下"
+   },
+   {
+    "zh": "特定芳香胺（会分解出致癌胺的偶氮染料）：2016 年起纳入，限 30 µg/g",
+    "en": "Specified aromatic amines from azo dyes: restricted since 2016, ≤30 µg/g",
+    "ja": "特定芳香族アミン（アゾ染料）：2016年から規制、30 µg/g 以下"
+   }
+  ],
+  "who": {
+   "zh": "消费者厅主管表示；有害物质由厚生劳动省管；日本客户一般要第三方检测报告（如 BOKEN、QTEC、Kaken）",
+   "en": "CAA (labels), MHLW (harmful substances); buyers usually want third-party test reports (BOKEN, QTEC, Kaken, …)",
+   "ja": "表示は消費者庁、有害物質は厚生労働省。取引先はボーケン・QTEC・カケンなど第三者試験を求めることが多い"
+  },
+  "pitfalls": [
+   {
+    "zh": "「麻」只能用于亚麻和苎麻；汉麻、黄麻要写「植物纤维（ヘンプ）」这样",
+    "en": "“麻” only for flax and ramie; hemp/jute go under “植物繊維（…）”",
+    "ja": "「麻」は亜麻・苧麻のみ。ヘンプ等は「植物繊維（ヘンプ）」"
+   },
+   {
+    "zh": "氨纶在日本叫「ポリウレタン」，不是「スパンデックス」",
+    "en": "Spandex is labeled ポリウレタン in Japan",
+    "ja": "スパンデックスは「ポリウレタン」と表示"
+   },
+   {
+    "zh": "旧符号（2016 年以前的日本独有符号）不能再用",
+    "en": "The pre-2016 Japan-only symbols are no longer valid",
+    "ja": "2016年以前の旧記号は使用不可"
+   }
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 家庭用品品質表示法",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/"
+   },
+   {
+    "title": "消費者庁 洗濯表示（新しい記号）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/laundry_symbols.html"
+   }
+  ],
+  "unverified": [
+   "甲醛、芳香胺的具体数值和测法按记忆整理，报价/检测前请在厚生劳动省「有害物質含有家庭用品規制法」页面核对"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "us",
+  "name": {
+   "zh": "美国",
+   "en": "United States",
+   "ja": "米国"
+  },
+  "law": {
+   "zh": "纺织纤维产品标识法（Textile Act，16 CFR 303）+ 羊毛产品标识法（Wool Act）+ 洗涤标签规则（Care Labeling Rule，16 CFR 423），由 FTC 执法",
+   "en": "Textile Act (16 CFR 303), Wool Act and Care Labeling Rule (16 CFR 423), enforced by the FTC",
+   "ja": "繊維製品識別法（16 CFR 303）・羊毛製品表示法・ケアラベル規則（16 CFR 423）、FTC所管"
+  },
+  "must": [
+   {
+    "zh": "纤维成分：FTC 规定的通用名（generic name）+ 重量百分比，从大到小",
+    "en": "Fiber content by generic name and % by weight, in descending order",
+    "ja": "繊維組成：FTC の一般名と重量％（多い順）"
+   },
+   {
+    "zh": "原产国：如「Made in China」，衣服要缝在领口附近（有领的）",
+    "en": "Country of origin, e.g. “Made in China”; on garments with a neck, near the neck",
+    "ja": "原産国（例：Made in China）。襟付き衣料は首まわりに"
+   },
+   {
+    "zh": "制造商或经销商身份：公司名，或在 FTC 登记的 RN 号",
+    "en": "Identity of the manufacturer/dealer: company name or FTC-registered RN number",
+    "ja": "製造者・販売者の識別：社名または FTC 登録の RN 番号"
+   },
+   {
+    "zh": "洗涤说明：文字，或 ASTM D5489 符号；要永久缝牢、在衣服寿命内看得清",
+    "en": "Care instructions in words or ASTM D5489 symbols, permanent and legible for the life of the garment",
+    "ja": "取扱い表示：文章または ASTM D5489 記号。製品寿命中読める恒久ラベル"
+   }
+  ],
+  "lang": {
+   "zh": "英文（在波多黎各卖要再加西班牙文）",
+   "en": "English (Spanish too in Puerto Rico)",
+   "ja": "英語（プエルトリコはスペイン語も）"
+  },
+  "origin": {
+   "zh": "必须写。中国料、中国做就是「Made in China」；用进口面料在中国做也按最后实质加工地写。",
+   "en": "Mandatory. For apparel, origin follows where the garment is substantially made.",
+   "ja": "必須。縫製など実質的な加工地で判断。"
+  },
+  "chem": [
+   {
+    "zh": "一般服装的可燃性标准 16 CFR 1610；儿童睡衣另有 16 CFR 1615/1616",
+    "en": "General wearing apparel flammability 16 CFR 1610; children’s sleepwear 16 CFR 1615/1616",
+    "ja": "一般衣料の燃焼性 16 CFR 1610、子供用寝巻きは 1615/1616"
+   },
+   {
+    "zh": "12 岁以下儿童用品（CPSIA）：要第三方检测、儿童产品证书（CPC）和永久追溯标签（含批次、日期）",
+    "en": "Children’s products (12 and under, CPSIA): third-party testing, Children’s Product Certificate and permanent tracking labels",
+    "ja": "12歳以下の子供用品（CPSIA）：第三者試験・CPC・トラッキングラベル"
+   },
+   {
+    "zh": "加州 65 号提案（Prop 65）：含清单物质要警示，品牌一般会要求你出符合声明",
+    "en": "California Prop 65: warnings for listed chemicals; brands usually ask for a compliance statement",
+    "ja": "カリフォルニア州 Prop 65：対象物質の警告表示"
+   }
+  ],
+  "who": {
+   "zh": "FTC 管标签；CPSC 管安全（可燃性、儿童用品）；海关 CBP 查原产地和强迫劳动",
+   "en": "FTC (labels), CPSC (safety), CBP (origin, forced labor)",
+   "ja": "FTC（表示）、CPSC（安全）、CBP（原産地・強制労働）"
+  },
+  "pitfalls": [
+   {
+    "zh": "不到 5% 的纤维要写成「other fiber」，除非有明确功能（比如 3% 氨纶管弹性，可以写 spandex）",
+    "en": "Fibers under 5% are “other fiber” unless they have a clear functional significance (e.g. 3% spandex)",
+    "ja": "5%未満は “other fiber”、ただし機能上意味があれば名称可（例：ポリウレタン3%）"
+   },
+   {
+    "zh": "「bamboo」不能直接写，竹浆粘胶要写「rayon made from bamboo」，FTC 罚过不少公司",
+    "en": "“Bamboo” alone is not allowed; bamboo viscose is “rayon made from bamboo” — the FTC has fined companies",
+    "ja": "「bamboo」単独は不可。「rayon made from bamboo」"
+   },
+   {
+    "zh": "洗涤说明要有依据（洗过测过），写得比实际更严也不行",
+    "en": "Care instructions need a reasonable basis (testing)",
+    "ja": "ケア表示には合理的根拠（試験）が必要"
+   }
+  ],
+  "sources": [
+   {
+    "title": "eCFR 16 CFR Part 303 (Textile Act rules)",
+    "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-303"
+   },
+   {
+    "title": "eCFR 16 CFR Part 423 (Care Labeling Rule)",
+    "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-423"
+   },
+   {
+    "title": "CPSC: Children’s Products",
+    "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/childrens-products"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "eu",
+  "name": {
+   "zh": "欧盟",
+   "en": "European Union",
+   "ja": "EU"
+  },
+  "law": {
+   "zh": "纺织品纤维名称与标签条例 (EU) No 1007/2011；化学品按 REACH",
+   "en": "Textile Regulation (EU) No 1007/2011; chemicals under REACH",
+   "ja": "繊維製品表示規則 (EU) 1007/2011、化学物質は REACH"
+  },
+  "must": [
+   {
+    "zh": "纤维成分：只能用条例附件 I 里的名称 + 百分比",
+    "en": "Fiber composition using only Annex I names, with percentages",
+    "ja": "組成：附属書 I の名称と％のみ"
+   },
+   {
+    "zh": "含动物来源的非纺织部分（皮毛、皮革配件）要写「Contains non-textile parts of animal origin」",
+    "en": "“Contains non-textile parts of animal origin” where applicable",
+    "ja": "動物由来の非繊維部分がある場合はその旨を表示"
+   },
+   {
+    "zh": "标签要耐用、好读、在购买时就能看到",
+    "en": "Durable, legible, visible at the point of sale",
+    "ja": "耐久性があり、購入時に見えること"
+   }
+  ],
+  "lang": {
+   "zh": "卖到哪个成员国，就要用那个国家的官方语言（卖多国就多语种）",
+   "en": "Official language(s) of each member state where sold",
+   "ja": "販売する加盟国の公用語"
+  },
+  "origin": {
+   "zh": "欧盟层面没有服装强制原产地标签，但写了就不能误导；部分客户自己要求写。",
+   "en": "No EU-wide mandatory origin label for apparel, but it must not mislead.",
+   "ja": "EU 共通の原産国表示義務はないが、誤認させてはいけない。"
+  },
+  "chem": [
+   {
+    "zh": "REACH 附件 XVII 第 43 条：会分解出附录所列致癌芳香胺的偶氮染料，每种芳香胺限 30 mg/kg",
+    "en": "REACH Annex XVII entry 43: azo dyes releasing listed amines, 30 mg/kg",
+    "ja": "REACH 附属書 XVII 43項：アゾ染料 30 mg/kg"
+   },
+   {
+    "zh": "第 27 条：接触皮肤的金属件（扣子、拉链头）镍释放 ≤ 0.5 µg/cm²/周",
+    "en": "Entry 27: nickel release from skin-contact metal parts ≤0.5 µg/cm²/week",
+    "ja": "27項：肌に触れる金属部品のニッケル溶出"
+   },
+   {
+    "zh": "第 72 条：服装里的部分 CMR 物质（致癌、致突变、生殖毒性）有限值",
+    "en": "Entry 72: certain CMR substances in clothing",
+    "ja": "72項：衣料中の CMR 物質"
+   },
+   {
+    "zh": "高关注物质（SVHC）候选清单：单件超过 0.1% 要告诉客户",
+    "en": "SVHC candidate list: inform customers above 0.1% w/w",
+    "ja": "SVHC：0.1%超で情報伝達義務"
+   }
+  ],
+  "who": {
+   "zh": "各成员国市场监管部门执法；洗涤标签在欧盟层面不强制，但几乎都用 GINETEX / ISO 3758 符号",
+   "en": "National market surveillance; care labels not mandatory EU-wide, GINETEX/ISO 3758 symbols are the norm",
+   "ja": "各国の市場監視当局。ケア表示は EU 共通義務ではないが GINETEX/ISO 3758 が一般的"
+  },
+  "pitfalls": [
+   {
+    "zh": "「Tencel」「Lycra」是商标，标签上要写通用名 lyocell、elastane，商标只能另外附带",
+    "en": "Trademarks (Tencel, Lycra) cannot replace the Annex I name",
+    "ja": "商標（テンセル等）だけでは不可、一般名を併記"
+   },
+   {
+    "zh": "欧盟叫 elastane、polyamide（也可写 nylon）、viscose，不是美国那套名字",
+    "en": "EU names differ from US (elastane, polyamide, viscose)",
+    "ja": "EU と米国で名称が違う（elastane など）"
+   },
+   {
+    "zh": "2027-12-14 起，欧盟强迫劳动产品禁令开始适用，见「认证与法规」",
+    "en": "EU Forced Labour Regulation applies from 2027-12-14 (see certifications)",
+    "ja": "2027年12月14日から EU 強制労働規則が適用"
+   }
+  ],
+  "sources": [
+   {
+    "title": "EUR-Lex: Regulation (EU) No 1007/2011",
+    "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/oj"
+   },
+   {
+    "title": "ECHA: Substances restricted under REACH",
+    "url": "https://echa.europa.eu/substances-restricted-under-reach"
+   },
+   {
+    "title": "GINETEX care labelling",
+    "url": "https://www.ginetex.net/"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "uk",
+  "name": {
+   "zh": "英国",
+   "en": "United Kingdom",
+   "ja": "英国"
+  },
+  "law": {
+   "zh": "Textile Products (Labelling and Fibre Composition) Regulations 2012（沿用欧盟 1007/2011 的规则）；化学品按 UK REACH",
+   "en": "Textile Products (Labelling and Fibre Composition) Regulations 2012 (retained EU rules); UK REACH",
+   "ja": "英国繊維製品表示規則 2012（EU 規則を継承）、UK REACH"
+  },
+  "must": [
+   {
+    "zh": "纤维成分 + 百分比，用和欧盟一样的名称",
+    "en": "Fiber composition with % using the same names as the EU",
+    "ja": "EU と同じ名称で組成と％"
+   },
+   {
+    "zh": "含动物来源非纺织部分要说明",
+    "en": "Statement for non-textile parts of animal origin",
+    "ja": "動物由来の非繊維部分の表示"
+   }
+  ],
+  "lang": {
+   "zh": "英文",
+   "en": "English",
+   "ja": "英語"
+  },
+  "origin": {
+   "zh": "不强制，但不能误导消费者（消费者保护法）。",
+   "en": "Not mandatory, but must not mislead consumers.",
+   "ja": "義務ではないが誤認表示は不可。"
+  },
+  "chem": [
+   {
+    "zh": "UK REACH 的限制清单基本沿用脱欧时的欧盟版本，之后两边可能分开，出货前分别核",
+    "en": "UK REACH restrictions mostly mirror the EU list at Brexit; check both as they diverge",
+    "ja": "UK REACH は離脱時の EU 版を継承。乖離に注意"
+   }
+  ],
+  "who": {
+   "zh": "地方 Trading Standards 执法",
+   "en": "Local Trading Standards",
+   "ja": "各地の Trading Standards"
+  },
+  "pitfalls": [
+   {
+    "zh": "北爱尔兰仍按欧盟规则",
+    "en": "Northern Ireland follows EU rules",
+    "ja": "北アイルランドは EU ルール"
+   }
+  ],
+  "sources": [
+   {
+    "title": "legislation.gov.uk: SI 2012/1102",
+    "url": "https://www.legislation.gov.uk/uksi/2012/1102/contents"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ }
+]

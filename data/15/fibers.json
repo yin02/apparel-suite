@@ -1,0 +1,136 @@
+{
+ "fibers": [
+  {
+   "id": "cotton",
+   "zh": "棉",
+   "ja": "綿",
+   "us": "Cotton",
+   "eu": "Cotton",
+   "care": "cotton"
+  },
+  {
+   "id": "linen",
+   "zh": "亚麻",
+   "ja": "麻",
+   "us": "Linen",
+   "eu": "Flax",
+   "care": "linen"
+  },
+  {
+   "id": "ramie",
+   "zh": "苎麻",
+   "ja": "麻",
+   "us": "Ramie",
+   "eu": "Ramie",
+   "care": "linen"
+  },
+  {
+   "id": "wool",
+   "zh": "羊毛",
+   "ja": "毛",
+   "us": "Wool",
+   "eu": "Wool",
+   "care": "wool"
+  },
+  {
+   "id": "cashmere",
+   "zh": "山羊绒",
+   "ja": "毛（カシミヤ）",
+   "us": "Cashmere",
+   "eu": "Cashmere",
+   "care": "wool"
+  },
+  {
+   "id": "silk",
+   "zh": "桑蚕丝",
+   "ja": "絹",
+   "us": "Silk",
+   "eu": "Silk",
+   "care": "silk"
+  },
+  {
+   "id": "viscose",
+   "zh": "粘胶",
+   "ja": "レーヨン",
+   "us": "Rayon",
+   "eu": "Viscose",
+   "care": "viscose"
+  },
+  {
+   "id": "modal",
+   "zh": "莫代尔",
+   "ja": "レーヨン",
+   "us": "Modal",
+   "eu": "Modal",
+   "care": "viscose"
+  },
+  {
+   "id": "lyocell",
+   "zh": "莱赛尔",
+   "ja": "再生繊維（リヨセル）",
+   "us": "Lyocell",
+   "eu": "Lyocell",
+   "care": "viscose"
+  },
+  {
+   "id": "cupro",
+   "zh": "铜氨",
+   "ja": "キュプラ",
+   "us": "Cupro",
+   "eu": "Cupro",
+   "care": "viscose"
+  },
+  {
+   "id": "acetate",
+   "zh": "醋酯",
+   "ja": "アセテート",
+   "us": "Acetate",
+   "eu": "Acetate",
+   "care": "viscose"
+  },
+  {
+   "id": "polyester",
+   "zh": "涤纶",
+   "ja": "ポリエステル",
+   "us": "Polyester",
+   "eu": "Polyester",
+   "care": "synthetic"
+  },
+  {
+   "id": "nylon",
+   "zh": "锦纶",
+   "ja": "ナイロン",
+   "us": "Nylon",
+   "eu": "Polyamide",
+   "care": "synthetic"
+  },
+  {
+   "id": "acrylic",
+   "zh": "腈纶",
+   "ja": "アクリル",
+   "us": "Acrylic",
+   "eu": "Acrylic",
+   "care": "synthetic"
+  },
+  {
+   "id": "spandex",
+   "zh": "氨纶",
+   "ja": "ポリウレタン",
+   "us": "Spandex",
+   "eu": "Elastane",
+   "care": "synthetic"
+  },
+  {
+   "id": "polypropylene",
+   "zh": "丙纶",
+   "ja": "ポリプロピレン",
+   "us": "Olefin",
+   "eu": "Polypropylene",
+   "care": "synthetic"
+  }
+ ],
+ "unverified": [
+  "美国把铜氨（cupro）写成 Cupro 还是 Rayon 有不同做法，没核到 FTC 明文；对美报价前问客户的标签供应商"
+ ],
+ "checked": "2026-12-22"
+}
