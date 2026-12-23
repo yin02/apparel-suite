@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>服装外贸工具箱</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="layout">
+  <aside id="side">
+    <a class="brand" href="#/">🧵 <span data-ui="brand">服装外贸工具箱</span></a>
+    <input id="navq" type="search" autocomplete="off" placeholder="搜 app　/">
+    <nav id="nav"></nav>
+    <div id="langbar">
+      <button data-lang="zh">中</button><button data-lang="en">EN</button><button data-lang="ja">日</button><button data-lang="mix" title="三语对照">三语</button>
+    </div>
+  </aside>
+  <div id="main">
+    <header id="top">
+      <button id="menu" aria-label="menu">☰</button>
+      <h1 id="title"></h1>
+      <span id="tophelp"></span>
+    </header>
+    <main id="view"></main>
+  </div>
+</div>
+<div id="scrim"></div>
+<script type="module" src="js/shell.js"></script>
+</body>
+</html>

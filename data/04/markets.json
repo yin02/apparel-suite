@@ -1,0 +1,1177 @@
+[
+ {
+  "id": "japan",
+  "name": {
+   "zh": "日本",
+   "en": "Japan",
+   "ja": "日本"
+  },
+  "flag": "🇯🇵",
+  "one": {
+   "zh": "附 RCEP 原产地证，针织/梭织成衣关税从 7.4–10.9% 降到约 4.6–6.8%。",
+   "en": "With RCEP origin proof, knit/woven garment duty drops from about 7.4–10.9% to about 4.6–6.8%.",
+   "ja": "RCEP 原産地証明を付ければ、衣類の関税は約7.4～10.9%から約4.6～6.8%に下がる。"
+  },
+  "duty": {
+   "summary": {
+    "zh": "按日本税関 2026-12-03 版实行関税率表：61 章（针织）WTO 协定税率多为 7.4%、8.4%、10.9%；62 章（梭织）多为 9.1%、10%，带毛皮的到 12.8%。中国原产只要附 RCEP 原产证明，就可用「RCEP(中国)」栏税率，61 章多为 4.6%/5.3%/6.8%，62 章多为 4.5%/5.7%/6.3%。不申请就按 WTO 税率交。RCEP 对日中两国 2022-01-01 生效，税率每年往下降一档，报价前看税関最新版。",
+    "en": "Per Japan Customs' tariff schedule (edition of 2026-12-03): Chapter 61 (knit) WTO rates are mostly 7.4%, 8.4% or 10.9%; Chapter 62 (woven) mostly 9.1% or 10%, up to 12.8% for fur-trimmed items. Chinese-origin goods with RCEP origin proof can use the 'RCEP (China)' column: mostly 4.6%/5.3%/6.8% in Ch.61 and 4.5%/5.7%/6.3% in Ch.62. Without a claim, the WTO rate applies. RCEP took effect for Japan and China on 2022-01-01 and the rate steps down each year, so check the latest edition before quoting.",
+    "ja": "税関の実行関税率表（2026年12月3日版）では、第61類（メリヤス編み）の WTO 協定税率は主に7.4%・8.4%・10.9%、第62類（布帛）は主に9.1%・10%、毛皮付きは12.8%。中国原産品は RCEP の原産性を証明すれば「RCEP(中国)」欄の税率（61類は主に4.6%/5.3%/6.8%、62類は主に4.5%/5.7%/6.3%）が使える。申請しなければ WTO 税率。RCEP は日中間で2022年1月1日発効、税率は毎年段階的に下がるので、見積前に最新版を確認。"
+   },
+   "examples": [
+    {
+     "hs": "6109.10-020",
+     "item": {
+      "zh": "棉制 T 恤（素色，非色织非印花）",
+      "en": "Cotton T-shirt, plain (not yarn-dyed or printed)",
+      "ja": "綿製Tシャツ（無地。異なる色の糸・なせん以外）"
+     },
+     "rate": "WTO 7.4% → RCEP(中国) 4.6%",
+     "basis": {
+      "zh": "实行関税率表 2026-12-03 版：基本 11.2%、WTO 协定 7.4%、RCEP(中国) 4.6%",
+      "en": "Tariff schedule 2026-12-03: General 11.2%, WTO 7.4%, RCEP (China) 4.6%",
+      "ja": "実行関税率表2026年12月3日版：基本11.2%、WTO協定7.4%、RCEP(中国)4.6%"
+     }
+    },
+    {
+     "hs": "6109.10-010",
+     "item": {
+      "zh": "棉制 T 恤（色织或印花）",
+      "en": "Cotton T-shirt, yarn-dyed or printed",
+      "ja": "綿製Tシャツ（異なる色の糸から成るもの・なせんしたもの）"
+     },
+     "rate": "10.9% → RCEP(中国) 6.8%",
+     "basis": {
+      "zh": "同上版本：基本 10.9%，WTO 栏是 (10.9%)（括号=不低于基本税率，实际按 10.9%），RCEP(中国) 6.8%。印花款比素色款贵一档，归类别搞错",
+      "en": "Same edition: General 10.9%, WTO shown as (10.9%) i.e. no lower than general, RCEP (China) 6.8%. Printed styles carry a higher rate than plain ones; classify correctly",
+      "ja": "同版：基本10.9%、WTO欄は(10.9%)（基本税率を下回らない）、RCEP(中国)6.8%。なせん品は無地より税率が高い"
+     }
+    },
+    {
+     "hs": "6110.20-029",
+     "item": {
+      "zh": "棉制针织套衫/开衫（非卫衣、无刺绣蕾丝提花）",
+      "en": "Cotton knit pullover/cardigan (not sweatshirt, no embroidery/lace/pattern knit)",
+      "ja": "綿製セーター・カーディガン類（トレーナー以外、ししゅう等なし）"
+     },
+     "rate": "WTO 9.1% → RCEP(中国) 5.7%",
+     "basis": {
+      "zh": "同上版本：WTO 9.1%、RCEP(中国) 5.7%；同号下的卫衣（トレーナー，-030）是 WTO (10.9%)、RCEP 6.8%",
+      "en": "Same edition: WTO 9.1%, RCEP (China) 5.7%; sweatshirts (-030) in the same subheading are (10.9%) / RCEP 6.8%",
+      "ja": "同版：WTO9.1%、RCEP(中国)5.7%。同号のトレーナー(-030)は(10.9%)、RCEP6.8%"
+     }
+    },
+    {
+     "hs": "6204.62-200",
+     "item": {
+      "zh": "女式棉制梭织长裤（无毛皮）",
+      "en": "Women's cotton woven trousers (no fur)",
+      "ja": "女子用綿製ズボン（毛皮付き以外）"
+     },
+     "rate": "WTO 9.1% → RCEP(中国) 5.7%",
+     "basis": {
+      "zh": "同上版本：基本 11.2%、WTO 9.1%、RCEP(中国) 5.7%",
+      "en": "Same edition: General 11.2%, WTO 9.1%, RCEP (China) 5.7%",
+      "ja": "同版：基本11.2%、WTO9.1%、RCEP(中国)5.7%"
+     }
+    },
+    {
+     "hs": "6206.40-210",
+     "item": {
+      "zh": "女式化纤梭织衬衫/罩衫",
+      "en": "Women's man-made fibre woven blouse/shirt",
+      "ja": "女子用人造繊維製ブラウス・シャツブラウス"
+     },
+     "rate": "WTO 9.1% → RCEP(中国) 5.7%",
+     "basis": {
+      "zh": "同上版本：基本 11.2%、WTO 9.1%、RCEP(中国) 5.7%",
+      "en": "Same edition: General 11.2%, WTO 9.1%, RCEP (China) 5.7%",
+      "ja": "同版：基本11.2%、WTO9.1%、RCEP(中国)5.7%"
+     }
+    }
+   ],
+   "lookup": {
+    "title": "税関 輸入統計品目表（実行関税率表）",
+    "url": "https://www.customs.go.jp/tariff/"
+   }
+  },
+  "tax": {
+   "zh": "进口消费税合计 10%＝国税 7.8%＋地方消费税 2.2%。算法：先把 CIF 价＋关税额加起来（千日元以下舍去）乘 7.8%（百日元以下舍去），再用这个国税额 ×22/78 算地方税。例：CIF 100 万日元、关税 4.6 万日元 → 104.6 万→按 104.6 万×7.8%≈81,500 日元，地方税≈22,900 日元。进口商在日本可抵扣。",
+   "en": "Import consumption tax is 10% in total = national 7.8% + local 2.2%. Base = CIF value + customs duty (rounded down to ¥1,000) × 7.8% (rounded down to ¥100); local tax = national tax × 22/78. Example: CIF ¥1,000,000 + duty ¥46,000 = ¥1,046,000 → national ≈ ¥81,500, local ≈ ¥22,900. The importer can credit it in Japan.",
+   "ja": "輸入消費税は合計10%（消費税7.8%＋地方消費税2.2%）。CIF価格＋関税額（千円未満切捨て）×7.8%（百円未満切捨て）、地方消費税はその22/78。例：CIF100万円＋関税4.6万円＝104.6万円→消費税約81,500円、地方消費税約22,900円。輸入者は仕入税額控除できる。"
+  },
+  "deminimis": {
+   "zh": "一票申报（或一个邮包）课税价格合计 1 万日元以下，关税和消费税免征——但「编织物制衣类（T 恤、毛衣等）」在不免税清单里，针织成衣过 1 万日元以下也照样征关税（关税定率法施行令第 16 条之 3）。同一张发票拆开申报要合并算。另外：2026 年税改已通过，2028-04-01（令和 10 年）起，海外网店卖给日本个人、单件 1 万日元（税前）以下的商品也要交消费税，卖家 2027-10-01 起可申请登记。",
+   "en": "If the total customs value per declaration (or per postal parcel) is ¥10,000 or less, duty and consumption tax are exempt — but knitted clothing (T-shirts, sweaters, etc.) is on the excluded list, so knit garments pay duty even under ¥10,000 (Cabinet Order of the Customs Tariff Act, Art. 16-3). Splitting one invoice into several declarations is summed. Also, the FY2026 tax reform (enacted) makes overseas online sales to Japan of items ¥10,000 (pre-tax) or less subject to consumption tax from 2028-04-01; seller registration opens 2027-10-01.",
+   "ja": "1申告（郵便物は1包装）の課税価格合計1万円以下は関税・消費税免税。ただし「編物製衣類（Tシャツ、セーター等）」は免税しない物品に指定（関税定率法施行令第16条の3）。1インボイスを分割申告しても合算。また令和8年度税制改正で、令和10年4月1日以後、国外通販の1点1万円（税抜）以下の特定少額資産の譲渡にも消費税が課される。登録申請は令和9年10月1日から。"
+  },
+  "docs": [
+   {
+    "zh": "输入申告书（日本报关行用 NACCS 电子申报）",
+    "en": "Import declaration (filed electronically via NACCS by the Japanese broker)",
+    "ja": "輸入申告書（通関業者が NACCS で電子申告）"
+   },
+   {
+    "zh": "商业发票（品名写清面料成分+针织/梭织、单价、贸易术语）",
+    "en": "Commercial invoice (fabric composition + knit/woven, unit price, Incoterm)",
+    "ja": "インボイス（素材・メリヤス編み/布帛の別、単価、貿易条件）"
+   },
+   {
+    "zh": "装箱单",
+    "en": "Packing list",
+    "ja": "パッキングリスト"
+   },
+   {
+    "zh": "提单 B/L 或海运单/电放（空运是 AWB）",
+    "en": "B/L, sea waybill or surrendered B/L (AWB for air)",
+    "ja": "B/L・SWB・サレンダー（航空は AWB）"
+   },
+   {
+    "zh": "RCEP 原产地证明（中国贸促会/海关签发的 RCEP 证书，或日本进口商自己做原产品申告书）",
+    "en": "RCEP proof of origin (RCEP certificate issued in China, or importer's own origin declaration)",
+    "ja": "RCEP 原産地証明書（中国で発給）または輸入者自己申告の原産品申告書"
+   },
+   {
+    "zh": "运费/保险费单据（CIF 价要算关税完税价格）",
+    "en": "Freight and insurance documents (needed for CIF customs value)",
+    "ja": "運賃・保険料明細（課税価格の算出用）"
+   }
+  ],
+  "rules": [
+   {
+    "zh": "原产国标识不能虚假或误导（关税法第 71 条），否则要在海关指定期限内消除/更正，不然不让进口。",
+    "en": "No false or misleading origin marking (Customs Act Art. 71); otherwise it must be removed/corrected within the customs deadline before import.",
+    "ja": "原産地の虚偽・誤認表示は不可（関税法第71条）。期限内に消すか訂正しないと輸入できない。"
+   },
+   {
+    "zh": "仿牌、侵权图案货禁止进口（关税法第 69 条之 11），不知情也会被扣。",
+    "en": "Counterfeit/IP-infringing goods are prohibited (Customs Act Art. 69-11), even if the importer did not know.",
+    "ja": "偽ブランド・知的財産侵害物品は輸入禁止（関税法第69条の11）。知らなくても差止め対象。"
+   },
+   {
+    "zh": "家庭用品品质表示法：洗标要有纤维成分、洗涤符号、表示者名称和地址或电话。",
+    "en": "Household Goods Quality Labeling Act: label fibre composition, care symbols, and labeler's name plus address or phone.",
+    "ja": "家庭用品品質表示法：組成表示、洗濯表示、表示者名と住所又は電話番号。"
+   },
+   {
+    "zh": "家庭用品规制法：婴幼儿内衣、睡衣、围嘴等管甲醛等有害物质，内衣袜子帽子等贴肤品也管。",
+    "en": "Act on Control of Household Products Containing Harmful Substances: formaldehyde etc. limits for infant underwear, sleepwear, bibs and skin-contact items.",
+    "ja": "有害物質を含有する家庭用品の規制に関する法律：乳幼児用下着・寝衣・よだれ掛け等のホルムアルデヒド等。"
+   },
+   {
+    "zh": "检针：日本客户普遍要求全数检针，细节见 14 号 app。",
+    "en": "Needle detection: Japanese buyers usually require 100% needle check; see app 14.",
+    "ja": "検針：日本の客先は全数検針が一般的（14番アプリ参照）。"
+   }
+  ],
+  "fta": {
+   "zh": "有：RCEP（2022-01-01 对中日生效）。服装（61/62 章）的产品特定原产地规则是 CC（章改变）：东京税关 2026-11 预裁定案例里，中国工厂用外国涤纶面料、衬、纽扣、商标在中国裁剪缝制的衣服，被认定为 RCEP 中国原产。办法：出口前在中国申领 RCEP 原产地证书（或日本进口商做原产品申告书），报关时交给日本报关行，申报 RCEP(中国) 税率。",
+   "en": "Yes: RCEP (in force for Japan and China since 2022-01-01). The product-specific rule for Ch.61/62 is CC (change of chapter): in a Nov 2026 Tokyo Customs advance ruling, a garment cut and sewn in China from imported polyester fabric, interlining, buttons and labels was ruled RCEP China-origin. How: get an RCEP certificate of origin in China before shipment (or the Japanese importer makes an origin declaration), hand it to the Japanese broker and claim the RCEP (China) rate.",
+   "ja": "あり：RCEP（日中間2022年1月1日発効）。第61・62類の品目別規則は CC（類変更）。東京税関の2026年11月の事前教示では、輸入ポリエステル生地・芯地・ボタン・ラベルを使い中国で裁断・縫製した衣類が RCEP 中国原産と認められた。中国で RCEP 原産地証明書を取得（または輸入者が原産品申告書を作成）し、通関業者に渡して RCEP(中国) 税率で申告。"
+  },
+  "who": [
+   {
+    "zh": "日本商社（伊藤忠、丰田通商、蝶理这类）常当进口商，工厂对商社出货",
+    "en": "Japanese trading houses often act as importer; the factory ships to them",
+    "ja": "商社が輸入者になることが多く、工場は商社向けに出荷"
+   },
+   {
+    "zh": "日本报关行（通関業者）用 NACCS 代办输入申告",
+    "en": "Japanese customs broker (tsukan gyosha) files via NACCS",
+    "ja": "通関業者が NACCS で輸入申告を代行"
+   },
+   {
+    "zh": "品牌直接进口时，品牌公司自己当进口人，指定货代",
+    "en": "When a brand imports directly, it is the importer and nominates the forwarder",
+    "ja": "ブランドが直接輸入する場合はブランドが輸入者、フォワーダーを指定"
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日方要 RCEP 证",
+     "en": "Buyer asks for RCEP certificate",
+     "ja": "RCEP 原産地証明の依頼"
+    },
+    "who": "buyer",
+    "en": "Please issue an RCEP certificate of origin for this shipment so we can apply the RCEP China rate.",
+    "ja": "今回の貨物は RCEP(中国)税率を適用したいので、RCEP の原産地証明書を発給してください。",
+    "zh": "这票货我们想用 RCEP 中国税率，请办 RCEP 原产地证。"
+   },
+   {
+    "scene": {
+     "zh": "报关行确认品名",
+     "en": "Broker checks the description",
+     "ja": "通関業者の品名確認"
+    },
+    "who": "broker",
+    "en": "Is this T-shirt printed or plain? The duty rate is different, so please confirm on the invoice.",
+    "ja": "このTシャツはプリントですか、無地ですか。税率が違うのでインボイスに明記してください。",
+    "zh": "这件 T 恤是印花还是素色？税率不一样，请在发票上写清楚。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第61類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm"
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第62類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm"
+   },
+   {
+    "title": "税関 カスタムスアンサー4055 RCEP協定について",
+    "url": "https://www.customs.go.jp/tetsuzuki/c-answer/keizairenkei/4055_jr.htm"
+   },
+   {
+    "title": "税関 事前教示回答事例（原産地）男女兼用衣類 6211.33 RCEP 中国原産",
+    "url": "https://www.customs.go.jp/tetsuzuki_search/origin/J1/26/J126426.htm"
+   },
+   {
+    "title": "税関 カスタムスアンサー1006 課税価格の合計額が1万円以下の物品の免税適用について",
+    "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm"
+   },
+   {
+    "title": "財務省 令和8年度税制改正の大綱（消費税）",
+    "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/08taikou_04.htm"
+   },
+   {
+    "title": "国税庁 特定少額資産・プラットフォーム課税の案内",
+    "url": "https://www.nta.go.jp/publication/pamph/shohi/denshisho/index.htm"
+   },
+   {
+    "title": "JETRO 輸入税額の計算方法：日本",
+    "url": "https://www.jetro.go.jp/world/qa/04M-100421.html"
+   },
+   {
+    "title": "税関 令和元年10月から消費税率が引き上げられます（税額計算）",
+    "url": "https://www.customs.go.jp/news/news/consumptiontax2019/index.htm"
+   },
+   {
+    "title": "JETRO 衣料品の輸入手続き：日本",
+    "url": "https://www.jetro.go.jp/world/qa/04M-010748.html"
+   }
+  ],
+  "unverified": [
+   "duty.summary: RCEP 每年降税的切换日（是否每年 4 月 1 日）和服装最终降到零的年份没在官方页核实",
+   "tax: 计算例的具体数字是按 JETRO/税関公布的端数处理规则自己算的",
+   "docs[4]: RCEP 证书在中国由哪个机构签发（海关/贸促会）没在本次打开的官方页核实",
+   "who[0]: 商社名举例未核实"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "us",
+  "name": {
+   "zh": "美国",
+   "en": "United States",
+   "ja": "米国"
+  },
+  "flag": "🇺🇸",
+  "one": {
+   "zh": "截至 2026-12：中国服装＝正常税＋301 老清单 7.5%＋强迫劳动 301 新增 12.5%，还要过 UFLPA。",
+   "en": "As of Dec 2026: Chinese apparel = MFN + legacy Sec. 301 7.5% + new forced-labor Sec. 301 12.5%, plus UFLPA checks.",
+   "ja": "2026年12月時点：中国製衣類＝MFN＋従来の301条7.5%＋強制労働301条12.5%、さらに UFLPA 審査。"
+  },
+  "duty": {
+   "summary": {
+    "zh": "截至 2026-12 我查到的是：①正常税（HTS 第 1 栏 General）服装普遍高，棉 T 恤 16.5%、化纤毛衫 32%、化纤女衬衫 26.9%；美中没有自贸协定。②301 科技转让案 List 4A：多数 61/62 章服装加 7.5%（9903.88.15），具体到 8 位税号要用 USTR 查询工具核。③2026-07-24 起，USTR「强迫劳动」301 措施对中国产品再加 12.5%（9903.05.31），且明说不影响其它关税，叠加计。④IEEPA 关税（含对华「芬太尼」关税和对等关税）在最高法院 2026-02-20 判决后，CBP 从 2026-02-24 起停征；替代的 122 条 10% 附加税已于 2026-07-24 到期。⑤USTR 2026-11 又提议对中国「产能过剩」301 加征（最高 20%，扣除 12.5% 那部分），评论截止 2027-01-05，尚未生效。以 CBP/USTR 最新公告为准。",
+    "en": "As of Dec 2026 I found: (1) MFN (HTS column 1 General) apparel rates are high — cotton T-shirts 16.5%, man-made-fibre sweaters 32%, man-made-fibre women's blouses 26.9%; no US-China FTA. (2) Sec. 301 tech-transfer List 4A: most Ch.61/62 apparel +7.5% (9903.88.15); check each 8-digit code in USTR's tool. (3) From 2026-07-24, USTR's forced-labor Sec. 301 action adds 12.5% on products of China (9903.05.31), stated to apply on top of other duties. (4) IEEPA duties (incl. the China 'fentanyl' and reciprocal tariffs) stopped being collected from 2026-02-24 after the Supreme Court ruling of 2026-02-20; the replacement Sec. 122 10% surcharge expired 2026-07-24. (5) In Nov 2026 USTR proposed a further China 'excess capacity' Sec. 301 duty (up to 20%, net of the 12.5%); comments due 2027-01-05, not in force. Always check the latest CBP/USTR notices.",
+    "ja": "2026年12月時点で確認できたこと：①MFN（HTS 第1欄 General）は高く、綿Tシャツ16.5%、合繊セーター32%、合繊婦人ブラウス26.9%。米中FTAなし。②301条（技術移転）List 4A：61・62類の大半に＋7.5%（9903.88.15）。8桁ごとに USTR ツールで確認。③2026年7月24日から強制労働301条措置で中国産品に＋12.5%（9903.05.31）、他の関税と重ねて課される。④IEEPA 関税（対中「フェンタニル」関税・相互関税）は2026年2月20日の最高裁判決を受け、2月24日から CBP が徴収停止。代替の122条10%は2026年7月24日に失効。⑤USTR は2026年11月、対中「過剰生産能力」301条で最大20%（12.5%分を差し引き）を提案、意見締切2027年1月5日、未発効。最新は CBP/USTR の公告で確認。"
+   },
+   "examples": [
+    {
+     "hs": "6109.10.00",
+     "item": {
+      "zh": "棉制针织 T 恤",
+      "en": "Cotton knit T-shirt",
+      "ja": "綿製Tシャツ"
+     },
+     "rate": "16.5% + 7.5% + 12.5% ≈ 36.5%",
+     "basis": {
+      "zh": "HTS General 16.5%＋301 List 4A 7.5%（按清单惯例，逐行未核）＋强迫劳动 301 中国 12.5%（2026-07-24 起）",
+      "en": "HTS General 16.5% + Sec. 301 List 4A 7.5% (line not individually verified) + forced-labor Sec. 301 China 12.5% (from 2026-07-24)",
+      "ja": "HTS General 16.5%＋301条 List 4A 7.5%（行ごとは未確認）＋強制労働301条 中国12.5%（2026年7月24日～）"
+     }
+    },
+    {
+     "hs": "6110.20.20",
+     "item": {
+      "zh": "棉制针织套衫（其它类）",
+      "en": "Cotton knit sweater/pullover, other",
+      "ja": "綿製セーター類（その他）"
+     },
+     "rate": "16.5% + 7.5% + 12.5% ≈ 36.5%",
+     "basis": {
+      "zh": "HTS General 16.5%，附加同上",
+      "en": "HTS General 16.5%, add-ons as above",
+      "ja": "HTS General 16.5%、追加関税は同上"
+     }
+    },
+    {
+     "hs": "6110.30.30",
+     "item": {
+      "zh": "化纤针织套衫（其它类）",
+      "en": "Man-made fibre knit sweater, other",
+      "ja": "合繊セーター類（その他）"
+     },
+     "rate": "32% + 7.5% + 12.5% ≈ 52%",
+     "basis": {
+      "zh": "HTS General 32%，附加同上；化纤毛衫是美国税率最高的一类之一",
+      "en": "HTS General 32%, add-ons as above",
+      "ja": "HTS General 32%、追加関税は同上"
+     }
+    },
+    {
+     "hs": "6204.62.80",
+     "item": {
+      "zh": "女式棉制梭织长裤（其它类）",
+      "en": "Women's cotton woven trousers, other",
+      "ja": "女子用綿製ズボン（その他）"
+     },
+     "rate": "16.6% + 7.5% + 12.5% ≈ 36.6%",
+     "basis": {
+      "zh": "HTS General 16.6%，附加同上",
+      "en": "HTS General 16.6%, add-ons as above",
+      "ja": "HTS General 16.6%、追加関税は同上"
+     }
+    },
+    {
+     "hs": "6206.40.30",
+     "item": {
+      "zh": "女式化纤梭织衬衫/罩衫（其它类）",
+      "en": "Women's man-made fibre woven blouse, other",
+      "ja": "女子用合繊ブラウス（その他）"
+     },
+     "rate": "26.9% + 7.5% + 12.5% ≈ 46.9%",
+     "basis": {
+      "zh": "HTS General 26.9%，附加同上",
+      "en": "HTS General 26.9%, add-ons as above",
+      "ja": "HTS General 26.9%、追加関税は同上"
+     }
+    }
+   ],
+   "lookup": {
+    "title": "USITC Harmonized Tariff Schedule 查询",
+    "url": "https://hts.usitc.gov/"
+   }
+  },
+  "tax": {
+   "zh": "美国没有联邦增值税/进口消费税；进口环节交关税和 CBP 规费（MPF、港口维护费 HMF 等）。卖到消费者时由各州/地方收销售税，跟进口报关无关。",
+   "en": "The US has no federal VAT or import GST; at import you pay duty plus CBP fees (MPF, HMF etc.). State/local sales tax is charged on retail sale, not at customs.",
+   "ja": "米国に連邦 VAT・輸入消費税はない。輸入時は関税と CBP 手数料（MPF・HMF 等）。州・地方の売上税は小売時に課され、通関とは別。"
+  },
+  "deminimis": {
+   "zh": "800 美元 de minimis 免税：对中国内地和香港从 2025-05-02 起取消（行政令 14256）；2025-08-29 起扩大到所有国家，不论价值、产地、运输方式（行政令 14324）。2026-06-24 CBP 临时规则把邮件渠道的暂停改为无限期。《One Big Beautiful Bill Act》规定 2027-07-01 起从法律上终止 de minimis。所以小包直发美国也要正式报关、交税。",
+   "en": "The $800 de minimis exemption ended for mainland China and Hong Kong on 2025-05-02 (EO 14256) and for all countries from 2025-08-29 regardless of value, origin or mode (EO 14324). CBP's 2026-06-24 interim final rules made the postal suspension indefinite. The One Big Beautiful Bill Act ends de minimis by statute on 2027-07-01. Small parcels to the US now need formal entry and duty.",
+   "ja": "800ドルの de minimis 免税は中国本土・香港向けが2025年5月2日に停止（大統領令14256）、2025年8月29日から全ての国に拡大（大統領令14324）。2026年6月24日の CBP 暫定規則で郵便も無期限停止。One Big Beautiful Bill Act により2027年7月1日に法律上廃止。小口貨物も正式通関・課税。"
+  },
+  "docs": [
+   {
+    "zh": "ISF（10+2）：海运货在装船前 24 小时由进口人或其代理申报，迟报/错报每次可罚 5,000 美元",
+    "en": "ISF (10+2): filed by the importer or agent 24 hours before loading on the vessel; $5,000 liquidated damages per late/inaccurate filing",
+    "ja": "ISF（10+2）：船積み24時間前までに輸入者または代理人が提出。遅延・不正確は1件5,000ドルの損害賠償"
+   },
+   {
+    "zh": "Entry（CBP 3461）和 Entry Summary（CBP 7501），由美国持牌报关行在 ACE 申报",
+    "en": "Entry (CBP 3461) and Entry Summary (CBP 7501), filed in ACE by a licensed US customs broker",
+    "ja": "Entry（CBP 3461）と Entry Summary（CBP 7501）、ライセンス通関業者が ACE で申告"
+   },
+   {
+    "zh": "商业发票（成分、针织/梭织、男/女/童、制造商名址 MID）",
+    "en": "Commercial invoice (composition, knit/woven, men's/women's/children's, manufacturer name/address for MID)",
+    "ja": "インボイス（組成、ニット/布帛、男女児童の別、製造者名・住所＝MID）"
+   },
+   {
+    "zh": "装箱单、提单",
+    "en": "Packing list, bill of lading",
+    "ja": "パッキングリスト、B/L"
+   },
+   {
+    "zh": "海关保证金（Customs Bond）",
+    "en": "Customs bond",
+    "ja": "通関ボンド"
+   },
+   {
+    "zh": "供应链追溯文件（棉花/纱线/面料来源），用于应对 UFLPA 扣货",
+    "en": "Supply-chain tracing records (cotton, yarn, fabric origin) for UFLPA detentions",
+    "ja": "UFLPA 対応のサプライチェーン追跡書類（綿・糸・生地の出所）"
+   }
+  ],
+  "rules": [
+   {
+    "zh": "UFLPA：新疆全部或部分生产、或实体清单上企业参与的货物推定为强迫劳动产品，进口人要拿「清楚且令人信服」的证据才能放行；CBP 要求服装从纤维到成衣全链路文件。",
+    "en": "UFLPA: goods made wholly or partly in Xinjiang or by Entity List firms are presumed forced-labor goods; the importer must give clear and convincing evidence; CBP expects full apparel chain records from fibre to garment.",
+    "ja": "UFLPA：新疆で全部又は一部生産、またはエンティティリスト企業関与の貨物は強制労働品と推定。輸入者は明白かつ説得力ある証拠が必要。繊維から縫製まで全工程の書類を求められる。"
+   },
+   {
+    "zh": "FTC 纺织品标签：纤维名称和重量百分比、原产国、制造商名或 RN 号；进口人对标签负法律责任。",
+    "en": "FTC Textile Act labeling: generic fibre names and % by weight, country of origin, company name or RN; the importer is legally responsible.",
+    "ja": "FTC 繊維表示：繊維名と重量%、原産国、社名または RN 番号。輸入者が法的責任を負う。"
+   },
+   {
+    "zh": "童装要符合 CPSIA（含铅、易燃性、儿童产品证书 CPC），详见 15 号 app。",
+    "en": "Children's wear must meet CPSIA (lead, flammability, Children's Product Certificate); see app 15.",
+    "ja": "子供服は CPSIA（鉛・可燃性・CPC）対応が必要（15番アプリ参照）。"
+   },
+   {
+    "zh": "原产地按美国海关规则判定（服装一般看裁剪缝制/成衣地），不能伪报产地转口规避 301。",
+    "en": "Origin follows US customs rules; never misdeclare origin or transship to avoid Sec. 301.",
+    "ja": "原産地は米国税関の規則で判定。301条回避の迂回・原産地偽装は不可。"
+   }
+  ],
+  "fta": {
+   "zh": "没有。中美之间没有自贸协定，中国产服装只能按 HTS 第 1 栏 General 税率加各项附加税。合法降成本只能靠正确归类、合理估价等，不能转口改产地。",
+   "en": "None. There is no US-China FTA; Chinese apparel pays HTS column 1 General plus add-on duties. Legal savings come only from correct classification and valuation, never from transshipment.",
+   "ja": "なし。米中FTAはなく、中国製衣類は HTS 第1欄 General＋追加関税。合法的な節約は正しい分類・評価のみで、迂回輸出は不可。"
+  },
+  "who": [
+   {
+    "zh": "进口记录人 IOR（一般是美国品牌/零售商/进口商）对关税和合规负责",
+    "en": "Importer of Record (usually the US brand/retailer/importer) is liable for duty and compliance",
+    "ja": "IOR（通常は米国ブランド・小売・輸入者）が関税と法令順守の責任者"
+   },
+   {
+    "zh": "美国持牌报关行（licensed customs broker）在 ACE 报关",
+    "en": "Licensed US customs broker files in ACE",
+    "ja": "米国ライセンス通関業者が ACE で申告"
+   },
+   {
+    "zh": "货代/船公司代报 ISF 和舱单",
+    "en": "Forwarder/carrier handles ISF and manifest",
+    "ja": "フォワーダー・船会社が ISF・マニフェストを担当"
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "货代催 ISF 资料",
+     "en": "Forwarder chases ISF data",
+     "ja": "フォワーダーが ISF 情報を催促"
+    },
+    "who": "forwarder",
+    "en": "We need the ISF data at least 48 hours before loading. Please send the manufacturer's full name and address and the HTS codes.",
+    "ja": "船積みの48時間前までに ISF 情報が必要です。製造者の正式名称・住所と HTS コードを送ってください。",
+    "zh": "装船前至少 48 小时要 ISF 资料，请发生产商全称、地址和 HTS 编码。"
+   },
+   {
+    "scene": {
+     "zh": "美国买家要追溯文件",
+     "en": "US buyer asks for traceability",
+     "ja": "米国バイヤーのトレーサビリティ要求"
+    },
+    "who": "buyer",
+    "en": "For UFLPA, please provide the cotton origin documents and the yarn and fabric mill invoices for this PO.",
+    "ja": "UFLPA 対応のため、この PO の綿花原産地書類と紡績・生地工場の請求書を提出してください。",
+    "zh": "为了 UFLPA，请提供这张订单的棉花原产地文件和纱厂、布厂的发票。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "USITC HTS REST 查询 6109.10.00 / 6110.20.20 / 6110.30.30 / 6204.62.80 / 6206.40.30",
+    "url": "https://hts.usitc.gov/reststop/search?keyword=6109.10.00"
+   },
+   {
+    "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf"
+   },
+   {
+    "title": "USTR Fact Sheet: Section 301 Action on 60 Economies (forced labor), July 2026",
+    "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor"
+   },
+   {
+    "title": "USTR Determinations and Proposed Actions in 14 Section 301 Excess Capacity Investigations (Nov 2026)",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural"
+   },
+   {
+    "title": "CBP CSMS: End of IEEPA duty collection (search result)",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9"
+   },
+   {
+    "title": "CBP Customs Bulletin Vol 60 No 16 (2026-06-24) – IEEPA ruling, refunds, Sec. 122",
+    "url": "https://www.cbp.gov/sites/default/files/2026-06/vol_60_no_16_complete.pdf"
+   },
+   {
+    "title": "ABA: IEEPA Tariffs Struck Down, Replacement Tariffs Expired (Fall 2026)",
+    "url": "https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/"
+   },
+   {
+    "title": "CBP collects $1 billion since end of de minimis loophole",
+    "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-collects-1-billion-end-de-minimis-loophole"
+   },
+   {
+    "title": "CBP Fact Sheet: Suspension of Duty-Free De Minimis Treatment (2025-08-18)",
+    "url": "https://www.cbp.gov/sites/default/files/2025-08/factsheet_suspension_of_duty-free_de_minimis_treatment.pdf"
+   },
+   {
+    "title": "CBP Uyghur Forced Labor Prevention Act",
+    "url": "https://www.cbp.gov/trade/forced-labor/UFLPA"
+   },
+   {
+    "title": "CBP Forced Labor Enforcement Operational Guidance for Importers (2026-06)",
+    "url": "https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf"
+   },
+   {
+    "title": "CBP ISF FAQ 2.0",
+    "url": "https://www.cbp.gov/sites/default/files/assets/documents/2023-May/ISF%20FAQ%202.0%20(508).pdf"
+   },
+   {
+    "title": "FTC Threading Your Way Through the Labeling Requirements Under the Textile and Wool Acts",
+    "url": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts"
+   },
+   {
+    "title": "CBP CSMS Section 301 List 4A 9903.88.15 7.5% (search result)",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/279d565"
+   }
+  ],
+  "unverified": [
+   "duty.summary/examples: 301 List 4A 7.5% 是否覆盖每个示例 8 位税号未逐行核实（HTS 查询接口没返回附加税脚注），2026 年 List 4A 现行状态只看到非官方博客提及",
+   "duty.summary: CBP 停征 IEEPA 关税的 CSMS 原文没打开成功，日期来自搜索结果摘要和 CBP Customs Bulletin",
+   "duty.summary: 122 条附加税 2026-07-24 到期来自 ABA 文章，未见 CBP 官方到期公告",
+   "duty.summary: 12.5% 强迫劳动 301 的 Annex 豁免清单未逐项核对服装是否有例外（只确认 6309 旧衣被豁免）",
+   "tax: MPF/HMF 费率未写具体数字",
+   "deminimis: 2026-06-24 邮件渠道无限期暂停和 2027-07-01 法定终止来自 CBP 页面搜索摘要，未打开原文",
+   "docs[1]/docs[4]/rules[2]: CBP 3461/7501、Customs Bond、CPSIA 细节未在本次打开的官方页核实"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "eu",
+  "name": {
+   "zh": "欧盟",
+   "en": "European Union",
+   "ja": "EU（欧州連合）"
+  },
+  "flag": "🇪🇺",
+  "one": {
+   "zh": "中国服装进欧盟多数按 12% 关税＋各国 VAT 17–27%，没有自贸协定可用。",
+   "en": "Chinese apparel into the EU mostly pays 12% duty plus national VAT of 17–27%; no FTA applies.",
+   "ja": "中国製衣類の EU 輸入は多くが関税12%＋各国 VAT 17～27%。使える FTA はない。"
+  },
+  "duty": {
+   "summary": {
+    "zh": "欧盟对中国没有优惠协定，按「第三国关税」（MFN）交。我抽查的 6109、6110、6204、6206 几个 10 位税号都是 12%（数据来自英国 Trade Tariff 北爱尔兰 XI 页面，它照搬欧盟税则，2026-12-22 查）。同一页显示日本、韩国原产是 0%（他们有对欧 FTA），所以中国货在欧盟的价格劣势主要在这 12%。查最新用 TARIC 或 Access2Markets。",
+    "en": "The EU has no preferential deal with China, so the third-country (MFN) duty applies. The 10-digit codes I sampled under 6109, 6110, 6204 and 6206 are all 12% (from the UK Trade Tariff Northern Ireland/XI pages, which mirror the EU tariff, checked 2026-12-22). The same pages show 0% for Japan- and Korea-origin goods (they have EU FTAs). Check TARIC or Access2Markets for the latest.",
+    "ja": "EU は中国との特恵協定がなく、第三国関税（MFN）。6109・6110・6204・6206 の10桁コードを抜き取りで確認したところ全て12%（EU 税率を反映した英国 Trade Tariff の北アイルランド（XI）版、2026年12月22日確認）。同じページで日本・韓国原産は0%（対 EU FTA あり）。最新は TARIC か Access2Markets で確認。"
+   },
+   "examples": [
+    {
+     "hs": "6109.10.00.10",
+     "item": {
+      "zh": "棉制 T 恤",
+      "en": "Cotton T-shirts",
+      "ja": "綿製Tシャツ"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税（ERGA OMNES）12%；日本、韩国原产 0%",
+      "en": "Third country duty (erga omnes) 12%; Japan/Korea origin 0%",
+      "ja": "第三国関税12%。日本・韓国原産は0%"
+     }
+    },
+    {
+     "hs": "6110.20.91.00",
+     "item": {
+      "zh": "男式棉制针织套衫（其它）",
+      "en": "Men's cotton knit jerseys/pullovers, other",
+      "ja": "男子用綿製セーター類（その他）"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    },
+    {
+     "hs": "6204.62.31.90",
+     "item": {
+      "zh": "女式棉制梭织长裤（其它）",
+      "en": "Women's cotton woven trousers, other",
+      "ja": "女子用綿製ズボン（その他）"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    },
+    {
+     "hs": "6206.40.00.00",
+     "item": {
+      "zh": "女式化纤梭织衬衫/罩衫",
+      "en": "Women's man-made fibre blouses/shirts",
+      "ja": "女子用合繊ブラウス"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    }
+   ],
+   "lookup": {
+    "title": "EU TARIC 税则查询",
+    "url": "https://ec.europa.eu/taxation_customs/dds2/taric/measures.jsp?Lang=en&Taric=6109100010&Area=CN&SimDate=20261222&LangDescr=en"
+   }
+  },
+  "tax": {
+   "zh": "进口 VAT 按进口国标准税率交，各国 17%（卢森堡）到 27%（匈牙利）：德国 19%、法国 20%、意大利 22%、西班牙/荷兰 21%。计税基础一般是完税价格＋关税。进口商在当地注册 VAT 的可以抵扣。",
+   "en": "Import VAT is charged at the importing country's standard rate, from 17% (Luxembourg) to 27% (Hungary): Germany 19%, France 20%, Italy 22%, Spain/Netherlands 21%. The base is usually customs value + duty. VAT-registered importers can reclaim it.",
+   "ja": "輸入 VAT は輸入国の標準税率で、17%（ルクセンブルク）～27%（ハンガリー）。ドイツ19%、フランス20%、イタリア22%、スペイン・オランダ21%。課税標準は通常、課税価格＋関税。VAT 登録した輸入者は控除可能。"
+  },
+  "deminimis": {
+   "zh": "150 欧元关税豁免已经取消：理事会条例 (EU) 2026/382 规定，从 2026-07-01 起，远程销售（跨境电商卖给消费者）的 150 欧元以下包裹，按「每个税号一件」征 3 欧元临时关税（5 件 T 恤算 1 件=3 欧元，T 恤＋手表=6 欧元），到 2028-07-01 改按正常税率。另外 2026-11-01 起每件再收 2 欧元「欧盟处理费」（授权条例 (EU) 2026/2152）。B2B 整柜大货本来就不适用 150 欧元豁免，按正常 12% 交。",
+   "en": "The €150 duty exemption is gone: Council Regulation (EU) 2026/382 applies a temporary €3 duty per item (per tariff classification, e.g. 5 T-shirts = one item = €3; T-shirt + watch = €6) to distance-sale consignments up to €150 from 2026-07-01 until normal rates apply from 2028-07-01. A €2 Union handling fee per item also applies from 2026-11-01 (Delegated Regulation (EU) 2026/2152). B2B bulk shipments never used the €150 exemption and pay the normal 12%.",
+   "ja": "150ユーロの関税免除は廃止。理事会規則(EU)2026/382 により、2026年7月1日から通信販売の150ユーロ以下の貨物に品目（関税分類）ごと3ユーロの暫定関税（Tシャツ5枚＝1品目＝3ユーロ、Tシャツ＋時計＝6ユーロ）、2028年7月1日から通常税率へ。さらに2026年11月1日から1品目2ユーロの EU 取扱手数料（委任規則(EU)2026/2152）。B2B の大口貨物はもともと対象外で通常の12%。"
+  },
+  "docs": [
+   {
+    "zh": "进口报关单（各成员国海关系统电子申报）",
+    "en": "Import customs declaration (electronic, in the member state's system)",
+    "ja": "輸入申告（加盟国の税関システムで電子申告）"
+   },
+   {
+    "zh": "进口商 EORI 号",
+    "en": "Importer's EORI number",
+    "ja": "輸入者の EORI 番号"
+   },
+   {
+    "zh": "商业发票（成分、针织/梭织、单价、贸易术语）",
+    "en": "Commercial invoice (composition, knit/woven, unit price, Incoterm)",
+    "ja": "インボイス（組成、ニット/布帛、単価、貿易条件）"
+   },
+   {
+    "zh": "装箱单、提单/空运单",
+    "en": "Packing list, B/L or AWB",
+    "ja": "パッキングリスト、B/L・AWB"
+   },
+   {
+    "zh": "运费保险单据（欧盟按 CIF 计完税价格）",
+    "en": "Freight/insurance documents (EU customs value is CIF-based)",
+    "ja": "運賃・保険料書類（EU の課税価格は CIF ベース）"
+   }
+  ],
+  "rules": [
+   {
+    "zh": "REACH 附件 XVII 第 43 条：贴肤纺织品里会分解出所列芳香胺的偶氮染料，超过 30 mg/kg 不许上市。",
+    "en": "REACH Annex XVII entry 43: azo dyes releasing listed aromatic amines above 30 mg/kg are banned in skin-contact textiles.",
+    "ja": "REACH 附属書XVII 第43項：皮膚接触する繊維製品で指定芳香族アミンを30mg/kg超放出するアゾ染料は禁止。"
+   },
+   {
+    "zh": "REACH 附件 XVII 第 72 条：2020-11-01 起服装、贴肤纺织品、鞋里限制 33 种 CMR 物质（含部分邻苯二甲酸盐）。",
+    "en": "REACH Annex XVII entry 72: since 2020-11-01, 33 CMR substances (incl. some phthalates) are restricted in clothing, skin-contact textiles and footwear.",
+    "ja": "REACH 附属書XVII 第72項：2020年11月1日から衣類・皮膚接触繊維・靴で33種の CMR 物質（一部フタル酸エステル含む）を制限。"
+   },
+   {
+    "zh": "纺织品纤维名称条例 (EU) 1007/2011：只能用附件 I 的纤维名，多纤维按重量百分比从高到低标。",
+    "en": "Textile Fibre Regulation (EU) 1007/2011: only Annex I fibre names; list each fibre by % weight in descending order.",
+    "ja": "繊維名規則(EU)1007/2011：附属書Iの繊維名のみ、重量%の多い順に表示。"
+   },
+   {
+    "zh": "童装、带抽绳款等安全要求和更多化学品细节见 15 号 app。",
+    "en": "Children's wear safety (e.g. drawstrings) and more chemical rules: see app 15.",
+    "ja": "子供服の安全要件（引きひも等）や化学物質の詳細は15番アプリ参照。"
+   }
+  ],
+  "fta": {
+   "zh": "没有。中欧之间没有自贸协定，中国原产只能交 12% 第三国关税。（同款在越南、孟加拉、日本、韩国等有对欧协定或普惠的地方生产，税率可能更低——这是客户转单的原因之一，但必须真实原产，不能转口改证。）",
+   "en": "None. There is no EU-China FTA; Chinese-origin apparel pays the 12% third-country duty. (Origins with EU agreements or GSP can be lower — one reason buyers move orders — but origin must be genuine, never relabelled via transshipment.)",
+   "ja": "なし。EU・中国間に FTA はなく、中国原産は第三国関税12%。（EU と協定や GSP のある国の原産なら低いこともあり、発注移転の一因。ただし実質的な原産であることが前提で、迂回による偽装は不可。）"
+  },
+  "who": [
+   {
+    "zh": "欧盟进口商/品牌（有 EORI、VAT 号）当申报人",
+    "en": "EU importer/brand (with EORI and VAT number) is the declarant",
+    "ja": "EU の輸入者・ブランド（EORI・VAT 番号あり）が申告者"
+   },
+   {
+    "zh": "当地报关代理（customs representative，直接或间接代理）",
+    "en": "Local customs representative (direct or indirect)",
+    "ja": "現地の通関代理人（直接・間接代理）"
+   },
+   {
+    "zh": "货代安排海运/铁路（中欧班列）和入境 ICS2 申报",
+    "en": "Forwarder handles sea/rail and ICS2 entry filing",
+    "ja": "フォワーダーが海上・鉄道輸送と ICS2 の事前申告を担当"
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "欧洲买家问检测报告",
+     "en": "EU buyer asks for test report",
+     "ja": "欧州バイヤーが試験報告を要求"
+    },
+    "who": "buyer",
+    "en": "Please send an AZO and REACH test report from a third-party lab for this fabric before bulk production.",
+    "ja": "量産前に、この生地のアゾ・REACH の第三者機関試験レポートを送ってください。",
+    "zh": "大货生产前，请发这块面料的第三方 AZO 和 REACH 检测报告。"
+   },
+   {
+    "scene": {
+     "zh": "报关代理要 EORI",
+     "en": "Customs agent asks for EORI",
+     "ja": "通関代理人が EORI を確認"
+    },
+    "who": "broker",
+    "en": "We need the importer's EORI number and the invoice with the commodity code to lodge the declaration.",
+    "ja": "申告には輸入者の EORI 番号と、HS コード入りのインボイスが必要です。",
+    "zh": "报关要进口商的 EORI 号和带商品编码的发票。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "UK Trade Tariff (Northern Ireland/XI, EU tariff) 6109100010",
+    "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6109100010"
+   },
+   {
+    "title": "UK Trade Tariff (XI) 6204623190",
+    "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6204623190"
+   },
+   {
+    "title": "Access2Markets: 6103.32 from China, Third country duty 12.00% (search result)",
+    "url": "https://trade.ec.europa.eu/access-to-markets/en/results/pdf?product=610332&origin=CN&destination=FR"
+   },
+   {
+    "title": "Your Europe: VAT rules and rates (last checked 13/07/2026)",
+    "url": "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm"
+   },
+   {
+    "title": "Council Regulation (EU) 2026/382 (€3 duty on low-value consignments)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/382/oj"
+   },
+   {
+    "title": "European Commission: Guidance on temporary flat fee on low-value imports until 1 July 2028",
+    "url": "https://taxation-customs.ec.europa.eu/news/guidance-and-legal-text-temporary-flat-fee-low-value-imports-which-will-apply-until-1-july-2028-2026-06-08_en"
+   },
+   {
+    "title": "Council: final green light to new customs duty rules for small parcels (2026-02-11)",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/11/council-gives-final-green-light-to-new-customs-duty-rules-for-small-parcels/"
+   },
+   {
+    "title": "Commission Delegated Regulation (EU) 2026/2152 (Union handling fee)",
+    "url": "https://eur-lex.europa.eu/eli/reg_del/2026/2152/oj/eng"
+   },
+   {
+    "title": "European Commission: EU Customs Reform",
+    "url": "https://taxation-customs.ec.europa.eu/customs/eu-customs-reform_en"
+   },
+   {
+    "title": "ECHA Azocolourants and Azodyes – Substances restricted under REACH",
+    "url": "https://echa.europa.eu/substances-restricted-under-reach/-/dislist/details/0b0236e1807e2abe"
+   },
+   {
+    "title": "Commission Regulation (EU) 2018/1513 (REACH entry 72, CMR in textiles)",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32018R1513"
+   },
+   {
+    "title": "Regulation (EU) No 1007/2011 on textile fibre names",
+    "url": "https://eur-lex.europa.eu/eli/reg/2011/1007/oj/eng"
+   }
+  ],
+  "unverified": [
+   "duty: TARIC 和 Access2Markets 页面本次没加载出税率，12% 来自英国 XI 页面（照搬欧盟税则）和 Access2Markets 6103.32 的搜索摘要；不是每个 61/62 章税号都核过，个别（如含毛皮、特殊材质）可能不同",
+   "tax: 进口 VAT 计税基础（完税价格＋关税）没在本次打开的官方页核实",
+   "docs/who: EORI、ICS2、customs representative 的说法未在本次打开的官方页逐条核实",
+   "deminimis: 2 欧元处理费的适用范围（是否只限远程销售小包）只看到搜索摘要"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "uk",
+  "name": {
+   "zh": "英国",
+   "en": "United Kingdom",
+   "ja": "英国"
+  },
+  "flag": "🇬🇧",
+  "one": {
+   "zh": "中国服装进英国多按 12% 关税＋20% 进口 VAT；135 英镑以下小包由卖家在销售时收 VAT。",
+   "en": "Chinese apparel into the UK mostly pays 12% duty + 20% import VAT; for parcels ≤£135 the seller collects VAT at sale.",
+   "ja": "中国製衣類の英国輸入は多くが関税12%＋輸入VAT20%。135ポンド以下は販売時に売主が VAT を徴収。"
+  },
+  "duty": {
+   "summary": {
+    "zh": "英国脱欧后用「UK Global Tariff」。我在 gov.uk Trade Tariff 抽查的 6109、6110、6204、6206 几个 10 位税号第三国关税都是 12%；中英没有自贸协定，中国原产按 12% 交。同页日本、韩国原产是 0%（有对英协定）。",
+    "en": "Post-Brexit the UK uses the UK Global Tariff. The 10-digit codes I sampled on gov.uk Trade Tariff under 6109, 6110, 6204 and 6206 all show a 12% third-country duty; there is no UK-China FTA, so Chinese origin pays 12%. Japan- and Korea-origin show 0% (they have UK agreements).",
+    "ja": "EU 離脱後の英国は UK Global Tariff。gov.uk Trade Tariff で 6109・6110・6204・6206 の10桁コードを確認すると第三国関税は全て12%。英中FTAはなく中国原産は12%。日本・韓国原産は0%（対英協定あり）。"
+   },
+   "examples": [
+    {
+     "hs": "6109.10.00.10",
+     "item": {
+      "zh": "棉制 T 恤",
+      "en": "Cotton T-shirts",
+      "ja": "綿製Tシャツ"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "UK Global Tariff 第三国关税 12%；日韩 0%",
+      "en": "UK Global Tariff third-country duty 12%; Japan/Korea 0%",
+      "ja": "UK Global Tariff 第三国関税12%、日韓0%"
+     }
+    },
+    {
+     "hs": "6110.20.91.00",
+     "item": {
+      "zh": "男式棉制针织套衫（其它）",
+      "en": "Men's cotton knit pullovers, other",
+      "ja": "男子用綿製セーター類（その他）"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third-country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    },
+    {
+     "hs": "6204.62.31.90",
+     "item": {
+      "zh": "女式棉制梭织长裤（其它）",
+      "en": "Women's cotton woven trousers, other",
+      "ja": "女子用綿製ズボン（その他）"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third-country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    },
+    {
+     "hs": "6206.40.00.00",
+     "item": {
+      "zh": "女式化纤梭织衬衫/罩衫",
+      "en": "Women's man-made fibre blouses",
+      "ja": "女子用合繊ブラウス"
+     },
+     "rate": "12%",
+     "basis": {
+      "zh": "第三国关税 12%",
+      "en": "Third-country duty 12%",
+      "ja": "第三国関税12%"
+     }
+    }
+   ],
+   "lookup": {
+    "title": "GOV.UK Trade Tariff 查询",
+    "url": "https://www.trade-tariff.service.gov.uk/"
+   }
+  },
+  "tax": {
+   "zh": "进口 VAT 标准税率 20%（Trade Tariff 页面上服装显示 VAT 20%，童装等少数可零税率）。B2B 大货在进口时交，进口商注册了 VAT 可抵扣。",
+   "en": "Import VAT standard rate is 20% (Trade Tariff shows 20% for apparel; some children's clothing can be zero-rated). For B2B bulk it is paid at import and reclaimable by VAT-registered importers.",
+   "ja": "輸入 VAT 標準税率20%（Trade Tariff で衣類は20%、子供服など一部ゼロ税率）。B2B 大口は輸入時に納付、VAT 登録輸入者は控除可。"
+  },
+  "deminimis": {
+   "zh": "135 英镑规则（2021-01-01 起）：直接卖给英国消费者、一票货价值 135 英镑以下，VAT 不在进口时收，改由海外卖家/电商平台在销售时收，卖家要注册英国 VAT（海外卖家没有注册门槛）；135 英镑按整票算不是按单件。目前 135 英镑以下还免关税，但政府已宣布最晚 2029 年 3 月取消这项关税减免（2025-11 发起咨询，2026-07-13 发布回应）。",
+   "en": "The £135 rule (since 2021-01-01): for consignments of £135 or less sold directly to UK consumers, VAT is collected by the overseas seller/marketplace at the point of sale rather than at import; sellers must register for UK VAT (no threshold for overseas sellers); £135 is per consignment, not per item. Customs duty relief still applies under £135, but the government will remove it by March 2029 at the latest (consulted Nov 2025, response published 2026-07-13).",
+   "ja": "135ポンドルール（2021年1月1日～）：英国消費者への直接販売で1貨物135ポンド以下は、輸入時でなく販売時に海外売主・マーケットプレイスが VAT を徴収。売主は英国 VAT 登録が必要（海外売主に閾値なし）。135ポンドは貨物単位。135ポンド以下の関税免除は現存するが、遅くとも2029年3月までに廃止予定（2025年11月諮問、2026年7月13日回答公表）。"
+  },
+  "docs": [
+   {
+    "zh": "进口报关单（英国 CDS 系统）",
+    "en": "Import declaration (UK CDS)",
+    "ja": "輸入申告（英国 CDS）"
+   },
+   {
+    "zh": "进口商 GB 开头的 EORI 号",
+    "en": "Importer's GB EORI number",
+    "ja": "輸入者の GB EORI 番号"
+   },
+   {
+    "zh": "商业发票、装箱单",
+    "en": "Commercial invoice, packing list",
+    "ja": "インボイス、パッキングリスト"
+   },
+   {
+    "zh": "提单/空运单",
+    "en": "B/L or AWB",
+    "ja": "B/L・AWB"
+   },
+   {
+    "zh": "运费保险单据（完税价格计算）",
+    "en": "Freight/insurance documents (for customs value)",
+    "ja": "運賃・保険料書類（課税価格算出用）"
+   }
+  ],
+  "rules": [
+   {
+    "zh": "纤维成分标签按英国纺织品标签规定（脱欧后沿用原欧盟 1007/2011 体系）。",
+    "en": "Fibre composition labelling under UK textile labelling rules (retained from EU 1007/2011).",
+    "ja": "繊維組成表示は英国の繊維表示規則（EU 1007/2011 を継承）。"
+   },
+   {
+    "zh": "化学品管控走 UK REACH（偶氮染料等限制与欧盟类似）。",
+    "en": "Chemicals under UK REACH (azo dye restrictions similar to the EU).",
+    "ja": "化学物質は UK REACH（アゾ染料規制は EU と同様）。"
+   },
+   {
+    "zh": "英国《现代奴隶法》要求大企业披露供应链，英国买家常要工厂社会责任审核。",
+    "en": "UK Modern Slavery Act requires large firms to report on supply chains; buyers often ask for social audits.",
+    "ja": "英国現代奴隷法で大企業はサプライチェーン開示が必要、バイヤーは社会監査を求めることが多い。"
+   },
+   {
+    "zh": "童装安全、阻燃（如睡衣）细节见 15 号 app。",
+    "en": "Children's wear safety and nightwear flammability: see app 15.",
+    "ja": "子供服の安全・寝衣の防炎は15番アプリ参照。"
+   }
+  ],
+  "fta": {
+   "zh": "没有。中英之间没有自贸协定，中国原产按 12% 交。英国给发展中国家的 DCTS 普惠和中国无关（未逐条核实）。",
+   "en": "None. There is no UK-China FTA; Chinese origin pays 12%. The UK DCTS preference scheme does not help Chinese goods (not individually verified).",
+   "ja": "なし。英中FTAはなく中国原産は12%。英国の DCTS 特恵は中国には関係しない（未確認）。"
+  },
+  "who": [
+   {
+    "zh": "英国进口商/品牌（有 GB EORI 和 VAT 号）",
+    "en": "UK importer/brand (GB EORI and VAT number)",
+    "ja": "英国輸入者・ブランド（GB EORI・VAT 番号）"
+   },
+   {
+    "zh": "英国报关代理（customs agent/broker）在 CDS 申报",
+    "en": "UK customs agent files in CDS",
+    "ja": "英国通関代理人が CDS で申告"
+   },
+   {
+    "zh": "电商小包：海外卖家或平台注册英国 VAT 并在销售时收",
+    "en": "E-commerce parcels: overseas seller or marketplace registers for UK VAT and collects at sale",
+    "ja": "EC 小口：海外売主・プラットフォームが英国 VAT 登録し販売時徴収"
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "英国买家问税",
+     "en": "UK buyer asks about duty",
+     "ja": "英国バイヤーが関税を確認"
+    },
+    "who": "buyer",
+    "en": "What commodity code are you using for this sweater? We need to check the UK duty before confirming the price.",
+    "ja": "このセーターはどの HS コードですか。価格確定前に英国の関税を確認したいです。",
+    "zh": "这件毛衫你们用哪个商品编码？确认价格前我们要查一下英国关税。"
+   },
+   {
+    "scene": {
+     "zh": "报关代理要 EORI",
+     "en": "Agent asks for EORI",
+     "ja": "代理人が EORI を確認"
+    },
+    "who": "broker",
+    "en": "Please confirm the importer's GB EORI number so we can submit the declaration on CDS.",
+    "ja": "CDS で申告するので、輸入者の GB EORI 番号を確認してください。",
+    "zh": "请确认进口商的 GB EORI 号，我们好在 CDS 上报关。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "GOV.UK Trade Tariff API: commodity 6109100010",
+    "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/6109100010"
+   },
+   {
+    "title": "GOV.UK Trade Tariff API: commodity 6204623190",
+    "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/6204623190"
+   },
+   {
+    "title": "GOV.UK Changes to VAT treatment of overseas goods sold to customers from 1 January 2021",
+    "url": "https://www.gov.uk/government/publications/changes-to-vat-treatment-of-overseas-goods-sold-to-customers-from-1-january-2021/changes-to-vat-treatment-of-overseas-goods-sold-to-customers-from-1-january-2021"
+   },
+   {
+    "title": "GOV.UK VAT和直接出售给英国客户的海外货物",
+    "url": "https://www.gov.uk/guidance/vat-and-overseas-goods-sold-directly-to-customers-in-the-uk.zh"
+   },
+   {
+    "title": "GOV.UK Reforming the customs treatment of low value imports into the UK (consultation)",
+    "url": "https://www.gov.uk/government/consultations/reforming-the-customs-treatment-of-low-value-imports-into-the-united-kingdom"
+   }
+  ],
+  "unverified": [
+   "tax: 童装零税率只从 Trade Tariff 显示 VAT 0%/20% 两档推断，未看具体条件",
+   "deminimis: 取消 135 英镑关税减免的具体生效日和新安排细节（2026-07 咨询回应内容）没读",
+   "docs/who: CDS、GB EORI 说法未在本次打开的官方页核实",
+   "rules[0]/rules[1]/rules[2]: 英国纺织品标签、UK REACH、现代奴隶法未打开官方页核实",
+   "fta: DCTS 与中国无关未核实"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "korea",
+  "flag": "🇰🇷",
+  "name": {
+   "zh": "韩国",
+   "en": "South Korea",
+   "ja": "韓国"
+  },
+  "one": {
+   "zh": "服装 MFN 一般 13%；中国货可用中韩 FTA 或 RCEP 降税，得先查本税号的协定税率",
+   "en": "Apparel MFN is generally 13%; Chinese goods may use the Korea–China FTA or RCEP, check the line's preferential rate first",
+   "ja": "衣料のMFNは概ね13%。中国品は韓中FTAかRCEPで減税できる場合があり、まず品目ごとの協定税率を確認"
+  },
+  "duty": {
+   "summary": {
+    "zh": "韩国服装（61/62 章）的 MFN 实行税率一般是 13%（第三方税则站按 WTO 数据列出，6109.10 为 13%）。中国原产可以申请中韩 FTA 或 RCEP 协定税率，但服装在这两个协定里多是分年降税，各税号到 2026 年降到多少没核到，报价前要按 10 位税号在韩国关税厅 / FTA 门户查。",
+    "en": "Korea's applied MFN duty on apparel (Ch. 61/62) is generally 13% (third-party tariff sites citing WTO data list 6109.10 at 13%). Chinese origin can claim Korea–China FTA or RCEP rates, but apparel is mostly on phase-out schedules and the 2026 rate per line was not verified — check the 10-digit line on Korea Customs' FTA portal before quoting.",
+    "ja": "韓国の衣料（61・62類）のMFN実行税率は概ね13%（WTOデータを引く第三者サイトで6109.10は13%）。中国原産は韓中FTAかRCEPの協定税率を申請できるが、衣料は段階的削減が多く、2026年時点の品目別税率は未確認。見積前に韓国関税庁のFTAポータルで10桁コードを確認する。"
+   },
+   "examples": [
+    {
+     "hs": "6109.10",
+     "item": {
+      "zh": "棉制针织 T 恤",
+      "en": "Cotton knit T-shirts",
+      "ja": "綿製ニットTシャツ"
+     },
+     "rate": "13%",
+     "basis": {
+      "zh": "MFN（WTO 数据，第三方站转引）；中国原产的 FTA / RCEP 税率另查",
+      "en": "MFN (WTO data via third-party site); FTA/RCEP rate for China to be checked",
+      "ja": "MFN（WTOデータ、第三者サイト経由）。中国原産のFTA・RCEP税率は別途確認"
+     }
+    },
+    {
+     "hs": "6109.90",
+     "item": {
+      "zh": "其他纺织材料制 T 恤",
+      "en": "T-shirts of other textile materials",
+      "ja": "その他の素材のTシャツ"
+     },
+     "rate": "13%",
+     "basis": {
+      "zh": "MFN（第三方税则站列出的韩国 10 位税号 6109903010）",
+      "en": "MFN (Korean 10-digit line 6109903010 on a third-party tariff site)",
+      "ja": "MFN（第三者サイト掲載の韓国10桁コード6109903010）"
+     }
+    }
+   ],
+   "lookup": {
+    "title": "Korea Customs Service（韩国关税厅，英文站）",
+    "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2733"
+   }
+  },
+  "tax": {
+   "zh": "进口增值税 10%，按（完税价格 + 关税）计（美国商务部国别指南的说法；也有物流商写按 CIF 计，以韩国关税厅核定为准）。申报受理后 15 天内缴税（物流商指南的说法）。",
+   "en": "Import VAT 10% on (customs value + duty) per the US trade.gov country guide; some logistics guides say CIF — Korea Customs' assessment decides. Taxes due within 15 days of acceptance (per a logistics guide).",
+   "ja": "輸入付加価値税10%、（課税価格＋関税）に課税（米商務省の国別ガイド）。CIF基準とする物流会社の記載もあり、韓国関税庁の査定が優先。申告受理後15日以内に納付（物流会社ガイド）。"
+  },
+  "deminimis": {
+   "zh": "个人自用、含运费完税价格不超过 150 美元可免关税和增值税（从美国来的是 200 美元），这是韩国关税厅英文站写的「目录申报」限额；商业货、样品不适用这个口子。",
+   "en": "Personal-use goods up to USD 150 including freight (USD 200 from the US) are exempt from duty and VAT under the list-declaration rule on Korea Customs' English site; commercial goods and samples don't qualify.",
+   "ja": "個人使用で送料込み課税価格150ドル以下（米国発は200ドル）は関税・付加価値税免除（韓国関税庁英語サイトの目録申告）。商業貨物・サンプルは対象外。"
+  },
+  "docs": [
+   {
+    "zh": "商业发票",
+    "en": "Commercial invoice",
+    "ja": "コマーシャルインボイス"
+   },
+   {
+    "zh": "装箱单",
+    "en": "Packing list",
+    "ja": "パッキングリスト"
+   },
+   {
+    "zh": "提单 / 空运单",
+    "en": "B/L or air waybill",
+    "ja": "B/L・エアウェイビル"
+   },
+   {
+    "zh": "原产地证（中韩 FTA 证书或 RCEP 原产地证，要享受协定税率时）",
+    "en": "Certificate of origin (Korea–China FTA or RCEP) to claim preferential rates",
+    "ja": "原産地証明書（韓中FTAまたはRCEP、協定税率を使う場合）"
+   },
+   {
+    "zh": "韩国进口商通过 UNI-PASS 电子申报的进口申报",
+    "en": "Import declaration filed electronically via UNI-PASS by the Korean importer",
+    "ja": "韓国輸入者がUNI-PASSで電子申告する輸入申告"
+   }
+  ],
+  "rules": [
+   {
+    "zh": "童装要过韩国儿童产品安全认证（KC 标志），找韩方确认这一款需要哪一级",
+    "en": "Children's wear needs Korean child-product safety certification (KC mark); confirm the level with the buyer",
+    "ja": "子ども服は韓国の子ども製品安全認証（KCマーク）が必要。レベルはバイヤーに確認"
+   },
+   {
+    "zh": "成人服装的成分、洗涤、原产国标签按韩方要求做（细则见 15 号 app）",
+    "en": "Adult garment fibre, care and origin labels per the buyer's Korean requirements (see app 15)",
+    "ja": "大人服の組成・洗濯・原産国表示は韓国側の指示通り（詳細は15番アプリ）"
+   },
+   {
+    "zh": "原产地标示要真实，韩国海关查原产地造假处罚很重",
+    "en": "Origin marking must be truthful; Korea Customs penalises false origin",
+    "ja": "原産地表示は正確に。虚偽表示は韓国税関が厳しく処分"
+   }
+  ],
+  "fta": {
+   "zh": "中韩 FTA（2015 年 12 月生效）和 RCEP（中、日、韩都在里面）都能用。同一税号两个协定的税率可能不同，挑低的那个，但原产地规则和证书也跟着不同。具体服装税号降到多少还没核实。",
+   "en": "Both the Korea–China FTA (in force Dec 2015) and RCEP apply. The two may give different rates for the same line; pick the lower, but rules of origin and certificates differ. Per-line apparel rates not yet verified.",
+   "ja": "韓中FTA（2015年12月発効）とRCEPの両方が使える。同じ品目でも税率が異なることがあり低い方を選ぶが、原産地規則と証明書も変わる。衣料の品目別税率は未確認。"
+  },
+  "who": [
+   {
+    "zh": "韩国进口商 / 品牌（在 UNI-PASS 申报）",
+    "en": "Korean importer/brand (files on UNI-PASS)",
+    "ja": "韓国輸入者・ブランド（UNI-PASSで申告）"
+   },
+   {
+    "zh": "韩国报关师（관세사）代办",
+    "en": "Korean licensed customs broker (관세사)",
+    "ja": "韓国の関税士（관세사）が代行"
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "韩国买家问用哪个协定",
+     "en": "Korean buyer asks which agreement to use",
+     "ja": "韓国バイヤーがどの協定を使うか確認"
+    },
+    "who": "buyer",
+    "en": "Can you issue a Korea–China FTA certificate, or should we use RCEP for this order?",
+    "ja": "今回の注文は韓中FTAの原産地証明書を出せますか、それともRCEPを使いますか。",
+    "zh": "这单你们能出中韩 FTA 原产地证吗？还是我们用 RCEP？"
+   },
+   {
+    "scene": {
+     "zh": "报关行确认原产地证",
+     "en": "Broker checks the certificate",
+     "ja": "通関業者が原産地証明を確認"
+    },
+    "who": "broker",
+    "en": "The HS code on the certificate doesn't match the invoice. Please correct it before the goods arrive.",
+    "ja": "原産地証明書のHSコードがインボイスと一致しません。貨物到着前に修正してください。",
+    "zh": "原产地证上的税号跟发票对不上，货到之前请改好。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Korea Customs Service — List declaration (USD 150 / 200)",
+    "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2733"
+   },
+   {
+    "title": "trade.gov — Korea Country Commercial Guide: Import Tariffs",
+    "url": "https://www.trade.gov/knowledge-product/korea-import-tariffs"
+   },
+   {
+    "title": "TariffsChart — Korea HS 6109.10 (WTO TTD data)",
+    "url": "https://tariffschart.com/tariff-rates/korea-rep/hs/610910"
+   },
+   {
+    "title": "China–Korea FTA (2015) text — italaw",
+    "url": "https://www.italaw.com/treaty-texts/read/china-korea-fta-2015_en.html"
+   }
+  ],
+  "unverified": [
+   "中韩 FTA / RCEP 下服装各税号 2026 年税率",
+   "VAT 计税基础（完税价+关税 还是 CIF）",
+   "15 天缴税期限（物流商指南）",
+   "KC 儿童产品认证的具体分级",
+   "韩国成人服装标签细则"
+  ],
+  "checked": "2026-12-22"
+ }
+]

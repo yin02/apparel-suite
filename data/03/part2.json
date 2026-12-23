@@ -1,0 +1,3826 @@
+[
+ {
+  "id": "buttonhole",
+  "order": 9,
+  "stage": "make",
+  "name": {
+   "zh": "锁眼钉扣与辅料安装",
+   "en": "Buttonholing, button sewing & trims attaching",
+   "ja": "穴かがり・ボタン付け・付属付け"
+  },
+  "read": {
+   "zh": "suǒ yǎn dìng kòu yǔ fǔ liào ān zhuāng",
+   "en": "/ˈbʌtnhoʊlɪŋ/, /ˈbʌtn ˈsoʊɪŋ/, /trɪmz əˈtætʃɪŋ/",
+   "ja": "あなかがり・ぼたんつけ・ふぞくつけ"
+  },
+  "one": {
+   "zh": "按工艺单在成衣上锁扣眼、钉纽扣、打四合扣/鸡眼，装好所有辅料。",
+   "en": "Make buttonholes, sew buttons, set snaps/eyelets and attach all trims per the spec sheet.",
+   "ja": "仕様書どおりに穴かがり、ボタン付け、スナップ・ハトメ打ちを行い、付属をすべて付ける。"
+  },
+  "who": {
+   "zh": "后道组长 / 锁钉工位操作工 / 跟单核对辅料",
+   "en": "Finishing-line leader, buttonhole/button machine operators; merchandiser checks trims",
+   "ja": "仕上げ班長・穴かがり／ボタン付け担当、付属照合は営業担当（MD）"
+  },
+  "input": [
+   {
+    "zh": "缝制完成的半成品（已过车缝 QC）",
+    "en": "Sewn garments that passed in-line sewing QC",
+    "ja": "縫製完了品（縫製中間検品済み）"
+   },
+   {
+    "zh": "工艺单上的扣眼位置图、扣眼长度、钉扣方式（十字/二字、绕脚）",
+    "en": "Spec sheet: buttonhole positions, length, button sewing pattern (cross/parallel, shank wrap)",
+    "ja": "仕様書：穴位置、穴寸法、ボタン付け方（クロス／平行、根巻き）"
+   },
+   {
+    "zh": "确认样 + 辅料卡（纽扣、四合扣、鸡眼的品番和颜色）",
+    "en": "Approved sample and trim card (part numbers and colours of buttons, snaps, eyelets)",
+    "ja": "承認サンプルと付属表（ボタン・スナップ・ハトメの品番・色）"
+   },
+   {
+    "zh": "辅料数量表（含损耗，一般多备 2–3%）",
+    "en": "Trim quantity list incl. allowance (usually 2–3% extra)",
+    "ja": "付属数量表（ロス分含む、一般に 2〜3% 多め）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "对辅料卡：纽扣/四合扣品番、颜色、尺寸（如 18L/20L）和确认样一致才开机",
+    "en": "Check trims against the trim card: part no., colour, size (e.g. 18L/20L) match the approved sample before starting",
+    "ja": "付属表と照合：ボタン・スナップの品番、色、サイズ（18L/20L など）が承認サンプルと同じか確認してから開始"
+   },
+   {
+    "zh": "做扣眼样板或画位：按工艺单量好第一粒和间距，先做 3 件首件给 QC 签",
+    "en": "Mark positions with a template per the spec (first button and spacing); make 3 first pieces for QC sign-off",
+    "ja": "型紙で位置を印付け（第1ボタン位置と間隔）、初回3枚を作り QC のサインをもらう"
+   },
+   {
+    "zh": "调锁眼机：扣眼长度 = 纽扣直径 + 厚度（一般再加 1–2mm），切刀要切干净不毛边",
+    "en": "Set the buttonhole machine: length = button diameter + thickness (usually +1–2 mm); knife must cut clean",
+    "ja": "穴かがりミシン調整：穴寸法＝ボタン径＋厚み（一般に＋1〜2mm）、メスでほつれなく切る"
+   },
+   {
+    "zh": "钉扣后做拉力抽检（四合扣/金属扣按客户要求，童装尤其要做）",
+    "en": "Spot-check pull strength after attaching (snaps/metal buttons per buyer standard, a must for kids' wear)",
+    "ja": "付けた後に引張強度を抜き取り確認（スナップ・金属ボタンは客先基準、子供服は必須）"
+   },
+   {
+    "zh": "金属扣、四合扣、拉链头的出入库数量登记，坏件、废件收回不乱丢（防止混进成衣被检针机报警）",
+    "en": "Log issue/return of metal buttons, snaps, zipper pullers; collect rejects so loose metal never ends up inside garments",
+    "ja": "金属ボタン・スナップ・ファスナー引手の出庫・返却数を記録、不良品は回収し製品に混入させない"
+   },
+   {
+    "zh": "确认金属辅料是否是「检针对应」（非铁/不锈钢等不会让检针机报警）",
+    "en": "Confirm metal trims are needle-detector compatible (non-ferrous, won't trigger the detector)",
+    "ja": "金属付属が「検針対応」（非鉄素材など、検針機に反応しない）か確認"
+   },
+   {
+    "zh": "每小时巡检：扣位对不对齐、扣眼开没开、线头剪净",
+    "en": "Hourly patrol: buttons aligned with holes, holes cut open, threads trimmed",
+    "ja": "1時間ごとに巡回：ボタンと穴の位置ずれ、穴の切り忘れ、糸切り"
+   }
+  ],
+  "output": [
+   {
+    "zh": "锁钉完成的成衣，转后整理/整烫",
+    "en": "Garments with buttonholes and trims done, sent to finishing/pressing",
+    "ja": "穴かがり・付属付け済み製品（仕上げ・プレスへ）"
+   },
+   {
+    "zh": "辅料领用/退还记录（尤其金属件）",
+    "en": "Trim issue/return record (especially metal parts)",
+    "ja": "付属の出庫・返却記録（特に金属部品）"
+   },
+   {
+    "zh": "首件确认记录、拉力抽检记录",
+    "en": "First-piece approval and pull-test records",
+    "ja": "初品確認記録・引張試験記録"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "辅料卡 / 付属表",
+     "en": "Trim card",
+     "ja": "付属表（副資材表）"
+    },
+    "note": {
+     "zh": "贴实物纽扣，开机前对一遍，客户品番要写上",
+     "en": "Has physical swatches attached; check before starting, include buyer part numbers",
+     "ja": "実物を貼付。開始前に照合、客先品番を記入"
+    }
+   },
+   {
+    "name": {
+     "zh": "首件确认表",
+     "en": "First-piece approval sheet",
+     "ja": "初品確認表"
+    },
+    "note": {
+     "zh": "扣位、扣眼长度、钉扣方式，QC 签字后才能批量",
+     "en": "Positions, hole length, sewing pattern; bulk starts only after QC signs",
+     "ja": "位置・穴寸法・付け方、QC サイン後に量産"
+    }
+   },
+   {
+    "name": {
+     "zh": "拉力测试记录",
+     "en": "Pull test record",
+     "ja": "引張試験記録"
+    },
+    "note": {
+     "zh": "写测试力值、件数、结果；童装客户常会要",
+     "en": "Record force, quantity, result; kids' wear buyers often request it",
+     "ja": "試験荷重・数量・結果を記入。子供服の客先はよく要求"
+    }
+   },
+   {
+    "name": {
+     "zh": "金属辅料出入库台账",
+     "en": "Metal trim issue log",
+     "ja": "金属付属の出庫台帳"
+    },
+    "note": {
+     "zh": "和针管理一起看，防金属件混入",
+     "en": "Used together with needle control to prevent metal contamination",
+     "ja": "針管理とあわせて金属混入を防ぐ"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "扣眼没切开 / 切偏 / 切断了锁线",
+     "en": "Buttonhole not cut, off-centre, or cut through the stitching",
+     "ja": "穴が開いていない・メスずれ・かがり糸切れ"
+    },
+    "cause": {
+     "zh": "锁眼机切刀钝或位置没调，操作工没逐件看",
+     "en": "Dull or misaligned knife, operator not checking each piece",
+     "ja": "メスの切れ味不良・位置ずれ、作業者の全数確認漏れ"
+    },
+    "fix": {
+     "zh": "未切开的手工补切；切断锁线的拆掉重锁或换片",
+     "en": "Hand-cut unopened holes; re-stitch or replace panels where stitching was cut",
+     "ja": "未カットは手で開ける、糸切れは解いてかがり直し・パーツ交換"
+    },
+    "prevent": {
+     "zh": "每班开机换/检查切刀，首件签样，巡检看扣眼",
+     "en": "Check/replace knife every shift, first-piece sign-off, patrol checks",
+     "ja": "毎シフトでメス点検・交換、初品承認、巡回確認"
+    },
+    "level": "major",
+    "keys": [
+     "扣眼没开",
+     "unopened buttonhole",
+     "穴あけ忘れ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "纽扣掉 / 四合扣一拉就脱",
+     "en": "Button comes off / snap pulls off",
+     "ja": "ボタン取れ・スナップ外れ"
+    },
+    "cause": {
+     "zh": "钉扣针数不够、没绕脚打结；四合扣模具不对或压力不够",
+     "en": "Too few stitches or no shank wrap/knot; wrong snap die or insufficient pressure",
+     "ja": "ボタン付けの針数不足・根巻きなし、スナップの駒違い・圧力不足"
+    },
+    "fix": {
+     "zh": "全数拉力复检，不合格的重钉；已出货的要通知客户评估召回",
+     "en": "Pull-test 100% and re-attach failures; if shipped, inform buyer to assess recall",
+     "ja": "全数引張検査し不良は付け直し。出荷済みなら客先に報告しリコール判断"
+    },
+    "prevent": {
+     "zh": "首件做拉力测试、定时抽检，童装扣子按客户标准做测试",
+     "en": "Pull-test the first piece and at intervals; test kids' wear buttons to buyer standard",
+     "ja": "初品と定時に引張試験、子供服は客先基準で試験"
+    },
+    "level": "critical",
+    "keys": [
+     "掉扣",
+     "button off",
+     "ボタン取れ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "扣位和扣眼对不齐，门襟扣上后起皱",
+     "en": "Buttons and holes misaligned; placket puckers when buttoned",
+     "ja": "ボタンと穴の位置ずれ、前立てがつれる"
+    },
+    "cause": {
+     "zh": "画位没用样板 / 样板走样，钉扣和锁眼不是同一套标记",
+     "en": "No template or a distorted one; buttons and holes marked separately",
+     "ja": "型紙なしまたは型紙の狂い、ボタン付けと穴かがりで印が別"
+    },
+    "fix": {
+     "zh": "拆扣重钉（注意别留针眼），严重的换门襟",
+     "en": "Remove and re-sew buttons (avoid leaving holes); replace placket if severe",
+     "ja": "ボタンを外して付け直し（針穴に注意）、ひどい場合は前立て交換"
+    },
+    "prevent": {
+     "zh": "同一块样板同时画扣位和扣眼，首件签样",
+     "en": "Mark buttons and holes from the same template; first-piece sign-off",
+     "ja": "同一型紙でボタン・穴の印付け、初品承認"
+    },
+    "level": "major",
+    "keys": [
+     "扣位不正",
+     "button misalignment",
+     "ボタン位置ずれ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "纽扣颜色/型号和确认样不一样",
+     "en": "Button colour or type differs from approved sample",
+     "ja": "ボタンの色・品番が承認サンプルと違う"
+    },
+    "cause": {
+     "zh": "辅料仓发错料，开机前没对辅料卡",
+     "en": "Warehouse issued wrong trims; no check against the trim card",
+     "ja": "倉庫の出庫ミス、付属表との照合漏れ"
+    },
+    "fix": {
+     "zh": "全部拆换；交期来不及的先发邮件征得客户同意（不能自作主张）",
+     "en": "Replace all; if delivery is tight, ask buyer approval by email first—never decide alone",
+     "ja": "全数付け替え。納期が厳しければ必ず事前にメールで客先承認を取る"
+    },
+    "prevent": {
+     "zh": "开机前 QC + 跟单双人对辅料卡签字",
+     "en": "QC and merchandiser both sign trim-card check before start",
+     "ja": "開始前に QC と営業の2名で付属表照合・サイン"
+    },
+    "level": "major",
+    "keys": [
+     "错扣",
+     "wrong button",
+     "ボタン違い"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "检针机报警，查出来是金属扣/四合扣",
+     "en": "Needle detector alarms caused by metal buttons/snaps",
+     "ja": "金属ボタン・スナップで検針機が反応"
+    },
+    "cause": {
+     "zh": "采购的金属辅料不是检针对应（含铁）",
+     "en": "Metal trims purchased were not detector-safe (contain iron)",
+     "ja": "購入した金属付属が検針非対応（鉄を含む）"
+    },
+    "fix": {
+     "zh": "先装扣前过检针，或和客户商量改用检针对应辅料；不能私自调低灵敏度",
+     "en": "Detect before attaching, or agree with buyer to switch to detector-safe trims; never lower sensitivity on your own",
+     "ja": "付ける前に検針する、または客先と相談し検針対応品に変更。勝手に感度を下げない"
+    },
+    "prevent": {
+     "zh": "下辅料单时写明「检针对应」并要供应商出证明",
+     "en": "Specify 'needle-detector compatible' on the trim PO and get supplier proof",
+     "ja": "付属発注時に「検針対応」と明記し、仕入先に証明をもらう"
+    },
+    "level": "major",
+    "keys": [
+     "金属扣报警",
+     "metal trim alarm",
+     "検針対応"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "锁钉一次合格率",
+     "en": "First-pass yield at buttonholing",
+     "ja": "穴かがり・ボタン付け直行率"
+    },
+    "target": {
+     "zh": "一般 ≥ 98%",
+     "en": "Usually ≥ 98%",
+     "ja": "一般に 98% 以上"
+    }
+   },
+   {
+    "name": {
+     "zh": "拉力抽检合格率",
+     "en": "Pull-test pass rate",
+     "ja": "引張試験合格率"
+    },
+    "target": {
+     "zh": "100%（不合格就要全检）",
+     "en": "100% (any failure triggers 100% check)",
+     "ja": "100%（不合格が出たら全数検査）"
+    }
+   },
+   {
+    "name": {
+     "zh": "辅料损耗",
+     "en": "Trim wastage",
+     "ja": "付属ロス率"
+    },
+    "target": {
+     "zh": "一般 ≤ 2–3%",
+     "en": "Usually ≤ 2–3%",
+     "ja": "一般に 2〜3% 以内"
+    }
+   }
+  ],
+  "time": {
+   "zh": "一般跟缝制同步，5000 件衬衫锁钉约 1–2 天（看机台数）",
+   "en": "Runs alongside sewing; about 1–2 days for 5,000 shirts depending on machines",
+   "ja": "縫製と並行。シャツ 5,000 枚で約 1〜2 日（台数による）"
+  },
+  "japan": {
+   "zh": "日本客户在意：扣子一粒都不能错色错号；四合扣/金属扣要检针对应；童装扣子拉力和防误吞客户常有自己的标准；拆钉留下的针眼也会被当次品。",
+   "en": "Japanese buyers care that every button matches exactly; metal trims must be detector-safe; kids' wear has strict pull-strength/choking rules (often buyer-specific); needle holes left by re-sewing are rejected.",
+   "ja": "日本の客先はボタン1個の色・品番違いも不可。金属付属は検針対応が前提。子供服はボタン引張強度・誤飲対策に客先独自基準が多い。付け直しの針穴跡も不良扱い。"
+  },
+  "terms": [
+   {
+    "zh": "锁眼",
+    "en": "buttonholing",
+    "ja": "穴かがり",
+    "kana": "あなかがり",
+    "where": {
+     "zh": "工艺单、车间工位名",
+     "en": "Spec sheets, workstation names",
+     "ja": "仕様書・工程名"
+    },
+    "when": {
+     "zh": "讲扣眼长度、切刀、平头/圆头眼时",
+     "en": "When discussing hole length, knife, straight/keyhole type",
+     "ja": "穴寸法・メス・ハト目穴か眠り穴かを話すとき"
+    }
+   },
+   {
+    "zh": "钉扣",
+    "en": "button sewing / button attaching",
+    "ja": "ボタン付け",
+    "kana": "ぼたんつけ",
+    "where": {
+     "zh": "工艺单、QC 报告",
+     "en": "Spec sheets, QC reports",
+     "ja": "仕様書・検品報告"
+    },
+    "when": {
+     "zh": "讲十字钉/二字钉、绕脚时",
+     "en": "When talking about cross/parallel stitching, shank wrap",
+     "ja": "クロス付け・根巻きを話すとき"
+    }
+   },
+   {
+    "zh": "四合扣",
+    "en": "snap button / press stud",
+    "ja": "スナップボタン",
+    "kana": "すなっぷぼたん",
+    "where": {
+     "zh": "辅料单、拉力测试记录",
+     "en": "Trim POs, pull test records",
+     "ja": "付属発注書・引張試験記録"
+    },
+    "when": {
+     "zh": "童装、外套用金属扣时",
+     "en": "For kids' wear and outerwear metal fasteners",
+     "ja": "子供服・アウターの金属留め具で"
+    }
+   },
+   {
+    "zh": "辅料",
+    "en": "trims / accessories",
+    "ja": "付属（副資材）",
+    "kana": "ふぞく",
+    "where": {
+     "zh": "辅料卡、采购单",
+     "en": "Trim cards, purchase orders",
+     "ja": "付属表・発注書"
+    },
+    "when": {
+     "zh": "对纽扣、拉链、标签时",
+     "en": "When checking buttons, zippers, labels",
+     "ja": "ボタン・ファスナー・ネームを確認するとき"
+    }
+   },
+   {
+    "zh": "检针对应",
+    "en": "needle-detector compatible",
+    "ja": "検針対応",
+    "kana": "けんしんたいおう",
+    "where": {
+     "zh": "金属辅料采购单、供应商证明",
+     "en": "Metal trim POs, supplier certificates",
+     "ja": "金属付属の発注書・仕入先証明"
+    },
+    "when": {
+     "zh": "日本单用金属扣/拉链时一定要问",
+     "en": "Always ask when using metal trims for Japan orders",
+     "ja": "日本向けで金属付属を使うとき必ず確認"
+    }
+   },
+   {
+    "zh": "拉力测试",
+    "en": "pull test",
+    "ja": "引張試験",
+    "kana": "ひっぱりしけん",
+    "where": {
+     "zh": "QC 记录、客户测试要求",
+     "en": "QC records, buyer test requirements",
+     "ja": "QC 記録・客先試験要求"
+    },
+    "when": {
+     "zh": "钉扣首件和定时抽检时",
+     "en": "On first pieces and at regular intervals",
+     "ja": "初品と定時抜き取り時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "开机前跟单问客户纽扣能不能用替代色",
+     "en": "Before starting, merchandiser asks buyer about a substitute button colour",
+     "ja": "開始前に営業が客先へ代替色ボタンの可否を確認"
+    },
+    "who": "factory",
+    "en": "The approved button colour is out of stock. Can we use this alternative? I've attached a photo.",
+    "ja": "承認済みのボタン色が欠品しております。こちらの代替品で進めてもよろしいでしょうか。写真を添付いたします。",
+    "zh": "确认样的纽扣颜色缺货了，可以用这个替代品吗？照片附上了。"
+   },
+   {
+    "scene": {
+     "zh": "客户问金属扣是否检针对应",
+     "en": "Buyer asks whether the metal snaps are detector-safe",
+     "ja": "客先が金属スナップの検針対応を確認"
+    },
+    "who": "buyer",
+    "en": "Are these snaps needle-detector compatible? Please send the supplier's certificate.",
+    "ja": "このスナップは検針対応品ですか。メーカーの証明書を送ってください。",
+    "zh": "这个四合扣是检针对应的吗？请把供应商的证明发过来。"
+   },
+   {
+    "scene": {
+     "zh": "QC 跟锁眼工位说首件问题",
+     "en": "QC tells the buttonhole operator about the first piece",
+     "ja": "QC が穴かがり担当に初品の指摘"
+    },
+    "who": "factory",
+    "en": "The buttonhole is 2 mm too short. Please adjust the length before running bulk.",
+    "ja": "穴寸法が2mm短いです。量産の前に長さを調整してください。",
+    "zh": "扣眼短了 2mm，批量之前先把长度调好。"
+   }
+  ],
+  "next": [
+   "finishing"
+  ],
+  "sources": [
+   {
+    "title": "Oshima: Needle detector in garment export quality control (conveyor vs handheld, broken-needle control)",
+    "url": "https://www.oshima.com.tw/blog/needle-detector-garment-export-quality-control"
+   }
+  ],
+  "unverified": [
+   "todo",
+   "kpi",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finishing",
+  "order": 10,
+  "stage": "make",
+  "name": {
+   "zh": "后整理与整烫",
+   "en": "Finishing & pressing",
+   "ja": "仕上げ・プレス"
+  },
+  "read": {
+   "zh": "hòu zhěng lǐ yǔ zhěng tàng",
+   "en": "/ˈfɪnɪʃɪŋ ænd ˈprɛsɪŋ/",
+   "ja": "しあげ・ぷれす"
+  },
+  "one": {
+   "zh": "剪线头、去污、整烫定型，交出平整干净可检验的成衣。",
+   "en": "Trim threads, clean stains, press to shape, and hand over clean, flat garments for inspection.",
+   "ja": "糸切り、シミ取り、プレスで形を整え、検品できるきれいな製品にする。"
+  },
+  "who": {
+   "zh": "后整组长 / 整烫工 / 剪线工",
+   "en": "Finishing leader, pressers, thread trimmers",
+   "ja": "仕上げ班長・プレス担当・糸切り担当"
+  },
+  "input": [
+   {
+    "zh": "锁钉完成的成衣",
+    "en": "Garments with buttons and trims attached",
+    "ja": "付属付け済みの製品"
+   },
+   {
+    "zh": "整烫要求：温度、是否加蒸汽、哪些部位不能烫（印花、烫钻、涂层）",
+    "en": "Pressing instructions: temperature, steam, no-press areas (prints, rhinestones, coatings)",
+    "ja": "プレス指示：温度、スチーム有無、プレス禁止部位（プリント・ラインストーン・コーティング）"
+   },
+   {
+    "zh": "确认样（看整烫后的外观、折痕位置）",
+    "en": "Approved sample (finished look and crease positions)",
+    "ja": "承認サンプル（仕上がり・折り目位置）"
+   },
+   {
+    "zh": "尺寸表（整烫后要复量）",
+    "en": "Measurement chart (re-measure after pressing)",
+    "ja": "寸法表（プレス後に再採寸）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "全件剪线头：明线头、内缝线头、锁眼处线头（剪刀放固定盒）",
+    "en": "Trim all threads: visible, inside seams, around buttonholes (scissors kept in a fixed box)",
+    "ja": "全数糸切り：表糸・縫い代内・穴かがり周り（ハサミは定位置管理）"
+   },
+   {
+    "zh": "先烫一件给 QC 对确认样，签了再批量；温度按面料成分定，先在碎布上试",
+    "en": "Press one piece and let QC compare with approved sample before bulk; set temperature by fibre content, test on a scrap first",
+    "ja": "1枚プレスして QC が承認サンプルと比較してから量産。温度は素材で決め、端切れで試す"
+   },
+   {
+    "zh": "污渍处理：油污、粉笔印、记号笔印用对应去污剂，去污后看有没有留圈",
+    "en": "Remove stains (oil, chalk, marker) with the right cleaner; check for rings afterwards",
+    "ja": "シミ取り（油・チャコ・マーカー）は専用剤で。輪ジミが残っていないか確認"
+   },
+   {
+    "zh": "整烫后放凉、散湿再折叠（热的时候包装会发霉、起皱）",
+    "en": "Let garments cool and dry before folding (packing while warm/damp causes mould and wrinkles)",
+    "ja": "プレス後は冷まして湿気を飛ばしてから畳む（熱いまま包装するとカビ・シワの原因）"
+   },
+   {
+    "zh": "抽量整烫后尺寸，特别是易缩面料（针织、麻）",
+    "en": "Spot-measure after pressing, especially shrink-prone fabrics (knits, linen)",
+    "ja": "プレス後に抜き取り採寸、特に縮みやすい素材（ニット・麻）"
+   },
+   {
+    "zh": "收齐剪刀、刀片、整烫台上的大头针，下班点数",
+    "en": "Collect scissors, blades and pins at pressing tables; count at end of shift",
+    "ja": "ハサミ・刃・まち針を回収し、終業時に数を確認"
+   },
+   {
+    "zh": "按尺码/颜色分好，挂号码牌转检针",
+    "en": "Sort by size/colour, tag bundles, send to needle detection",
+    "ja": "サイズ・色ごとに分けて札を付け、検針へ"
+   }
+  ],
+  "output": [
+   {
+    "zh": "整烫好、无线头、无污渍的成衣",
+    "en": "Pressed garments free of loose threads and stains",
+    "ja": "糸くず・シミのないプレス済み製品"
+   },
+   {
+    "zh": "后整日报（数量、返工数）",
+    "en": "Finishing daily report (quantity, rework)",
+    "ja": "仕上げ日報（数量・手直し数）"
+   },
+   {
+    "zh": "整烫后尺寸抽检记录",
+    "en": "Post-pressing measurement record",
+    "ja": "プレス後の採寸記録"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "整烫作业指导书",
+     "en": "Pressing work instruction",
+     "ja": "プレス作業指示書"
+    },
+    "note": {
+     "zh": "写温度、蒸汽、禁烫部位、折痕位置，贴在烫台旁",
+     "en": "Temperature, steam, no-press areas, crease positions; posted at the table",
+     "ja": "温度・スチーム・プレス禁止部位・折り目位置。台の横に掲示"
+    }
+   },
+   {
+    "name": {
+     "zh": "后整日报",
+     "en": "Finishing daily report",
+     "ja": "仕上げ日報"
+    },
+    "note": {
+     "zh": "每天完成数、返工数、主要问题",
+     "en": "Daily output, rework count, main issues",
+     "ja": "日々の完成数・手直し数・主な不具合"
+    }
+   },
+   {
+    "name": {
+     "zh": "利器管理表",
+     "en": "Sharp tools control sheet",
+     "ja": "刃物管理表"
+    },
+    "note": {
+     "zh": "剪刀、刀片、大头针领用和回收，和针管理同一套思路",
+     "en": "Issue/return of scissors, blades, pins — same logic as needle control",
+     "ja": "ハサミ・刃・まち針の貸出返却。針管理と同じ考え方"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "极光、烫亮、烫黄",
+     "en": "Shine marks / glazing / scorching",
+     "ja": "テカリ・当たり・焦げ"
+    },
+    "cause": {
+     "zh": "温度太高、没垫烫布、熨斗底板脏",
+     "en": "Too hot, no press cloth, dirty iron soleplate",
+     "ja": "温度過多、当て布なし、アイロン底面の汚れ"
+    },
+    "fix": {
+     "zh": "轻微极光用蒸汽悬烫回复；烫黄的只能换片或报废",
+     "en": "Light shine: steam without contact; scorching: replace panel or scrap",
+     "ja": "軽いテカリはスチームを浮かせて戻す。焦げはパーツ交換か廃棄"
+    },
+    "prevent": {
+     "zh": "按面料定温度，深色和化纤一定垫烫布，每班清洁底板",
+     "en": "Set temperature by fabric, always use press cloth on dark/synthetics, clean soleplate each shift",
+     "ja": "素材別に温度設定、濃色・化繊は必ず当て布、毎シフトで底面清掃"
+    },
+    "level": "major",
+    "keys": [
+     "极光",
+     "shine mark",
+     "テカリ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "线头多、内里有线毛",
+     "en": "Untrimmed threads / loose threads inside",
+     "ja": "糸くず・糸残り"
+    },
+    "cause": {
+     "zh": "剪线工赶量、没有分区检查",
+     "en": "Trimmers rushing, no zone-by-zone check",
+     "ja": "糸切り担当の急ぎ作業、部位ごとの確認不足"
+    },
+    "fix": {
+     "zh": "返回全检剪线，再用吸线头机过一遍",
+     "en": "Return for 100% trimming and run through a thread-sucking machine",
+     "ja": "全数糸切りに戻し、糸くず吸引機にかける"
+    },
+    "prevent": {
+     "zh": "定剪线顺序（外→内→扣眼），尾查把线头列为必查项",
+     "en": "Fixed trimming sequence (outside → inside → buttonholes); final QC checks threads",
+     "ja": "糸切り順を決める（表→裏→穴周り）、最終検品で必須項目に"
+    },
+    "level": "minor",
+    "keys": [
+     "线头",
+     "loose threads",
+     "糸くず"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "污渍、油渍、粉印没去干净",
+     "en": "Stains, oil spots, chalk marks remaining",
+     "ja": "汚れ・油ジミ・チャコ跡残り"
+    },
+    "cause": {
+     "zh": "车间机油滴、粉笔划位没清，去污剂用错留水圈",
+     "en": "Machine oil drips, chalk not removed, wrong cleaner leaving rings",
+     "ja": "ミシン油の垂れ、チャコの消し忘れ、溶剤違いで輪ジミ"
+    },
+    "fix": {
+     "zh": "按污渍类型重处理；处理不掉的换片",
+     "en": "Re-treat by stain type; replace panel if it won't come out",
+     "ja": "シミの種類別に再処理、落ちなければパーツ交換"
+    },
+    "prevent": {
+     "zh": "车缝机每天清油、浅色面料用可消笔、去污剂先在碎布试",
+     "en": "Clean machine oil daily, use vanishing markers on light fabrics, test cleaners on scraps",
+     "ja": "ミシンの油を毎日清掃、淡色は消えるペン、溶剤は端切れでテスト"
+    },
+    "level": "major",
+    "keys": [
+     "油污",
+     "oil stain",
+     "油ジミ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "整烫后尺寸变了 / 缩水",
+     "en": "Measurements changed / shrinkage after pressing",
+     "ja": "プレス後の寸法変化・縮み"
+    },
+    "cause": {
+     "zh": "面料没预缩或缩率没算进纸样，蒸汽太大",
+     "en": "Fabric not pre-shrunk or shrinkage not built into patterns; too much steam",
+     "ja": "地直し不足・縮率未反映、スチーム過多"
+    },
+    "fix": {
+     "zh": "全检尺寸，超差的和客户沟通是否让步接收",
+     "en": "Measure 100%; discuss with buyer whether out-of-tolerance pieces can be accepted",
+     "ja": "全数採寸し、規格外は客先と特採を相談"
+    },
+    "prevent": {
+     "zh": "预缩环节做好缩率测试，整烫首件就量尺寸",
+     "en": "Do shrinkage tests at preshrink stage; measure the first pressed piece",
+     "ja": "地直し工程で縮率試験、プレス初品で採寸"
+    },
+    "level": "major",
+    "keys": [
+     "缩水",
+     "shrinkage",
+     "縮み"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "成衣到日本开箱发霉、有异味",
+     "en": "Mould or odour found when opened in Japan",
+     "ja": "日本で開梱したらカビ・臭い"
+    },
+    "cause": {
+     "zh": "整烫后没散湿就包装，仓库潮湿",
+     "en": "Packed before moisture evaporated after pressing; damp warehouse",
+     "ja": "プレス後の湿気を飛ばさず包装、倉庫の湿気"
+    },
+    "fix": {
+     "zh": "客户索赔或退货返洗；在库的开箱晾干复检",
+     "en": "Buyer claim or return for re-washing; unpack and dry remaining stock",
+     "ja": "クレーム・返品再洗い。在庫品は開梱乾燥・再検品"
+    },
+    "prevent": {
+     "zh": "烫后放凉再包装，雨季测含湿、箱内放干燥剂（客户同意时）",
+     "en": "Cool before packing; check moisture in rainy season, add desiccant if buyer agrees",
+     "ja": "冷ましてから包装、梅雨時は含水率確認、客先了承のうえ乾燥剤"
+    },
+    "level": "critical",
+    "keys": [
+     "发霉",
+     "mould",
+     "カビ"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "后整一次合格率",
+     "en": "Finishing first-pass yield",
+     "ja": "仕上げ直行率"
+    },
+    "target": {
+     "zh": "一般 ≥ 97%",
+     "en": "Usually ≥ 97%",
+     "ja": "一般に 97% 以上"
+    }
+   },
+   {
+    "name": {
+     "zh": "整烫后尺寸合格率",
+     "en": "Post-press measurement pass rate",
+     "ja": "プレス後寸法合格率"
+    },
+    "target": {
+     "zh": "一般 ≥ 98%（在公差内）",
+     "en": "Usually ≥ 98% within tolerance",
+     "ja": "一般に 98% 以上（公差内）"
+    }
+   },
+   {
+    "name": {
+     "zh": "人均日产（件/人/天）",
+     "en": "Pieces per presser per day",
+     "ja": "1人1日あたりプレス枚数"
+    },
+    "target": {
+     "zh": "看款式，衬衫一般每人每天 200–400 件",
+     "en": "Depends on style; shirts typically 200–400 per person per day",
+     "ja": "品番による。シャツで一般に 1人1日 200〜400 枚"
+    }
+   }
+  ],
+  "time": {
+   "zh": "一般跟锁钉同步，5000 件衬衫后整约 2–3 天",
+   "en": "Runs alongside buttonholing; about 2–3 days for 5,000 shirts",
+   "ja": "付属付けと並行。シャツ 5,000 枚で約 2〜3 日"
+  },
+  "japan": {
+   "zh": "日本客户在意：线头一根都算瑕疵；极光、烫痕很敏感；折痕位置要和确认样一样；剪刀、大头针等利器要有管理（和检针一起看）。",
+   "en": "Japanese buyers count even one loose thread as a defect, are sensitive to shine/press marks, want creases exactly like the approved sample, and expect control of scissors/pins alongside needle control.",
+   "ja": "日本の客先は糸くず1本でも不良扱い。テカリ・当たりに敏感、折り目位置は承認サンプルどおり。ハサミ・まち針など刃物管理も検針とセットで見られる。"
+  },
+  "terms": [
+   {
+    "zh": "整烫",
+    "en": "pressing",
+    "ja": "プレス・アイロン仕上げ",
+    "kana": "ぷれす",
+    "where": {
+     "zh": "工序名、作业指导书",
+     "en": "Process names, work instructions",
+     "ja": "工程名・作業指示書"
+    },
+    "when": {
+     "zh": "讲温度、蒸汽、折痕时",
+     "en": "When discussing temperature, steam, creases",
+     "ja": "温度・スチーム・折り目を話すとき"
+    }
+   },
+   {
+    "zh": "后整理",
+    "en": "finishing",
+    "ja": "仕上げ",
+    "kana": "しあげ",
+    "where": {
+     "zh": "生产计划、车间分区",
+     "en": "Production plans, floor zones",
+     "ja": "生産計画・工場の区画"
+    },
+    "when": {
+     "zh": "讲缝制后到包装前的所有工作",
+     "en": "Everything between sewing and packing",
+     "ja": "縫製後から包装前までの作業全般"
+    }
+   },
+   {
+    "zh": "极光",
+    "en": "shine mark / glazing",
+    "ja": "テカリ",
+    "kana": "てかり",
+    "where": {
+     "zh": "QC 报告、客户投诉",
+     "en": "QC reports, buyer complaints",
+     "ja": "検品報告・クレーム"
+    },
+    "when": {
+     "zh": "深色、化纤、西裤整烫后",
+     "en": "After pressing dark or synthetic fabrics, trousers",
+     "ja": "濃色・化繊・スラックスのプレス後"
+    }
+   },
+   {
+    "zh": "线头",
+    "en": "loose thread / untrimmed thread",
+    "ja": "糸くず・糸残り",
+    "kana": "いとくず",
+    "where": {
+     "zh": "QC 报告、验货报告",
+     "en": "QC and inspection reports",
+     "ja": "検品報告・検査報告"
+    },
+    "when": {
+     "zh": "剪线、尾查时最常见的轻微缺陷",
+     "en": "The most common minor defect at trimming and final QC",
+     "ja": "糸切り・最終検品で最も多い軽欠点"
+    }
+   },
+   {
+    "zh": "利器管理",
+    "en": "sharp tools control",
+    "ja": "刃物管理",
+    "kana": "はものかんり",
+    "where": {
+     "zh": "工厂审核、检针管理文件",
+     "en": "Factory audits, needle control documents",
+     "ja": "工場監査・検針管理文書"
+    },
+    "when": {
+     "zh": "日本客户审厂、查针管理时会一起看",
+     "en": "Checked together with needle control in Japanese buyer audits",
+     "ja": "日本客先の工場監査で針管理と一緒に確認"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户看到产前样有极光",
+     "en": "Buyer notices shine on the pre-production sample",
+     "ja": "客先が先上げサンプルのテカリを指摘"
+    },
+    "who": "buyer",
+    "en": "There is shine on the side seams. Please lower the iron temperature and use a press cloth for bulk.",
+    "ja": "脇線にテカリがあります。量産では温度を下げて、当て布を使ってください。",
+    "zh": "侧缝有极光，大货请把温度调低、垫烫布。"
+   },
+   {
+    "scene": {
+     "zh": "组长交代整烫工",
+     "en": "Leader instructs pressers",
+     "ja": "班長がプレス担当に指示"
+    },
+    "who": "factory",
+    "en": "Do not press over the print. Let them cool down before folding.",
+    "ja": "プリントの上はプレスしないでください。冷ましてから畳んでください。",
+    "zh": "印花上面不要烫，放凉了再折。"
+   },
+   {
+    "scene": {
+     "zh": "跟单向客户报告尺寸",
+     "en": "Merchandiser reports measurements to buyer",
+     "ja": "営業が客先に寸法を報告"
+    },
+    "who": "factory",
+    "en": "After pressing, the body length is within tolerance on all 30 pieces we measured.",
+    "ja": "プレス後、30枚採寸しましたが着丈はすべて公差内でした。",
+    "zh": "整烫后量了 30 件，衣长全部在公差内。"
+   }
+  ],
+  "next": [
+   "needle-detection"
+  ],
+  "sources": [
+   {
+    "title": "Oshima: Needle detector in garment export quality control (conveyor vs handheld, broken-needle control)",
+    "url": "https://www.oshima.com.tw/blog/needle-detector-garment-export-quality-control"
+   }
+  ],
+  "unverified": [
+   "kpi",
+   "time"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "needle-detection",
+  "order": 11,
+  "stage": "post",
+  "name": {
+   "zh": "检针（断针管理与检针机）",
+   "en": "Needle detection & broken-needle control",
+   "ja": "検針・折れ針管理"
+  },
+  "read": {
+   "zh": "jiǎn zhēn",
+   "en": "/ˈniːdl dɪˈtɛkʃən/",
+   "ja": "けんしん・おればりかんり"
+  },
+  "one": {
+   "zh": "全数过检针机，保证衣服里没有断针和铁屑，出检针记录和证明。",
+   "en": "Pass 100% of garments through the needle detector so no broken needle or metal remains; issue records and a certificate.",
+   "ja": "全数を検針機に通し、折れ針・金属片がないことを保証。記録と検針証明を出す。"
+  },
+  "who": {
+   "zh": "检针员（专人，不能由车缝工兼）/ QC 主管签字 / 车间主任管断针",
+   "en": "Dedicated needle-detection operator (not a sewer), QC supervisor signs; floor manager controls broken needles",
+   "ja": "検針専任者（縫製担当と兼務不可）、QC 責任者が承認、折れ針は現場責任者が管理"
+  },
+  "input": [
+   {
+    "zh": "整烫完成的成衣（或已装胶袋的成衣，看客户要求在哪一步检）",
+    "en": "Pressed garments (or already poly-bagged, depending on where the buyer requires detection)",
+    "ja": "プレス済み製品（客先指定により袋入れ後の場合も）"
+   },
+   {
+    "zh": "客户的检针要求：灵敏度（如 φ1.0mm 铁球）、检几次、是否装袋后检",
+    "en": "Buyer's detection requirements: sensitivity (e.g. φ1.0 mm steel ball), how many passes, whether after bagging",
+    "ja": "客先の検針基準：感度（例：鉄球 φ1.0mm）、回数、袋入れ後か"
+   },
+   {
+    "zh": "检针机测试卡（φ1.0 / φ1.2mm 铁球测试片，带校验日期）",
+    "en": "Test card with φ1.0 / φ1.2 mm steel ball (with calibration date)",
+    "ja": "テストピース（鉄球 φ1.0／φ1.2mm、校正日付き）"
+   },
+   {
+    "zh": "车间断针记录表（这批货有没有找不齐的断针）",
+    "en": "Broken-needle log for this lot (any fragments not found)",
+    "ja": "この ロット の折れ針記録（未回収の破片の有無）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "开机先测：测试卡在传送带左、中、右各过一次（或放在衣服里过），三次都报警才算机器正常，写进检针记录",
+    "en": "Start-up test: pass the test card at left, centre, right of the belt (or inside a garment); all three must alarm; log it",
+    "ja": "始業点検：テストピースをベルトの左・中・右で通す（または製品に入れて通す）、3回とも反応で正常、記録する"
+   },
+   {
+    "zh": "按客户要求设灵敏度：日本单一般/客户常要求 φ1.0mm 铁球能检出，童装有的要求 φ0.8mm；不许为了少报警私自调低",
+    "en": "Set sensitivity per buyer: Japan orders commonly require detecting a φ1.0 mm steel ball, some kids' wear φ0.8 mm; never lower it to cut alarms",
+    "ja": "感度は客先指定どおり：日本向けは一般に鉄球 φ1.0mm 検出、子供服は φ0.8mm の場合も。誤報を減らすため勝手に下げない"
+   },
+   {
+    "zh": "全数一件一件过机，衣服平放、不叠放，同一位置别塞太厚（超过机器通过高度会漏检）",
+    "en": "Pass 100%, one at a time, laid flat, not stacked; don't exceed the machine's pass height or it may miss",
+    "ja": "全数を1枚ずつ平置きで通す。重ねない。通過高さを超えると検出漏れ"
+   },
+   {
+    "zh": "报警件放进红色隔离箱，用手持检针器找位置，拆开取出金属，再过机不报警才放行，记下位置和东西",
+    "en": "Put alarmed pieces in a red quarantine box, locate with a handheld detector, remove the metal, re-pass until clean; log location and item",
+    "ja": "反応品は赤い隔離箱へ。ハンディ検針器で位置特定し金属を除去、再検針で反応なしを確認、位置と異物を記録"
+   },
+   {
+    "zh": "每 1–2 小时、换批次、停电/挪机后再用测试卡测一次；如果测试不报警，上次合格测试之后过的货全部重检",
+    "en": "Re-test every 1–2 hours, at lot change, after power cut or moving the machine; if the test fails, re-check everything passed since the last good test",
+    "ja": "1〜2時間ごと・ロット替え・停電や移動後にテストピースで再確認。反応しなければ前回正常以降の製品を全数再検針"
+   },
+   {
+    "zh": "对断针台账：车间断针要拼回整根（针尖+针身）贴表签字；找不齐的，这一扎/这一批全部过检针并用手持机搜",
+    "en": "Check the broken-needle log: every broken needle must be reassembled (tip + shank), taped and signed; if pieces are missing, re-check that bundle/lot 100% with the handheld detector too",
+    "ja": "折れ針台帳を確認：折れ針は先端と本体をそろえて貼付・サイン。そろわない場合はその束・ロットを全数検針し、ハンディ機でも探索"
+   },
+   {
+    "zh": "合格品贴「检针合格」标或盖章，和未检的分区堆放，不能混",
+    "en": "Mark passed goods with a 'needle checked' sticker/stamp; keep checked and unchecked goods in separate zones",
+    "ja": "合格品に「検針済」シール・スタンプ。検針前品とは置き場を分けて混ぜない"
+   },
+   {
+    "zh": "按客户格式出检针记录 / 检针证明书，主管签字，随验货资料一起交",
+    "en": "Prepare the detection record / certificate in the buyer's format, signed by the supervisor, sent with inspection documents",
+    "ja": "客先書式で検針記録・検針証明書を作成、責任者サインのうえ検査書類と一緒に提出"
+   }
+  ],
+  "output": [
+   {
+    "zh": "全数检针合格、贴检针标的成衣",
+    "en": "Garments 100% passed and marked as needle-checked",
+    "ja": "全数検針合格・検針済シール付き製品"
+   },
+   {
+    "zh": "检针记录（测试时间、结果、报警件处理）",
+    "en": "Detection log (test times, results, alarm handling)",
+    "ja": "検針記録（テスト時刻・結果・反応品の処置）"
+   },
+   {
+    "zh": "检针证明书（検針証明書）",
+    "en": "Needle detection certificate",
+    "ja": "検針証明書"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "断针记录表 / 针管理台账",
+     "en": "Broken-needle record / needle control log",
+     "ja": "折れ針報告書・針管理台帳"
+    },
+    "note": {
+     "zh": "断针拼整根贴上，写机号、工位、时间、处理人；以旧换新发针",
+     "en": "Tape reassembled needle, note machine no., station, time, handler; new needle only against the old one",
+     "ja": "折れ針を貼付し機番・工程・時刻・処理者を記入。新針は旧針と交換で支給"
+    }
+   },
+   {
+    "name": {
+     "zh": "检针机点检表",
+     "en": "Needle detector check sheet",
+     "ja": "検針機点検表"
+    },
+    "note": {
+     "zh": "开机、每 1–2 小时、换批次的测试卡测试结果",
+     "en": "Test card results at start-up, every 1–2 h, at lot changes",
+     "ja": "始業時・1〜2時間ごと・ロット替え時のテスト結果"
+    }
+   },
+   {
+    "name": {
+     "zh": "检针记录",
+     "en": "Needle detection log",
+     "ja": "検針記録"
+    },
+    "note": {
+     "zh": "品番、批次、过机数量、报警数、报警原因",
+     "en": "Style no., lot, quantity passed, alarms, causes",
+     "ja": "品番・ロット・検針数・反応数・原因"
+    }
+   },
+   {
+    "name": {
+     "zh": "检针证明书",
+     "en": "Needle detection certificate",
+     "ja": "検針証明書"
+    },
+    "note": {
+     "zh": "写检针机型号、灵敏度（φ几 mm 铁球）、数量、日期、签字；按客户格式",
+     "en": "Machine model, sensitivity (φ mm steel ball), quantity, date, signature; buyer's format",
+     "ja": "検針機型式・感度（鉄球 φ mm）・数量・日付・サイン。客先書式"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "日本客户/消费者在衣服里发现断针",
+     "en": "Buyer or consumer finds a broken needle in a garment",
+     "ja": "客先・消費者が製品内で折れ針を発見"
+    },
+    "cause": {
+     "zh": "断针没收齐、检针漏检（灵敏度低、未开机测试、叠放过机）、检后又返修没重检",
+     "en": "Fragments not recovered, detector missed (low sensitivity, no test, stacked), or rework after detection without re-check",
+     "ja": "折れ針の未回収、検針漏れ（感度不足・点検なし・重ね通し）、検針後の手直しで再検針なし"
+    },
+    "fix": {
+     "zh": "立刻停发，在库和在途全部重检，追查批次和工位，写 8D/原因对策书交客户，承担索赔和召回费用",
+     "en": "Stop shipping, re-check all stock and in-transit goods, trace lot and station, submit a corrective action report (8D), bear claim and recall costs",
+     "ja": "出荷停止、在庫・輸送中を全数再検針、ロットと工程を追跡、原因対策書（8D）を提出、クレーム・回収費用を負担"
+    },
+    "prevent": {
+     "zh": "断针拼整根才算收回；检后返修必须重检；测试卡定时测；客户要求时装袋后再检一次",
+     "en": "A needle counts as recovered only when complete; re-check after any rework; regular test-card checks; detect again after bagging if required",
+     "ja": "折れ針は全部そろって回収完了。検針後の手直しは必ず再検針。定時点検。要求があれば袋入れ後にも検針"
+    },
+    "level": "critical",
+    "keys": [
+     "断针",
+     "broken needle",
+     "折れ針"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "检针机报警但找不到东西",
+     "en": "Detector alarms but nothing is found",
+     "ja": "検針機が反応するが異物が見つからない"
+    },
+    "cause": {
+     "zh": "金属辅料（含铁扣、拉链）、面料含金属丝、机器受旁边电机/铁架干扰",
+     "en": "Ferrous trims (buttons, zippers), metallic yarn, or interference from nearby motors/steel racks",
+     "ja": "鉄系付属（ボタン・ファスナー）、金属糸入り生地、近くのモーター・鉄製棚の干渉"
+    },
+    "fix": {
+     "zh": "单独过辅料/面料确认来源；确认是辅料的跟客户报备处理方式，不能直接放行",
+     "en": "Pass trims/fabric alone to confirm; if trim-caused, agree handling with the buyer—don't just release",
+     "ja": "付属・生地単体で通して原因確認。付属が原因なら客先に報告し処置を合意、勝手に出荷しない"
+    },
+    "prevent": {
+     "zh": "下单时要检针对应辅料；检针机离电机、铁架 1m 以上（看说明书）",
+     "en": "Order detector-safe trims; keep detector away from motors/steel (per manual, often ≥1 m)",
+     "ja": "検針対応付属を手配。検針機はモーター・鉄製品から離す（取説による、目安 1m 以上）"
+    },
+    "level": "major",
+    "keys": [
+     "检针报警",
+     "detector alarm",
+     "検針反応"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "验货员用测试卡测，检针机不报警",
+     "en": "Inspector's test card doesn't trigger the factory detector",
+     "ja": "検査員のテストピースで検針機が反応しない"
+    },
+    "cause": {
+     "zh": "灵敏度被调低、机器老化没校准、测试卡失效",
+     "en": "Sensitivity turned down, machine not calibrated, test card expired",
+     "ja": "感度が下げられている、校正切れ、テストピースの劣化"
+    },
+    "fix": {
+     "zh": "整批判不合格，校准后全部重检，重检记录给验货员",
+     "en": "Whole lot fails; recalibrate and re-check everything, give records to inspector",
+     "ja": "ロット不合格、校正後に全数再検針し記録を検査員へ"
+    },
+    "prevent": {
+     "zh": "灵敏度旋钮上锁或封签，机器定期请厂家校准，测试卡有效期管理",
+     "en": "Lock/seal the sensitivity dial, regular manufacturer calibration, manage test card validity",
+     "ja": "感度ツマミを封印、メーカー定期校正、テストピースの有効期限管理"
+    },
+    "level": "critical",
+    "keys": [
+     "检针机失灵",
+     "detector failed test",
+     "感度不良"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "检针后才返修的衣服混进合格品",
+     "en": "Garments reworked after detection mixed into passed goods",
+     "ja": "検針後に手直しした製品が合格品に混入"
+    },
+    "cause": {
+     "zh": "检前/检后不分区，返修件没重新过机",
+     "en": "No separate zones; reworked pieces not re-passed",
+     "ja": "検針前後の区分なし、手直し品の再検針漏れ"
+    },
+    "fix": {
+     "zh": "整箱重检",
+     "en": "Re-check the whole carton/lot",
+     "ja": "ケースごと再検針"
+    },
+    "prevent": {
+     "zh": "检后区禁止拿针、剪刀进入；返修件挂红牌，修完必须回检针",
+     "en": "No needles/scissors in the checked zone; reworked items tagged red and must return to detection",
+     "ja": "検針済エリアに針・ハサミ持ち込み禁止、手直し品は赤札で必ず再検針"
+    },
+    "level": "critical",
+    "keys": [
+     "返修未检针",
+     "rework not re-checked",
+     "再検針漏れ"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "检针率",
+     "en": "Detection coverage",
+     "ja": "検針実施率"
+    },
+    "target": {
+     "zh": "100% 全数（日本单基本都要求）",
+     "en": "100% (standard for Japan orders)",
+     "ja": "全数 100%（日本向けではほぼ必須）"
+    }
+   },
+   {
+    "name": {
+     "zh": "断针回收率（找齐整根）",
+     "en": "Broken-needle recovery rate (complete)",
+     "ja": "折れ針回収率（全部そろう）"
+    },
+    "target": {
+     "zh": "100%，找不齐就整批搜查",
+     "en": "100%; otherwise search the whole lot",
+     "ja": "100%。そろわなければロット全体を探索"
+    }
+   },
+   {
+    "name": {
+     "zh": "检针机测试频率",
+     "en": "Detector test frequency",
+     "ja": "検針機の点検頻度"
+    },
+    "target": {
+     "zh": "一般开机 + 每 1–2 小时 + 换批次，客户常要求有记录",
+     "en": "Typically start-up + every 1–2 h + lot change, with records (common buyer requirement)",
+     "ja": "一般に始業時・1〜2時間ごと・ロット替え、記録必須（客先要求が多い）"
+    }
+   },
+   {
+    "name": {
+     "zh": "客户端断针投诉",
+     "en": "Broken-needle complaints from buyer",
+     "ja": "客先での折れ針クレーム"
+    },
+    "target": {
+     "zh": "0 件",
+     "en": "Zero",
+     "ja": "ゼロ"
+    }
+   }
+  ],
+  "time": {
+   "zh": "一台输送带检针机一般每小时几百件；5000 件约 1–2 天（含报警处理）",
+   "en": "A conveyor detector handles several hundred pieces an hour; 5,000 pcs take about 1–2 days incl. alarms",
+   "ja": "コンベア式検針機で1時間数百枚が目安。5,000 枚で約 1〜2 日（反応品処理含む）"
+  },
+  "japan": {
+   "zh": "日本客户最在意的一步：要全数检针、要有针管理（断针拼整根、以旧换新、台账）、要检针机点检记录和検針証明書；灵敏度客户常要求 φ1.0mm 铁球（童装、婴儿用品有的要求 φ0.8mm），具体看客户的品质基准书。产品里有针属于重大事故，背景是日本《製造物責任法》（PL 法），一次断针投诉可能丢掉整个客户。",
+   "en": "The most critical step for Japanese buyers: 100% detection, documented needle control (reassemble broken needles, old-for-new exchange, logs), detector check records and a needle detection certificate. Sensitivity commonly φ1.0 mm steel ball (some baby/kids' items φ0.8 mm) per the buyer's quality manual. A needle in a product is a major incident under Japan's Product Liability Act; one complaint can lose the account.",
+   "ja": "日本の客先が最も重視する工程。全数検針、針管理（折れ針の全片回収・旧針交換・台帳）、検針機点検記録、検針証明書が求められる。感度は鉄球 φ1.0mm が一般的（ベビー・子供服で φ0.8mm の例も）、詳細は客先の品質基準書による。針混入は PL 法上の重大事故で、1件で取引停止もあり得る。"
+  },
+  "terms": [
+   {
+    "zh": "检针",
+    "en": "needle detection",
+    "ja": "検針",
+    "kana": "けんしん",
+    "where": {
+     "zh": "工序名、检针记录、验货报告",
+     "en": "Process name, detection log, inspection report",
+     "ja": "工程名・検針記録・検査報告"
+    },
+    "when": {
+     "zh": "整烫后/装袋后过机时",
+     "en": "After pressing or after bagging",
+     "ja": "プレス後・袋入れ後"
+    }
+   },
+   {
+    "zh": "断针",
+    "en": "broken needle",
+    "ja": "折れ針（折針）",
+    "kana": "おればり",
+    "where": {
+     "zh": "断针记录表、投诉",
+     "en": "Broken-needle record, complaints",
+     "ja": "折れ針報告書・クレーム"
+    },
+    "when": {
+     "zh": "车缝断针或客户发现针时",
+     "en": "When a needle breaks in sewing or is found by the buyer",
+     "ja": "縫製中に針が折れた時、客先が発見した時"
+    }
+   },
+   {
+    "zh": "检针机",
+    "en": "needle detector (conveyor type)",
+    "ja": "検針機（コンベア式）",
+    "kana": "けんしんき",
+    "where": {
+     "zh": "检针区、点检表",
+     "en": "Detection area, check sheets",
+     "ja": "検針場・点検表"
+    },
+    "when": {
+     "zh": "全数检针时",
+     "en": "For 100% detection",
+     "ja": "全数検針時"
+    }
+   },
+   {
+    "zh": "手持检针器",
+    "en": "handheld needle detector",
+    "ja": "ハンディ検針器",
+    "kana": "はんでぃけんしんき",
+    "where": {
+     "zh": "报警件处理、找断针",
+     "en": "Handling alarms, searching for fragments",
+     "ja": "反応品の処理・折れ針探索"
+    },
+    "when": {
+     "zh": "定位报警位置、找丢失针尖时（不能代替输送带机）",
+     "en": "To locate alarms or missing tips (not a substitute for the conveyor)",
+     "ja": "反応位置の特定や針先探し（コンベア機の代わりにはならない）"
+    }
+   },
+   {
+    "zh": "测试卡（铁球测试片）",
+    "en": "test card / test piece (steel ball)",
+    "ja": "テストピース（鉄球）",
+    "kana": "てすとぴーす",
+    "where": {
+     "zh": "检针机点检、验货员抽测",
+     "en": "Detector checks, inspector spot tests",
+     "ja": "検針機点検・検査員の確認"
+    },
+    "when": {
+     "zh": "开机、定时、验货时",
+     "en": "At start-up, regular intervals, inspections",
+     "ja": "始業時・定時・検査時"
+    }
+   },
+   {
+    "zh": "检针证明书",
+    "en": "needle detection certificate",
+    "ja": "検針証明書",
+    "kana": "けんしんしょうめいしょ",
+    "where": {
+     "zh": "出货资料、验货资料",
+     "en": "Shipping and inspection documents",
+     "ja": "出荷書類・検査書類"
+    },
+    "when": {
+     "zh": "日本客户要求随货或验货时提供",
+     "en": "When the Japanese buyer requires it with shipment/inspection",
+     "ja": "客先の要求で出荷・検査時に提出"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认检针标准",
+     "en": "Buyer confirms detection standard",
+     "ja": "客先が検針基準を確認"
+    },
+    "who": "buyer",
+    "en": "All garments must be 100% needle-detected at φ1.0 mm sensitivity after poly-bagging. Please attach the certificate.",
+    "ja": "全数、袋入れ後に感度 φ1.0mm で検針してください。検針証明書を添付してください。",
+    "zh": "所有成衣装袋后按 φ1.0mm 灵敏度全数检针，请附检针证明书。"
+   },
+   {
+    "scene": {
+     "zh": "检针员向主管报告",
+     "en": "Operator reports to supervisor",
+     "ja": "検針担当が責任者に報告"
+    },
+    "who": "factory",
+    "en": "The 10 o'clock test failed on the right side of the belt. I've stopped and set aside everything since 8.",
+    "ja": "10時の点検でベルト右側が反応しませんでした。止めて、8時以降の製品を隔離しました。",
+    "zh": "10 点测试传送带右边不报警，我停了机，8 点以后过的货都隔离了。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉发现断针",
+     "en": "Buyer complains about a found needle",
+     "ja": "客先から折れ針クレーム"
+    },
+    "who": "buyer",
+    "en": "A customer found a broken needle in a shirt. Please stop shipping and send us a root-cause report within 3 days.",
+    "ja": "お客様がシャツの中から折れ針を発見しました。出荷を止めて、3日以内に原因報告書を提出してください。",
+    "zh": "有消费者在衬衫里发现断针，请停止出货，3 天内交原因报告。"
+   }
+  ],
+  "next": [
+   "inline-final-qc",
+   "packing"
+  ],
+  "sources": [
+   {
+    "title": "三光電子 コンベアタイプ検針機 APA-6900（鋼球 φ1.0/φ1.2 の検出能力と通過高さ）",
+    "url": "https://pr.mono.ipros.com/sanko-denshi/product/detail/2000659990/"
+   },
+   {
+    "title": "ORB ATTER-900LC 検針機カタログ（0.8φ / 1.0φ 鉄球対応）",
+    "url": "https://orb.co.jp/jmdm/product/ATTER-900LC(S09).pdf"
+   },
+   {
+    "title": "Oshima: Needle detector in garment export quality control (conveyor vs handheld, broken-needle control)",
+    "url": "https://www.oshima.com.tw/blog/needle-detector-garment-export-quality-control"
+   },
+   {
+    "title": "製造物責任法（平成6年法律第85号）e-Gov 法令検索",
+    "url": "https://elaws.e-gov.go.jp/document?lawid=406AC0000000085"
+   }
+  ],
+  "unverified": [
+   "todo",
+   "kpi",
+   "time",
+   "japan",
+   "docs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "inline-final-qc",
+  "order": 12,
+  "stage": "post",
+  "name": {
+   "zh": "中查与尾查（AQL 抽检）",
+   "en": "Inline & final inspection (AQL)",
+   "ja": "中間検品・最終検品（AQL）"
+  },
+  "read": {
+   "zh": "zhōng chá yǔ wěi chá",
+   "en": "/ˈɪnlaɪn/ /ˈfaɪnl ɪnˈspɛkʃən/ /eɪ kjuː ɛl/",
+   "ja": "ちゅうかんけんぴん・さいしゅうけんぴん"
+  },
+  "one": {
+   "zh": "生产中抽查早发现问题；成品全检 + 按 AQL 抽检，出尾查报告。",
+   "en": "Check during production to catch issues early; 100% check finished goods plus AQL sampling, issue final report.",
+   "ja": "生産中に抜き取りで早期発見、完成品は全数検品＋AQL 抜き取りで最終検品報告を出す。"
+  },
+  "who": {
+   "zh": "厂内 QC（中查、全检）/ QA 主管（AQL 尾查）/ 跟单",
+   "en": "In-house QC (inline, 100%), QA supervisor (AQL final), merchandiser",
+   "ja": "社内 QC（中間・全数）、QA 責任者（AQL 最終）、営業担当"
+  },
+  "input": [
+   {
+    "zh": "确认样 / 产前样 + 客户评语（修改意见）",
+    "en": "Approved / pre-production sample and buyer comments",
+    "ja": "承認サンプル・先上げサンプルと客先コメント"
+   },
+   {
+    "zh": "尺寸表（含公差）、工艺单",
+    "en": "Measurement chart with tolerances, spec sheet",
+    "ja": "寸法表（公差含む）・仕様書"
+   },
+   {
+    "zh": "客户品质基准书：AQL 值、缺陷分类（致命/严重/轻微）",
+    "en": "Buyer quality manual: AQL levels, defect classification (critical/major/minor)",
+    "ja": "客先品質基準書：AQL 値、欠点区分（致命・重・軽）"
+   },
+   {
+    "zh": "检针记录（尾查前确认已全数检针）",
+    "en": "Needle detection records (confirm 100% detection before final)",
+    "ja": "検針記録（最終検品前に全数検針済を確認）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "中查：大货上线后出了第一批成品（一般完成约 10–20%）就做，量尺寸、看做工，问题当天反馈车间改",
+    "en": "Inline: once the first finished pieces come off (usually ~10–20% done), measure and check workmanship; feed back to the line same day",
+    "ja": "中間検品：最初の完成品が出たら（一般に 10〜20% 時点）採寸・縫製確認、当日中にラインへフィードバック"
+   },
+   {
+    "zh": "尾查前确认：100% 做完、已全数检针、至少 80% 已包装（第三方/客户验货常要求）",
+    "en": "Before final: production 100% done, all needle-detected, at least 80% packed (commonly required for buyer/third-party final)",
+    "ja": "最終検品前：生産完了・全数検針済・80% 以上梱包済（客先・第三者検査の一般条件）"
+   },
+   {
+    "zh": "厂内全检（日本单常要求「全数検品」）：一件件看外观、对称、线头、污渍，次品挑出返修",
+    "en": "In-house 100% inspection (Japan buyers often require it): check appearance, symmetry, threads, stains; pull defects for rework",
+    "ja": "社内全数検品（日本向けで要求が多い）：外観・左右対称・糸くず・汚れを1枚ずつ確認、不良は手直しへ"
+   },
+   {
+    "zh": "按 ISO 2859-1 一般检验水平 II、正常一次抽样定抽样数：例如 1201–3200 件抽 125 件，3201–10000 件抽 200 件",
+    "en": "Draw samples per ISO 2859-1, General Inspection Level II, single normal sampling: e.g. 1,201–3,200 pcs → 125; 3,201–10,000 pcs → 200",
+    "ja": "ISO 2859-1 通常検査水準 II・なみ検査1回抜き取りでサンプル数を決定：例 1,201〜3,200 枚→125 枚、3,201〜10,000 枚→200 枚"
+   },
+   {
+    "zh": "从不同箱子随机抽（上中下、各尺码颜色都要有），不能只拿最上面的",
+    "en": "Pick randomly across cartons (top/middle/bottom, all sizes/colours), not just the top ones",
+    "ja": "複数のケースから無作為に抜く（上中下・全サイズ全色）、上だけ取らない"
+   },
+   {
+    "zh": "逐件按缺陷分类记数，对照 AQL 表判定：如 200 件抽样、AQL 2.5 时严重缺陷 ≤10 件合格、≥11 件不合格；致命缺陷（断针、霉、错标）一般 0 容忍",
+    "en": "Count defects by class and judge against AQL: e.g. sample 200 at AQL 2.5 → accept ≤10, reject ≥11 majors; critical defects (needle, mould, wrong label) usually zero tolerance",
+    "ja": "欠点区分ごとに数え AQL 表で判定：例 200 枚・AQL 2.5 なら重欠点 10 以下で合格、11 以上で不合格。致命欠点（針・カビ・表示違い）は一般に 0"
+   },
+   {
+    "zh": "抽量尺寸（每尺码一般 3–5 件）、对唛、对洗标/成分标、对吊牌价格",
+    "en": "Measure samples (usually 3–5 per size), check carton marks, care/composition labels, hangtag prices",
+    "ja": "採寸（一般に各サイズ 3〜5 枚）、ケースマーク・洗濯表示・組成表示・下げ札価格を確認"
+   },
+   {
+    "zh": "出尾查报告（附照片），不合格就整批返工全检后重新抽",
+    "en": "Issue final report with photos; if failed, rework and 100% re-check the lot, then re-sample",
+    "ja": "写真付き最終検品報告書を作成。不合格ならロット全数手直し後に再抽出"
+   }
+  ],
+  "output": [
+   {
+    "zh": "中查报告（带问题和整改）",
+    "en": "Inline inspection report with issues and actions",
+    "ja": "中間検品報告書（指摘と是正）"
+   },
+   {
+    "zh": "尾查报告（AQL 判定 Pass/Fail）",
+    "en": "Final inspection report (AQL pass/fail)",
+    "ja": "最終検品報告書（AQL 合否）"
+   },
+   {
+    "zh": "次品返修记录",
+    "en": "Defect rework record",
+    "ja": "不良手直し記録"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "中查报告",
+     "en": "Inline inspection report",
+     "ja": "中間検品報告書"
+    },
+    "note": {
+     "zh": "完成比例、抽查数、问题照片、整改期限",
+     "en": "Completion %, sample qty, defect photos, due date for fixes",
+     "ja": "進捗率・検品数・不良写真・是正期限"
+    }
+   },
+   {
+    "name": {
+     "zh": "尾查报告 / 终期检验报告",
+     "en": "Final inspection report",
+     "ja": "最終検品報告書"
+    },
+    "note": {
+     "zh": "批量、抽样数、AQL、各类缺陷数、判定、照片",
+     "en": "Lot size, sample size, AQL, defects by class, result, photos",
+     "ja": "ロット数・サンプル数・AQL・欠点数・判定・写真"
+    }
+   },
+   {
+    "name": {
+     "zh": "尺寸检验表",
+     "en": "Measurement check sheet",
+     "ja": "寸法検査表"
+    },
+    "note": {
+     "zh": "每尺码实际尺寸 vs 规格 ± 公差",
+     "en": "Actual vs spec ± tolerance per size",
+     "ja": "サイズ別の実寸と規格±公差"
+    }
+   },
+   {
+    "name": {
+     "zh": "客户品质基准书",
+     "en": "Buyer quality manual",
+     "ja": "品質基準書"
+    },
+    "note": {
+     "zh": "缺陷分类和 AQL 以客户的为准",
+     "en": "Buyer's defect classes and AQL override generic ones",
+     "ja": "欠点区分と AQL は客先基準が優先"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "尾查 AQL 不合格（Fail）",
+     "en": "Final inspection failed AQL",
+     "ja": "最終検品で AQL 不合格"
+    },
+    "cause": {
+     "zh": "没做中查或中查问题没跟到底，厂内全检走过场",
+     "en": "No inline check or issues not followed up; 100% in-house check done carelessly",
+     "ja": "中間検品なし・指摘の未フォロー、社内全数検品の形骸化"
+    },
+    "fix": {
+     "zh": "整批开箱全检返修，再按加严或原方案重抽；跟客户报告新的交期",
+     "en": "Unpack and rework the whole lot, re-sample (tightened or normal); report new ETD to buyer",
+     "ja": "ロット全数開梱・手直し、再抜き取り（きつい検査または通常）。新しい出荷日を客先に報告"
+    },
+    "prevent": {
+     "zh": "中查必做，前 10–20% 的问题清零再往下走",
+     "en": "Always do inline checks; clear issues found in the first 10–20% before continuing",
+     "ja": "中間検品を必ず実施、初期 10〜20% の不良をゼロにしてから進める"
+    },
+    "level": "major",
+    "keys": [
+     "验货不合格",
+     "inspection failed",
+     "検品不合格"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "尺寸超公差",
+     "en": "Measurements out of tolerance",
+     "ja": "寸法が公差外"
+    },
+    "cause": {
+     "zh": "缩率没算准、纸样放码错、车缝吃势不一致",
+     "en": "Wrong shrinkage allowance, grading error, inconsistent sewing ease",
+     "ja": "縮率の見込み違い、グレーディングミス、縫いのいせ込みのばらつき"
+    },
+    "fix": {
+     "zh": "能修的改（如裤长），不能修的跟客户谈让步接收或降价",
+     "en": "Alter where possible (e.g. hem length); otherwise negotiate concession or discount",
+     "ja": "直せるもの（裾丈など）は修正、無理なら特採・値引きを交渉"
+    },
+    "prevent": {
+     "zh": "产前样和中查都要量全尺寸，每尺码至少量几件",
+     "en": "Full measurements at pre-production and inline, several pieces per size",
+     "ja": "先上げと中間検品で全寸法を各サイズ複数枚採寸"
+    },
+    "level": "major",
+    "keys": [
+     "尺寸不对",
+     "out of tolerance",
+     "寸法不良"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "色差（同件不同片 / 同批不同箱）",
+     "en": "Shade variation (within a garment or between cartons)",
+     "ja": "色ブレ（同一製品内・ケース間）"
+    },
+    "cause": {
+     "zh": "不同缸号混裁，裁片没按缸号编号",
+     "en": "Different dye lots mixed at cutting; panels not numbered by lot",
+     "ja": "染めロット混在の裁断、パーツの番号管理なし"
+    },
+    "fix": {
+     "zh": "挑出换片，按缸号分箱并告知客户",
+     "en": "Pull and replace panels; pack by dye lot and inform buyer",
+     "ja": "抜き取りパーツ交換、染めロット別に梱包し客先へ連絡"
+    },
+    "prevent": {
+     "zh": "裁剪按缸号分床、裁片打号，尾查对色卡看",
+     "en": "Cut by dye lot, number panels, compare with shade band at final",
+     "ja": "ロット別に裁断・パーツ番号付け、最終検品で色見本と比較"
+    },
+    "level": "major",
+    "keys": [
+     "色差",
+     "shade variation",
+     "色ブレ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "洗标 / 成分标 / 吊牌价格错",
+     "en": "Wrong care label, composition label or hangtag price",
+     "ja": "洗濯表示・組成表示・下げ札価格の間違い"
+    },
+    "cause": {
+     "zh": "标签版本没更新、不同款混用",
+     "en": "Outdated label version, labels mixed between styles",
+     "ja": "表示の版が古い、品番間で混用"
+    },
+    "fix": {
+     "zh": "全检换标；日本市场标签错算重大缺陷，必须改完才能出",
+     "en": "100% check and replace; label errors are serious for Japan—must fix before shipping",
+     "ja": "全数確認し付け替え。日本向けは表示ミスは重大で修正後でないと出荷不可"
+    },
+    "prevent": {
+     "zh": "标签打样客户确认、首件签样、尾查必对",
+     "en": "Buyer approves label proofs, first-piece sign-off, always check at final",
+     "ja": "表示の校正を客先承認、初品確認、最終検品で必ず照合"
+    },
+    "level": "critical",
+    "keys": [
+     "错标",
+     "wrong label",
+     "表示ミス"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "日本检品所退回大量轻微缺陷（线头、污点）",
+     "en": "Japanese inspection centre rejects many minor defects (threads, spots)",
+     "ja": "日本の検品所で糸くず・汚れなど軽欠点が多数"
+    },
+    "cause": {
+     "zh": "厂内按 AQL 4.0 放行，但客户实际标准更严",
+     "en": "Factory released at AQL 4.0 while the buyer's real standard is stricter",
+     "ja": "工場は AQL 4.0 で出荷判定、客先の実基準はもっと厳しい"
+    },
+    "fix": {
+     "zh": "承担检品所的返工/检品费，或派人去返工",
+     "en": "Pay the inspection centre's rework fees or send staff to rework",
+     "ja": "検品所の手直し・検品費用を負担、または人を派遣して手直し"
+    },
+    "prevent": {
+     "zh": "事先拿到客户品质基准书和不良样本，厂内按更严标准全检",
+     "en": "Get the buyer's quality manual and defect samples in advance; do 100% check to the stricter standard",
+     "ja": "事前に客先品質基準書と限度見本を入手し、厳しい基準で全数検品"
+    },
+    "level": "minor",
+    "keys": [
+     "线头污渍",
+     "minor defects",
+     "B品"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "AQL（严重/轻微）",
+     "en": "AQL (major/minor)",
+     "ja": "AQL（重欠点／軽欠点）"
+    },
+    "target": {
+     "zh": "客户常要求：致命 0，严重 2.5（有的 1.5），轻微 4.0；以客户基准书为准",
+     "en": "Commonly: critical 0, major 2.5 (some 1.5), minor 4.0; buyer manual prevails",
+     "ja": "一般的に致命 0・重 2.5（1.5 の場合も）・軽 4.0。客先基準書が優先"
+    }
+   },
+   {
+    "name": {
+     "zh": "尾查一次通过率",
+     "en": "Final inspection first-time pass rate",
+     "ja": "最終検品一発合格率"
+    },
+    "target": {
+     "zh": "一般 ≥ 95%",
+     "en": "Usually ≥ 95%",
+     "ja": "一般に 95% 以上"
+    }
+   },
+   {
+    "name": {
+     "zh": "厂内全检次品率",
+     "en": "In-house 100% check defect rate",
+     "ja": "社内全数検品の不良率"
+    },
+    "target": {
+     "zh": "一般 ≤ 3–5%",
+     "en": "Usually ≤ 3–5%",
+     "ja": "一般に 3〜5% 以下"
+    }
+   },
+   {
+    "name": {
+     "zh": "抽样数（一般检验水平 II）",
+     "en": "Sample size (General Level II)",
+     "ja": "サンプル数（通常検査水準 II）"
+    },
+    "target": {
+     "zh": "501–1200 件抽 80；1201–3200 抽 125；3201–10000 抽 200；10001–35000 抽 315",
+     "en": "501–1,200 → 80; 1,201–3,200 → 125; 3,201–10,000 → 200; 10,001–35,000 → 315",
+     "ja": "501〜1,200→80、1,201〜3,200→125、3,201〜10,000→200、10,001〜35,000→315"
+    }
+   }
+  ],
+  "time": {
+   "zh": "中查半天；厂内全检跟包装同步；AQL 尾查一般 1 天（5000 件左右）",
+   "en": "Inline: half a day; 100% check runs with packing; AQL final usually 1 day for ~5,000 pcs",
+   "ja": "中間検品は半日、全数検品は梱包と並行、AQL 最終検品は 5,000 枚程度で一般に 1 日"
+  },
+  "japan": {
+   "zh": "日本客户常要求工厂先全数检品，再做 AQL 抽检，到日本后很多还会进检品所再查一次；轻微缺陷（线头、小污点、针眼）也盯得紧；标签（家庭用品品质表示法要求的成分、洗涤标识）错误是大事；要有限度样本（限度見本）统一判断。",
+   "en": "Japanese buyers often require 100% factory inspection, then AQL sampling, and many re-inspect at a Japanese inspection centre. Even minor defects (threads, small spots, needle holes) are strictly judged; errors in labels required by the Household Goods Quality Labeling Act are serious; limit samples are used to align judgement.",
+   "ja": "日本の客先は工場での全数検品＋AQL 抜き取りを求め、さらに日本の検品所で再検品することも多い。糸くず・小さな汚れ・針穴など軽欠点にも厳しく、家庭用品品質表示法に基づく組成・洗濯表示の誤りは重大。限度見本で判定基準をそろえる。"
+  },
+  "terms": [
+   {
+    "zh": "AQL（接收质量限）",
+    "en": "AQL (acceptance quality limit)",
+    "ja": "AQL（合格品質限界）",
+    "kana": "えーきゅーえる",
+    "where": {
+     "zh": "订单、品质基准书、验货报告",
+     "en": "Orders, quality manuals, inspection reports",
+     "ja": "注文書・品質基準書・検査報告"
+    },
+    "when": {
+     "zh": "定抽样标准、判定合格时",
+     "en": "When setting sampling and judging pass/fail",
+     "ja": "抜き取り基準を決める時・合否判定時"
+    }
+   },
+   {
+    "zh": "中查",
+    "en": "inline inspection / during production inspection (DUPRO)",
+    "ja": "中間検品",
+    "kana": "ちゅうかんけんぴん",
+    "where": {
+     "zh": "QC 计划、中查报告",
+     "en": "QC plan, inline report",
+     "ja": "検品計画・中間検品報告"
+    },
+    "when": {
+     "zh": "大货做了 10–20% 时",
+     "en": "At about 10–20% of production",
+     "ja": "量産の 10〜20% 時点"
+    }
+   },
+   {
+    "zh": "尾查",
+    "en": "final random inspection (FRI) / pre-shipment inspection",
+    "ja": "最終検品・出荷前検品",
+    "kana": "さいしゅうけんぴん",
+    "where": {
+     "zh": "尾查报告、出货前",
+     "en": "Final report, before shipment",
+     "ja": "最終検品報告・出荷前"
+    },
+    "when": {
+     "zh": "100% 完成、80% 以上装箱时",
+     "en": "When 100% produced and ≥80% packed",
+     "ja": "生産完了・80% 以上梱包時"
+    }
+   },
+   {
+    "zh": "全检",
+    "en": "100% inspection",
+    "ja": "全数検品",
+    "kana": "ぜんすうけんぴん",
+    "where": {
+     "zh": "厂内检品、日本客户要求",
+     "en": "In-house checks, Japanese buyer requirements",
+     "ja": "社内検品・日本客先の要求"
+    },
+    "when": {
+     "zh": "包装前一件件检",
+     "en": "Checking every piece before packing",
+     "ja": "梱包前に1枚ずつ"
+    }
+   },
+   {
+    "zh": "致命 / 严重 / 轻微缺陷",
+    "en": "critical / major / minor defect",
+    "ja": "致命欠点・重欠点・軽欠点",
+    "kana": "ちめいけってん・じゅうけってん・けいけってん",
+    "where": {
+     "zh": "验货报告、品质基准书",
+     "en": "Inspection reports, quality manuals",
+     "ja": "検査報告・品質基準書"
+    },
+    "when": {
+     "zh": "给每个缺陷归类计数时",
+     "en": "When classifying and counting defects",
+     "ja": "欠点を区分し数える時"
+    }
+   },
+   {
+    "zh": "限度样本",
+    "en": "limit sample / boundary sample",
+    "ja": "限度見本",
+    "kana": "げんどみほん",
+    "where": {
+     "zh": "QC 台、客户确认",
+     "en": "QC table, buyer approvals",
+     "ja": "検品台・客先承認"
+    },
+    "when": {
+     "zh": "色差、小瑕疵能不能接受吵不清时",
+     "en": "When it's unclear whether shade or small flaws are acceptable",
+     "ja": "色ブレや小キズの可否判断がつかない時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户告知验货标准",
+     "en": "Buyer states the inspection standard",
+     "ja": "客先が検品基準を連絡"
+    },
+    "who": "buyer",
+    "en": "Final inspection will be AQL 2.5 for major and 4.0 for minor, general level II. Critical defects are not acceptable.",
+    "ja": "最終検品は通常検査水準 II、重欠点 AQL 2.5、軽欠点 4.0 です。致命欠点は不可です。",
+    "zh": "尾查按一般检验水平 II，严重缺陷 AQL 2.5、轻微 4.0，致命缺陷不接受。"
+   },
+   {
+    "scene": {
+     "zh": "QC 向跟单报告尾查结果",
+     "en": "QC reports the final result to merchandiser",
+     "ja": "QC が営業に最終検品結果を報告"
+    },
+    "who": "factory",
+    "en": "We sampled 200 pieces and found 12 major defects, so it's a fail. We'll re-check all cartons today.",
+    "ja": "200枚抜き取りで重欠点が12件あり、不合格です。本日中に全ケースを再検品します。",
+    "zh": "抽了 200 件，严重缺陷 12 件，不合格。今天全部开箱重检。"
+   },
+   {
+    "scene": {
+     "zh": "跟单请客户确认限度",
+     "en": "Merchandiser asks buyer to set a limit",
+     "ja": "営業が客先に限度判断を依頼"
+    },
+    "who": "factory",
+    "en": "Could you confirm whether this level of slub is acceptable? We'd like to use it as a limit sample.",
+    "ja": "この程度のネップは許容範囲でしょうか。限度見本として使わせていただきたいです。",
+    "zh": "这种程度的竹节/纱结可以接受吗？我们想当限度样本用。"
+   }
+  ],
+  "next": [
+   "packing"
+  ],
+  "sources": [
+   {
+    "title": "ISO 2859-1 Sampling procedures for inspection by attributes — Part 1 (catalog)",
+    "url": "https://standards.iteh.ai/catalog/standards/iso/15ffc59c-9f33-46dc-8518-f4163282a638/iso-2859-1-1999"
+   },
+   {
+    "title": "QIMA: AQL Acceptable Quality Limit (sample size code letters, accept/reject numbers)",
+    "url": "https://www.qima.com/aql-acceptable-quality-limit"
+   },
+   {
+    "title": "QualityInspection.org: How the AQL inspection levels in ISO 2859-1 affect sampling size",
+    "url": "https://qualityinspection.org/inspection-level/"
+   },
+   {
+    "title": "消費者庁 家庭用品品質表示法（繊維製品品質表示規程）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/"
+   }
+  ],
+  "unverified": [
+   "kpi",
+   "time",
+   "japan",
+   "todo"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "packing",
+  "order": 13,
+  "stage": "post",
+  "name": {
+   "zh": "包装（折叠、吊牌、胶袋）",
+   "en": "Packing (folding, hangtags, poly bags)",
+   "ja": "包装（たたみ・下げ札・袋入れ）"
+  },
+  "read": {
+   "zh": "bāo zhuāng",
+   "en": "/ˈpækɪŋ/ /ˈhæŋtæɡ/ /ˈpɒli bæɡ/",
+   "ja": "ほうそう（たたみ・さげふだ・ふくろいれ）"
+  },
+  "one": {
+   "zh": "按包装指示书折叠、挂吊牌、贴价签、入胶袋，每件可直接上架。",
+   "en": "Fold, attach hangtags/price tickets and bag each piece per the packing instructions, retail-ready.",
+   "ja": "包装指示書どおりにたたみ、下げ札・値札を付けて袋入れ、店頭にそのまま出せる状態にする。"
+  },
+  "who": {
+   "zh": "包装组长 / 包装工 / 跟单核对包装资料",
+   "en": "Packing leader, packers; merchandiser checks packing materials",
+   "ja": "梱包班長・梱包担当、包装資材は営業担当が確認"
+  },
+  "input": [
+   {
+    "zh": "包装指示书（折叠方式、尺寸、吊牌位置、胶袋规格、配比）",
+    "en": "Packing instructions (folding method & size, tag position, bag spec, assortment)",
+    "ja": "包装指示書（たたみ方・寸法、札位置、袋仕様、アソート）"
+   },
+   {
+    "zh": "吊牌、价签、条码（JAN 码）贴纸、胶袋、拷贝纸、衬板等包材",
+    "en": "Hangtags, price tickets, barcode (JAN) stickers, poly bags, tissue, inserts",
+    "ja": "下げ札・値札・JAN コードシール・ポリ袋・薄紙・台紙などの資材"
+   },
+   {
+    "zh": "检针合格、尾查合格的成衣",
+    "en": "Garments that passed needle detection and final QC",
+    "ja": "検針・最終検品合格品"
+   },
+   {
+    "zh": "客户确认过的包装样（折好一件的实样或照片）",
+    "en": "Buyer-approved packing sample (folded piece or photo)",
+    "ja": "客先承認済みの包装サンプル（現物または写真）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "对包材：吊牌品番、颜色、尺码、价格、JAN 码和订单一一对应，扫码枪抽扫确认能读",
+    "en": "Check materials: tag style no., colour, size, price, JAN code match the order; scan-test barcodes",
+    "ja": "資材照合：下げ札の品番・色・サイズ・価格・JAN が注文と一致、スキャナーで読み取り確認"
+   },
+   {
+    "zh": "先包一件给 QC/跟单对包装样签字，再批量",
+    "en": "Pack one piece and have QC/merchandiser sign against the approved packing sample before bulk",
+    "ja": "1枚包装して QC・営業が包装サンプルと照合・サインしてから量産"
+   },
+   {
+    "zh": "用折叠板按规定尺寸折，吊牌挂在指定位置（用胶针时针头朝里不扎人）",
+    "en": "Fold with a folding board to the specified size; attach tags at the set position (plastic tag pins facing inward)",
+    "ja": "たたみ板で指定寸法にたたむ、札は指定位置に（タグピンは内向き）"
+   },
+   {
+    "zh": "入胶袋：胶袋要印窒息警告（按客户要求），封口方式按指示（自粘/不封）",
+    "en": "Bag: poly bags carry suffocation warnings if required; seal per instruction (self-adhesive / open)",
+    "ja": "袋入れ：窒息注意表示（客先指定時）、封の仕方は指示どおり（テープ付き／封なし）"
+   },
+   {
+    "zh": "包装区不准放大头针、订书钉、剪刀，包材里的金属（订书钉、金属夹）一律不用",
+    "en": "No pins, staples or scissors in the packing area; no metal in packaging (staples, clips)",
+    "ja": "梱包エリアにまち針・ホチキス・ハサミ禁止。資材に金属（ホチキス針・クリップ）は使わない"
+   },
+   {
+    "zh": "客户要求「装袋后检针」的，包好后再过一次检针机",
+    "en": "If buyer requires detection after bagging, pass packed pieces through the detector again",
+    "ja": "「袋入れ後検針」指定の場合は、包装後にもう一度検針機を通す"
+   },
+   {
+    "zh": "按尺码/颜色配比数好，写包装日报，转装箱",
+    "en": "Count by size/colour assortment, fill in packing daily report, send to cartoning",
+    "ja": "サイズ・色アソートどおりに数え、梱包日報を記入して箱詰めへ"
+   }
+  ],
+  "output": [
+   {
+    "zh": "包装好的单件成衣（可直接上架）",
+    "en": "Retail-ready individually packed garments",
+    "ja": "店頭出し可能な個包装済み製品"
+   },
+   {
+    "zh": "包装日报（每色每码数量）",
+    "en": "Packing daily report (qty per colour/size)",
+    "ja": "梱包日報（色・サイズ別数量）"
+   },
+   {
+    "zh": "包材使用/剩余记录",
+    "en": "Packaging material usage/remaining record",
+    "ja": "資材使用・残数記録"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "包装指示书",
+     "en": "Packing instructions",
+     "ja": "包装指示書（梱包仕様書）"
+    },
+    "note": {
+     "zh": "折叠图、尺寸、吊牌位置、胶袋规格、配比；客户版本为准",
+     "en": "Folding diagram, size, tag position, bag spec, assortment; buyer's version prevails",
+     "ja": "たたみ図・寸法・札位置・袋仕様・アソート。客先版が優先"
+    }
+   },
+   {
+    "name": {
+     "zh": "吊牌/价签清单",
+     "en": "Hangtag / price ticket list",
+     "ja": "下げ札・値札リスト"
+    },
+    "note": {
+     "zh": "品番、色号、尺码、JAN 码、价格对照",
+     "en": "Style no., colour code, size, JAN, price",
+     "ja": "品番・色番・サイズ・JAN・価格の対照表"
+    }
+   },
+   {
+    "name": {
+     "zh": "包装日报",
+     "en": "Packing daily report",
+     "ja": "梱包日報"
+    },
+    "note": {
+     "zh": "每天各色各码包了多少",
+     "en": "Daily packed qty by colour/size",
+     "ja": "色・サイズ別の日々の梱包数"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "吊牌/价签挂错（尺码、颜色、价格不对）",
+     "en": "Wrong hangtag or price ticket (size, colour, price)",
+     "ja": "下げ札・値札違い（サイズ・色・価格）"
+    },
+    "cause": {
+     "zh": "包材到货没核对，不同尺码的吊牌混在一起",
+     "en": "Materials not checked on arrival; tags of different sizes mixed",
+     "ja": "資材入荷時の未確認、サイズ違いの札が混在"
+    },
+    "fix": {
+     "zh": "全部拆袋检查换牌",
+     "en": "Unbag everything and replace tags",
+     "ja": "全数開袋し札を付け替え"
+    },
+    "prevent": {
+     "zh": "吊牌按色码分盒，一条线一次只放一个尺码，首件签样",
+     "en": "Sort tags into boxes by colour/size, one size per line at a time, first-piece sign-off",
+     "ja": "札は色・サイズ別に箱分け、1ラインに1サイズずつ、初品確認"
+    },
+    "level": "critical",
+    "keys": [
+     "吊牌错",
+     "wrong hangtag",
+     "下げ札違い"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "条码扫不出 / 扫出来是别的货",
+     "en": "Barcode won't scan or scans as another item",
+     "ja": "JAN コードが読めない・別品番が出る"
+    },
+    "cause": {
+     "zh": "印刷质量差、条码数据给错、贴在弯曲处",
+     "en": "Poor print quality, wrong barcode data, stuck on a curved spot",
+     "ja": "印刷不良、データ間違い、曲面に貼付"
+    },
+    "fix": {
+     "zh": "重印重贴，全检扫描",
+     "en": "Reprint and re-stick, scan 100%",
+     "ja": "再印刷・貼り替え、全数スキャン"
+    },
+    "prevent": {
+     "zh": "条码数据从客户系统导出不手打，首批抽扫",
+     "en": "Export barcode data from buyer's system, no manual typing; scan-test the first batch",
+     "ja": "JAN データは客先データから出力し手入力しない、初回分をスキャン確認"
+    },
+    "level": "major",
+    "keys": [
+     "条码错",
+     "barcode error",
+     "JAN 読めない"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "折叠尺寸不对，装不进店里的货架 / 箱子",
+     "en": "Folded size wrong, doesn't fit store shelves or cartons",
+     "ja": "たたみ寸法違いで棚・箱に入らない"
+    },
+    "cause": {
+     "zh": "没用折叠板，或用了别的款的折叠板",
+     "en": "No folding board, or one for another style",
+     "ja": "たたみ板を使わない・別品番の板を使用"
+    },
+    "fix": {
+     "zh": "拆袋重折",
+     "en": "Unbag and refold",
+     "ja": "開袋してたたみ直し"
+    },
+    "prevent": {
+     "zh": "每款做专用折叠板，标上品番",
+     "en": "Make a dedicated folding board per style, labelled with style no.",
+     "ja": "品番ごとに専用たたみ板を作り品番を記入"
+    },
+    "level": "minor",
+    "keys": [
+     "折叠不对",
+     "wrong folding",
+     "たたみ違い"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "胶袋里发现订书钉、大头针",
+     "en": "Staples or pins found inside the bag",
+     "ja": "袋の中にホチキス針・まち針"
+    },
+    "cause": {
+     "zh": "包装区用了金属文具，或衬板用订书钉固定",
+     "en": "Metal stationery used in packing area, or inserts stapled",
+     "ja": "梱包エリアで金属文具を使用、台紙をホチキス留め"
+    },
+    "fix": {
+     "zh": "全数开袋检查或过检针机",
+     "en": "Open all bags or pass through the detector",
+     "ja": "全数開袋または検針機を通す"
+    },
+    "prevent": {
+     "zh": "包装区金属零容忍，衬板改用胶贴/塑料夹",
+     "en": "Zero metal in packing; use tape or plastic clips for inserts",
+     "ja": "梱包エリアは金属ゼロ、台紙はテープ・樹脂クリップに"
+    },
+    "level": "critical",
+    "keys": [
+     "订书钉",
+     "staple found",
+     "異物混入"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "包装差错率（错牌、错码、错折）",
+     "en": "Packing error rate (tags, sizes, folding)",
+     "ja": "梱包ミス率（札・サイズ・たたみ）"
+    },
+    "target": {
+     "zh": "目标 0，一般尾查发现 ≤ 0.5%",
+     "en": "Target zero; usually ≤ 0.5% at final",
+     "ja": "目標ゼロ、最終検品で一般に 0.5% 以下"
+    }
+   },
+   {
+    "name": {
+     "zh": "人均包装件数",
+     "en": "Pieces packed per person per day",
+     "ja": "1人1日梱包枚数"
+    },
+    "target": {
+     "zh": "看折法，一般每人每天 300–600 件",
+     "en": "Depends on folding; usually 300–600",
+     "ja": "たたみ方による。一般に 300〜600 枚"
+    }
+   }
+  ],
+  "time": {
+   "zh": "5000 件一般 1–2 天（和装箱同步）",
+   "en": "About 1–2 days for 5,000 pcs (alongside cartoning)",
+   "ja": "5,000 枚で一般に 1〜2 日（箱詰めと並行）"
+  },
+  "japan": {
+   "zh": "日本客户在意：吊牌位置和朝向统一、价签/JAN 码绝对不能错；折叠尺寸要整齐一致；包装里不能有任何金属；很多客户要装袋后检针；胶袋材质、印字（窒息警告、回收标识）按客户指定。",
+   "en": "Japanese buyers care that tags are uniform in position/direction, price tickets and JAN codes are perfect, folds are consistent, no metal anywhere, often detection after bagging, and bag material/printing (suffocation warning, recycling mark) per their spec.",
+   "ja": "日本の客先は札の位置・向きの統一、値札・JAN の正確さ、たたみ寸法のそろい、包装内の金属ゼロを重視。袋入れ後検針の指定も多い。袋の材質・表示（窒息注意・識別マーク）は客先指定どおり。"
+  },
+  "terms": [
+   {
+    "zh": "吊牌",
+    "en": "hangtag",
+    "ja": "下げ札",
+    "kana": "さげふだ",
+    "where": {
+     "zh": "包装指示书、包材清单",
+     "en": "Packing instructions, material lists",
+     "ja": "包装指示書・資材リスト"
+    },
+    "when": {
+     "zh": "挂牌、对价格时",
+     "en": "Attaching tags, checking prices",
+     "ja": "札付け・価格確認時"
+    }
+   },
+   {
+    "zh": "价签 / 条码",
+    "en": "price ticket / barcode (JAN)",
+    "ja": "値札・JAN コード",
+    "kana": "ねふだ・じゃんこーど",
+    "where": {
+     "zh": "吊牌、包装袋",
+     "en": "Hangtags, bags",
+     "ja": "下げ札・袋"
+    },
+    "when": {
+     "zh": "日本零售上架扫码用",
+     "en": "For scanning at Japanese retail",
+     "ja": "日本の店頭でのスキャン用"
+    }
+   },
+   {
+    "zh": "胶袋",
+    "en": "poly bag",
+    "ja": "ポリ袋（個袋）",
+    "kana": "ぽりぶくろ",
+    "where": {
+     "zh": "包装指示书",
+     "en": "Packing instructions",
+     "ja": "包装指示書"
+    },
+    "when": {
+     "zh": "单件入袋时",
+     "en": "When bagging each piece",
+     "ja": "1枚ずつ袋入れする時"
+    }
+   },
+   {
+    "zh": "配比",
+    "en": "assortment / size ratio",
+    "ja": "アソート",
+    "kana": "あそーと",
+    "where": {
+     "zh": "装箱单、包装指示书",
+     "en": "Packing list, instructions",
+     "ja": "パッキングリスト・指示書"
+    },
+    "when": {
+     "zh": "混码装箱时",
+     "en": "When mixing sizes in a carton",
+     "ja": "サイズ混載の箱詰め時"
+    }
+   },
+   {
+    "zh": "折叠板",
+    "en": "folding board",
+    "ja": "たたみ板",
+    "kana": "たたみいた",
+    "where": {
+     "zh": "包装台",
+     "en": "Packing table",
+     "ja": "梱包台"
+    },
+    "when": {
+     "zh": "保证折叠尺寸一致",
+     "en": "To keep folded size consistent",
+     "ja": "たたみ寸法をそろえる時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认包装方式",
+     "en": "Buyer confirms packing method",
+     "ja": "客先が包装方法を確認"
+    },
+    "who": "buyer",
+    "en": "Please fold to 25 × 30 cm with the hangtag on the left sleeve, one piece per bag, unsealed.",
+    "ja": "25×30cm にたたみ、下げ札は左袖、1枚1袋で封はしないでください。",
+    "zh": "请折成 25×30cm，吊牌挂左袖，一件一袋，不封口。"
+   },
+   {
+    "scene": {
+     "zh": "跟单发现吊牌价格不对",
+     "en": "Merchandiser finds wrong price on tags",
+     "ja": "営業が下げ札の価格違いを発見"
+    },
+    "who": "factory",
+    "en": "The price on the hangtags is ¥4,900 but the order says ¥5,900. Which one is correct?",
+    "ja": "下げ札の価格が 4,900 円ですが、注文書では 5,900 円です。どちらが正しいでしょうか。",
+    "zh": "吊牌上价格是 4900 日元，订单写的是 5900 日元，哪个对？"
+   }
+  ],
+  "next": [
+   "carton-marking"
+  ],
+  "sources": [
+   {
+    "title": "GS1 Japan（流通システム開発センター）: JAN コード",
+    "url": "https://www.gs1jp.org/code/jan/"
+   }
+  ],
+  "unverified": [
+   "kpi",
+   "time",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "carton-marking",
+  "order": 14,
+  "stage": "post",
+  "name": {
+   "zh": "装箱与唛头",
+   "en": "Cartoning & shipping marks",
+   "ja": "箱詰め・ケースマーク"
+  },
+  "read": {
+   "zh": "zhuāng xiāng yǔ mài tóu",
+   "en": "/ˈkɑːrtnɪŋ/ /ˈʃɪpɪŋ mɑːrks/",
+   "ja": "はこづめ・けーすまーく"
+  },
+  "one": {
+   "zh": "按配比装箱、刷唛头、称重量尺寸，出装箱单（Packing List）。",
+   "en": "Pack cartons by assortment, mark them, weigh and measure, and produce the packing list.",
+   "ja": "アソートどおりに箱詰めし、ケースマークを付け、重量・寸法を測ってパッキングリストを作る。"
+  },
+  "who": {
+   "zh": "装箱组长 / 仓管 / 跟单（出装箱单）",
+   "en": "Cartoning leader, warehouse keeper, merchandiser (packing list)",
+   "ja": "箱詰め班長・倉庫担当・営業担当（P/L 作成）"
+  },
+  "input": [
+   {
+    "zh": "客户的唛头格式（正唛、侧唛内容和位置）",
+    "en": "Buyer's carton mark format (main and side marks, positions)",
+    "ja": "客先のケースマーク書式（正面・側面の内容と位置）"
+   },
+   {
+    "zh": "装箱配比表（每箱几件、什么颜色尺码）",
+    "en": "Carton assortment plan (pcs per carton, colours/sizes)",
+    "ja": "入数・アソート表（1ケースの入数・色・サイズ）"
+   },
+   {
+    "zh": "外箱规格（几层瓦楞、尺寸、限重）",
+    "en": "Carton spec (ply, dimensions, weight limit)",
+    "ja": "外箱仕様（段ボールの種類・寸法・重量上限）"
+   },
+   {
+    "zh": "包装好的单件成衣",
+    "en": "Individually packed garments",
+    "ja": "個包装済み製品"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "唛头先打样发客户确认（品番、色、尺码、数量、箱号 x/总箱数、净毛重、尺寸、原产国 MADE IN CHINA）",
+    "en": "Send a carton mark proof for approval (style, colour, size, qty, carton no. x of total, N.W./G.W., dimensions, country of origin)",
+    "ja": "ケースマークの校正を客先に送り承認をもらう（品番・色・サイズ・入数・C/No. x/総数・N.W./G.W.・寸法・原産国）"
+   },
+   {
+    "zh": "按配比装箱，装一箱点一箱，单码单色或混码按指示；箱内放装箱明细（客户要求时）",
+    "en": "Pack per assortment, count each carton; solid or mixed per instruction; insert content list if required",
+    "ja": "アソートどおりに箱詰めし1ケースずつ数える。単品・混載は指示どおり、要求があれば内容明細を同梱"
+   },
+   {
+    "zh": "封箱：用胶带「工」字或「H」形封，不用订书钉/铁钉；箱子不能鼓也不能空（会塌）",
+    "en": "Seal with tape in an H pattern; no staples/metal; cartons should be neither bulging nor half-empty",
+    "ja": "封はテープで H 貼り、ホチキス・金属禁止。膨らみ・空きすぎ（潰れ）に注意"
+   },
+   {
+    "zh": "贴/刷唛头，位置按客户要求；箱号连续不跳号",
+    "en": "Apply marks at the buyer's positions; carton numbers continuous, no gaps",
+    "ja": "指定位置にケースマーク貼付・印刷、C/No. は連番で抜けなし"
+   },
+   {
+    "zh": "抽称毛重、量外箱尺寸，限重一般客户常要求单箱 ≤ 15–20kg（看客户规定）",
+    "en": "Weigh and measure cartons; buyers commonly limit to about 15–20 kg each (check their rule)",
+    "ja": "重量・寸法を抜き取り測定。1ケースの重量上限は客先規定（一般に 15〜20kg 程度）"
+   },
+   {
+    "zh": "出装箱单：箱号、每箱色码数量、净毛重、体积（CBM），和实物核对",
+    "en": "Make the packing list: carton nos., colour/size qty per carton, N.W./G.W., CBM; reconcile with physical goods",
+    "ja": "P/L 作成：C/No.・ケースごとの色サイズ数量・N.W./G.W.・容積（CBM）。現物と照合"
+   },
+   {
+    "zh": "按箱号顺序堆放，离地离墙、防潮（垫卡板），等验货",
+    "en": "Stack by carton number on pallets, off floor and wall, moisture-protected, ready for inspection",
+    "ja": "C/No. 順にパレットに積む。床・壁から離し防湿、検査待ち"
+   }
+  ],
+  "output": [
+   {
+    "zh": "刷好唛头、封好的外箱",
+    "en": "Sealed and marked cartons",
+    "ja": "ケースマーク付き封函済み外箱"
+   },
+   {
+    "zh": "装箱单 Packing List",
+    "en": "Packing list",
+    "ja": "パッキングリスト（P/L）"
+   },
+   {
+    "zh": "唛头确认记录",
+    "en": "Carton mark approval record",
+    "ja": "ケースマーク承認記録"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "装箱单（Packing List）",
+     "en": "Packing list",
+     "ja": "パッキングリスト"
+    },
+    "note": {
+     "zh": "报关、订舱、客户收货都用；数量和发票一致",
+     "en": "Used for customs, booking and receiving; must match the invoice",
+     "ja": "通関・ブッキング・入荷で使用、インボイスと数量一致"
+    }
+   },
+   {
+    "name": {
+     "zh": "唛头确认稿",
+     "en": "Shipping mark proof",
+     "ja": "ケースマーク校正"
+    },
+    "note": {
+     "zh": "客户邮件确认后存档",
+     "en": "Archive after buyer confirms by email",
+     "ja": "客先のメール承認後に保管"
+    }
+   },
+   {
+    "name": {
+     "zh": "装箱配比表",
+     "en": "Assortment / carton breakdown",
+     "ja": "入数・アソート表"
+    },
+    "note": {
+     "zh": "每箱装什么，装箱工照着装",
+     "en": "What goes in each carton, used by packers",
+     "ja": "ケースごとの中身、作業者が見る"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "唛头错（品番、数量、箱号写错或格式不对）",
+     "en": "Wrong carton mark (style, qty, carton no. or format)",
+     "ja": "ケースマーク違い（品番・入数・C/No.・書式）"
+    },
+    "cause": {
+     "zh": "唛头没给客户确认，或用了上一单的模板",
+     "en": "Mark not approved by buyer, or previous order's template reused",
+     "ja": "客先承認なし、前回オーダーのテンプレート流用"
+    },
+    "fix": {
+     "zh": "出货前全部重贴；已到日本的，客户仓库会收贴标/分拣费",
+     "en": "Re-label all before shipping; if already in Japan, buyer's warehouse charges relabelling/sorting fees",
+     "ja": "出荷前に全数貼り直し。日本到着後なら倉庫の貼り替え・仕分け費用を請求される"
+    },
+    "prevent": {
+     "zh": "每单唛头打样确认，箱唛内容从装箱单系统导出",
+     "en": "Approve marks for every order; generate marks from the packing list data",
+     "ja": "毎オーダーで校正承認、P/L データからマークを出力"
+    },
+    "level": "major",
+    "keys": [
+     "唛头错",
+     "wrong carton mark",
+     "ケースマーク違い"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "箱内实际数量和唛头/装箱单不符",
+     "en": "Carton contents don't match marks or packing list",
+     "ja": "ケース内の数量がマーク・P/L と合わない"
+    },
+    "cause": {
+     "zh": "装箱没逐箱点数，混码时拿错",
+     "en": "Cartons not counted individually; wrong sizes picked in mixed packs",
+     "ja": "1ケースずつ数えていない、混載時の取り違え"
+    },
+    "fix": {
+     "zh": "开箱清点重装，改装箱单",
+     "en": "Open, recount, repack, correct the packing list",
+     "ja": "開梱して数え直し・詰め直し、P/L 修正"
+    },
+    "prevent": {
+     "zh": "装箱一人装一人核，客户常要求验货时做开箱数量核对",
+     "en": "One packs, another checks; buyers often do carton count checks at inspection",
+     "ja": "詰める人と確認する人を分ける。客先検査で入数チェックがよくある"
+    },
+    "level": "major",
+    "keys": [
+     "数量不符",
+     "quantity discrepancy",
+     "数量違い"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "外箱压塌、破损、受潮",
+     "en": "Cartons crushed, damaged or wet",
+     "ja": "外箱の潰れ・破損・濡れ"
+    },
+    "cause": {
+     "zh": "瓦楞纸强度不够、超重、堆太高、仓库潮",
+     "en": "Weak corrugated board, overweight, stacked too high, damp warehouse",
+     "ja": "段ボール強度不足、重量超過、積み過ぎ、倉庫の湿気"
+    },
+    "fix": {
+     "zh": "换箱重装重贴唛",
+     "en": "Repack in new cartons and re-mark",
+     "ja": "新しい箱に詰め替え・マーク貼り直し"
+    },
+    "prevent": {
+     "zh": "按客户要求用 5 层瓦楞等规格，控制单箱重量，垫卡板",
+     "en": "Use specified board (e.g. 5-ply), control weight, palletise",
+     "ja": "指定の段ボール（5層など）、重量管理、パレット使用"
+    },
+    "level": "minor",
+    "keys": [
+     "箱子破",
+     "damaged carton",
+     "箱潰れ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "箱号跳号 / 重复",
+     "en": "Carton numbers skipped or duplicated",
+     "ja": "C/No. の抜け・重複"
+    },
+    "cause": {
+     "zh": "多人同时贴唛，没按顺序",
+     "en": "Several people marking at once without sequence control",
+     "ja": "複数人で同時貼付し順番管理なし"
+    },
+    "fix": {
+     "zh": "重新编号贴唛、改装箱单",
+     "en": "Renumber, re-mark, update packing list",
+     "ja": "番号を振り直し貼り替え、P/L 修正"
+    },
+    "prevent": {
+     "zh": "唛头按箱号顺序打印成卷，一个人贴",
+     "en": "Print marks in carton-number order; one person applies them",
+     "ja": "マークを C/No. 順に印刷し1人で貼付"
+    },
+    "level": "minor",
+    "keys": [
+     "箱号错",
+     "carton number error",
+     "箱番違い"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "装箱准确率",
+     "en": "Packing accuracy",
+     "ja": "箱詰め正確率"
+    },
+    "target": {
+     "zh": "100%（客户收货零差异）",
+     "en": "100% (zero discrepancy at receipt)",
+     "ja": "100%（入荷差異ゼロ）"
+    }
+   },
+   {
+    "name": {
+     "zh": "单箱毛重",
+     "en": "Gross weight per carton",
+     "ja": "1ケース総重量"
+    },
+    "target": {
+     "zh": "客户常要求 ≤ 15–20kg",
+     "en": "Commonly ≤ 15–20 kg per buyer rule",
+     "ja": "客先規定、一般に 15〜20kg 以下"
+    }
+   },
+   {
+    "name": {
+     "zh": "装箱单与发票一致率",
+     "en": "P/L vs invoice match",
+     "ja": "P/L とインボイスの一致"
+    },
+    "target": {
+     "zh": "100%",
+     "en": "100%",
+     "ja": "100%"
+    }
+   }
+  ],
+  "time": {
+   "zh": "5000 件一般 1 天（和包装同步）",
+   "en": "About 1 day for 5,000 pcs (alongside packing)",
+   "ja": "5,000 枚で一般に 1 日（包装と並行）"
+  },
+  "japan": {
+   "zh": "日本客户在意：ケースマーク格式（客户给模板，字体、位置都定死）、箱号连续、单色单码优先、单箱重量上限、外箱尺寸要能进他们物流中心的设备；数量差一件也会让仓库入不了库。",
+   "en": "Japanese buyers care about the exact case mark format (template with fixed font/position), continuous carton numbers, solid packs preferred, weight limits, carton sizes that fit their DC equipment; even one piece short blocks receiving.",
+   "ja": "日本の客先はケースマーク書式（テンプレート指定、文字・位置固定）、C/No. の連番、単品単色サイズ梱包、重量上限、物流センター設備に合う外箱寸法を重視。1枚の差異でも入荷できない。"
+  },
+  "terms": [
+   {
+    "zh": "唛头",
+    "en": "shipping mark / carton mark",
+    "ja": "ケースマーク",
+    "kana": "けーすまーく",
+    "where": {
+     "zh": "外箱、装箱单、信用证",
+     "en": "Cartons, packing list, L/C",
+     "ja": "外箱・P/L・L/C"
+    },
+    "when": {
+     "zh": "装箱、验货、报关时",
+     "en": "At cartoning, inspection, customs",
+     "ja": "箱詰め・検査・通関時"
+    }
+   },
+   {
+    "zh": "正唛 / 侧唛",
+    "en": "main mark / side mark",
+    "ja": "正面マーク・サイドマーク",
+    "kana": "しょうめんまーく・さいどまーく",
+    "where": {
+     "zh": "外箱两个面",
+     "en": "Two faces of the carton",
+     "ja": "外箱の2面"
+    },
+    "when": {
+     "zh": "对唛头格式时",
+     "en": "When checking mark format",
+     "ja": "マーク書式の確認時"
+    }
+   },
+   {
+    "zh": "装箱单",
+    "en": "packing list (P/L)",
+    "ja": "パッキングリスト",
+    "kana": "ぱっきんぐりすと",
+    "where": {
+     "zh": "出货资料、报关",
+     "en": "Shipping docs, customs",
+     "ja": "出荷書類・通関"
+    },
+    "when": {
+     "zh": "装箱完、订舱、报关前",
+     "en": "After cartoning, before booking/customs",
+     "ja": "箱詰め後・ブッキング・通関前"
+    }
+   },
+   {
+    "zh": "净重 / 毛重",
+    "en": "net weight / gross weight (N.W./G.W.)",
+    "ja": "正味重量・総重量",
+    "kana": "しょうみじゅうりょう・そうじゅうりょう",
+    "where": {
+     "zh": "唛头、装箱单",
+     "en": "Marks, packing list",
+     "ja": "マーク・P/L"
+    },
+    "when": {
+     "zh": "称箱、做单据时",
+     "en": "Weighing cartons, preparing documents",
+     "ja": "計量・書類作成時"
+    }
+   },
+   {
+    "zh": "体积（立方）",
+    "en": "CBM (cubic metres)",
+    "ja": "容積（才・CBM）",
+    "kana": "ようせき",
+    "where": {
+     "zh": "装箱单、订舱",
+     "en": "Packing list, booking",
+     "ja": "P/L・ブッキング"
+    },
+    "when": {
+     "zh": "算柜子能装多少、订舱时",
+     "en": "Calculating container load, booking",
+     "ja": "コンテナ積載計算・ブッキング時"
+    }
+   },
+   {
+    "zh": "单色单码 / 混码",
+    "en": "solid pack / assorted (mixed) pack",
+    "ja": "単品梱包・アソート梱包",
+    "kana": "たんぴんこんぽう・あそーとこんぽう",
+    "where": {
+     "zh": "装箱配比表",
+     "en": "Assortment plan",
+     "ja": "入数表"
+    },
+    "when": {
+     "zh": "定每箱装法时",
+     "en": "Deciding how each carton is packed",
+     "ja": "ケースの詰め方を決める時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "跟单发唛头确认",
+     "en": "Merchandiser sends carton mark for approval",
+     "ja": "営業がケースマークの承認依頼"
+    },
+    "who": "factory",
+    "en": "Please find the carton mark proof attached. Could you approve it by Friday?",
+    "ja": "ケースマークの校正を添付いたします。金曜日までにご確認いただけますでしょうか。",
+    "zh": "附上唛头确认稿，麻烦周五前确认。"
+   },
+   {
+    "scene": {
+     "zh": "客户仓库投诉数量不符",
+     "en": "Buyer's warehouse reports a shortage",
+     "ja": "客先倉庫から数量違いの連絡"
+    },
+    "who": "buyer",
+    "en": "Carton No. 35 has 29 pieces, but the mark says 30. Please check your packing.",
+    "ja": "C/No.35 は 30 枚表示ですが、29 枚しか入っていません。梱包を確認してください。",
+    "zh": "35 号箱唛头写 30 件，实际只有 29 件，请查一下装箱。"
+   },
+   {
+    "scene": {
+     "zh": "仓管问组长重量",
+     "en": "Warehouse keeper asks leader about weight",
+     "ja": "倉庫担当が班長に重量を確認"
+    },
+    "who": "factory",
+    "en": "This carton is 22 kg. The buyer's limit is 20 kg, so please take out five pieces.",
+    "ja": "このケースは 22kg です。客先の上限は 20kg なので、5 枚抜いてください。",
+    "zh": "这箱 22 公斤，客户上限 20 公斤，抽出 5 件。"
+   }
+  ],
+  "next": [
+   "inspection-shipping"
+  ],
+  "sources": [
+   {
+    "title": "JETRO 貿易・投資相談 Q&A（輸出書類・梱包の一般参考）",
+    "url": "https://www.jetro.go.jp/world/qa/"
+   }
+  ],
+  "unverified": [
+   "kpi",
+   "todo",
+   "japan",
+   "sources"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "inspection-shipping",
+  "order": 15,
+  "stage": "post",
+  "name": {
+   "zh": "客户验货与出货订舱",
+   "en": "Buyer inspection, booking & shipment",
+   "ja": "客先検品・ブッキング・出荷"
+  },
+  "read": {
+   "zh": "kè hù yàn huò yǔ chū huò dìng cāng",
+   "en": "/ˈbaɪər ɪnˈspɛkʃən/ /ˈbʊkɪŋ/ /ˈʃɪpmənt/",
+   "ja": "きゃくさきけんぴん・ぶっきんぐ・しゅっか"
+  },
+  "one": {
+   "zh": "客户或第三方验货通过后订舱、报关、装柜出运，拿到提单。",
+   "en": "After buyer/third-party inspection passes, book space, clear export customs, load and ship, get the B/L.",
+   "ja": "客先・第三者検品に合格後、ブッキング・輸出通関・積み込みを行い B/L を取得する。"
+  },
+  "who": {
+   "zh": "跟单（约验货、订舱、做单据）/ 船务或货代 / 报关行 / 仓管",
+   "en": "Merchandiser (inspection, booking, documents), shipping clerk or forwarder, customs broker, warehouse",
+   "ja": "営業担当（検品手配・ブッキング・書類）、船積担当・フォワーダー、通関業者、倉庫担当"
+  },
+  "input": [
+   {
+    "zh": "厂内尾查合格报告、检针证明书",
+    "en": "Passed in-house final report, needle detection certificate",
+    "ja": "社内最終検品合格報告・検針証明書"
+   },
+   {
+    "zh": "装箱单、唛头确认稿",
+    "en": "Packing list, approved carton marks",
+    "ja": "パッキングリスト・ケースマーク承認書"
+   },
+   {
+    "zh": "订单上的贸易条款（FOB/CIF 等）、交期、目的港",
+    "en": "Trade terms on the order (FOB/CIF etc.), delivery date, destination port",
+    "ja": "注文書の貿易条件（FOB・CIF など）、納期、仕向港"
+   },
+   {
+    "zh": "客户的出货指示（Shipping Instruction：货代、单据要求）",
+    "en": "Buyer's shipping instructions (forwarder, document requirements)",
+    "ja": "客先の出荷指示書（フォワーダー・書類要件）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "提前 3–5 个工作日约验货（一般 100% 完成、至少 80% 装箱时），告诉验货员地址、数量、箱号",
+    "en": "Book the inspection 3–5 working days ahead (usually when 100% produced and ≥80% packed), give address, qty, carton nos.",
+    "ja": "3〜5 営業日前に検品を予約（一般に生産完了・80% 以上梱包時）、住所・数量・C/No. を連絡"
+   },
+   {
+    "zh": "验货当天准备：确认样、检针机和测试卡、量尺台、灯箱、尾查报告和检针记录",
+    "en": "Prepare for inspection day: approved sample, detector and test card, measuring table, light box, final report, detection log",
+    "ja": "検品当日の準備：承認サンプル、検針機とテストピース、採寸台、ライトボックス、最終検品報告・検針記録"
+   },
+   {
+    "zh": "陪验：验货员抽箱时配合开箱，有争议的缺陷拍照、当场跟客户确认，不跟验货员吵",
+    "en": "Accompany the inspector, open sampled cartons, photograph disputed defects and confirm with the buyer on the spot—don't argue",
+    "ja": "検品立会い：抜き取りケースを開梱、判断が分かれる欠点は写真を撮り客先に即確認。検査員と口論しない"
+   },
+   {
+    "zh": "拿到验货合格报告 / 放行通知（Release）后才能装柜",
+    "en": "Load only after receiving the pass report / shipment release",
+    "ja": "合格報告・出荷許可（リリース）を受けてから積み込み"
+   },
+   {
+    "zh": "订舱：按客户指定货代，给 SO 要求的件数、毛重、体积，确认截关、截补料时间",
+    "en": "Book with the buyer's nominated forwarder: cartons, G.W., CBM; confirm CY/CFS and document cut-off",
+    "ja": "指定フォワーダーにブッキング：ケース数・総重量・容積、CY／書類カット日を確認"
+   },
+   {
+    "zh": "做报关资料：商业发票、装箱单、报关委托书、申报要素；日本客户要原产地证（如 RCEP 原产地证）的提前申请",
+    "en": "Prepare customs docs: commercial invoice, packing list, power of attorney, declaration elements; apply early for certificate of origin (e.g. RCEP) if required",
+    "ja": "通関書類：インボイス・P/L・委任状・申告要素。原産地証明（RCEP など）が必要なら早めに申請"
+   },
+   {
+    "zh": "装柜/送仓：拍装柜照片（空柜、半柜、满柜、封条号），核对箱数",
+    "en": "Load or deliver to CFS: photograph empty/half/full container and seal no.; reconcile carton count",
+    "ja": "バンニング・CFS 搬入：空・半分・満載・シール番号の写真、ケース数照合"
+   },
+   {
+    "zh": "核对提单草稿（收货人、品名、件数、唛头）后确认，出运后把单据和出货通知（Shipping Advice）发客户",
+    "en": "Check the draft B/L (consignee, description, packages, marks) then confirm; after sailing send documents and shipping advice",
+    "ja": "B/L ドラフト（荷受人・品名・個数・マーク）を確認、出港後に書類と船積通知を客先へ"
+   }
+  ],
+  "output": [
+   {
+    "zh": "客户验货报告（Pass）/ 放行通知",
+    "en": "Buyer inspection report (pass) / release",
+    "ja": "客先検品報告（合格）・出荷許可"
+   },
+   {
+    "zh": "提单（B/L）或海运单",
+    "en": "Bill of lading or sea waybill",
+    "ja": "船荷証券（B/L）・海上運送状"
+   },
+   {
+    "zh": "全套出货单据：发票、装箱单、原产地证、报关单",
+    "en": "Full shipping documents: invoice, packing list, C/O, export declaration",
+    "ja": "船積書類一式：インボイス・P/L・原産地証明・輸出申告書"
+   },
+   {
+    "zh": "出货通知（Shipping Advice）",
+    "en": "Shipping advice",
+    "ja": "船積通知"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "验货申请 / 验货报告",
+     "en": "Inspection booking / inspection report",
+     "ja": "検品依頼書・検品報告書"
+    },
+    "note": {
+     "zh": "合格报告是装柜放行的依据",
+     "en": "The pass report is the basis for releasing shipment",
+     "ja": "合格報告が出荷許可の根拠"
+    }
+   },
+   {
+    "name": {
+     "zh": "订舱单 / 托书（Booking / SO）",
+     "en": "Booking note / shipping order",
+     "ja": "ブッキング依頼書・S/O"
+    },
+    "note": {
+     "zh": "截关时间写在上面，过了就赶不上船",
+     "en": "Shows cut-off; miss it and you miss the vessel",
+     "ja": "カット日が記載、過ぎると本船に間に合わない"
+    }
+   },
+   {
+    "name": {
+     "zh": "商业发票（Commercial Invoice）",
+     "en": "Commercial invoice",
+     "ja": "コマーシャルインボイス"
+    },
+    "note": {
+     "zh": "数量、单价、金额、贸易条款，和装箱单一致",
+     "en": "Qty, unit price, amount, trade terms; consistent with P/L",
+     "ja": "数量・単価・金額・貿易条件、P/L と一致"
+    }
+   },
+   {
+    "name": {
+     "zh": "提单（B/L）",
+     "en": "Bill of lading",
+     "ja": "船荷証券（B/L）"
+    },
+    "note": {
+     "zh": "先看草稿再确认，错了改单要费用",
+     "en": "Check draft before confirming; amendments cost money",
+     "ja": "ドラフト確認後に確定、訂正は費用発生"
+    }
+   },
+   {
+    "name": {
+     "zh": "原产地证",
+     "en": "Certificate of origin",
+     "ja": "原産地証明書"
+    },
+    "note": {
+     "zh": "日本客户用来享受关税优惠，客户常要求 RCEP 等格式",
+     "en": "Used by Japanese buyer for preferential duty; RCEP form often requested",
+     "ja": "日本側で関税優遇に使用、RCEP 様式の要求が多い"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "客户验货不合格，赶不上船期",
+     "en": "Buyer inspection fails, vessel missed",
+     "ja": "客先検品不合格で本船に間に合わない"
+    },
+    "cause": {
+     "zh": "厂内尾查放水，验货约得太晚没留返工时间",
+     "en": "Lenient in-house final, inspection booked too late to allow rework",
+     "ja": "社内最終検品が甘い、検品予約が遅く手直しの余裕なし"
+    },
+    "fix": {
+     "zh": "全检返工后申请复验（复验费常由工厂承担），和客户商量改船期或空运（费用谈清楚）",
+     "en": "Rework 100% and request re-inspection (factory usually pays), negotiate new vessel or air freight (agree who pays)",
+     "ja": "全数手直し後に再検品（費用は工場負担が多い）、船の変更か航空便を客先と相談（費用負担を明確に）"
+    },
+    "prevent": {
+     "zh": "验货约在离截关至少 3–5 天前，厂内按客户标准先尾查",
+     "en": "Schedule inspection at least 3–5 days before cut-off; do in-house final to the buyer's standard",
+     "ja": "検品はカットの 3〜5 日以上前に設定、社内で客先基準の最終検品を先に"
+    },
+    "level": "critical",
+    "keys": [
+     "验货不过",
+     "failed inspection",
+     "検品 NG"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "单据错（发票、装箱单、提单数量/品名对不上）",
+     "en": "Document errors (invoice, P/L, B/L mismatch)",
+     "ja": "書類の不一致（インボイス・P/L・B/L）"
+    },
+    "cause": {
+     "zh": "手工抄数，最后改了数量没同步",
+     "en": "Manual copying; last-minute quantity changes not synced",
+     "ja": "手入力転記、直前の数量変更が反映されない"
+    },
+    "fix": {
+     "zh": "改单（提单改单要费用），日本清关卡住时联系客户报关行补正",
+     "en": "Amend (B/L amendment costs a fee); if held at Japanese customs, work with buyer's broker",
+     "ja": "訂正（B/L 訂正は有料）、日本通関で止まったら客先の通関業者と連携"
+    },
+    "prevent": {
+     "zh": "所有单据从同一张装箱单数据生成，出单前两人交叉核对",
+     "en": "Generate all docs from one P/L dataset; two-person cross-check",
+     "ja": "全書類を同じ P/L データから作成、2人でクロスチェック"
+    },
+    "level": "major",
+    "keys": [
+     "单据错",
+     "document discrepancy",
+     "書類不一致"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "截关前货没到 / 甩柜",
+     "en": "Goods miss the cut-off / container rolled",
+     "ja": "カットに間に合わない・積み残し"
+    },
+    "cause": {
+     "zh": "生产延误、拖车没约好、旺季舱位紧",
+     "en": "Production delay, trucking not arranged, peak-season space shortage",
+     "ja": "生産遅れ、トレーラー手配漏れ、繁忙期のスペース不足"
+    },
+    "fix": {
+     "zh": "改下一班船并马上通知客户新的 ETD/ETA",
+     "en": "Move to next vessel, inform buyer of new ETD/ETA immediately",
+     "ja": "次の船に変更し、新しい ETD/ETA を直ちに客先へ連絡"
+    },
+    "prevent": {
+     "zh": "旺季提前 2 周订舱，截关前 1–2 天进仓",
+     "en": "Book 2 weeks ahead in peak season; deliver 1–2 days before cut-off",
+     "ja": "繁忙期は 2 週間前にブッキング、カット 1〜2 日前に搬入"
+    },
+    "level": "major",
+    "keys": [
+     "赶不上船",
+     "missed vessel",
+     "船に乗らない"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "到日本开柜货物受潮发霉",
+     "en": "Goods damp or mouldy when container opened in Japan",
+     "ja": "日本でコンテナを開けたら湿気・カビ"
+    },
+    "cause": {
+     "zh": "柜子漏水、货物含湿高、梅雨季长途运输结露（柜雨）",
+     "en": "Leaking container, damp goods, condensation (container rain) in humid season",
+     "ja": "コンテナの漏れ、製品の湿気、梅雨時の結露（コンテナ汗）"
+    },
+    "fix": {
+     "zh": "拍照报保险/索赔，受影响箱开箱复检返工",
+     "en": "Photograph and file insurance/claim; re-inspect and rework affected cartons",
+     "ja": "写真を撮り保険・クレーム申請、該当ケースを開梱し再検品・手直し"
+    },
+    "prevent": {
+     "zh": "装柜前检查空柜（看光、闻味），货物干燥，雨季加柜内干燥剂",
+     "en": "Inspect empty container (light test, smell), keep goods dry, use container desiccants in rainy season",
+     "ja": "積込前に空コンテナ点検（光漏れ・臭い）、製品を乾燥、梅雨時はコンテナ用乾燥剤"
+    },
+    "level": "critical",
+    "keys": [
+     "受潮",
+     "moisture damage",
+     "カビ・濡れ"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "客户验货一次通过率",
+     "en": "Buyer inspection first-time pass rate",
+     "ja": "客先検品一発合格率"
+    },
+    "target": {
+     "zh": "一般 ≥ 95%",
+     "en": "Usually ≥ 95%",
+     "ja": "一般に 95% 以上"
+    }
+   },
+   {
+    "name": {
+     "zh": "准时出货率（按订单交期）",
+     "en": "On-time shipment rate",
+     "ja": "納期遵守率"
+    },
+    "target": {
+     "zh": "客户常要求 ≥ 95%",
+     "en": "Buyers commonly expect ≥ 95%",
+     "ja": "客先要求で一般に 95% 以上"
+    }
+   },
+   {
+    "name": {
+     "zh": "单据差错次数",
+     "en": "Document errors",
+     "ja": "書類ミス件数"
+    },
+    "target": {
+     "zh": "0",
+     "en": "Zero",
+     "ja": "ゼロ"
+    }
+   }
+  ],
+  "time": {
+   "zh": "验货 1 天；订舱一般提前 1–2 周；报关 1–2 天；中国到日本海运一般约 2–7 天（看港口）",
+   "en": "Inspection 1 day; book 1–2 weeks ahead; customs 1–2 days; China–Japan sea transit usually about 2–7 days depending on ports",
+   "ja": "検品 1 日、ブッキングは 1〜2 週間前、通関 1〜2 日、中国〜日本の海上輸送は港により約 2〜7 日"
+  },
+  "japan": {
+   "zh": "日本客户在意：交期（納期）几乎不能延；验货常由商社的检品员或指定检品公司做，检针会当场用测试卡抽测；船积书类要准，原产地证（RCEP 等）影响他们的关税；出运后要马上发船积通知（ETD/ETA、柜号）。",
+   "en": "Japanese buyers treat delivery dates as almost non-negotiable; inspections are often by the trading company's inspectors or a nominated firm, who test the needle detector with a test card; documents must be exact; C/O (e.g. RCEP) affects their duty; send shipping advice (ETD/ETA, container no.) right after sailing.",
+   "ja": "日本の客先は納期厳守が前提。検品は商社の検品員や指定検品会社が行い、テストピースで検針機を確認することが多い。船積書類は正確に、原産地証明（RCEP など）は関税に影響。出港後すぐ船積通知（ETD/ETA・コンテナ番号）を送る。"
+  },
+  "terms": [
+   {
+    "zh": "验货",
+    "en": "inspection (pre-shipment inspection)",
+    "ja": "検品（出荷前検品）",
+    "kana": "けんぴん",
+    "where": {
+     "zh": "验货报告、邮件",
+     "en": "Reports, emails",
+     "ja": "検品報告・メール"
+    },
+    "when": {
+     "zh": "装柜前",
+     "en": "Before loading",
+     "ja": "積み込み前"
+    }
+   },
+   {
+    "zh": "订舱",
+    "en": "booking",
+    "ja": "ブッキング",
+    "kana": "ぶっきんぐ",
+    "where": {
+     "zh": "货代、托书",
+     "en": "Forwarder, booking note",
+     "ja": "フォワーダー・S/O"
+    },
+    "when": {
+     "zh": "出货前 1–2 周",
+     "en": "1–2 weeks before shipment",
+     "ja": "出荷 1〜2 週間前"
+    }
+   },
+   {
+    "zh": "截关",
+    "en": "cut-off (CY cut / doc cut)",
+    "ja": "カット（CY カット・書類カット）",
+    "kana": "かっと",
+    "where": {
+     "zh": "订舱确认",
+     "en": "Booking confirmation",
+     "ja": "ブッキング確認書"
+    },
+    "when": {
+     "zh": "排进仓和报关时间时",
+     "en": "When scheduling delivery and customs",
+     "ja": "搬入・通関日程を組む時"
+    }
+   },
+   {
+    "zh": "提单",
+    "en": "bill of lading (B/L)",
+    "ja": "船荷証券（B/L）",
+    "kana": "ふなにしょうけん",
+    "where": {
+     "zh": "船公司、货代",
+     "en": "Carrier, forwarder",
+     "ja": "船会社・フォワーダー"
+    },
+    "when": {
+     "zh": "出运后、收款时",
+     "en": "After sailing, at payment",
+     "ja": "出港後・代金回収時"
+    }
+   },
+   {
+    "zh": "离港日 / 到港日",
+    "en": "ETD / ETA",
+    "ja": "出港予定日・入港予定日",
+    "kana": "しゅっこうよていび・にゅうこうよていび",
+    "where": {
+     "zh": "出货通知、邮件",
+     "en": "Shipping advice, emails",
+     "ja": "船積通知・メール"
+    },
+    "when": {
+     "zh": "跟客户报船期时",
+     "en": "When reporting schedules",
+     "ja": "船のスケジュール連絡時"
+    }
+   },
+   {
+    "zh": "贸易条款",
+    "en": "Incoterms (FOB / CIF)",
+    "ja": "貿易条件（インコタームズ）",
+    "kana": "ぼうえきじょうけん",
+    "where": {
+     "zh": "订单、发票",
+     "en": "Orders, invoices",
+     "ja": "注文書・インボイス"
+    },
+    "when": {
+     "zh": "判断运费、风险谁承担时",
+     "en": "Deciding who pays freight and bears risk",
+     "ja": "運賃・リスク負担を判断する時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "跟单约验货",
+     "en": "Merchandiser books inspection",
+     "ja": "営業が検品を予約"
+    },
+    "who": "factory",
+    "en": "Production will be finished on the 10th. Could you arrange the final inspection on the 12th?",
+    "ja": "10日に生産が完了します。12日に最終検品をお願いできますでしょうか。",
+    "zh": "10 号生产完，能安排 12 号尾期验货吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户通知放行",
+     "en": "Buyer releases shipment",
+     "ja": "客先が出荷許可"
+    },
+    "who": "buyer",
+    "en": "The inspection passed. You can ship on the vessel leaving on the 18th.",
+    "ja": "検品合格です。18日出港の本船で出荷してください。",
+    "zh": "验货通过了，可以走 18 号开的船。"
+   },
+   {
+    "scene": {
+     "zh": "跟单发出货通知",
+     "en": "Merchandiser sends shipping advice",
+     "ja": "営業が船積通知を送付"
+    },
+    "who": "factory",
+    "en": "The goods were shipped today. ETD is the 18th and ETA Tokyo is the 22nd. Documents are attached.",
+    "ja": "本日出荷いたしました。出港 18 日、東京入港予定 22 日です。書類を添付いたします。",
+    "zh": "今天出货了，18 号开船，22 号到东京，单据附上。"
+   }
+  ],
+  "next": [
+   "payment-aftersales"
+  ],
+  "sources": [
+   {
+    "title": "ICC Incoterms® rules",
+    "url": "https://iccwbo.org/business-solutions/incoterms-rules/"
+   },
+   {
+    "title": "QIMA: AQL Acceptable Quality Limit (pre-shipment inspection sampling)",
+    "url": "https://www.qima.com/aql-acceptable-quality-limit"
+   }
+  ],
+  "unverified": [
+   "time",
+   "kpi",
+   "todo",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "payment-aftersales",
+  "order": 16,
+  "stage": "post",
+  "name": {
+   "zh": "回款与售后（投诉、索赔）",
+   "en": "Payment collection & after-sales (complaints, claims)",
+   "ja": "代金回収・アフター対応（クレーム・補償）"
+  },
+  "read": {
+   "zh": "huí kuǎn yǔ shòu hòu",
+   "en": "/ˈpeɪmənt kəˈlɛkʃən/ /ˈæftər seɪlz/",
+   "ja": "だいきんかいしゅう・あふたーたいおう"
+  },
+  "one": {
+   "zh": "按条款收回货款；处理日本客户投诉和索赔，交原因对策书。",
+   "en": "Collect payment per terms; handle Japanese buyer complaints and claims, submit corrective action reports.",
+   "ja": "条件どおりに代金を回収し、日本の客先のクレーム・補償に対応、原因対策書を提出する。"
+  },
+  "who": {
+   "zh": "跟单 / 财务（收款、对账）/ 品质主管（投诉分析）/ 老板（索赔谈判）",
+   "en": "Merchandiser, accounts (collection, reconciliation), QA manager (complaint analysis), owner (claim negotiation)",
+   "ja": "営業担当・経理（回収・照合）・品質責任者（クレーム分析）・経営者（補償交渉）"
+  },
+  "input": [
+   {
+    "zh": "全套出货单据（发票、装箱单、提单）",
+    "en": "Full shipping documents (invoice, P/L, B/L)",
+    "ja": "船積書類一式（インボイス・P/L・B/L）"
+   },
+   {
+    "zh": "合同/订单上的付款条款（T/T 天数、信用证条款）",
+    "en": "Payment terms in the contract/order (T/T days, L/C terms)",
+    "ja": "契約・注文書の支払条件（T/T の期日、L/C 条件）"
+   },
+   {
+    "zh": "客户投诉资料（照片、不良品、数量、检品所报告）",
+    "en": "Complaint materials (photos, defective samples, qty, inspection centre report)",
+    "ja": "クレーム資料（写真・不良現物・数量・検品所報告）"
+   },
+   {
+    "zh": "生产记录：检针记录、尾查报告、断针台账（追溯用）",
+    "en": "Production records: detection log, final report, broken-needle log (for tracing)",
+    "ja": "生産記録：検針記録・最終検品報告・折れ針台帳（追跡用）"
+   }
+  ],
+  "todo": [
+   {
+    "zh": "出运后按条款寄单/交单：T/T 的把单据扫描发客户；信用证的在交单期内交银行，单据要和信用证一字不差",
+    "en": "After shipment, send docs: for T/T email scanned docs; for L/C present to the bank within the period, documents must strictly comply",
+    "ja": "出荷後に書類送付：T/T はスキャンをメール、L/C は呈示期間内に銀行へ。書類は L/C と完全一致"
+   },
+   {
+    "zh": "建回款跟踪表：发票号、金额、到期日、实收、差额；到期前一周提醒客户",
+    "en": "Keep a collection tracker: invoice no., amount, due date, received, difference; remind buyer a week before due",
+    "ja": "回収管理表：インボイス番号・金額・期日・入金額・差額。期日 1 週間前に客先へリマインド"
+   },
+   {
+    "zh": "收款后对账：扣了手续费、扣款（索赔）要问清每一笔",
+    "en": "Reconcile on receipt: query every deduction (bank charges, claims)",
+    "ja": "入金後に照合：手数料・差引（補償）など差額は1件ずつ確認"
+   },
+   {
+    "zh": "接到投诉 24 小时内回复收到，先要照片、数量、批次、箱号，不先争辩",
+    "en": "Acknowledge complaints within 24 h; ask for photos, qty, lot, carton nos.; don't argue first",
+    "ja": "クレームは 24 時間以内に受領返信、写真・数量・ロット・C/No. を依頼。先に反論しない"
+   },
+   {
+    "zh": "按批次追溯生产记录（哪条线、哪天、谁检的），找到真原因",
+    "en": "Trace production records by lot (line, date, inspector) to find the real cause",
+    "ja": "ロットから生産記録を追跡（ライン・日付・検品者）し真の原因を特定"
+   },
+   {
+    "zh": "交原因对策书（日本客户常要「なぜなぜ分析」/ 8D 格式）：现象、原因、临时措施、永久对策、效果确认",
+    "en": "Submit a corrective action report (Japanese buyers often want 5-Why / 8D): symptom, cause, containment, permanent fix, verification",
+    "ja": "原因対策書を提出（なぜなぜ分析・8D 形式が多い）：現象・原因・暫定処置・恒久対策・効果確認"
+   },
+   {
+    "zh": "谈索赔：返工费、检品费、降价或退货，金额和方式书面确认；从下次货款扣还是单独付要写清",
+    "en": "Negotiate claim: rework fee, inspection fee, discount or return; confirm in writing, incl. whether deducted from next payment",
+    "ja": "補償交渉：手直し費・検品費・値引き・返品。金額と方法を書面で確認、次回支払から差引か別払いかも明記"
+   },
+   {
+    "zh": "把问题写进下单的注意事项和 QC 检查表，下次同类单先看",
+    "en": "Add the issue to order notes and QC checklists so the next similar order checks it first",
+    "ja": "問題点を次回オーダーの注意事項・検品チェックリストに反映"
+   }
+  ],
+  "output": [
+   {
+    "zh": "货款到账、对账完成",
+    "en": "Payment received and reconciled",
+    "ja": "入金・照合完了"
+   },
+   {
+    "zh": "投诉回复和原因对策书",
+    "en": "Complaint reply and corrective action report",
+    "ja": "クレーム回答・原因対策書"
+   },
+   {
+    "zh": "索赔协议（金额、方式）",
+    "en": "Claim settlement agreement (amount, method)",
+    "ja": "補償合意書（金額・方法）"
+   },
+   {
+    "zh": "更新后的 QC 检查表 / 注意事项",
+    "en": "Updated QC checklist / order notes",
+    "ja": "更新した検品チェックリスト・注意事項"
+   }
+  ],
+  "docs": [
+   {
+    "name": {
+     "zh": "回款跟踪表",
+     "en": "Collection tracker",
+     "ja": "売掛金回収管理表"
+    },
+    "note": {
+     "zh": "每周看一次，逾期标红",
+     "en": "Review weekly; highlight overdue",
+     "ja": "毎週確認、遅延は赤表示"
+    }
+   },
+   {
+    "name": {
+     "zh": "信用证（L/C）",
+     "en": "Letter of credit",
+     "ja": "信用状（L/C）"
+    },
+    "note": {
+     "zh": "单证不符会被拒付或扣不符点费",
+     "en": "Discrepancies lead to refusal or discrepancy fees",
+     "ja": "ディスクレがあると支払拒絶・ディスクレ手数料"
+    }
+   },
+   {
+    "name": {
+     "zh": "原因对策书（8D / なぜなぜ分析）",
+     "en": "Corrective action report (8D / 5-Why)",
+     "ja": "原因対策書（8D・なぜなぜ分析）"
+    },
+    "note": {
+     "zh": "日本客户看得很细，要有照片和证据",
+     "en": "Read closely by Japanese buyers; include photos and evidence",
+     "ja": "日本の客先は細かく読む、写真と証拠を添付"
+    }
+   },
+   {
+    "name": {
+     "zh": "索赔单 / 扣款通知（Debit Note）",
+     "en": "Claim / debit note",
+     "ja": "クレーム請求書・デビットノート"
+    },
+    "note": {
+     "zh": "核对每项费用是否合理再签",
+     "en": "Check each item is reasonable before agreeing",
+     "ja": "各項目の妥当性を確認してから合意"
+    }
+   }
+  ],
+  "problems": [
+   {
+    "symptom": {
+     "zh": "货款逾期没到 / 少付",
+     "en": "Payment overdue or short-paid",
+     "ja": "入金遅延・入金不足"
+    },
+    "cause": {
+     "zh": "单据没及时发、客户内部有扣款没说、条款写得含糊",
+     "en": "Docs sent late, unannounced deductions, vague terms",
+     "ja": "書類送付の遅れ、事前連絡のない差引、条件が曖昧"
+    },
+    "fix": {
+     "zh": "对账后发对账单（Statement）催款，问清每笔扣款依据",
+     "en": "Send a statement of account and ask for the basis of each deduction",
+     "ja": "残高確認書を送付して催促、差引の根拠を確認"
+    },
+    "prevent": {
+     "zh": "合同写清付款天数、起算日（提单日/到货日）、扣款须事先书面同意",
+     "en": "Specify payment days, start date (B/L or arrival), and require written agreement for deductions",
+     "ja": "契約で支払日数・起算日（B/L 日・着荷日）と差引の事前書面合意を明記"
+    },
+    "level": "major",
+    "keys": [
+     "回款慢",
+     "late payment",
+     "支払遅延"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "信用证不符点被拒付",
+     "en": "L/C documents refused due to discrepancies",
+     "ja": "L/C ディスクレで支払拒絶"
+    },
+    "cause": {
+     "zh": "单据和信用证描述、日期、金额对不上",
+     "en": "Docs don't match L/C description, dates or amounts",
+     "ja": "書類が L/C の品名・日付・金額と不一致"
+    },
+    "fix": {
+     "zh": "在交单期内改单重交，或请客户接受不符点",
+     "en": "Correct and re-present within the period, or ask buyer to accept discrepancies",
+     "ja": "期間内に訂正・再呈示、または客先にディスクレ承諾を依頼"
+    },
+    "prevent": {
+     "zh": "收到信用证先逐条审，做不到的条款马上要求改证（参照 UCP 600）",
+     "en": "Review every L/C clause on receipt; request amendments for impossible terms (per UCP 600)",
+     "ja": "L/C 受領時に全条件を確認、対応できない条件は即アメンド依頼（UCP 600 参照）"
+    },
+    "level": "major",
+    "keys": [
+     "不符点",
+     "L/C discrepancy",
+     "ディスクレ"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "日本检品所报大量不良，客户发来索赔",
+     "en": "Japanese inspection centre finds many defects; buyer sends a claim",
+     "ja": "日本の検品所で不良多数、客先から補償請求"
+    },
+    "cause": {
+     "zh": "厂内标准比客户松，尾查/验货漏检",
+     "en": "Factory standard looser than buyer's; missed at final/inspection",
+     "ja": "工場基準が客先より甘い、最終検品・客先検品で見逃し"
+    },
+    "fix": {
+     "zh": "核对不良样品和数量，谈返工费/检品费，必要时派人去日本或国内检品所返工",
+     "en": "Verify defects and qty, negotiate rework/inspection fees, send staff to rework if needed",
+     "ja": "不良現物と数量を確認、手直し費・検品費を交渉、必要なら人を派遣して手直し"
+    },
+    "prevent": {
+     "zh": "拿客户的检品基准和限度样本做厂内检查表",
+     "en": "Build in-house checklists from the buyer's standards and limit samples",
+     "ja": "客先の検品基準と限度見本で社内チェックリストを作る"
+    },
+    "level": "major",
+    "keys": [
+     "索赔",
+     "quality claim",
+     "クレーム"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "日本消费者投诉衣服里有针 / 异物",
+     "en": "Japanese consumer complains of a needle / foreign object",
+     "ja": "消費者から針・異物混入のクレーム"
+    },
+    "cause": {
+     "zh": "针管理或检针环节失效",
+     "en": "Needle control or detection failed",
+     "ja": "針管理・検針の不備"
+    },
+    "fix": {
+     "zh": "立刻停发，追溯批次全数重检，交对策书，承担回收、赔偿和客户的处理费用",
+     "en": "Stop shipping, trace the lot and re-check 100%, submit report, bear recall, compensation and handling costs",
+     "ja": "出荷停止、ロット追跡・全数再検針、対策書提出、回収・補償・対応費用を負担"
+    },
+    "prevent": {
+     "zh": "见检针节点：断针拼整根、定时测试卡、检后返修必重检",
+     "en": "See needle-detection: complete fragments, regular test card, re-check after rework",
+     "ja": "検針工程参照：折れ針の全片回収、定時点検、手直し後の再検針"
+    },
+    "level": "critical",
+    "keys": [
+     "针混入",
+     "needle found",
+     "針混入"
+    ]
+   },
+   {
+    "symptom": {
+     "zh": "洗后缩水、褪色、起球，客户退货",
+     "en": "Shrinkage, fading or pilling after washing; returns",
+     "ja": "洗濯後の縮み・色落ち・毛玉で返品"
+    },
+    "cause": {
+     "zh": "面料测试没做或没按日本标准测，洗标写错",
+     "en": "Fabric tests skipped or not to Japanese standards; wrong care label",
+     "ja": "生地試験なし・日本基準で未試験、洗濯表示の誤り"
+    },
+    "fix": {
+     "zh": "送第三方按 JIS 方法复测确认责任，再谈赔偿",
+     "en": "Retest at a third-party lab by JIS methods to determine liability, then negotiate",
+     "ja": "第三者機関で JIS 法により再試験し責任を確認、補償を交渉"
+    },
+    "prevent": {
+     "zh": "大货面料按客户要求的 JIS 项目先测，洗标按测试结果定",
+     "en": "Test bulk fabric per the buyer's JIS items first; set care labels from results",
+     "ja": "量産生地を客先指定の JIS 項目で事前試験、洗濯表示は結果に基づく"
+    },
+    "level": "major",
+    "keys": [
+     "缩水褪色",
+     "shrinkage/fading",
+     "縮み・色落ち"
+    ]
+   }
+  ],
+  "kpi": [
+   {
+    "name": {
+     "zh": "回款周期（DSO）",
+     "en": "Days sales outstanding",
+     "ja": "売掛金回収日数"
+    },
+    "target": {
+     "zh": "按合同天数，逾期 0",
+     "en": "Per contract terms, zero overdue",
+     "ja": "契約日数どおり、遅延ゼロ"
+    }
+   },
+   {
+    "name": {
+     "zh": "客诉率（投诉件数/出货批次）",
+     "en": "Complaint rate (complaints / shipments)",
+     "ja": "クレーム率（件数／出荷ロット）"
+    },
+    "target": {
+     "zh": "一般 ≤ 1–2%，针混入 0",
+     "en": "Usually ≤ 1–2%; needle cases zero",
+     "ja": "一般に 1〜2% 以下、針混入ゼロ"
+    }
+   },
+   {
+    "name": {
+     "zh": "索赔金额占货值比",
+     "en": "Claim amount as % of sales",
+     "ja": "補償額の売上比"
+    },
+    "target": {
+     "zh": "一般 ≤ 0.5–1%",
+     "en": "Usually ≤ 0.5–1%",
+     "ja": "一般に 0.5〜1% 以下"
+    }
+   },
+   {
+    "name": {
+     "zh": "投诉首次回复时间",
+     "en": "First response time to complaints",
+     "ja": "クレーム初回回答時間"
+    },
+    "target": {
+     "zh": "24 小时内；对策书客户常要求 3–7 天内",
+     "en": "Within 24 h; report often due in 3–7 days",
+     "ja": "24 時間以内、対策書は 3〜7 日以内の要求が多い"
+    }
+   }
+  ],
+  "time": {
+   "zh": "T/T 一般出运后 30–60 天内回款（看合同）；投诉处理 1–4 周",
+   "en": "T/T usually paid within 30–60 days after shipment (per contract); complaints 1–4 weeks",
+   "ja": "T/T は一般に出荷後 30〜60 日以内（契約による）、クレーム対応 1〜4 週間"
+  },
+  "japan": {
+   "zh": "日本客户付款一般很守时，但常按「月末締め翌月末払い」之类的规则走，要提前问清；投诉时最看重态度和速度（先道歉、24 小时内回）、原因追到具体工位和人、对策要能落地；针混入这类事一次就可能停止交易。",
+   "en": "Japanese buyers usually pay on time but often on cycles like 'close at month-end, pay end of next month'—confirm early. In complaints they value attitude and speed (apologise, reply within 24 h), causes traced to the exact station, and workable countermeasures; a needle incident can end the relationship.",
+   "ja": "日本の客先は支払いは確実だが「月末締め翌月末払い」などのサイトが多いので事前確認。クレームでは姿勢とスピード（まずお詫び・24 時間以内の回答）、工程・担当者まで追った原因、実行できる対策を重視。針混入は一度で取引停止もあり得る。"
+  },
+  "terms": [
+   {
+    "zh": "电汇",
+    "en": "T/T (telegraphic transfer)",
+    "ja": "電信送金（T/T）",
+    "kana": "でんしんそうきん",
+    "where": {
+     "zh": "合同付款条款、发票",
+     "en": "Payment terms, invoices",
+     "ja": "支払条件・インボイス"
+    },
+    "when": {
+     "zh": "最常见的收款方式",
+     "en": "The most common payment method",
+     "ja": "最も一般的な決済方法"
+    }
+   },
+   {
+    "zh": "信用证",
+    "en": "letter of credit (L/C)",
+    "ja": "信用状（L/C）",
+    "kana": "しんようじょう",
+    "where": {
+     "zh": "银行、合同",
+     "en": "Bank, contract",
+     "ja": "銀行・契約"
+    },
+    "when": {
+     "zh": "新客户或大单保障收款时",
+     "en": "For new buyers or large orders",
+     "ja": "新規客先や大口取引で"
+    }
+   },
+   {
+    "zh": "不符点",
+    "en": "discrepancy",
+    "ja": "ディスクレ（ディスクレパンシー）",
+    "kana": "でぃすくれ",
+    "where": {
+     "zh": "银行审单",
+     "en": "Bank document check",
+     "ja": "銀行の書類審査"
+    },
+    "when": {
+     "zh": "信用证交单被挑错时",
+     "en": "When L/C docs are found non-compliant",
+     "ja": "L/C 書類の不一致を指摘された時"
+    }
+   },
+   {
+    "zh": "索赔 / 投诉",
+    "en": "claim / complaint",
+    "ja": "クレーム",
+    "kana": "くれーむ",
+    "where": {
+     "zh": "客户邮件、扣款通知",
+     "en": "Buyer emails, debit notes",
+     "ja": "客先メール・デビットノート"
+    },
+    "when": {
+     "zh": "货到后发现问题时",
+     "en": "When problems are found after delivery",
+     "ja": "着荷後に問題が見つかった時"
+    }
+   },
+   {
+    "zh": "原因对策书",
+    "en": "corrective action report (8D)",
+    "ja": "原因対策書（是正処置報告書）",
+    "kana": "げんいんたいさくしょ",
+    "where": {
+     "zh": "投诉回复",
+     "en": "Complaint replies",
+     "ja": "クレーム回答"
+    },
+    "when": {
+     "zh": "日本客户投诉后几乎一定要交",
+     "en": "Almost always required after a Japanese complaint",
+     "ja": "日本の客先のクレーム後ほぼ必須"
+    }
+   },
+   {
+    "zh": "扣款通知",
+    "en": "debit note",
+    "ja": "デビットノート（差引通知）",
+    "kana": "でびっとのーと",
+    "where": {
+     "zh": "客户财务",
+     "en": "Buyer's accounts",
+     "ja": "客先経理"
+    },
+    "when": {
+     "zh": "客户从货款里扣索赔时",
+     "en": "When the buyer deducts claims from payment",
+     "ja": "補償を代金から差し引く時"
+    }
+   }
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "跟单提醒付款",
+     "en": "Merchandiser reminds about payment",
+     "ja": "営業が支払いをリマインド"
+    },
+    "who": "factory",
+    "en": "This is a friendly reminder that invoice No. 2412 is due on the 31st.",
+    "ja": "インボイス No.2412 のお支払期日が 31 日となっておりますので、念のためご連絡いたします。",
+    "zh": "提醒一下，2412 号发票 31 号到期。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Buyer files a complaint",
+     "ja": "客先からのクレーム"
+    },
+    "who": "buyer",
+    "en": "We found 120 pieces with open seams at our inspection centre. Please send the root cause and countermeasures within a week.",
+    "ja": "検品所で縫い外れが 120 枚見つかりました。1 週間以内に原因と対策を提出してください。",
+    "zh": "我们检品所发现 120 件开线，请一周内交原因和对策。"
+   },
+   {
+    "scene": {
+     "zh": "工厂回复投诉",
+     "en": "Factory replies to complaint",
+     "ja": "工場がクレームに回答"
+    },
+    "who": "factory",
+    "en": "We sincerely apologise. We will investigate the line records and reply with our countermeasures by Friday.",
+    "ja": "大変申し訳ございません。ラインの記録を調査し、金曜日までに対策をご報告いたします。",
+    "zh": "非常抱歉，我们查一下生产线记录，周五前回复对策。"
+   }
+  ],
+  "next": [
+   "inquiry"
+  ],
+  "sources": [
+   {
+    "title": "ICC Uniform Customs and Practice for Documentary Credits (UCP 600)",
+    "url": "https://iccwbo.org/business-solutions/trade-finance/"
+   },
+   {
+    "title": "製造物責任法（平成6年法律第85号）e-Gov 法令検索",
+    "url": "https://elaws.e-gov.go.jp/document?lawid=406AC0000000085"
+   }
+  ],
+  "unverified": [
+   "kpi",
+   "time",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ }
+]

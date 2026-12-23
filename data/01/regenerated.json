@@ -1,0 +1,2636 @@
+[
+ {
+  "id": "viscose-rayon",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "粘胶纤维（人造丝 / 人棉）",
+   "en": "Viscose Rayon",
+   "ja": "レーヨン（ビスコース）"
+  },
+  "read": {
+   "zh": "nián jiāo xiān wéi / rén zào sī / rén mián",
+   "en": "/ˈvɪs.koʊs ˈreɪ.ɒn/",
+   "ja": "れーよん / びすこーす"
+  },
+  "aka": {
+   "zh": "人棉（短纤做的布）、人丝 / 人造丝（长丝）、粘纤、R；博拉的 Liva、兰精的 ECOVERO 都是粘胶品牌",
+   "en": "Rayon, viscose, art silk (filament), spun rayon (staple)",
+   "ja": "人絹（じんけん）、スフ（ステープルファイバーの昔の呼び名）、ビスコースレーヨン"
+  },
+  "one": {
+   "zh": "木浆化学溶解后重新纺出的纤维素纤维，吸湿凉爽、垂感好、便宜。",
+   "en": "A cellulose fiber spun from dissolved wood pulp. It is cool, absorbent, drapey and cheap.",
+   "ja": "木材パルプを溶かして紡ぎ直したセルロース繊維で、吸湿性とドレープ性があり安価です。"
+  },
+  "source": {
+   "zh": "原料是桉树、松树、榉木等做成的溶解浆（也有竹浆）。浆粕先用烧碱、二硫化碳处理成粘胶液，再挤进硫酸凝固浴纺成丝。切短的叫短纤（纺纱织成人棉布），不切的叫长丝（人丝，织里布、仿真丝）。",
+   "en": "It starts from dissolving pulp made from eucalyptus, pine or beech wood, and sometimes bamboo. The pulp is treated with caustic soda and carbon disulfide, then extruded into a sulfuric acid bath. Cut staple is spun into yarn, while continuous filament is woven into linings and silk-like fabrics.",
+   "ja": "原料はユーカリ、松、ブナなどの溶解パルプで、竹パルプもあります。苛性ソーダと二硫化炭素でビスコース液にし、硫酸の凝固浴に押し出して糸にします。短く切ったものはスフ糸に、切らないものはフィラメントとして裏地や シルク調の生地に使います。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "全球最大产地，赛得利、唐山三友、富丽达等大厂集中在江苏、浙江、山东、新疆。",
+     "en": "The largest producer. Big mills such as Sateri, Tangshan Sanyou and Fulida are in Jiangsu, Zhejiang, Shandong and Xinjiang.",
+     "ja": "世界最大の生産国です。サテリ、唐山三友、富麗達などの大手が江蘇、浙江、山東、新疆にあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "博拉集团（Grasim，品牌 Liva）是全球头部粘胶厂之一。",
+     "en": "Aditya Birla's Grasim, with its Liva brand, is one of the world's top viscose makers.",
+     "ja": "アディティヤ・ビルラ傘下のグラシム（ブランド名リバ）が世界有数のメーカーです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度尼西亚",
+     "en": "Indonesia",
+     "ja": "インドネシア"
+    },
+    "note": {
+     "zh": "有 APR（亚太人造纤维）和兰精 Purwakarta 厂，靠本地人工林木浆。",
+     "en": "Home to Asia Pacific Rayon and Lenzing's Purwakarta site, using local plantation pulp.",
+     "ja": "アジア・パシフィック・レーヨンやレンチングのプルワカルタ工場があり、地元の植林パルプを使います。"
+    }
+   },
+   {
+    "country": {
+     "zh": "奥地利",
+     "en": "Austria",
+     "ja": "オーストリア"
+    },
+    "note": {
+     "zh": "兰精（Lenzing）总部，量不算最大，但做高端、可追溯的粘胶。",
+     "en": "Lenzing's home base. Not the largest by volume, but it leads in premium, traceable viscose.",
+     "ja": "レンチング本社があり、量は最大ではないものの高品質でトレーサブルなビスコースが中心です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "摸着凉、软、滑，布有分量往下坠；捏一把松手会留明显折痕。",
+    "en": "It feels cool, soft and smooth, and the fabric hangs heavy. Squeeze it and it keeps a clear crease.",
+    "ja": "ひんやりして柔らかく、重みがあって落ち感があります。握るとはっきりシワが残ります。"
+   },
+   "look": {
+    "zh": "有亮光和消光两种；长丝人丝光泽像真丝但更'贼亮'；人棉布面平整，正反面差别小。",
+    "en": "It comes in bright and dull lusters. Filament rayon shines like silk but looks a bit glassier. Spun rayon fabric is flat with little face-back difference.",
+    "ja": "光沢ありとツヤ消しがあります。フィラメントは絹のような光沢ですが少しギラッとします。スフ織物は表面が平らで表裏の差は小さいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt near the flame and catches fire quickly.",
+     "ja": "炎に近づけても縮まず溶けず、すぐに燃え始めます。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后继续烧，可能有余烬。",
+     "en": "It burns fast with a yellow flame and keeps burning after you remove it.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸的味道。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、软，一捏就碎，没有硬块。",
+     "en": "Very little soft gray ash that crumbles, with no hard bead.",
+     "ja": "灰は少なく柔らかい灰色で、指で崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "烧法分不出粘胶、棉、莫代尔、莱赛尔，都像烧纸。最实用的一招：剪一条沾湿用力拉，粘胶湿了明显变弱、容易断。显微镜下纵向有沟槽、截面呈锯齿形；要定准成分得送检（JIS L1030）。",
+    "en": "Burning cannot tell viscose from cotton, modal or lyocell. A quick trick is to wet a strip and pull it hard, because viscose loses much of its strength when wet. Under a microscope it shows lengthwise grooves and a serrated cross-section. For exact content, send it to a lab under JIS L1030.",
+    "ja": "燃焼では綿、モダール、リヨセルと区別できません。濡らして強く引っ張ると、レーヨンは湿潤時に弱くなって切れやすいです。顕微鏡では縦に筋があり、断面はギザギザです。正確な組成は JIS L1030 の試験に出してください。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 1,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "吸湿好、凉爽，夏天贴身舒服。",
+    "en": "It absorbs moisture well and feels cool in summer.",
+    "ja": "吸湿性が高く、夏でもひんやり快適です。"
+   },
+   {
+    "zh": "垂感和光泽好，便宜料也能做出'贵'的样子。",
+    "en": "Good drape and luster make a cheap fabric look expensive.",
+    "ja": "落ち感と光沢があり、安い素材でも高見えします。"
+   },
+   {
+    "zh": "染色鲜艳，印花效果好。",
+    "en": "It dyes bright and takes prints well.",
+    "ja": "発色が良く、プリント映えします。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "缩水大，尺寸不稳，下水后容易变形。",
+    "en": "It shrinks a lot and loses its shape after washing.",
+    "ja": "縮みが大きく、洗濯で型崩れしやすいです。"
+   },
+   {
+    "zh": "湿态强度低，水洗、石磨容易破。",
+    "en": "It is weak when wet, so washing or stone washing can tear it.",
+    "ja": "濡れると弱く、洗い加工で破れやすいです。"
+   },
+   {
+    "zh": "极易皱，缝口容易滑移（目ずれ）。",
+    "en": "It wrinkles easily and seams tend to slip.",
+    "ja": "シワになりやすく、縫い目の目ずれが起きやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或洗衣机轻柔档，用洗衣袋；别拧、别泡太久；平摊或挂着阴干；中温熨烫要垫布，防极光。",
+   "en": "Hand wash in cold water or use a gentle cycle in a laundry net. Do not wring or soak it long. Dry flat or hang in the shade, and iron at medium heat with a press cloth.",
+   "ja": "水で手洗いするか、ネットに入れて弱水流で洗います。絞らず長く浸けないでください。平干しか陰干しにし、当て布をして中温でアイロンします。"
+  },
+  "uses": {
+   "zh": "女装衬衫、连衣裙、长裙、睡衣、夏季印花布；人丝做西装里布；人棉纱和棉、涤混纺做 T 恤、针织衫。",
+   "en": "Blouses, dresses, long skirts, pajamas and summer prints. Filament rayon is used for suit linings, and spun rayon is blended with cotton or polyester for T-shirts and knits.",
+   "ja": "ブラウス、ワンピース、ロングスカート、パジャマ、夏のプリント生地に使います。フィラメントはスーツの裏地、スフ糸は綿やポリエステルと混紡してカットソーやニットにします。"
+  },
+  "factory": {
+   "zh": "大货前一定先做洗水缩率测试，人棉梭织经向缩率常比纬向大，按实测放纸样或先预缩。湿态弱，成衣洗、酵素洗要控时间，不然会洗破、起毛。布滑、易走纱，铺布要压纸、缝口留够份并做滑脱测试，日本客户最常投诉的就是目ずれ和缩水。高温熨烫会出极光、长丝遇水会出水渍印，整烫要垫布、控蒸汽。",
+   "en": "Always run a wash shrinkage test before bulk. Woven spun rayon usually shrinks more in the warp, so add allowance or pre-shrink. It is weak when wet, so control garment and enzyme wash time to avoid holes and fuzz. The fabric is slippery, so lay paper when spreading, leave enough seam allowance and test seam slippage. Japanese buyers complain most about seam slippage and shrinkage. High heat leaves shine and filament rayon gets water spots, so press with a cloth and limit steam.",
+   "ja": "量産前に必ず洗濯寸法変化を測ります。スフ織物は経方向の縮みが大きいことが多いので、パターンに縮み分を足すか防縮をかけます。湿潤時に弱いので、製品洗いやバイオ加工は時間を管理しないと破れや毛羽が出ます。滑りやすいので延反は紙を敷き、縫い代を十分取って目ずれ試験をします。日本の取引先から多いクレームは目ずれと縮みです。高温だとテカリ、フィラメントは水ジミが出るので当て布とスチーム管理をします。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "5504 是粘胶短纤（未梳）；长丝在 5403；人造短纤纱 5510；人造短纤梭织布 5516，人造长丝梭织布 5408；针织布在 60 章。成衣按主要成分归 61（针织）/62（梭织）章。",
+    "en": "5504 covers viscose staple fiber, not carded. Filament yarn is 5403, spun yarn 5510, woven staple fabric 5516 and woven filament fabric 5408. Knit fabric is in chapter 60. Garments go to chapter 61 for knit or 62 for woven by main fiber.",
+    "ja": "5504 はビスコースの短繊維（未カード）です。長繊維糸は 5403、紡績糸は 5510、短繊維織物は 5516、長繊維織物は 5408、編物は第60類です。衣料品は主な素材でニットは第61類、布帛は第62類に分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维主要从中国、印度、印尼、奥地利出口。Textile Exchange《Materials Market Report 2025》：2024 年全球人造纤维素纤维约 840 万吨，占全部纤维约 6%，粘胶是其中最大一块。",
+    "en": "Fiber exports come mainly from China, India, Indonesia and Austria. Textile Exchange's Materials Market Report 2025 puts 2024 global man-made cellulosic output at about 8.4 million tonnes, roughly 6% of all fibers, and viscose is the largest part.",
+    "ja": "繊維の主な輸出国は中国、インド、インドネシア、オーストリアです。テキスタイル・エクスチェンジの2025年報告では、2024年の再生セルロース繊維は約840万トン、全繊維の約6%で、その大半がビスコースです。"
+   },
+   "importers": {
+    "zh": "纤维和纱主要卖到有纺纱织布产能的地方：土耳其、巴基斯坦、孟加拉、越南等；成衣需求大的是欧美日的女装、快时尚，因为便宜又有垂感。",
+    "en": "Fiber and yarn go to spinning and weaving hubs such as Turkey, Pakistan, Bangladesh and Vietnam. Garment demand is strongest in women's wear and fast fashion in Europe, the US and Japan, because it is cheap and drapey.",
+    "ja": "繊維と糸はトルコ、パキスタン、バングラデシュ、ベトナムなどの紡績・製織拠点へ流れます。製品は安くて落ち感があるため、欧米と日本のレディースやファストファッションで需要が大きいです。"
+   },
+   "how": {
+    "zh": "国内面料去绍兴柯桥、苏州盛泽、常熟找人棉/人丝布，纱去江苏、山东纱厂；展会看上海 Intertextile。品牌常要求木浆来源 FSC/PEFC 认证、Canopy 评级好的纤维厂、OEKO-TEX 100。出美国要避开新疆产粘胶，UFLPA 查得严，最好拿到纤维厂到成衣的追溯文件。",
+    "en": "In China, look for rayon fabrics in Keqiao Shaoxing, Shengze Suzhou and Changshu, and yarn from mills in Jiangsu and Shandong. Visit Intertextile Shanghai for new fabrics. Brands often ask for FSC or PEFC wood, a fiber maker with a good Canopy rating, and OEKO-TEX Standard 100. For the US market, avoid Xinjiang viscose because of UFLPA and keep traceability from fiber to garment.",
+    "ja": "中国では紹興柯橋、蘇州盛沢、常熟でレーヨン生地を、江蘇・山東の紡績工場で糸を探します。展示会は上海のインターテキスタイルが便利です。ブランドからは FSC・PEFC 認証の木材、キャノピー評価の良い繊維メーカー、エコテックス100 をよく求められます。米国向けは UFLPA があるので新疆産ビスコースを避け、繊維から製品までのトレーサビリティを用意します。"
+   },
+   "japan": {
+    "zh": "日本客户把レーヨン当女装常用料，但很怕缩水和洗后变形，常要求附洗涤缩率数据，取扱表示多为手洗或干洗。'洗えるレーヨン'（可水洗加工）在日本卖点很好。洗涤标志要按 JIS L0001:2024。",
+    "en": "Japanese buyers treat rayon as a staple for women's wear, but they worry about shrinkage and shape loss, so they often ask for wash test data. Care labels usually say hand wash or dry clean. Washable rayon sells well in Japan. Care symbols must follow JIS L0001:2024.",
+    "ja": "日本ではレーヨンはレディースの定番素材ですが、縮みや型崩れを気にされるので洗濯試験データを求められることが多いです。取扱表示は手洗いやドライが中心で、「洗えるレーヨン」は売れ筋です。洗濯表示は JIS L0001:2024 に従います。"
+   }
+  },
+  "jp_label": "レーヨン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户询价时问缩率",
+     "en": "Buyer asks about shrinkage",
+     "ja": "見積もり時に縮率を聞かれる"
+    },
+    "who": "buyer",
+    "en": "What is the shrinkage of this rayon challis after washing?",
+    "ja": "このレーヨンチャリーの洗濯後の寸法変化率はどのくらいですか。",
+    "zh": "这款人棉平纹布洗后缩率多少？"
+   },
+   {
+    "scene": {
+     "zh": "打样后工厂回复",
+     "en": "Factory replies after sampling",
+     "ja": "サンプル後の工場からの回答"
+    },
+    "who": "factory",
+    "en": "The warp shrinkage is about five percent, so we will pre-shrink the fabric and adjust the pattern.",
+    "ja": "経方向の縮みが約5%なので、生地を防縮してからパターンを調整します。",
+    "zh": "经向缩率大约 5%，我们先把布预缩，再改纸样。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉缝口滑移",
+     "en": "Customer complaint about seam slippage",
+     "ja": "目ずれのクレーム"
+    },
+    "who": "buyer",
+    "en": "Our customer found seam slippage at the back seam. Please check the stitch density.",
+    "ja": "後ろ中心の縫い目に目ずれが出ているとクレームがありました。運針数を確認してください。",
+    "zh": "客人投诉后中缝滑移了，请检查一下针距。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "polyester",
+   "linen",
+   "modal",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange – Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "消費者庁 – 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.importers",
+   "trade.how"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "modal",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "莫代尔",
+   "en": "Modal",
+   "ja": "モダール"
+  },
+  "read": {
+   "zh": "mò dài ěr",
+   "en": "/ˈmoʊ.dəl/",
+   "ja": "もだーる"
+  },
+  "aka": {
+   "zh": "高湿模量粘胶（HWM）；兰精的叫 TENCEL™ Modal（以前叫 Lenzing Modal），TENCEL 是兰精的商标；博拉有 Birla Modal",
+   "en": "High wet modulus (HWM) viscose; Lenzing sells it as TENCEL™ Modal, formerly Lenzing Modal",
+   "ja": "高湿弾性率レーヨン（HWM）、テンセル™モダール（旧レンチングモダール）"
+  },
+  "one": {
+   "zh": "改良版粘胶，湿强度更高、更滑软，主要做贴身针织。",
+   "en": "An upgraded viscose with higher wet strength and a silkier feel, mainly for knits worn next to skin.",
+   "ja": "湿潤強度を高めた改良型レーヨンで、肌着などのニットに多く使います。"
+  },
+  "source": {
+   "zh": "原料也是木浆，兰精的莫代尔主要用榉木浆。走粘胶工艺，但调整了纺丝条件，让分子排列更整齐，所以湿了不那么软塌、缩水也比普通粘胶小。",
+   "en": "It is also made from wood pulp, and Lenzing's modal uses mainly beech. It follows the viscose process with modified spinning conditions, so the molecules line up better. As a result it stays stronger when wet and shrinks less than regular viscose.",
+   "ja": "原料は木材パルプで、レンチングのモダールは主にブナ材です。ビスコース法ですが紡糸条件を変えて分子をそろえるため、濡れても弱くなりにくく、普通のレーヨンより縮みにくいです。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "奥地利",
+     "en": "Austria",
+     "ja": "オーストリア"
+    },
+    "note": {
+     "zh": "兰精，TENCEL™ Modal 的原厂，高端内衣品牌认这个牌子。",
+     "en": "Lenzing, the original maker of TENCEL™ Modal, trusted by premium innerwear brands.",
+     "ja": "テンセル™モダールの本家レンチングで、高級インナーブランドに支持されています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "多家粘胶厂都有莫代尔产品，价格比兰精低，市面上'莫代尔'大多是国产。",
+     "en": "Many Chinese viscose mills make modal at lower prices, and most generic modal on the market is Chinese.",
+     "ja": "中国の多くのビスコース工場がモダールを作っており、安価で市場の大半を占めます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "博拉集团有 Birla Modal。",
+     "en": "Aditya Birla makes Birla Modal.",
+     "ja": "アディティヤ・ビルラがビルラモダールを生産しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比普通人棉更滑、更'糯'，像丝光棉加一点冰感，有弹性回复。",
+    "en": "Smoother and silkier than regular rayon, with a cool touch and better recovery.",
+    "ja": "普通のレーヨンよりなめらかでしっとりし、ひんやり感と回復性があります。"
+   },
+   "look": {
+    "zh": "柔和的丝光，针织布面细腻、垂坠，洗多次后颜色仍比较亮。",
+    "en": "A soft sheen, a fine and drapey knit surface, and color that stays bright after many washes.",
+    "ja": "柔らかな光沢で編み地はきめ細かく落ち感があり、洗濯を重ねても色がくすみにくいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt and ignites quickly.",
+     "ja": "縮まず溶けず、すぐに燃えます。"
+    },
+    "flame": {
+     "zh": "黄色火焰烧得快，离火继续烧。",
+     "en": "It burns fast with a yellow flame and keeps burning.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "很少的浅灰软灰，一捏就碎。",
+     "en": "A little soft gray ash that crumbles.",
+     "ja": "少量の柔らかい灰で、すぐ崩れます。"
+    }
+   },
+   "other": {
+    "zh": "烧法和人棉一模一样，靠手感和湿强区分：沾湿拉，莫代尔比普通粘胶结实。'莫代尔'里掺普通粘胶的情况不少，要成分定准得送检，用兰精料就跟供应商要兰精的交易证明。",
+    "en": "It burns exactly like rayon, so judge by hand feel and wet strength. When wet, modal holds up better than regular viscose. Blending in cheaper viscose is common, so send it for lab testing, and ask for Lenzing transaction proof if it is sold as TENCEL™ Modal.",
+    "ja": "燃焼はレーヨンと同じなので、風合いと湿潤強度で見分けます。濡らして引くと普通のレーヨンより強いです。安いレーヨンの混入もあるので組成は試験に出し、テンセル™モダールならレンチングの取引証明を求めます。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "特别柔滑贴肤，适合内衣、家居服。",
+    "en": "Very soft and smooth on skin, ideal for innerwear and loungewear.",
+    "ja": "肌触りがとても良く、インナーやルームウェアに向きます。"
+   },
+   {
+    "zh": "比普通人棉缩水小、湿强高，洗了不容易变硬。",
+    "en": "Less shrinkage and higher wet strength than rayon, and it stays soft after washing.",
+    "ja": "レーヨンより縮みにくく湿潤強度が高く、洗っても硬くなりにくいです。"
+   },
+   {
+    "zh": "吸湿好，和氨纶混纺弹性好。",
+    "en": "It absorbs moisture well and blends well with spandex for stretch.",
+    "ja": "吸湿性が高く、ポリウレタンと混ぜると伸縮性も出ます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比人棉贵，兰精原厂料更贵。",
+    "en": "It costs more than rayon, and Lenzing's branded fiber costs more still.",
+    "ja": "レーヨンより高く、レンチング製はさらに高価です。"
+   },
+   {
+    "zh": "针织布薄的容易起球、勾丝、破洞。",
+    "en": "Thin knits can pill, snag and get holes.",
+    "ja": "薄い編み地は毛玉、引っかけ、穴あきが起きやすいです。"
+   },
+   {
+    "zh": "保暖差，单穿冬天冷。",
+    "en": "Poor warmth on its own in winter.",
+    "ja": "単体では保温性が低いです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下洗衣机轻柔档、放洗衣袋；不要用烘干机高温；挂干或平摊；低温熨烫。",
+   "en": "Machine wash gently below 30°C in a laundry net. Avoid hot tumble drying, hang or lay flat to dry, and iron on low.",
+   "ja": "30℃以下でネットに入れ弱水流で洗います。高温の乾燥機は避け、吊り干しか平干しにし、低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "内衣、内裤、背心、睡衣、家居服、打底 T 恤、袜子；常见 莫代尔/氨纶 汗布、罗纹。",
+   "en": "Underwear, camisoles, pajamas, loungewear, base-layer tees and socks, often as modal and spandex jersey or rib.",
+   "ja": "ショーツ、キャミソール、パジャマ、ルームウェア、インナーT、靴下に使い、モダール×ポリウレタンの天竺やフライスが定番です。"
+  },
+  "factory": {
+   "zh": "莫代尔针织布易卷边、易脱散，裁剪前要充分回缩（松布静置）再裁。缝制用细号圆头针、调低压脚压力，防跳针、针洞。成衣要做起球和缩率测试，深色查湿摩擦色牢度。整烫温度别高，熨斗直接压会出亮光。",
+   "en": "Modal knits curl and run easily, so relax the fabric before cutting. Use fine ballpoint needles and lower presser foot pressure to avoid skipped stitches and needle holes. Test pilling and shrinkage on finished garments, and check wet rubbing fastness on dark colors. Keep pressing temperature low, as direct ironing leaves shine.",
+   "ja": "モダールの編み地は耳まくれやほつれが出やすいので、放反してから裁断します。細番手のボールポイント針を使い、押さえ圧を下げて目飛びや針穴を防ぎます。製品で毛玉と縮みの試験をし、濃色は湿摩擦堅ろう度を確認します。仕上げは低温で、直接アイロンを当てるとテカります。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "莫代尔短纤属粘胶类人造短纤 5504；纱 5510；针织布 60 章；内衣成衣按针织归 61 章（如 6108、6109）。",
+    "en": "Modal staple is a viscose-type artificial staple fiber under 5504. Yarn is 5510 and knit fabric is chapter 60. Knitted innerwear goes to chapter 61, for example 6108 or 6109.",
+    "ja": "モダール短繊維はビスコース系の再生短繊維で 5504、糸は 5510、編物は第60類です。ニットの肌着は第61類（6108、6109 など）です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维：奥地利（兰精）、中国、印度；面料和成衣：中国、越南、孟加拉、斯里兰卡（内衣代工多）。",
+    "en": "Fiber comes from Austria, China and India. Fabric and garments come from China, Vietnam, Bangladesh and Sri Lanka, which has many innerwear factories.",
+    "ja": "繊維はオーストリア、中国、インド、生地と製品は中国、ベトナム、バングラデシュ、スリランカ（インナー工場が多い）です。"
+   },
+   "importers": {
+    "zh": "欧美日的内衣、家居服品牌需求最大，主打'亲肤、柔软'的卖点。",
+    "en": "Innerwear and loungewear brands in Europe, the US and Japan are the biggest buyers, selling it on softness and skin comfort.",
+    "ja": "欧米と日本のインナー・ルームウェアブランドが主な需要先で、肌触りの良さが売りです。"
+   },
+   "how": {
+    "zh": "国产莫代尔纱和布在江苏、浙江、广东（汕头、佛山内衣产业带）好找；要用 TENCEL™ Modal 名义卖，需要兰精的认证和吊牌授权，供应链每一环要能出兰精交易凭证。基本要求 OEKO-TEX 100。",
+    "en": "Chinese modal yarn and fabric are easy to find in Jiangsu, Zhejiang and Guangdong, including the Shantou and Foshan innerwear clusters. To sell under the TENCEL™ Modal name you need Lenzing certification and tag approval, with Lenzing transaction proof at every step. OEKO-TEX Standard 100 is the basic requirement.",
+    "ja": "中国産のモダール糸・生地は江蘇、浙江、広東（汕頭・佛山のインナー産地）で手に入ります。テンセル™モダールとして売るにはレンチングの認証と下げ札の許諾が必要で、各工程で取引証明が要ります。エコテックス100 は基本条件です。"
+   },
+   "japan": {
+    "zh": "日本内衣、家居服品牌很喜欢莫代尔，产品名常直接写'モダール'。组成标签上它属于粘胶类，一般标レーヨン；モダール、テンセル™这些名字写在吊牌或品名里。",
+    "en": "Japanese innerwear and loungewear brands like modal and often put モダール in the product name. On the composition label it counts as viscose and is usually shown as レーヨン, while the modal or TENCEL name goes on the hang tag.",
+    "ja": "日本のインナー・ルームウェアブランドで人気があり、商品名に「モダール」とよく入れます。組成表示ではビスコース系なので通常「レーヨン」とし、モダールやテンセル™の名前は下げ札や品名に書きます。"
+   }
+  },
+  "jp_label": "レーヨン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认原料",
+     "en": "Buyer confirms the fiber source",
+     "ja": "原料の確認"
+    },
+    "who": "buyer",
+    "en": "Is this modal from Lenzing, or is it a Chinese generic modal?",
+    "ja": "このモダールはレンチング製ですか、それとも中国産の汎用品ですか。",
+    "zh": "这个莫代尔是兰精的，还是国产的普通莫代尔？"
+   },
+   {
+    "scene": {
+     "zh": "工厂报价",
+     "en": "Factory quotes",
+     "ja": "工場の見積もり"
+    },
+    "who": "factory",
+    "en": "For the ninety-five five modal spandex jersey, the Lenzing version costs about twenty percent more.",
+    "ja": "モダール95%・ポリウレタン5%の天竺は、レンチング原料だと約2割高くなります。",
+    "zh": "莫代尔 95 氨纶 5 的汗布，用兰精原料要贵两成左右。"
+   },
+   {
+    "scene": {
+     "zh": "验货发现起球",
+     "en": "Pilling found at inspection",
+     "ja": "検品で毛玉が見つかる"
+    },
+    "who": "buyer",
+    "en": "The pilling grade is only two after the test. Can you change the yarn or add a finish?",
+    "ja": "ピリング試験で2級しかありません。糸を変えるか加工で改善できますか。",
+    "zh": "起球测试只有 2 级，能不能换纱或者加后整理改善？"
+   }
+  ],
+  "pair": [
+   "viscose-rayon",
+   "lyocell-tencel",
+   "cotton",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "Lenzing Annual and Sustainability Report 2025 – Brands",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2025/company/business-model/brands.html"
+   },
+   {
+    "title": "Lenzing – Fiber technologies",
+    "url": "https://www.lenzing.com/technology-production/technologies/"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "jp_label",
+   "trade.exporters",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "lyocell-tencel",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "莱赛尔（天丝）",
+   "en": "Lyocell (TENCEL™ Lyocell)",
+   "ja": "リヨセル（テンセル™）"
+  },
+  "read": {
+   "zh": "lái sài ěr / tiān sī",
+   "en": "/ˈlaɪ.oʊ.sɛl/",
+   "ja": "りよせる / てんせる"
+  },
+  "aka": {
+   "zh": "天丝 = TENCEL™，是兰精（Lenzing）的注册商标，不是纤维的通用名；国内常把所有莱赛尔、甚至莫代尔都叫'天丝'，跟日本客户说话要分清",
+   "en": "TENCEL™ is Lenzing's registered trademark, not a generic name. In China, 'tiansi' is loosely used for any lyocell, so be precise with buyers",
+   "ja": "テンセル™はレンチングの登録商標で、一般名はリヨセルです。中国では「天絲」がリヨセル全般の俗称なので注意します"
+  },
+  "one": {
+   "zh": "木浆用溶剂直接溶解纺出的纤维素纤维，强度高、垂顺，环保形象好。",
+   "en": "A cellulose fiber spun by dissolving wood pulp directly in a solvent. It is strong, drapey and seen as eco-friendly.",
+   "ja": "木材パルプを溶剤で直接溶かして紡ぐセルロース繊維で、強く、落ち感があり、環境イメージが良いです。"
+  },
+  "source": {
+   "zh": "原料是木浆（桉树、榉木等）。不用二硫化碳，而是用 NMMO 溶剂把浆直接溶开再纺丝，属于物理过程。兰精年报写溶剂回收率可达 99.8%，所以被当成'闭环'工艺。",
+   "en": "It uses wood pulp such as eucalyptus or beech. Instead of carbon disulfide, the pulp is dissolved directly in NMMO solvent and spun, which is a physical process. Lenzing reports that up to 99.8% of the solvent can be recovered, so it is called a closed-loop process.",
+   "ja": "ユーカリやブナの木材パルプを、二硫化炭素ではなく NMMO 溶剤で直接溶かして紡糸する物理的な製法です。レンチングの年報では溶剤の回収率は最大99.8%で、クローズドループと呼ばれます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "奥地利（兰精）",
+     "en": "Austria (Lenzing)",
+     "ja": "オーストリア（レンチング）"
+    },
+    "note": {
+     "zh": "TENCEL™ 品牌方，莱赛尔龙头；在奥地利、英国、美国、泰国都有莱赛尔工厂。",
+     "en": "Owner of the TENCEL brand and the lyocell leader, with lyocell plants in Austria, the UK, the US and Thailand.",
+     "ja": "テンセル™の商標を持つ最大手で、オーストリア、英国、米国、タイにリヨセル工場があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "近几年新建了很多莱赛尔产线，产能增长快，价格比兰精低。",
+     "en": "Many new lyocell lines have been built in recent years, with capacity growing fast and prices below Lenzing.",
+     "ja": "近年リヨセルの新設ラインが多く、生産能力が急拡大し、価格はレンチングより安いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "博拉集团有莱赛尔（Birla Excel）。",
+     "en": "Aditya Birla makes lyocell under Birla Excel.",
+     "ja": "アディティヤ・ビルラがビルラエクセルを生産しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、凉、有分量，比人棉更挺一点；起过绒的天丝有'桃皮'的细绒手感。",
+    "en": "Smooth, cool and weighty, a little crisper than rayon. Brushed lyocell has a fine peach-skin touch.",
+    "ja": "なめらかでひんやりし重みがあり、レーヨンより少しハリがあります。起毛したものはピーチスキンのような手触りです。"
+   },
+   "look": {
+    "zh": "像真丝的柔光，垂坠；深色布摩擦处容易出现发白的'白霜'（原纤化）。",
+    "en": "A silk-like soft luster and good drape. Dark colors can show whitish marks where rubbed, caused by fibrillation.",
+    "ja": "シルクのような柔らかな光沢と落ち感があります。濃色は擦れた部分が白っぽくなる（フィブリル化）ことがあります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt and ignites quickly.",
+     "ja": "縮まず溶けず、すぐに燃えます。"
+    },
+    "flame": {
+     "zh": "黄色火焰烧得快，离火继续烧。",
+     "en": "It burns fast with a yellow flame and keeps burning.",
+     "ja": "黄色い炎で速く燃え、燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "很少的浅灰软灰，一捏就碎。",
+     "en": "A little soft gray ash that crumbles.",
+     "ja": "少量の柔らかい灰で、すぐ崩れます。"
+    }
+   },
+   "other": {
+    "zh": "烧法和人棉、棉一样。湿了用指甲刮布面，容易刮出细毛发白，这是莱赛尔的特点。日本 2023 年起有 JIS L1030-4 系列专门鉴别铜氨和莱赛尔，要定准成分就送检。",
+    "en": "It burns like rayon and cotton. Scratch the wet surface with a fingernail and it quickly turns fuzzy and white, which is typical of lyocell. Since 2023 Japan has JIS L1030-4 test methods for identifying cupro and lyocell, so use a lab for exact content.",
+    "ja": "燃焼はレーヨンや綿と同じです。濡らして爪でこすると白く毛羽立ちやすいのがリヨセルの特徴です。2023年からキュプラとリヨセルの鑑別に JIS L1030-4 シリーズがあるので、正確な組成は試験に出します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "干湿强度都高，比人棉耐穿、耐洗。",
+    "en": "Strong both wet and dry, so it outlasts rayon in wear and washing.",
+    "ja": "乾湿ともに強く、レーヨンより丈夫で洗濯に強いです。"
+   },
+   {
+    "zh": "垂感好、光泽柔，做衬衫连衣裙显高级。",
+    "en": "Good drape and soft luster give shirts and dresses a premium look.",
+    "ja": "落ち感と柔らかな光沢で、シャツやワンピースが上品に見えます。"
+   },
+   {
+    "zh": "环保故事好讲：溶剂回收、木浆可认证，品牌愿意多付钱。",
+    "en": "It has a strong eco story with solvent recovery and certified wood, so brands pay more for it.",
+    "ja": "溶剤回収や認証木材など環境面のストーリーがあり、ブランドが高く買ってくれます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易原纤化：湿摩擦后起白毛、发白，深色特别明显。",
+    "en": "It fibrillates, turning fuzzy and white after wet abrasion, especially in dark colors.",
+    "ja": "フィブリル化しやすく、湿った状態で擦れると白く毛羽立ち、濃色で目立ちます。"
+   },
+   {
+    "zh": "价格高，兰精原厂料更贵，还要走品牌授权。",
+    "en": "It is expensive, especially Lenzing's branded fiber, which also needs brand approval.",
+    "ja": "価格が高く、特にレンチング品はブランド許諾も必要です。"
+   },
+   {
+    "zh": "容易起折痕、压痕，包装折叠后会留印。",
+    "en": "It creases and keeps fold marks from packing.",
+    "ja": "シワや折りジワが付きやすく、たたみ跡が残ります。"
+   }
+  ],
+  "care": {
+   "zh": "反面装洗衣袋、30℃ 以下轻柔洗；不要和粗糙衣物一起洗；不用烘干机；半干时拉平晾，中低温熨烫。",
+   "en": "Turn inside out, use a laundry net and wash gently below 30°C. Do not wash with rough items or tumble dry. Smooth it out while damp and iron at low to medium heat.",
+   "ja": "裏返してネットに入れ、30℃以下で弱水流で洗います。ごわついた衣類と一緒に洗わず、乾燥機は使いません。半乾きで形を整えて干し、中低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "衬衫、连衣裙、阔腿裤、天丝牛仔、床品；也和棉、麻、羊毛混纺。",
+   "en": "Shirts, dresses, wide-leg pants, lyocell denim and bedding, also blended with cotton, linen or wool.",
+   "ja": "シャツ、ワンピース、ワイドパンツ、リヨセルデニム、寝具に使い、綿、麻、ウールとの混紡もあります。"
+  },
+  "factory": {
+   "zh": "原纤化是头号问题：染整时要做酵素（生物）处理把毛去干净，或选不易原纤化的交联型（A100 类）。成衣水洗、滚筒烘干后深色容易出擦白、折痕白印，大货前一定先洗样确认。缝制用细针防针洞；包装少折、加衬纸，防压痕。",
+   "en": "Fibrillation is the main issue. Remove fibrils with an enzyme finish in dyeing, or choose a cross-linked non-fibrillating type such as A100. After garment washing or tumble drying, dark colors often show white rub and crease marks, so always approve a wash sample before bulk. Use fine needles to prevent holes, and fold less with tissue paper to avoid pressure marks.",
+   "ja": "一番の問題はフィブリル化です。染色加工でバイオ加工を行って毛羽を除くか、A100 のような架橋型を選びます。製品洗いやタンブル乾燥で濃色は擦れ白化や折り目の白い筋が出やすいので、量産前に洗いサンプルで確認します。細い針で針穴を防ぎ、たたみを減らして薄紙を入れ、跡を防ぎます。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "莱赛尔短纤属人造短纤（非粘胶）5504；纱 5510；梭织布 5516；针织布 60 章；成衣按主要成分归 61/62 章。",
+    "en": "Lyocell staple is an artificial staple fiber other than viscose under 5504. Yarn is 5510, woven fabric 5516 and knit fabric chapter 60. Garments go to chapter 61 or 62 by main fiber.",
+    "ja": "リヨセル短繊維は（ビスコース以外の）再生短繊維で 5504、糸 5510、織物 5516、編物は第60類、衣料品は主な素材で第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维：奥地利/兰精（全球多厂发货）、中国、印度；面料：中国、土耳其、意大利、印度。",
+    "en": "Fiber comes from Lenzing's global plants, China and India. Fabric comes from China, Turkey, Italy and India.",
+    "ja": "繊維はレンチングの各国工場、中国、インド、生地は中国、トルコ、イタリア、インドが主な輸出元です。"
+   },
+   "importers": {
+    "zh": "欧美和日本的中高端女装、可持续品牌需求最大，因为能讲环保故事、手感又好。",
+    "en": "Mid- to high-end women's wear and sustainable brands in Europe, the US and Japan buy the most, for the eco story and hand feel.",
+    "ja": "欧米と日本の中高級レディースやサステナブルブランドが、環境面と風合いを理由に多く使います。"
+   },
+   "how": {
+    "zh": "国产莱赛尔布在柯桥、盛泽好找；用 TENCEL™ 名称、吊牌必须走兰精的认证/授权，并保留每一环的兰精交易凭证。常配 FSC/PEFC 木浆、OEKO-TEX 100、EU Ecolabel。",
+    "en": "Chinese lyocell fabrics are easy to find in Keqiao and Shengze. Using the TENCEL name or tag requires Lenzing certification and approval, with transaction proof kept at each step. Common add-ons are FSC or PEFC wood, OEKO-TEX Standard 100 and the EU Ecolabel.",
+    "ja": "中国産リヨセル生地は柯橋や盛沢で見つかります。テンセル™の名称や下げ札を使うにはレンチングの認証・許諾が必要で、各工程の取引証明を残します。FSC・PEFC、エコテックス100、EU エコラベルもよく求められます。"
+   },
+   "japan": {
+    "zh": "日本客户普遍认'テンセル'这个名字，常用于大人女装、自然系品牌。组成标签按现行规定写'再生繊維（リヨセル）'或'再生繊維（テンセル）'（括号里只能写一个名称或商标）；以前常见的'指定外繊維（テンセル）'是旧规定写法，别再用。",
+    "en": "Japanese buyers know the name テンセル well, and it is common in adult women's wear and natural-style brands. Under current rules the label reads 再生繊維（リヨセル） or 再生繊維（テンセル）, with only one name in brackets. The older 指定外繊維（テンセル） is outdated.",
+    "ja": "日本ではテンセルの名前が広く知られ、大人のレディースやナチュラル系ブランドでよく使われます。現行の表示は「再生繊維（リヨセル）」または「再生繊維（テンセル）」で、括弧内は一つだけです。以前の「指定外繊維（テンセル）」は旧規定の書き方です。"
+   }
+  },
+  "jp_label": "再生繊維（リヨセル）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户要证明",
+     "en": "Buyer asks for proof",
+     "ja": "証明書の依頼"
+    },
+    "who": "buyer",
+    "en": "Is this genuine TENCEL lyocell? Please send the Lenzing transaction certificate.",
+    "ja": "これは正規のテンセル™リヨセルですか。レンチングの取引証明書を送ってください。",
+    "zh": "这是正牌的天丝莱赛尔吗？请把兰精的交易证明发过来。"
+   },
+   {
+    "scene": {
+     "zh": "验货发现发白",
+     "en": "Whitening found at inspection",
+     "ja": "検品で白化を発見"
+    },
+    "who": "buyer",
+    "en": "There are white rub marks on the dark navy after the garment wash.",
+    "ja": "濃紺の製品洗い後に、白っぽい擦れ跡が出ています。",
+    "zh": "藏青色成衣水洗后有发白的擦痕。"
+   },
+   {
+    "scene": {
+     "zh": "工厂给对策",
+     "en": "Factory proposes a fix",
+     "ja": "工場の対策"
+    },
+    "who": "factory",
+    "en": "We will add an enzyme finish to remove the fibrils before cutting.",
+    "ja": "裁断前にバイオ加工をしてフィブリルを取ります。",
+    "zh": "裁剪前我们加一道酵素处理，把原纤毛去掉。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "linen",
+   "modal",
+   "viscose-rayon",
+   "wool"
+  ],
+  "sources": [
+   {
+    "title": "Lenzing Annual and Sustainability Report 2023 – Circular economy practices",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2023/sustainability/environmental-information/resource-use-and-circular-economy/impact-risk-and-opportunity-management/circular-economy-practices.html"
+   },
+   {
+    "title": "Lenzing Annual and Sustainability Report 2025 – Brands",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2025/company/business-model/brands.html"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "cupro",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "铜氨纤维",
+   "en": "Cupro",
+   "ja": "キュプラ"
+  },
+  "read": {
+   "zh": "tóng ān xiān wéi",
+   "en": "/ˈkjuː.proʊ/",
+   "ja": "きゅぷら"
+  },
+  "aka": {
+   "zh": "铜氨丝、宾霸；Bemberg™（ベンベルグ）是日本旭化成的商标；英文也叫 cuprammonium rayon",
+   "en": "Bemberg™, a trademark of Asahi Kasei; also called cuprammonium rayon",
+   "ja": "ベンベルグ（旭化成の商標）、銅アンモニアレーヨン"
+  },
+  "one": {
+   "zh": "棉籽短绒溶在铜氨溶液里纺出的长丝，顺滑吸湿不起静电，是高级西装里布。",
+   "en": "A filament spun from cotton linter dissolved in cuprammonium solution. It is smooth, absorbent and static-free, the classic premium lining.",
+   "ja": "コットンリンターを銅アンモニア溶液に溶かして紡いだ長繊維で、なめらかで吸湿性があり静電気が起きにくい高級裏地の定番です。"
+  },
+  "source": {
+   "zh": "原料是棉籽外面那层剥下来的短绒（棉短绒），以前多当废料。用硫酸铜和氨水把它溶成溶液，再拉伸纺成很细的长丝。铜和氨要回收，工艺难，欧美厂家陆续退出，现在规模化生产基本只剩旭化成延冈工厂。",
+   "en": "The raw material is cotton linter, the short fuzz left on cotton seeds that used to be waste. It is dissolved with copper sulfate and ammonia, then stretch-spun into very fine filament. Recovering the copper and ammonia is difficult, so Western makers left the business, and today large-scale production is basically only Asahi Kasei's Nobeoka plant.",
+   "ja": "原料は綿の種の周りの短い産毛（コットンリンター）で、かつては捨てられていました。硫酸銅とアンモニアで溶かし、引き伸ばしながら極細の長繊維にします。銅とアンモニアの回収が難しく欧米企業は撤退し、現在の量産は事実上旭化成の延岡工場だけです。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "旭化成延冈工厂，业界报道称是全球唯一量产铜氨纤维的企业；2018 年报道其计划把年产能扩到约 1.72 万吨。",
+     "en": "Asahi Kasei's Nobeoka plant, reported to be the world's only mass producer. A 2018 report said it planned to raise capacity to about 17,200 tonnes a year.",
+     "ja": "旭化成延岡工場で、世界で唯一の量産メーカーと報じられています。2018年の報道では年産能力を約1万7200トンに引き上げる計画でした。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "主要是买日本铜氨丝织成里布和面料、做成衣，江浙织造厂多。",
+     "en": "Mainly weaves Japanese cupro yarn into linings and fabrics and makes garments, with many weavers in Jiangsu and Zhejiang.",
+     "ja": "主に日本のキュプラ糸を使って裏地や表地を織り、製品にします。江蘇・浙江に織布工場が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "高端里布和女装面料织造，给欧洲奢侈品牌供货。",
+     "en": "Weaves high-end linings and women's fabrics for European luxury brands.",
+     "ja": "欧州高級ブランド向けの高級裏地や婦人服地を織っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常顺滑、柔软、凉，像真丝但更'水'；冬天穿脱不带静电。",
+    "en": "Very smooth, soft and cool, like silk but more fluid. It does not cling with static in winter.",
+    "ja": "とてもなめらかで柔らかく、ひんやりしています。シルクに似ていますがよりとろみがあり、冬でも静電気でまとわりつきません。"
+   },
+   "look": {
+    "zh": "柔和的丝光，布很薄、很细密；里布常见斜纹和平纹。",
+    "en": "A soft silky sheen on a thin, dense fabric. Linings are usually twill or plain weave.",
+    "ja": "柔らかな絹のような光沢で、薄く密な生地です。裏地は綾織りと平織りが多いです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt and ignites quickly.",
+     "ja": "縮まず溶けず、すぐに燃えます。"
+    },
+    "flame": {
+     "zh": "黄色火焰烧得快，离火继续烧。",
+     "en": "It burns fast with a yellow flame and keeps burning.",
+     "ja": "黄色い炎で速く燃え、燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "很少的浅灰软灰，一捏就碎。",
+     "en": "A little soft gray ash that crumbles.",
+     "ja": "少量の柔らかい灰で、すぐ崩れます。"
+    }
+   },
+   "other": {
+    "zh": "最快的现场判断：和涤纶里布一起在干燥天气里摩擦，涤纶会吸毛、带电，铜氨几乎不带电。和真丝的区别是真丝烧有头发味、灰是黑色小球。成分要定准，日本有 JIS L1030-4 专门鉴别铜氨的方法。",
+    "en": "A quick field test is to rub it with a polyester lining in dry weather. Polyester picks up lint and static, while cupro hardly does. Unlike silk, it does not smell like burning hair or leave a black bead. For exact content, Japan has JIS L1030-4 methods to identify cupro.",
+    "ja": "現場では乾燥した日にポリエステル裏地とこすり比べると分かりやすく、ポリエステルは静電気でほこりを吸いますがキュプラはほとんど帯電しません。シルクのように髪の毛の焦げたにおいや黒い玉は残りません。正確には JIS L1030-4 の鑑別方法があります。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 2,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "吸湿放湿好，做里布不闷、不粘身。",
+    "en": "It absorbs and releases moisture, so linings do not feel stuffy or sticky.",
+    "ja": "吸放湿性が高く、裏地にしても蒸れずまとわりつきません。"
+   },
+   {
+    "zh": "几乎不起静电，穿脱顺滑。",
+    "en": "Almost no static, so garments slide on and off easily.",
+    "ja": "静電気がほとんど起きず、着脱がスムーズです。"
+   },
+   {
+    "zh": "光泽和手感接近真丝，做外穿面料也高级。",
+    "en": "Its luster and hand are close to silk, so it also works as a premium outer fabric.",
+    "ja": "光沢と風合いがシルクに近く、表地としても高級感があります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "湿了强度下降，摩擦多的地方（袖里、裤里）容易磨破。",
+    "en": "It loses strength when wet and wears through in high-friction areas such as sleeve and pant linings.",
+    "ja": "濡れると強度が落ち、袖裏やパンツの裏など擦れる部分が破れやすいです。"
+   },
+   {
+    "zh": "遇水、蒸汽会缩，还容易留水渍。",
+    "en": "It shrinks with water or steam and can get water spots.",
+    "ja": "水やスチームで縮み、水ジミも付きやすいです。"
+   },
+   {
+    "zh": "比涤纶里布贵很多，原料只有日本一家。",
+    "en": "It costs much more than polyester lining, and the fiber comes from one Japanese maker.",
+    "ja": "ポリエステル裏地よりかなり高く、原料は日本の1社に頼っています。"
+   }
+  ],
+  "care": {
+   "zh": "整件衣服多按面料要求干洗；外穿的铜氨衬衫看标签，可水洗的也要冷水、洗衣袋、轻柔档，别拧，阴干，低温垫布熨。",
+   "en": "Garments with cupro lining are usually dry cleaned as the shell requires. Washable cupro shirts need cold water, a laundry net and a gentle cycle, no wringing, shade drying and low ironing with a cloth.",
+   "ja": "裏地付きの服は表地に合わせてドライクリーニングが一般的です。洗えるキュプラのシャツは水温低め、ネット使用、弱水流で、絞らず陰干しし、当て布をして低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "西装、大衣、裙子的里布；也做衬衫、连衣裙、睡衣等外穿料。",
+   "en": "Linings for suits, coats and skirts, and also outer fabric for blouses, dresses and pajamas.",
+   "ja": "スーツ、コート、スカートの裏地のほか、ブラウス、ワンピース、パジャマの表地にも使います。"
+  },
+  "factory": {
+   "zh": "里布要比面布留松量（后中加'きせ'、下摆留余量），因为铜氨遇蒸汽会缩，整烫后容易把面布拉皱。布滑，裁剪垫纸、多用定位针；缝份要够，防滑脱和缝口开裂。湿态弱、易出水渍，整烫用低温干烫、少喷水。",
+   "en": "Give the lining extra ease, such as a center back pleat and spare length at the hem, because cupro shrinks with steam and can pull the shell into wrinkles after pressing. It is slippery, so cut with paper and use plenty of pins. Leave enough seam allowance to prevent slippage and seam splitting. It is weak when wet and spots easily, so press dry at low heat with little water.",
+   "ja": "キュプラはスチームで縮み、プレス後に表地を引きつらせるので、裏地には背中心のきせや裾のゆとりを入れます。滑るので紙を敷いて裁断し、ピンを多めに使います。縫い代を十分取って目ずれや縫い目割れを防ぎます。湿潤時に弱く水ジミが出やすいので、低温のドライアイロンで水は控えめにします。"
+  },
+  "hs": {
+   "code": "5403",
+   "note": {
+    "zh": "铜氨是人造长丝纱，归 5403；人造长丝梭织布（里布）5408；针织布 60 章；成衣按主要面料归 61/62 章，里布不决定归类。",
+    "en": "Cupro is an artificial filament yarn under 5403. Woven filament fabric, including lining, is 5408, and knit fabric is chapter 60. Garments are classified by the main shell fabric in chapter 61 or 62, not by the lining.",
+    "ja": "キュプラは再生長繊維糸で 5403、長繊維織物（裏地）は 5408、編物は第60類です。衣料品は裏地ではなく表地の主素材で第61類・第62類に分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维几乎全部从日本出口；里布和面料由中国、日本、意大利出口。",
+    "en": "Almost all the fiber is exported from Japan. Linings and fabrics are exported from China, Japan and Italy.",
+    "ja": "繊維はほぼ日本から輸出され、裏地や生地は中国、日本、イタリアから輸出されます。"
+   },
+   "importers": {
+    "zh": "中国（织布做里布）是铜氨丝的大买家；成衣需求在日本、欧洲的西装和高级女装；印度、中东也有人用来做传统服装。",
+    "en": "China is a major buyer of cupro yarn for weaving linings. Garment demand comes from suits and premium women's wear in Japan and Europe, and some is used for traditional wear in India and the Middle East.",
+    "ja": "中国は裏地を織るためのキュプラ糸の大口買い手です。製品需要は日本と欧州のスーツや高級婦人服で、インドや中東の民族衣装にも使われます。"
+   },
+   "how": {
+    "zh": "里布可找日本商社（旭化成系）或国内做'宾霸/铜氨里布'的江浙织厂；外穿铜氨面料看柯桥、盛泽。要用 Bemberg™ 名称和吊牌需旭化成许可。常配 OEKO-TEX 100。原料来自棉短绒，出美国要说明棉的来源，避开新疆棉风险。",
+    "en": "Source linings through Japanese trading companies linked to Asahi Kasei or through Jiangsu and Zhejiang weavers of Bemberg-type linings. Outer cupro fabrics can be found in Keqiao and Shengze. Using the Bemberg name or tag requires Asahi Kasei's permission. OEKO-TEX Standard 100 is common. Because it comes from cotton linter, be ready to explain cotton origin for the US to avoid Xinjiang cotton risk.",
+    "ja": "裏地は旭化成系の商社か、江蘇・浙江のキュプラ裏地を織る工場から調達します。表地は柯橋や盛沢で探せます。ベンベルグの名称や下げ札の使用には旭化成の許諾が必要です。エコテックス100 がよく求められます。原料はコットンリンターなので、米国向けでは新疆綿リスクに備え綿の原産を説明できるようにします。"
+   },
+   "japan": {
+    "zh": "日本是铜氨的老家，日本客户把'ベンベルグ裏地'当高级西装和大衣的标配，常指定用它并挂旭化成吊牌。铜氨外穿衬衫、连衣裙在日本也很受欢迎。组成标签写'キュプラ'，里布要单独标成分。",
+    "en": "Japan is the home of cupro. Japanese buyers treat Bemberg lining as standard for quality suits and coats, often specify it, and attach Asahi Kasei tags. Cupro blouses and dresses are also popular in Japan. The label reads キュプラ, and the lining composition is listed separately.",
+    "ja": "日本はキュプラの本場で、高級スーツやコートにはベンベルグ裏地が定番とされ、指定されて旭化成の下げ札を付けることが多いです。キュプラのブラウスやワンピースも人気です。組成表示は「キュプラ」で、裏地は別に表示します。"
+   }
+  },
+  "jp_label": "キュプラ",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户指定里布",
+     "en": "Buyer specifies the lining",
+     "ja": "裏地の指定"
+    },
+    "who": "buyer",
+    "en": "Please use Bemberg cupro for the lining, not polyester.",
+    "ja": "裏地はポリエステルではなく、ベンベルグのキュプラを使ってください。",
+    "zh": "里布请用宾霸铜氨，不要用涤纶。"
+   },
+   {
+    "scene": {
+     "zh": "整烫后里布吊紧",
+     "en": "Lining pulls after pressing",
+     "ja": "プレス後に裏地がつれる"
+    },
+    "who": "factory",
+    "en": "The cupro lining shrank with steam, so we will add a pleat at the center back.",
+    "ja": "キュプラ裏地がスチームで縮んだので、背中心にきせを入れます。",
+    "zh": "铜氨里布遇蒸汽缩了，我们在后中加一个松量褶。"
+   },
+   {
+    "scene": {
+     "zh": "供应商报库存",
+     "en": "Supplier reports stock",
+     "ja": "仕入れ先の在庫連絡"
+    },
+    "who": "supplier",
+    "en": "We have navy and black cupro lining in stock and can ship next week.",
+    "ja": "紺と黒のキュプラ裏地は在庫があり、来週出荷できます。",
+    "zh": "藏青和黑色的铜氨里布有现货，下周能发。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "wool",
+   "mulberry-silk",
+   "acetate"
+  ],
+  "sources": [
+   {
+    "title": "旭化成 – ベンベルグ フライヤー",
+    "url": "https://www.asahi-kasei.co.jp/fibers/bemberg/pdf/archives/bemberg-flyer.pdf"
+   },
+   {
+    "title": "ニュースイッチ – 旭化成のキュプラ「ベンベルグ」",
+    "url": "https://newswitch.jp/p/13017"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "acetate",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "醋酯纤维（醋酸纤维）",
+   "en": "Acetate",
+   "ja": "アセテート"
+  },
+  "read": {
+   "zh": "cù zhǐ xiān wéi / cù suān xiān wéi",
+   "en": "/ˈæs.ɪ.teɪt/",
+   "ja": "あせてーと"
+  },
+  "aka": {
+   "zh": "二醋酸纤维、醋酸丝、醋酸缎；伊士曼（Eastman）的 Naia™ 是醋酯长丝品牌",
+   "en": "Diacetate, cellulose acetate, acetate satin; Eastman's Naia™ is an acetate filament brand",
+   "ja": "ジアセテート、アセテートサテン、イーストマンのナイア™"
+  },
+  "one": {
+   "zh": "木浆纤维素和醋酸反应做成的长丝，有真丝光泽、滑爽，做礼服和里布。",
+   "en": "A filament made by reacting wood cellulose with acetic acid. It has a silk-like luster and slippery feel for dresses and linings.",
+   "ja": "木材セルロースと酢酸を反応させて作る長繊維で、絹のような光沢となめらかさがあり、ドレスや裏地に使います。"
+  },
+  "source": {
+   "zh": "原料是高纯木浆。纤维素和醋酐反应成醋酸纤维素片，溶在丙酮里，用干法纺丝（溶剂挥发）成长丝。化学上它的纤维素已被改性，所以日本法规把它归'半合成纤维'，不算再生纤维。",
+   "en": "It starts from high-purity wood pulp. The cellulose reacts with acetic anhydride to form cellulose acetate flakes, which are dissolved in acetone and dry-spun into filament as the solvent evaporates. Because the cellulose is chemically modified, Japanese rules class it as a semi-synthetic fiber, not a regenerated one.",
+   "ja": "高純度の木材パルプが原料です。セルロースを無水酢酸と反応させて酢酸セルロースにし、アセトンに溶かして乾式紡糸で長繊維にします。セルロースが化学的に変化しているため、日本の表示規程では再生繊維ではなく半合成繊維に分類されます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "美国",
+     "en": "United States",
+     "ja": "米国"
+    },
+    "note": {
+     "zh": "伊士曼（Eastman）是主要的醋酯长丝厂，品牌 Naia™。",
+     "en": "Eastman is a leading acetate filament maker with its Naia™ brand.",
+     "ja": "イーストマンが主要なアセテート長繊維メーカーで、ブランドはナイア™です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "三菱化学（三菱ケミカル）做醋酯和三醋酯长丝，日本女装面料多用它。",
+     "en": "Mitsubishi Chemical makes acetate and triacetate filament, widely used in Japanese women's fabrics.",
+     "ja": "三菱ケミカルがアセテートとトリアセテートの長繊維を作り、日本の婦人服地に多く使われています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "醋酸丝束（做烟嘴滤嘴）产量大，服装用醋酯长丝也有国产，面料织造集中在江浙。",
+     "en": "Produces large volumes of acetate tow for cigarette filters and some apparel filament, with weaving in Jiangsu and Zhejiang.",
+     "ja": "たばこフィルター用のアセテートトウの生産量が多く、衣料用長繊維も一部あり、織布は江蘇・浙江に集中しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、软、有点'凉'，比人丝更挺括一点，捏着有丝绸那种'沙沙'声。",
+    "en": "Slippery, soft and cool, a bit crisper than filament rayon, with a silky rustle when squeezed.",
+    "ja": "なめらかで柔らかく、ひんやりしています。レーヨンより少しハリがあり、握ると絹のような音がします。"
+   },
+   "look": {
+    "zh": "光泽强、像真丝，多做缎面；颜色饱满。",
+    "en": "High, silk-like luster, often in satin, with rich color.",
+    "ja": "シルクのような強い光沢で、サテンが多く、発色が豊かです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会先熔化、往后缩。",
+     "en": "It melts and shrinks away from the flame.",
+     "ja": "炎に近づけると溶けて縮みます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，会滴熔融物，离火后可能继续烧。",
+     "en": "It burns while melting and may drip, and can keep burning after removal.",
+     "ja": "溶けながら燃え、溶融物が垂れることがあり、火から離しても燃え続けることがあります。"
+    },
+    "smell": {
+     "zh": "酸酸的醋味。",
+     "en": "It smells sour, like vinegar.",
+     "ja": "酢のような酸っぱいにおいがします。"
+    },
+    "ash": {
+     "zh": "黑色不规则硬块，能捏碎。",
+     "en": "A hard, irregular black bead that can be crushed.",
+     "ja": "黒く不規則な硬い塊で、指でつぶせます。"
+    }
+   },
+   "other": {
+    "zh": "经典鉴别：剪几根丝泡在丙酮（洗甲水）里，醋酯会溶掉，三醋酯不溶。反过来说，衣服沾上洗甲水、某些香水会被溶出洞，要提醒客人。",
+    "en": "The classic test is to soak a few yarns in acetone, like nail polish remover. Acetate dissolves, while triacetate does not. This also means nail polish remover and some perfumes can eat holes in the garment.",
+    "ja": "定番の鑑別は、糸をアセトン（除光液）に浸すことです。アセテートは溶け、トリアセテートは溶けません。逆に除光液や一部の香水で穴が開くので注意が必要です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 3,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 4,
+   "durable": 1,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "光泽和垂感像真丝，价格比真丝低很多。",
+    "en": "Silk-like luster and drape at a much lower price than silk.",
+    "ja": "シルクのような光沢と落ち感が、シルクよりずっと安く得られます。"
+   },
+   {
+    "zh": "不太起球，比人丝不容易皱。",
+    "en": "It rarely pills and wrinkles less than filament rayon.",
+    "ja": "毛玉ができにくく、レーヨンよりシワになりにくいです。"
+   },
+   {
+    "zh": "吸湿比涤纶好，做里布不太闷。",
+    "en": "It absorbs more moisture than polyester, so linings feel less stuffy.",
+    "ja": "ポリエステルより吸湿性があり、裏地でも蒸れにくいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "不耐磨、强度低，容易勾丝、擦伤。",
+    "en": "Low strength and abrasion resistance, so it snags and scuffs easily.",
+    "ja": "強度と耐摩耗性が低く、引っかけや擦れ傷ができやすいです。"
+   },
+   {
+    "zh": "怕热，熨斗温度高了会熔、发亮。",
+    "en": "It is heat sensitive and melts or shines if ironed too hot.",
+    "ja": "熱に弱く、アイロンが高温だと溶けたりテカったりします。"
+   },
+   {
+    "zh": "怕丙酮；部分颜色会'气体褪色'（NOx 使颜色变）。",
+    "en": "It is damaged by acetone, and some colors suffer gas fading from nitrogen oxides.",
+    "ja": "アセトンに弱く、色によっては窒素酸化物によるガス退色が起きます。"
+   }
+  ],
+  "care": {
+   "zh": "多数建议干洗；可水洗的要冷水手洗、不拧、阴干；低温垫布熨；远离洗甲水、香水。",
+   "en": "Dry cleaning is usually recommended. If washable, hand wash in cold water, do not wring, dry in the shade, and iron low with a cloth. Keep it away from nail polish remover and perfume.",
+   "ja": "ドライクリーニングが基本です。洗える場合は水で手洗いし、絞らず陰干しし、当て布をして低温でアイロンします。除光液や香水に注意します。"
+  },
+  "uses": {
+   "zh": "礼服、晚装、缎面裙、女装衬衫，以及高档里布；丝束还用来做烟嘴滤嘴（不是服装用途）。",
+   "en": "Formal dresses, evening wear, satin skirts, blouses and premium linings. Acetate tow is also used for cigarette filters, which is not an apparel use.",
+   "ja": "フォーマルドレス、イブニングウェア、サテンスカート、ブラウス、高級裏地に使います。トウはたばこのフィルターにも使われます。"
+  },
+  "factory": {
+   "zh": "最怕热：粘合衬要选低温型，整烫低温加垫布，一熨就亮的料子要先小样试。用分散染料，深色要查气体褪色和升华色牢度。布滑易勾丝，缝纫用细针、针板压脚要光滑，缝份够宽防滑脱。车间别用含丙酮的去污剂清污渍。",
+   "en": "Heat is the main risk. Use low-temperature fusible interlining and press low with a cloth, testing small pieces first if the fabric shines easily. It is dyed with disperse dyes, so check gas fading and sublimation fastness on dark colors. The fabric is slippery and snags, so use fine needles, smooth needle plates and feet, and wide enough seam allowances. Never use acetone-based spot cleaners on the line.",
+   "ja": "一番の弱点は熱です。接着芯は低温タイプを選び、仕上げは当て布をして低温で、テカりやすい生地は小片で試します。分散染料で染めるので、濃色はガス退色と昇華堅ろう度を確認します。滑って引っかけやすいので細い針と滑らかな針板・押さえを使い、縫い代を十分取ります。ライン上でアセトン系のしみ抜き剤は使わないでください。"
+  },
+  "hs": {
+   "code": "5403",
+   "note": {
+    "zh": "醋酯长丝纱在 5403（醋酸纤维素长丝有单独子目）；醋酸丝束 5502；短纤 5504；人造长丝梭织布 5408；成衣按主要成分归 61/62 章。",
+    "en": "Acetate filament yarn is under 5403, with its own subheading for cellulose acetate. Acetate tow is 5502, staple 5504 and woven filament fabric 5408. Garments go to chapter 61 or 62 by main fiber.",
+    "ja": "アセテート長繊維糸は 5403（酢酸セルロースの号あり）、トウは 5502、短繊維は 5504、長繊維織物は 5408、衣料品は主な素材で第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "长丝主要来自美国、日本、中国；缎面料来自中国、日本、意大利、韩国。",
+    "en": "Filament comes mainly from the US, Japan and China. Satin fabrics come from China, Japan, Italy and Korea.",
+    "ja": "長繊維は主に米国、日本、中国、サテン生地は中国、日本、イタリア、韓国から輸出されます。"
+   },
+   "importers": {
+    "zh": "欧美日的礼服、女装和里布需求为主，看重'像真丝但便宜'。",
+    "en": "Demand comes from formal wear, women's wear and linings in Europe, the US and Japan, valuing a silk look at a lower price.",
+    "ja": "欧米と日本のフォーマル、レディース、裏地が主な需要で、シルク調で安いことが評価されています。"
+   },
+   "how": {
+    "zh": "醋酸缎、醋酸里布在盛泽、柯桥有现货；伊士曼 Naia™ 有可追溯和 FSC/PEFC 木浆认证。品牌常要 OEKO-TEX 100。属一般纺织品，无特殊检疫。",
+    "en": "Acetate satin and linings are in stock in Shengze and Keqiao. Eastman's Naia™ offers traceability and FSC or PEFC wood. Brands often ask for OEKO-TEX Standard 100. It is a normal textile with no special quarantine.",
+    "ja": "アセテートサテンや裏地は盛沢や柯橋に在庫があります。イーストマンのナイア™はトレーサビリティと FSC・PEFC 認証があります。エコテックス100 がよく求められ、特別な検疫はありません。"
+   },
+   "japan": {
+    "zh": "日本女装常用'アセテートサテン''アセテート混'做裙子、衬衫和礼服，也做高级里布。日本消费者对'ガス退色'和'除光液で穴'有投诉记录，客户会要气体色牢度数据，并在吊牌上写注意事项。组成标签写'アセテート'。",
+    "en": "Japanese women's wear often uses acetate satin and acetate blends for skirts, blouses and formal dresses, as well as premium linings. Japanese consumers have complained about gas fading and holes from nail polish remover, so buyers ask for gas fastness data and put warnings on tags. The label reads アセテート.",
+    "ja": "日本のレディースではアセテートサテンやアセテート混をスカート、ブラウス、ドレス、高級裏地に使います。ガス退色や除光液による穴のクレームがあるため、ガス堅ろう度のデータを求められ、下げ札に注意書きを付けます。組成表示は「アセテート」です。"
+   }
+  },
+  "jp_label": "アセテート",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户要测试报告",
+     "en": "Buyer asks for test data",
+     "ja": "試験データの依頼"
+    },
+    "who": "buyer",
+    "en": "Please send the gas fading test result for the acetate satin in this color.",
+    "ja": "この色のアセテートサテンのガス退色試験の結果を送ってください。",
+    "zh": "请把这个颜色醋酸缎的气体褪色测试结果发给我。"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明整烫问题",
+     "en": "Factory explains a pressing issue",
+     "ja": "工場がプレスの問題を説明"
+    },
+    "who": "factory",
+    "en": "The fabric gets shiny above low heat, so we will use a low-temperature fusing and a press cloth.",
+    "ja": "この生地は低温を超えるとテカるので、低温接着芯と当て布を使います。",
+    "zh": "这块布温度一高就发亮，我们改用低温粘合衬并加垫布整烫。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉破洞",
+     "en": "Customer complains about a hole",
+     "ja": "穴あきのクレーム"
+    },
+    "who": "buyer",
+    "en": "A customer says a hole appeared after nail polish remover touched the skirt.",
+    "ja": "除光液が付いたらスカートに穴が開いたとお客様から連絡がありました。",
+    "zh": "有客人说裙子沾了洗甲水后出了个洞。"
+   }
+  ],
+  "pair": [
+   "triacetate",
+   "polyester",
+   "mulberry-silk",
+   "cupro"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "消費者庁 – 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "triacetate",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "三醋酯纤维（三醋酸纤维）",
+   "en": "Triacetate",
+   "ja": "トリアセテート"
+  },
+  "read": {
+   "zh": "sān cù zhǐ xiān wéi",
+   "en": "/traɪˈæs.ɪ.teɪt/",
+   "ja": "とりあせてーと"
+  },
+  "aka": {
+   "zh": "三醋酸、三醋酸丝；三菱化学的'ソアロン'是日本常见品牌；美国旧品牌 Arnel 已停产",
+   "en": "Tri-acetate; Mitsubishi Chemical's SOALON is the common brand in Japan; the old US brand Arnel is discontinued",
+   "ja": "ソアロン（三菱ケミカル）、トリアセ"
+  },
+  "one": {
+   "zh": "醋化程度更高的醋酯纤维，比普通醋酯耐热，能热定型打褶，'とろみ'手感。",
+   "en": "A more fully acetylated acetate. It tolerates more heat, holds heat-set pleats and has a fluid drape.",
+   "ja": "酢化度を高めたアセテートで、熱に比較的強く、プリーツを熱セットでき、とろみのある風合いです。"
+  },
+  "source": {
+   "zh": "原料同样是木浆纤维素，但和醋酐反应得更彻底。日本规程的定义是：纤维素羟基 92% 以上被醋酸化的才算トリアセテート。用二氯甲烷溶解后干法纺丝。",
+   "en": "It also starts from wood cellulose, but the reaction with acetic anhydride goes further. Under Japanese rules, it counts as triacetate when at least 92% of the hydroxyl groups are acetylated. It is dissolved in methylene chloride and dry-spun.",
+   "ja": "原料は同じく木材セルロースですが、無水酢酸との反応をより進めます。日本の規程では水酸基の92%以上が酢酸化されたものがトリアセテートです。塩化メチレンに溶かして乾式紡糸します。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "三菱化学（ソアロン），是世界上仍在量产服装用三醋酯长丝的少数企业之一。",
+     "en": "Mitsubishi Chemical (SOALON) is one of the few remaining mass producers of apparel triacetate filament.",
+     "ja": "三菱ケミカル（ソアロン）は衣料用トリアセテート長繊維を量産する数少ない企業の一つです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "主要是进口长丝织成'三醋酸'女装面料并做成衣，柯桥、盛泽有大量现货。",
+     "en": "Mainly imports filament and weaves triacetate women's fabrics and garments, with plenty of stock in Keqiao and Shengze.",
+     "ja": "主に長繊維を輸入してトリアセテートの婦人服地や製品を作り、柯橋や盛沢に在庫が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "织造三醋酯/涤纶混纺女装面料出口。",
+     "en": "Weaves triacetate and polyester blend fabrics for export.",
+     "ja": "トリアセテート・ポリエステル混の婦人服地を織って輸出しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、垂、有'とろみ'，比醋酯更干爽、有弹回，像真丝乔其或双绉。",
+    "en": "Smooth and fluid, drier and springier than acetate, similar to silk georgette or crepe de chine.",
+    "ja": "なめらかでとろみがあり、アセテートよりドライで反発があり、シルクのジョーゼットやデシンに似ています。"
+   },
+   "look": {
+    "zh": "柔和光泽，常做成绉、乔其、缎；百褶裙褶子挺而不死。",
+    "en": "A soft luster, often in crepe, georgette or satin. Pleats stay crisp but not stiff.",
+    "ja": "柔らかな光沢で、クレープ、ジョーゼット、サテンが多く、プリーツはシャープですが硬すぎません。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火先熔化、收缩。",
+     "en": "It melts and shrinks near the flame.",
+     "ja": "炎に近づけると溶けて縮みます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，可能滴落。",
+     "en": "It burns while melting and may drip.",
+     "ja": "溶けながら燃え、垂れることがあります。"
+    },
+    "smell": {
+     "zh": "醋味。",
+     "en": "It smells like vinegar.",
+     "ja": "酢のにおいがします。"
+    },
+    "ash": {
+     "zh": "黑色不规则硬块。",
+     "en": "A hard, irregular black bead.",
+     "ja": "黒く不規則な硬い塊です。"
+    }
+   },
+   "other": {
+    "zh": "烧法和醋酯一样，用丙酮区分：三醋酯在丙酮里不溶，二醋酯会溶。和涤纶的区别：涤纶烧有黑烟、甜味、灰是硬珠，没有醋味。",
+    "en": "It burns like acetate. Use acetone to tell them apart, because triacetate does not dissolve while acetate does. Polyester gives black smoke, a sweet smell and a hard bead, but no vinegar smell.",
+    "ja": "燃焼はアセテートと同じなので、アセトンで見分けます。トリアセテートは溶けず、アセテートは溶けます。ポリエステルは黒煙と甘いにおいで硬い玉が残り、酢のにおいはしません。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 2,
+   "warmth": 2,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 4,
+   "durable": 2,
+   "shrink": 4,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "能热定型，褶子耐洗，做百褶裙很好。",
+    "en": "It can be heat-set, so pleats survive washing, ideal for pleated skirts.",
+    "ja": "熱セットができ、プリーツが洗濯でも取れにくいので、プリーツスカートに最適です。"
+   },
+   {
+    "zh": "不易皱、干得快，很多可水洗。",
+    "en": "It resists wrinkles, dries fast and is often washable.",
+    "ja": "シワになりにくく乾きが早く、家庭洗濯できるものも多いです。"
+   },
+   {
+    "zh": "手感和光泽接近真丝，显高级。",
+    "en": "Silk-like hand and luster give a premium look.",
+    "ja": "シルクに近い風合いと光沢で高級感があります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "原料供应少、价格高，交期长。",
+    "en": "Limited fiber supply, high price and long lead times.",
+    "ja": "原料供給が少なく価格が高く、納期が長いです。"
+   },
+   {
+    "zh": "耐磨性差，容易擦伤、勾丝。",
+    "en": "Poor abrasion resistance, so it scuffs and snags.",
+    "ja": "耐摩耗性が低く、擦れや引っかけに弱いです。"
+   },
+   {
+    "zh": "吸湿不如棉、粘胶，夏天有点闷。",
+    "en": "It absorbs less than cotton or rayon and can feel warm in summer.",
+    "ja": "綿やレーヨンより吸湿性が低く、夏は少し蒸れます。"
+   }
+  ],
+  "care": {
+   "zh": "看标签，多数可洗衣袋轻柔水洗；别用烘干机；中低温熨烫，百褶别直接压褶以外的地方；远离丙酮。",
+   "en": "Check the label; most can be washed gently in a laundry net. Do not tumble dry, iron at low to medium heat without flattening pleats, and keep away from acetone.",
+   "ja": "表示を確認し、多くはネットに入れて弱水流で洗えます。乾燥機は避け、中低温でプリーツをつぶさないようにアイロンし、アセトンに注意します。"
+  },
+  "uses": {
+   "zh": "百褶裙、女装衬衫、连衣裙、阔腿裤、通勤装；常和涤纶混纺（トリアセテート×ポリエステル）。",
+   "en": "Pleated skirts, blouses, dresses, wide pants and office wear, often blended with polyester.",
+   "ja": "プリーツスカート、ブラウス、ワンピース、ワイドパンツ、通勤服に使い、ポリエステル混が多いです。"
+  },
+  "factory": {
+   "zh": "打褶靠热定型，温度和时间要按面料厂建议做小样确认，褶子洗后不掉才算过。布滑、易勾丝，裁剪压纸、缝纫用细针；缝份够宽防滑脱。分散染料染色，深色查升华和摩擦色牢度。工作台和去污剂不能含丙酮。",
+   "en": "Pleats rely on heat setting, so confirm temperature and time on a sample following the mill's advice, and pass only if pleats survive washing. It is slippery and snags, so cut with paper, sew with fine needles and leave wide seam allowances. It is dyed with disperse dyes, so check sublimation and rubbing fastness on dark colors. Keep acetone away from tables and spot cleaners.",
+   "ja": "プリーツは熱セットなので、生地メーカーの推奨条件でサンプルを作り、洗濯後もプリーツが残るか確認します。滑って引っかけやすいので、紙を敷いて裁断し、細い針で縫い、縫い代を十分取ります。分散染料なので濃色は昇華と摩擦の堅ろう度を確認します。作業台やしみ抜き剤にアセトンを使わないでください。"
+  },
+  "hs": {
+   "code": "5403",
+   "note": {
+    "zh": "三醋酯长丝也归醋酸纤维素长丝 5403；人造长丝梭织布 5408；与涤纶混纺布按占比大的成分归类；成衣归 61/62 章。",
+    "en": "Triacetate filament also falls under cellulose acetate filament in 5403. Woven filament fabric is 5408. Blends with polyester are classified by the dominant fiber. Garments go to chapter 61 or 62.",
+    "ja": "トリアセテート長繊維も酢酸セルロース長繊維として 5403、長繊維織物は 5408 です。ポリエステル混は重量の多い素材で分類し、衣料品は第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "长丝主要从日本出口；面料从中国、日本、韩国出口。",
+    "en": "Filament is mainly exported from Japan. Fabrics come from China, Japan and Korea.",
+    "ja": "長繊維は主に日本から、生地は中国、日本、韓国から輸出されます。"
+   },
+   "importers": {
+    "zh": "日本本身是最大的消费市场之一（女装'とろみ素材'），其次是中国国内女装和韩国。",
+    "en": "Japan itself is one of the biggest markets for fluid women's wear, followed by Chinese and Korean women's wear.",
+    "ja": "日本自体がとろみ素材のレディースで最大級の市場で、次いで中国と韓国のレディースです。"
+   },
+   "how": {
+    "zh": "面料去柯桥、盛泽找'三醋酸'现货，注意有人把醋酸或涤纶冒充三醋酸，进货要做丙酮测试或送检。要品牌名就找三菱化学授权的面料商。常要 OEKO-TEX 100。",
+    "en": "Find triacetate stock fabrics in Keqiao and Shengze, but beware of acetate or polyester sold as triacetate. Run an acetone test or lab test on arrival. For the brand name, buy from fabric mills authorized by Mitsubishi Chemical. OEKO-TEX Standard 100 is often required.",
+    "ja": "柯橋や盛沢でトリアセテートの在庫生地を探せますが、アセテートやポリエステルを偽って売る例もあるので、アセトン試験か外部試験をします。ブランド名を使うなら三菱ケミカル認定の生地商から買います。エコテックス100 もよく求められます。"
+   },
+   "japan": {
+    "zh": "日本女装很爱'トリアセテート×ポリエステル'，做通勤百褶裙、衬衫和连衣裙，卖点是'とろみ''洗える''シワになりにくい'。组成标签写'トリアセテート'（羟基醋化 92% 以上才可以用这个词，否则写アセテート）。",
+    "en": "Japanese women's wear loves triacetate and polyester blends for office pleated skirts, blouses and dresses, sold on fluid drape, washability and wrinkle resistance. The label reads トリアセテート, which is allowed only when 92% or more of the hydroxyl groups are acetylated; otherwise it is アセテート.",
+    "ja": "日本のレディースではトリアセテート×ポリエステルが人気で、通勤用プリーツスカート、ブラウス、ワンピースに使い、「とろみ」「洗える」「シワになりにくい」が売りです。組成表示は「トリアセテート」で、水酸基の92%以上が酢酸化されている場合に限り使え、それ以外は「アセテート」です。"
+   }
+  },
+  "jp_label": "トリアセテート",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户开发新款",
+     "en": "Buyer develops a new style",
+     "ja": "新商品の企画"
+    },
+    "who": "buyer",
+    "en": "We want a triacetate polyester blend with good drape for a pleated skirt.",
+    "ja": "落ち感のあるトリアセテート・ポリエステル混で、プリーツスカートを作りたいです。",
+    "zh": "我们想用垂感好的三醋酸涤纶混纺做百褶裙。"
+   },
+   {
+    "scene": {
+     "zh": "供应商说明交期",
+     "en": "Supplier explains lead time",
+     "ja": "仕入れ先が納期を説明"
+    },
+    "who": "supplier",
+    "en": "The triacetate yarn comes from Japan, so the lead time is longer than polyester.",
+    "ja": "トリアセテート糸は日本から輸入するので、ポリエステルより納期が長くなります。",
+    "zh": "三醋酸丝要从日本进，交期比涤纶长。"
+   },
+   {
+    "scene": {
+     "zh": "工厂报告测试结果",
+     "en": "Factory reports test result",
+     "ja": "工場が試験結果を報告"
+    },
+    "who": "factory",
+    "en": "The pleats held well after three home washes.",
+    "ja": "家庭洗濯3回後も、プリーツはきれいに残っていました。",
+    "zh": "家洗三次后，褶子保持得很好。"
+   }
+  ],
+  "pair": [
+   "acetate",
+   "polyester",
+   "mulberry-silk"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "消費者庁 – 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "aka",
+   "trade.exporters",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "ecovero",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "兰精 ECOVERO™ 等可追溯粘胶",
+   "en": "LENZING™ ECOVERO™ and Traceable Viscose",
+   "ja": "エコヴェロ™などトレーサブルなビスコース"
+  },
+  "read": {
+   "zh": "lán jīng ECOVERO（读作 yì kē wéi luó）",
+   "en": "/ˌiː.koʊˈvɛr.oʊ/",
+   "ja": "えこゔぇろ"
+  },
+  "aka": {
+   "zh": "环保粘胶、绿色粘胶；ECOVERO 是兰精的商标；同类品牌有博拉 Livaeco、赛得利 EcoCosy 等",
+   "en": "Eco viscose, responsible viscose; ECOVERO is a Lenzing trademark; similar brands include Birla Livaeco and Sateri EcoCosy",
+   "ja": "エコビスコース、レスポンシブルビスコース、リバエコ（ビルラ）、エココージー（サテリ）"
+  },
+  "one": {
+   "zh": "木浆来自认证森林、排放更低、能追溯到纤维厂的粘胶，本质还是人棉。",
+   "en": "Viscose made from certified-forest pulp with lower emissions and traceability to the fiber mill. It is still rayon.",
+   "ja": "認証林のパルプを使い、排出を抑え、繊維メーカーまで追跡できるビスコースで、中身はレーヨンです。"
+  },
+  "source": {
+   "zh": "工艺和普通粘胶一样，区别在'管得严'：木材来自 FSC/PEFC 认证或受控来源；兰精 2025 年报称 ECOVERO 的碳排放和用水比普通粘胶至少低 50%，并有 EU Ecolabel；纤维里有可识别标记，能在成品里检出来。环保组织 Canopy 每年发布 Hot Button 报告，给各粘胶厂的木材来源打分，品牌选厂会参考。",
+   "en": "The process is the same as regular viscose, but with tighter control. Wood comes from FSC or PEFC certified or controlled sources. Lenzing's 2025 report says ECOVERO is made with at least 50% less carbon emissions and water than generic viscose, and it carries the EU Ecolabel. The fiber can be identified in finished products. Canopy's yearly Hot Button Report rates viscose makers on forest sourcing, and brands use it to choose suppliers.",
+   "ja": "製法は普通のビスコースと同じですが、管理が厳しいのが違いです。木材は FSC・PEFC 認証または管理された森林から調達します。レンチングの2025年報では、エコヴェロは一般的なビスコースより CO2 排出と水使用が少なくとも50%少なく、EU エコラベルも取得しています。製品になっても繊維を識別できます。環境団体キャノピーのホットボタン報告がビスコース各社の森林調達を毎年評価し、ブランドの選定基準になっています。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "奥地利（兰精）",
+     "en": "Austria (Lenzing)",
+     "ja": "オーストリア（レンチング）"
+    },
+    "note": {
+     "zh": "ECOVERO 品牌方，在欧洲和亚洲工厂生产。",
+     "en": "Owner of the ECOVERO brand, producing in Europe and Asia.",
+     "ja": "エコヴェロのブランド元で、欧州とアジアの工場で生産しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "博拉集团的 Livaeco 同类可追溯粘胶。",
+     "en": "Aditya Birla's Livaeco is a similar traceable viscose.",
+     "ja": "アディティヤ・ビルラのリバエコが同様のトレーサブルなビスコースです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "赛得利、唐山三友等大厂都有 FSC 认证或可追溯粘胶产品线，价格比兰精低。",
+     "en": "Big mills such as Sateri and Tangshan Sanyou have FSC-certified or traceable viscose lines at lower prices than Lenzing.",
+     "ja": "サテリや唐山三友などの大手も FSC 認証やトレーサブルなビスコースを持ち、レンチングより安価です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度尼西亚",
+     "en": "Indonesia",
+     "ja": "インドネシア"
+    },
+    "note": {
+     "zh": "本地人工林木浆一体化的粘胶厂，也在做可追溯产品。",
+     "en": "Integrated mills using local plantation pulp also offer traceable products.",
+     "ja": "地元の植林パルプと一貫生産する工場も、トレーサブルな製品を出しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "和普通人棉一样：凉、软、垂；ECOVERO 本身是消光的，偏哑光。",
+    "en": "Same as regular rayon: cool, soft and drapey. ECOVERO itself tends to have a matte look.",
+    "ja": "普通のレーヨンと同じく、ひんやり柔らかく落ち感があります。"
+   },
+   "look": {
+    "zh": "外观和普通粘胶分不出来，要看吊牌和文件。",
+    "en": "It looks identical to regular viscose, so rely on tags and documents.",
+    "ja": "見た目は普通のビスコースと区別できないので、下げ札と書類で確認します。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt and ignites quickly.",
+     "ja": "縮まず溶けず、すぐに燃えます。"
+    },
+    "flame": {
+     "zh": "黄色火焰烧得快，离火继续烧。",
+     "en": "It burns fast with a yellow flame and keeps burning.",
+     "ja": "黄色い炎で速く燃え、燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "很少的浅灰软灰，一捏就碎。",
+     "en": "A little soft gray ash that crumbles.",
+     "ja": "少量の柔らかい灰で、すぐ崩れます。"
+    }
+   },
+   "other": {
+    "zh": "手感、烧法都分不出真假，只能靠两样：一是兰精的交易凭证（每一环都要有），二是送兰精做纤维识别检测。'用了一点 ECOVERO'和'100% ECOVERO'是两回事，吊牌要求有最低含量。",
+    "en": "Neither hand feel nor burning can prove it. You need Lenzing transaction certificates at every step, or a Lenzing fiber identification test. A little ECOVERO is not the same as 100%, and tags require a minimum content.",
+    "ja": "風合いや燃焼では本物か分かりません。各工程のレンチング取引証明か、レンチングの繊維識別試験が必要です。少し使っただけと100%は別物で、下げ札には最低含有率の条件があります。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 1,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "环保和追溯文件齐全，满足欧美日品牌的可持续要求。",
+    "en": "Full eco and traceability documents meet sustainability requirements of brands in Europe, the US and Japan.",
+    "ja": "環境とトレーサビリティの書類がそろい、欧米や日本ブランドのサステナビリティ要件を満たせます。"
+   },
+   {
+    "zh": "手感和普通人棉一样好，不用改工艺。",
+    "en": "Same nice hand as regular rayon, with no process changes.",
+    "ja": "風合いは普通のレーヨンと同じで、工程を変える必要がありません。"
+   },
+   {
+    "zh": "能挂品牌吊牌，提高售价。",
+    "en": "Branded tags help raise the selling price.",
+    "ja": "ブランドの下げ札を付けて販売価格を上げられます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比普通粘胶贵，还要多一层文件管理。",
+    "en": "Costs more than regular viscose and adds paperwork.",
+    "ja": "普通のビスコースより高く、書類管理も増えます。"
+   },
+   {
+    "zh": "物理性能和普通人棉一样：缩水大、易皱、湿强低。",
+    "en": "Same physical weaknesses as rayon: high shrinkage, wrinkling and low wet strength.",
+    "ja": "物性は普通のレーヨンと同じで、縮み、シワ、湿潤強度の低さは変わりません。"
+   },
+   {
+    "zh": "供应链任何一环掺了普通粘胶，整单都不能挂牌。",
+    "en": "If any step mixes in regular viscose, the whole order loses the right to the tag.",
+    "ja": "どこかで普通のビスコースが混ざると、その注文全体で下げ札が使えなくなります。"
+   }
+  ],
+  "care": {
+   "zh": "和普通人棉一样：冷水轻柔洗、不拧、阴干、中温垫布熨。",
+   "en": "Same as rayon: gentle cold wash, no wringing, shade drying and medium ironing with a cloth.",
+   "ja": "レーヨンと同じく、水で弱水流洗い、絞らず陰干しし、当て布で中温アイロンします。"
+  },
+  "uses": {
+   "zh": "可持续系列的连衣裙、衬衫、T 恤、针织衫、睡衣。",
+   "en": "Dresses, blouses, T-shirts, knits and pajamas in sustainable collections.",
+   "ja": "サステナブルラインのワンピース、ブラウス、Tシャツ、ニット、パジャマに使います。"
+  },
+  "factory": {
+   "zh": "工艺问题和普通人棉一样，先做缩率测试、注意滑脱和整烫极光。额外的是'分开管'：大货纱、布、成衣要和普通粘胶分区存放、单独记账，每次收货都拿兰精交易凭证并存档；客户可能抽成衣送兰精检测，一旦混料，整单作废。",
+   "en": "Process issues are the same as rayon, so test shrinkage and watch seam slippage and pressing shine. The extra step is segregation. Store yarn, fabric and garments apart from regular viscose, keep separate records, and file the Lenzing transaction certificate at each receipt. Buyers may send garments to Lenzing for testing, and any mixing can void the whole order.",
+   "ja": "工程上の注意は普通のレーヨンと同じで、縮み試験、目ずれ、プレスのテカリに気をつけます。追加で必要なのは分別管理です。糸、生地、製品を普通のビスコースと分けて保管・記録し、入荷ごとにレンチングの取引証明を保管します。取引先が製品をレンチングで検査することもあり、混入すれば注文全体が無効になります。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "海关上和普通粘胶短纤一样归 5504，品牌不影响归类；纱 5510、布 5516、针织布 60 章；成衣按 61/62 章。",
+    "en": "Customs treats it like regular viscose staple under 5504; the brand does not change classification. Yarn is 5510, woven fabric 5516 and knit fabric chapter 60. Garments go to chapter 61 or 62.",
+    "ja": "税関上は普通のビスコース短繊維と同じく 5504 で、ブランドは分類に影響しません。糸 5510、織物 5516、編物は第60類、衣料品は第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维来自兰精各厂、印度、中国、印尼；面料和成衣多在中国、土耳其、印度、孟加拉做。",
+    "en": "Fiber comes from Lenzing plants, India, China and Indonesia. Fabrics and garments are mostly made in China, Turkey, India and Bangladesh.",
+    "ja": "繊維はレンチング各工場、インド、中国、インドネシア、生地と製品は主に中国、トルコ、インド、バングラデシュで作られます。"
+   },
+   "importers": {
+    "zh": "欧盟品牌需求最大，因为可持续法规和品牌承诺压力大；美国、日本的可持续系列也在增加。Textile Exchange 统计，人造纤维素纤维约三分之二已用认证或受控原料。",
+    "en": "EU brands are the biggest buyers because of sustainability rules and brand commitments, and sustainable lines in the US and Japan are growing. Textile Exchange reports that about two-thirds of man-made cellulosic fiber already uses certified or controlled feedstock.",
+    "ja": "サステナビリティ規制とブランドの目標がある EU のブランドが最大の買い手で、米国と日本のサステナブルラインも増えています。テキスタイル・エクスチェンジによると、再生セルロース繊維の約3分の2は認証済みまたは管理された原料を使っています。"
+   },
+   "how": {
+    "zh": "直接问面料商要'兰精授权的 ECOVERO 布'，或者让纱厂从兰精买纤维；在兰精系统里登记交易、申请吊牌。也可以选 Canopy 评级好的国产粘胶，成本更低。常配 FSC/PEFC、OEKO-TEX 100、EU Ecolabel。",
+    "en": "Ask fabric suppliers for Lenzing-approved ECOVERO fabric, or have your spinner buy fiber from Lenzing. Register transactions in Lenzing's system and apply for tags. A cheaper option is Chinese viscose from a mill with a good Canopy rating. Common add-ons are FSC or PEFC, OEKO-TEX Standard 100 and the EU Ecolabel.",
+    "ja": "生地メーカーにレンチング認定のエコヴェロ生地を頼むか、紡績工場にレンチングから繊維を買ってもらいます。取引をレンチングのシステムに登録し、下げ札を申請します。より安いのはキャノピー評価の良い中国メーカーのビスコースです。FSC・PEFC、エコテックス100、EU エコラベルもよく求められます。"
+   },
+   "japan": {
+    "zh": "日本品牌的可持续系列会指定 ECOVERO，吊牌写'エコヴェロ™'。组成标签照样写'レーヨン'，不能写成'エコヴェロ'。宣传'环保'要有证据，否则可能被认为违反景品表示法（夸大宣传）。",
+    "en": "Sustainable lines of Japanese brands specify ECOVERO and put エコヴェロ™ on hang tags. The composition label still says レーヨン, not the brand name. Eco claims need evidence, or they may be seen as misleading under Japan's Act against Unjustifiable Premiums and Misleading Representations.",
+    "ja": "日本ブランドのサステナブルラインではエコヴェロを指定し、下げ札に「エコヴェロ™」と書きます。組成表示は「レーヨン」のままで、ブランド名は書けません。環境配慮をうたうには根拠が必要で、なければ景品表示法の優良誤認になるおそれがあります。"
+   }
+  },
+  "jp_label": "レーヨン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户询价",
+     "en": "Buyer inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Can you make this dress with ECOVERO viscose and provide Lenzing tags?",
+    "ja": "このワンピースをエコヴェロで作り、レンチングの下げ札も付けられますか。",
+    "zh": "这款连衣裙能用 ECOVERO 粘胶做，并配兰精吊牌吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明成本",
+     "en": "Factory explains cost",
+     "ja": "工場がコストを説明"
+    },
+    "who": "factory",
+    "en": "Yes, but the fabric costs more, and we need the transaction certificates from each supplier.",
+    "ja": "可能ですが、生地代が上がり、各仕入れ先の取引証明が必要です。",
+    "zh": "可以，但面料会贵一些，而且每家供应商都要出交易凭证。"
+   },
+   {
+    "scene": {
+     "zh": "客户审核",
+     "en": "Buyer audit",
+     "ja": "取引先の監査"
+    },
+    "who": "buyer",
+    "en": "Please keep the ECOVERO fabric separate from regular viscose in your warehouse.",
+    "ja": "倉庫ではエコヴェロの生地を普通のビスコースと分けて保管してください。",
+    "zh": "仓库里请把 ECOVERO 布和普通粘胶分开放。"
+   }
+  ],
+  "pair": [
+   "viscose-rayon",
+   "lyocell-tencel",
+   "recycled-cellulose"
+  ],
+  "sources": [
+   {
+    "title": "Lenzing Annual and Sustainability Report 2025 – Brands",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2025/company/business-model/brands.html"
+   },
+   {
+    "title": "Lenzing Annual and Sustainability Report 2024 – Net-benefit concept",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2024/sustainability/environmental-information/sustainable-innovations/metrics-and-targets/net-benefit-concept.html"
+   },
+   {
+    "title": "Trellis – Fiber giants advance forest-friendly materials (Canopy Hot Button Report)",
+    "url": "https://trellis.net/article/fiber-giants-advance-forest-friendly-materials-canopy-hot-button-report"
+   },
+   {
+    "title": "Textile Exchange – Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "aka"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "soybean-protein",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "大豆蛋白纤维",
+   "en": "Soybean Protein Fiber",
+   "ja": "大豆たんぱく繊維"
+  },
+  "read": {
+   "zh": "dà dòu dàn bái xiān wéi",
+   "en": "/ˈsɔɪ.biːn ˈproʊ.tiːn ˈfaɪ.bər/",
+   "ja": "だいずたんぱくせんい"
+  },
+  "aka": {
+   "zh": "大豆纤维、SPF；营销里常叫'植物羊绒''大豆丝'",
+   "en": "Soy fiber, soy silk, SPF; marketed as 'vegetable cashmere'",
+   "ja": "ソイファイバー、大豆繊維、ソイシルク"
+  },
+  "one": {
+   "zh": "从豆粕提的蛋白和聚乙烯醇等混合纺成的纤维，手感软糯像羊绒。",
+   "en": "A fiber spun from soybean protein mixed with polyvinyl alcohol, with a soft, cashmere-like hand.",
+   "ja": "大豆から取ったたんぱく質をポリビニルアルコールなどと混ぜて紡いだ繊維で、カシミヤのような柔らかさがあります。"
+  },
+  "source": {
+   "zh": "原料是榨油后剩下的豆粕。提取大豆蛋白，和聚乙烯醇（PVA，维纶的原料）混合成纺丝液，湿法纺丝后再做定型处理。中国在 2000 年前后实现工业化。成品里蛋白往往不是主体，PVA 占比不小，具体看厂家。",
+   "en": "It starts from soybean meal left after oil pressing. Protein is extracted and mixed with polyvinyl alcohol, the raw material of vinylon, then wet-spun and set. China industrialized it around 2000. Protein is often not the main part of the fiber, and PVA can make up a large share, depending on the maker.",
+   "ja": "原料は搾油後の大豆かすです。たんぱく質を取り出し、ビニロンの原料であるポリビニルアルコールと混ぜて湿式紡糸し、固定処理をします。中国で2000年前後に工業化されました。たんぱく質が主成分とは限らず、PVA の割合が大きいことも多く、メーカーによって違います。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "大豆蛋白纤维的发源地和几乎唯一的规模化产地，河南、山东、江苏一带。",
+     "en": "Where the fiber was developed and almost the only large-scale source, around Henan, Shandong and Jiangsu.",
+     "ja": "開発地であり、ほぼ唯一の量産地で、河南、山東、江蘇に集まっています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "进口纤维纺混纺纱、做针织品。",
+     "en": "Imports the fiber to spin blended yarns and make knits.",
+     "ja": "繊維を輸入して混紡糸やニット製品を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国",
+     "en": "United States",
+     "ja": "米国"
+    },
+    "note": {
+     "zh": "小众手编线品牌卖'soy silk'线，量很小。",
+     "en": "Small hand-knitting yarn brands sell soy silk yarn in tiny volumes.",
+     "ja": "手編み糸の小さなブランドがソイシルク糸を少量販売しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "软、糯、有点滑，像羊绒和真丝之间；保暖感比棉好一点。",
+    "en": "Soft, plush and slightly slippery, between cashmere and silk, and a little warmer than cotton.",
+    "ja": "柔らかくしっとりして少し滑りがあり、カシミヤとシルクの中間のような感触で、綿より少し暖かいです。"
+   },
+   "look": {
+    "zh": "本色是淡米黄色，光泽柔和像丝；纯白很难做。",
+    "en": "Its natural color is pale beige with a soft silky sheen, and pure white is hard to achieve.",
+    "ja": "原色は淡いベージュで、絹のような柔らかな光沢があり、真っ白にするのは難しいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会收缩、有点熔。",
+     "en": "It shrinks and partly melts near the flame.",
+     "ja": "炎に近づけると縮み、少し溶けます。"
+    },
+    "flame": {
+     "zh": "边缩边烧，火焰不旺，离火可能自熄。",
+     "en": "It burns while shrinking with a weak flame and may go out when removed.",
+     "ja": "縮みながら弱い炎で燃え、火から離すと消えることがあります。"
+    },
+    "smell": {
+     "zh": "有烧毛发（蛋白）的焦味，混着一点化学味。",
+     "en": "A burnt-hair smell from the protein, mixed with a chemical odor.",
+     "ja": "たんぱく質の髪の毛が焦げたようなにおいに、少し化学的なにおいが混じります。"
+    },
+    "ash": {
+     "zh": "黑褐色，有小硬块，能捏碎。",
+     "en": "Dark brown ash with small hard lumps that can be crushed.",
+     "ja": "黒褐色で小さな硬い塊があり、指でつぶせます。"
+    }
+   },
+   "other": {
+    "zh": "烧法只能看出'有蛋白、又有合成成分'，比例看不出。大豆纤维多做混纺（和棉、羊绒、氨纶），成分要送第三方检测，按实测写标签。",
+    "en": "Burning only shows there is protein plus a synthetic part, not the ratio. It is usually blended with cotton, cashmere or spandex, so send it to a third-party lab and label by the test result.",
+    "ja": "燃焼ではたんぱく質と合成成分が含まれることしか分からず、比率は分かりません。綿、カシミヤ、ポリウレタンとの混紡が多いので、第三者機関で試験し、その結果で表示します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 2,
+   "durable": 2,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "手感柔软，像羊绒，价格比羊绒低很多。",
+    "en": "A soft, cashmere-like hand at a much lower price than cashmere.",
+    "ja": "カシミヤのような柔らかさで、カシミヤよりずっと安いです。"
+   },
+   {
+    "zh": "吸湿、透气，贴身舒服。",
+    "en": "Absorbent and breathable, comfortable next to skin.",
+    "ja": "吸湿性と通気性があり、肌に心地よいです。"
+   },
+   {
+    "zh": "'豆粕再利用'的故事好讲。",
+    "en": "The story of reusing soybean waste is easy to tell.",
+    "ja": "大豆かすを再利用したというストーリーが伝えやすいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易起球，耐磨差。",
+    "en": "It pills easily and has poor abrasion resistance.",
+    "ja": "毛玉ができやすく、耐摩耗性が低いです。"
+   },
+   {
+    "zh": "怕湿热：染色、熨烫温度不能高，深黑和纯白都难做。",
+    "en": "It dislikes wet heat, so dyeing and ironing temperatures must stay low, and deep black or pure white are hard.",
+    "ja": "湿熱に弱く、染色やアイロンの温度を上げられないため、濃い黒や真っ白は難しいです。"
+   },
+   {
+    "zh": "供应少、质量不稳，宣传常夸大'天然'。",
+    "en": "Supply is small, quality varies, and 'natural' claims are often exaggerated.",
+    "ja": "供給が少なく品質が安定せず、「天然」が誇張されがちです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下手洗或轻柔档，用中性洗涤剂，平摊阴干；低温熨烫；不能高温烘干。",
+   "en": "Hand wash or use a gentle cycle below 30°C with neutral detergent, dry flat in the shade, iron on low and never tumble dry hot.",
+   "ja": "30℃以下で手洗いか弱水流、中性洗剤を使い、平干しで陰干しします。アイロンは低温、高温の乾燥機は使えません。"
+  },
+  "uses": {
+   "zh": "针织衫、T 恤、内衣、婴童服、围巾、袜子，多为和棉、羊绒的混纺。",
+   "en": "Knit sweaters, T-shirts, underwear, baby clothes, scarves and socks, mostly blended with cotton or cashmere.",
+   "ja": "ニット、Tシャツ、肌着、ベビー服、マフラー、靴下に使い、綿やカシミヤとの混紡がほとんどです。"
+  },
+  "factory": {
+   "zh": "染色温度、熨烫温度要低，按纤维厂给的上限走，超了会发硬、发黄、缩。本色偏黄，浅色和漂白要先打小样确认色差。成衣要做起球测试，不达标就改混纺比例或纱支。标签成分一定按检测报告写，别按供应商口头说的。",
+   "en": "Keep dyeing and pressing temperatures low within the fiber maker's limits, or the fabric hardens, yellows and shrinks. The natural color is yellowish, so test pale shades and bleached whites on small samples first. Run pilling tests on garments, and change the blend or yarn count if they fail. Always write the label from the lab report, not from what the supplier says.",
+   "ja": "染色と仕上げの温度は繊維メーカーの上限内で低く抑えます。超えると硬化、黄変、縮みが出ます。原色が黄色っぽいので、淡色や白は小さいサンプルで色を確認します。製品で毛玉試験をし、不合格なら混率や番手を変えます。表示は仕入れ先の口頭説明ではなく、必ず試験結果で書きます。"
+  },
+  "hs": {
+   "code": "5503",
+   "note": {
+    "zh": "归类看纤维主体：以 PVA 为主的通常按合成短纤 5503 申报；纯再生蛋白纤维才归人造短纤 5504。出口前最好做预归类。纱 5509/5510，成衣按主要成分归 61/62 章。",
+    "en": "Classification depends on the main polymer. PVA-based fiber is usually declared as synthetic staple under 5503, while pure regenerated protein fiber goes to artificial staple 5504. Get an advance ruling before export. Yarn is 5509 or 5510, and garments go to chapter 61 or 62.",
+    "ja": "分類は主成分で決まります。PVA 主体なら合成短繊維 5503、純粋な再生たんぱく繊維なら再生短繊維 5504 です。輸出前に事前教示を取るのが安全です。糸は 5509・5510、衣料品は第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维和纱基本从中国出口。",
+    "en": "Fiber and yarn are exported almost only from China.",
+    "ja": "繊維と糸はほぼ中国から輸出されます。"
+   },
+   "importers": {
+    "zh": "欧美日的天然、环保、婴童小众品牌，以及印度等地的纺纱厂，量都不大。",
+    "en": "Small natural, eco and baby brands in Europe, the US and Japan, plus spinners in places like India, all in small volumes.",
+    "ja": "欧米と日本のナチュラル系、エコ系、ベビー系の小規模ブランドと、インドなどの紡績工場で、量は多くありません。"
+   },
+   "how": {
+    "zh": "国内找纤维厂或纺纱厂直接买纱，展会看上海纱线展（Yarn Expo）。基本要 OEKO-TEX 100。宣传'大豆''植物'要有成分检测支撑。属一般纺织品，无特殊检疫。",
+    "en": "Buy yarn directly from Chinese fiber makers or spinners, and check Yarn Expo Shanghai. OEKO-TEX Standard 100 is basic. Any 'soy' or 'plant-based' claim needs composition test support. It is a normal textile without special quarantine.",
+    "ja": "中国の繊維メーカーや紡績工場から直接糸を買い、上海のヤーンエキスポもチェックします。エコテックス100 は基本です。「大豆」「植物由来」をうたうには組成試験の裏付けが必要です。特別な検疫はありません。"
+   },
+   "japan": {
+    "zh": "日本市场很小众，偶尔用于天然系、婴童或袜子。组成标签怎么写要看纤维实际成分，常见做法是写'分類外繊維（大豆たんぱく繊維）'或按 PVA 等主体成分写，一定先找日本检测机构（如 BOKEN、KAKEN）确认。'植物性 100%'之类说法容易违反景品表示法。",
+    "en": "It is a niche in Japan, used occasionally for natural, baby or sock items. Label wording depends on the actual polymer: one common approach is 分類外繊維（大豆たんぱく繊維）, or labeling by the main polymer such as PVA. Always confirm with a Japanese lab such as BOKEN or KAKEN. Claims like '100% plant-based' can violate Japan's misleading representation rules.",
+    "ja": "日本ではニッチで、ナチュラル系、ベビー、靴下でたまに使われます。表示は実際の成分次第で、「分類外繊維（大豆たんぱく繊維）」とするか、PVA などの主成分で表示します。必ずボーケンやカケンテストなど日本の試験機関に確認してください。「植物性100%」などは景品表示法違反になりやすいです。"
+   }
+  },
+  "jp_label": "分類外繊維（大豆たんぱく繊維）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户问成分",
+     "en": "Buyer asks about content",
+     "ja": "成分の確認"
+    },
+    "who": "buyer",
+    "en": "What is the actual protein content of this soybean fiber?",
+    "ja": "この大豆たんぱく繊維の実際のたんぱく質含有率はどのくらいですか。",
+    "zh": "这个大豆纤维里蛋白实际占多少？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明染色限制",
+     "en": "Factory explains dyeing limits",
+     "ja": "工場が染色の制約を説明"
+    },
+    "who": "factory",
+    "en": "We have to keep the dyeing temperature low, so a deep black is difficult.",
+    "ja": "染色温度を低く抑える必要があるので、濃い黒は難しいです。",
+    "zh": "染色温度必须压低，所以深黑色很难做。"
+   },
+   {
+    "scene": {
+     "zh": "客户确认吊牌文字",
+     "en": "Buyer checks tag wording",
+     "ja": "下げ札の文言確認"
+    },
+    "who": "buyer",
+    "en": "We cannot say one hundred percent plant-based on the tag, so please send the composition test report.",
+    "ja": "下げ札に「植物由来100%」とは書けないので、組成試験の結果を送ってください。",
+    "zh": "吊牌上不能写'100% 植物来源'，请把成分检测报告发过来。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "cashmere",
+   "milk-protein",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "Textile Exchange – Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "source",
+   "producers",
+   "hs",
+   "jp_label",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "milk-protein",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "牛奶蛋白纤维",
+   "en": "Milk Protein Fiber",
+   "ja": "牛乳たんぱく繊維（ミルク繊維）"
+  },
+  "read": {
+   "zh": "niú nǎi dàn bái xiān wéi",
+   "en": "/mɪlk ˈproʊ.tiːn ˈfaɪ.bər/",
+   "ja": "ぎゅうにゅうたんぱくせんい / みるくせんい"
+  },
+  "aka": {
+   "zh": "牛奶丝、牛奶纤维、酪蛋白纤维；日本东洋纺早年的'シノン'是酪蛋白接枝丙烯腈纤维；德国 QMilk 是纯酪蛋白纤维",
+   "en": "Milk silk, casein fiber; Toyobo's former Chinon was a casein-acrylonitrile graft fiber; Germany's QMilk is a pure casein fiber",
+   "ja": "ミルクシルク、カゼイン繊維、東洋紡のシノン（カゼインとアクリロニトリルのグラフト）、ドイツの QMilk"
+  },
+  "one": {
+   "zh": "用牛奶酪蛋白做的纤维，多数是酪蛋白接枝丙烯腈，手感像真丝，产量很小。",
+   "en": "A fiber made from milk casein, usually grafted with acrylonitrile. It feels like silk and is made in very small volumes.",
+   "ja": "牛乳のカゼインから作る繊維で、多くはアクリロニトリルとのグラフトです。シルクのような手触りで、生産量はごくわずかです。"
+  },
+  "source": {
+   "zh": "从脱脂奶或过期牛奶里提取酪蛋白。市面上的'牛奶丝'多是把酪蛋白和丙烯腈接枝共聚后纺丝，蛋白只占一部分；另一路是德国 QMilk 那种几乎纯酪蛋白挤出成纤维。1930 年代意大利就有酪蛋白纤维 Lanital，后来被合成纤维取代。",
+   "en": "Casein is extracted from skim milk or expired milk. Most 'milk silk' on the market is casein graft-copolymerized with acrylonitrile, so protein is only part of it. Another route, used by Germany's QMilk, extrudes almost pure casein into fiber. Italy had a casein fiber called Lanital in the 1930s before synthetics replaced it.",
+   "ja": "脱脂乳や期限切れの牛乳からカゼインを取り出します。市場の「ミルク繊維」の多くはカゼインとアクリロニトリルをグラフト共重合して紡糸したもので、たんぱく質は一部です。ドイツの QMilk のように、ほぼ純粋なカゼインを押し出して繊維にする方法もあります。1930年代のイタリアにはラニタールというカゼイン繊維があり、その後合成繊維に置き換わりました。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "市面上'牛奶丝'纱线的主要来源，多为接枝型，常做混纺。",
+     "en": "The main source of milk silk yarn, mostly the graft type, often blended.",
+     "ja": "ミルク繊維糸の主な供給元で、多くはグラフト型で混紡に使われます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "德国",
+     "en": "Germany",
+     "ja": "ドイツ"
+    },
+    "note": {
+     "zh": "QMilk 用不能食用的牛奶做纯酪蛋白纤维，量小，偏试验性。",
+     "en": "QMilk makes pure casein fiber from non-food milk in small, experimental volumes.",
+     "ja": "QMilk が食用にならない牛乳から純カゼイン繊維を少量生産しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "东洋纺曾量产接枝型'シノン'，现状需向厂家确认。",
+     "en": "Toyobo once mass-produced the graft fiber Chinon; check the current status with the maker.",
+     "ja": "東洋紡がグラフト型のシノンを量産していましたが、現状はメーカーに確認が必要です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、软、细腻，像真丝，比大豆纤维更'滑'一点。",
+    "en": "Smooth, soft and fine like silk, a bit slicker than soybean fiber.",
+    "ja": "なめらかで柔らかくきめ細かく、シルクに似ていて、大豆繊維より少し滑ります。"
+   },
+   "look": {
+    "zh": "本色乳白，光泽柔和；多和棉、羊毛、真丝混纺。",
+    "en": "Milky white with a soft sheen, usually blended with cotton, wool or silk.",
+    "ja": "乳白色で柔らかな光沢があり、綿、ウール、シルクとの混紡が多いです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "接枝型靠近火会收缩、熔。",
+     "en": "The graft type shrinks and melts near the flame.",
+     "ja": "グラフト型は炎に近づけると縮んで溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，冒点黑烟。",
+     "en": "It burns while melting, with some black smoke.",
+     "ja": "溶けながら燃え、少し黒煙が出ます。"
+    },
+    "smell": {
+     "zh": "烧毛发味里带一点刺鼻的化学味。",
+     "en": "A burnt-hair smell with a sharp chemical edge.",
+     "ja": "髪の毛が焦げたにおいに、つんとした化学的なにおいが混じります。"
+    },
+    "ash": {
+     "zh": "黑色不规则硬块。",
+     "en": "A hard, irregular black bead.",
+     "ja": "黒く不規則な硬い塊です。"
+    }
+   },
+   "other": {
+    "zh": "烧法分不出接枝型还是纯酪蛋白，更看不出比例。'牛奶纤维含量'的说法水分很大，进货要求供应商给成分检测报告，最好自己再送一次第三方检测。",
+    "en": "Burning cannot tell graft type from pure casein, let alone the ratio. Claims about milk content are often inflated, so ask for a composition test report and ideally run your own third-party test.",
+    "ja": "燃焼ではグラフト型か純カゼインかも、比率も分かりません。ミルク成分の量は誇張されがちなので、仕入れ先に組成試験の報告書を求め、できれば自社でも第三者試験をします。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "手感像真丝，柔软亲肤。",
+    "en": "Silk-like, soft and gentle on skin.",
+    "ja": "シルクのような手触りで、肌にやさしいです。"
+   },
+   {
+    "zh": "接枝型比纯蛋白纤维结实，好打理。",
+    "en": "The graft type is stronger and easier to care for than pure protein fiber.",
+    "ja": "グラフト型は純たんぱく繊維より丈夫で扱いやすいです。"
+   },
+   {
+    "zh": "'牛奶'概念在营销上有卖点。",
+    "en": "The milk concept sells well in marketing.",
+    "ja": "「ミルク」というコンセプトが販促で売りになります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "产量小、价格高、供应不稳。",
+    "en": "Small output, high price and unstable supply.",
+    "ja": "生産量が少なく高価で、供給が不安定です。"
+   },
+   {
+    "zh": "实际蛋白含量常被夸大，标签和宣传容易出问题。",
+    "en": "Real protein content is often exaggerated, which causes labeling and advertising problems.",
+    "ja": "実際のたんぱく質含有量が誇張されがちで、表示や広告で問題になりやすいです。"
+   },
+   {
+    "zh": "纯酪蛋白型怕湿热、怕碱，耐用性差。",
+    "en": "Pure casein types are sensitive to wet heat and alkali and are less durable.",
+    "ja": "純カゼイン型は湿熱やアルカリに弱く、耐久性が劣ります。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下中性洗涤剂轻柔洗，不用含漂白剂的洗衣粉，平摊阴干，低温熨烫。",
+   "en": "Wash gently below 30°C with neutral detergent, avoid bleach, dry flat in the shade and iron on low.",
+   "ja": "30℃以下で中性洗剤を使い弱水流で洗い、漂白剤入りの洗剤は避け、平干しで陰干しし、低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "内衣、T 恤、针织衫、婴童服、袜子，多为混纺。",
+   "en": "Underwear, T-shirts, knits, baby clothes and socks, mostly in blends.",
+   "ja": "肌着、Tシャツ、ニット、ベビー服、靴下に使い、混紡がほとんどです。"
+  },
+  "factory": {
+   "zh": "先搞清楚是接枝型还是纯蛋白型，两者染色、耐热、耐碱完全不同，按纤维厂给的工艺单走。前处理别用强碱，染色温度按上限控制。成分标签和吊牌说法一定按第三方检测写，含量太低就别在品名里突出'牛奶'。",
+   "en": "First find out whether it is the graft type or pure protein type, because dyeing, heat and alkali resistance are completely different. Follow the fiber maker's process sheet, avoid strong alkali in pretreatment, and keep dyeing temperature within limits. Write labels and tag claims from third-party test results, and do not feature 'milk' in the product name if the content is very low.",
+   "ja": "まずグラフト型か純たんぱく型かを確認します。染色、耐熱性、耐アルカリ性がまったく違うので、繊維メーカーの工程表に従います。前処理で強アルカリを使わず、染色温度は上限内に抑えます。表示と下げ札の文言は第三者試験の結果で書き、含有量が少なければ品名で「ミルク」を強調しないでください。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "纯酪蛋白纤维属人造短纤 5504（54/55 章注释把酪蛋白等天然高分子做的算人造纤维）；接枝丙烯腈型可能按合成纤维 5503 归类，出口前做预归类。成衣按主要成分归 61/62 章。",
+    "en": "Pure casein fiber is an artificial staple under 5504, since the chapter notes count fibers from natural polymers such as casein as artificial. The acrylonitrile graft type may be classified as synthetic under 5503, so get an advance ruling before export. Garments go to chapter 61 or 62 by main fiber.",
+    "ja": "純カゼイン繊維は、カゼインなど天然高分子由来を再生繊維とする類注により再生短繊維 5504 です。アクリロニトリルのグラフト型は合成繊維 5503 とされる可能性があるので、輸出前に事前教示を取ります。衣料品は主な素材で第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纱线主要从中国出口；德国有少量纯酪蛋白纤维。",
+    "en": "Yarn is mainly exported from China, with small amounts of pure casein fiber from Germany.",
+    "ja": "糸は主に中国から輸出され、ドイツから純カゼイン繊維が少量出ています。"
+   },
+   "importers": {
+    "zh": "欧美日的内衣、婴童、天然系小众品牌，量很小。",
+    "en": "Small innerwear, baby and natural-style brands in Europe, the US and Japan, in very small volumes.",
+    "ja": "欧米と日本のインナー、ベビー、ナチュラル系の小規模ブランドで、量はごくわずかです。"
+   },
+   "how": {
+    "zh": "国内找做'牛奶丝'混纺纱的纱厂，上海纱线展能看到。要 OEKO-TEX 100；成品是纤维不是乳制品，一般不需要动物检疫，但最好让纤维厂出说明。宣传'牛奶'要有成分依据。",
+    "en": "Find spinners of milk silk blend yarn in China, for example at Yarn Expo Shanghai. OEKO-TEX Standard 100 is expected. It is a fiber, not a dairy product, so animal quarantine is usually not needed, but get a statement from the fiber maker. Any milk claim must be backed by composition data.",
+    "ja": "中国でミルク繊維混紡糸を作る紡績工場を探し、上海のヤーンエキスポでも見られます。エコテックス100 が求められます。乳製品ではなく繊維なので通常は動物検疫は不要ですが、繊維メーカーの説明書をもらっておきます。「ミルク」をうたうには成分の根拠が必要です。"
+   },
+   "japan": {
+    "zh": "日本市场很小众。组成标签按纤维实际类型写：接枝型过去用'プロミックス'，按现行规程多写成'半合成繊維（プロミックス）'之类，纯酪蛋白型另行判断，一定先找日本检测机构确认。宣传'ミルク配合'要有根据，防景品表示法问题。",
+    "en": "It is a niche in Japan. Label by the actual fiber type: the graft type was once labeled プロミックス and under current rules is typically written like 半合成繊維（プロミックス）, while pure casein needs a separate judgment. Always confirm with a Japanese testing lab. Claims such as 'milk blended' need evidence to avoid misleading representation issues.",
+    "ja": "日本ではニッチな素材です。表示は実際の繊維の種類で決め、グラフト型はかつて「プロミックス」と表示され、現行規程では「半合成繊維（プロミックス）」のように書くのが一般的です。純カゼイン型は別に判断が必要なので、必ず日本の試験機関に確認します。「ミルク配合」とうたうには根拠が必要で、景品表示法に注意します。"
+   }
+  },
+  "jp_label": "半合成繊維（プロミックス）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认类型",
+     "en": "Buyer checks the fiber type",
+     "ja": "繊維の種類を確認"
+    },
+    "who": "buyer",
+    "en": "Is this milk fiber pure casein, or casein grafted with acrylic?",
+    "ja": "このミルク繊維は純粋なカゼインですか、それともアクリルとのグラフトですか。",
+    "zh": "这个牛奶纤维是纯酪蛋白的，还是和腈纶接枝的？"
+   },
+   {
+    "scene": {
+     "zh": "供应商说明起订量",
+     "en": "Supplier explains minimum order",
+     "ja": "仕入れ先が最低ロットを説明"
+    },
+    "who": "supplier",
+    "en": "Supply is small, so the minimum order for this yarn is higher than usual.",
+    "ja": "供給量が少ないので、この糸の最低ロットは通常より大きくなります。",
+    "zh": "货源少，这个纱的起订量比一般的高。"
+   },
+   {
+    "scene": {
+     "zh": "工厂确认标签",
+     "en": "Factory confirms the label",
+     "ja": "工場が表示を確認"
+    },
+    "who": "factory",
+    "en": "We will send the fabric to a third-party lab to confirm the label wording.",
+    "ja": "表示の書き方を確認するため、生地を第三者試験機関に送ります。",
+    "zh": "我们把布送第三方检测，确认标签怎么写。"
+   }
+  ],
+  "pair": [
+   "soybean-protein",
+   "cotton",
+   "mulberry-silk",
+   "acrylic"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "消費者庁 – 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "aka",
+   "source",
+   "producers",
+   "hs",
+   "jp_label",
+   "trade.japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "recycled-cellulose",
+  "kind": "fiber",
+  "group": "regenerated",
+  "name": {
+   "zh": "回收再生纤维素纤维",
+   "en": "Recycled Cellulosic Fiber",
+   "ja": "リサイクルセルロース繊維"
+  },
+  "read": {
+   "zh": "huí shōu zài shēng xiān wéi sù xiān wéi",
+   "en": "/ˌriːˈsaɪ.kəld ˌsɛl.jəˈloʊ.sɪk ˈfaɪ.bər/",
+   "ja": "りさいくるせるろーすせんい"
+  },
+  "aka": {
+   "zh": "旧衣/边角料再生粘胶或莱赛尔；品牌：兰精 REFIBRA™、Circulose®（原 Renewcell）、博拉 Liva Reviva、赛得利 FINEX、芬兰 Infinited Fiber 的 Infinna™",
+   "en": "Textile-to-textile viscose or lyocell; brands include Lenzing REFIBRA™, Circulose® (formerly Renewcell), Birla Liva Reviva, Sateri FINEX and Infinited Fiber's Infinna™",
+   "ja": "繊維から繊維へのリサイクルビスコース・リヨセル。リフィブラ™、サーキュロース®、リバ・リバイバ、ファイネックス、インフィナ™など"
+  },
+  "one": {
+   "zh": "把棉的边角料、旧衣服溶成浆，再做成粘胶或莱赛尔，是'衣服变衣服'的纤维。",
+   "en": "Cotton scraps and old clothes are turned into pulp, then made into viscose or lyocell, so clothes become new fiber.",
+   "ja": "綿の裁断くずや古着をパルプにし、ビスコースやリヨセルに作り直す、服から服への繊維です。"
+  },
+  "source": {
+   "zh": "回收棉布（裁剪边角料、旧衣）先分拣、去扣子拉链、脱色，再做成溶解浆，按比例和木浆混合，走粘胶或莱赛尔工艺纺丝。兰精 2025 年报写 REFIBRA 纤维至少含 20% 回收材料（2023 年报的说法是至少 30%，口径有变）。Textile Exchange 统计 2024 年人造纤维素纤维中回收原料只占约 1.1%，还很少。",
+   "en": "Recycled cotton textiles, such as cutting scraps and used clothes, are sorted, stripped of buttons and zippers, decolored and made into dissolving pulp. This is mixed with wood pulp and spun by the viscose or lyocell process. Lenzing's 2025 report says REFIBRA fibers contain at least 20% recycled material, while its 2023 report said at least 30%, so the basis has changed. Textile Exchange reports that recycled feedstock was only about 1.1% of man-made cellulosic fiber in 2024.",
+   "ja": "綿の裁断くずや古着を選別し、ボタンやファスナーを外して脱色し、溶解パルプにします。それを木材パルプと混ぜ、ビスコース法かリヨセル法で紡糸します。レンチングの2025年報ではリフィブラは再生原料を少なくとも20%含むとされ、2023年報の「少なくとも30%」から表現が変わっています。テキスタイル・エクスチェンジによると、2024年の再生セルロース繊維に占めるリサイクル原料は約1.1%にとどまります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "奥地利",
+     "en": "Austria",
+     "ja": "オーストリア"
+    },
+    "note": {
+     "zh": "兰精 REFIBRA™，有莱赛尔和粘胶两种。",
+     "en": "Lenzing's REFIBRA™, in both lyocell and viscose.",
+     "ja": "レンチングのリフィブラ™で、リヨセルとビスコースの両方があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "瑞典",
+     "en": "Sweden",
+     "ja": "スウェーデン"
+    },
+    "note": {
+     "zh": "Circulose 回收浆；原公司 Renewcell 2024 年 2 月破产，资产后由投资公司 Altor 接手继续做。",
+     "en": "Circulose recycled pulp. The original company Renewcell went bankrupt in February 2024, and the investor Altor took over the assets.",
+     "ja": "サーキュロースのリサイクルパルプです。前身のリニューセルは2024年2月に破産し、投資会社アルトーが資産を引き継ぎました。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "博拉 Liva Reviva，用工业边角料做粘胶。",
+     "en": "Birla's Liva Reviva, viscose made with industrial cutting waste.",
+     "ja": "ビルラのリバ・リバイバで、工業裁断くずからビスコースを作ります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "赛得利 FINEX 等，大厂陆续推回收粘胶，价格较低。",
+     "en": "Sateri's FINEX and other big mills offer recycled viscose at lower prices.",
+     "ja": "サテリのファイネックスなど大手がリサイクルビスコースを出しており、比較的安価です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "芬兰",
+     "en": "Finland",
+     "ja": "フィンランド"
+    },
+    "note": {
+     "zh": "Infinited Fiber 的 Infinna™，在建规模化工厂。",
+     "en": "Infinited Fiber's Infinna™, with a commercial plant under development.",
+     "ja": "インフィニテッド・ファイバーのインフィナ™で、量産工場を計画中です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "和对应的粘胶或莱赛尔差不多；回收比例高的有时略粗、略硬。",
+    "en": "Similar to the matching viscose or lyocell. High recycled content can feel slightly coarser or stiffer.",
+    "ja": "元のビスコースやリヨセルとほぼ同じですが、リサイクル率が高いと少し粗く硬く感じることがあります。"
+   },
+   "look": {
+    "zh": "外观分不出来；有的本色略带灰、带小色点（没完全脱色）。",
+    "en": "It looks the same. Some lots are slightly grayish or have small specks from incomplete decoloring.",
+    "ja": "見た目では区別できません。脱色が不完全で少しグレーがかったり、小さな色点があったりする場合があります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔，很快点着。",
+     "en": "It does not shrink or melt and ignites quickly.",
+     "ja": "縮まず溶けず、すぐに燃えます。"
+    },
+    "flame": {
+     "zh": "黄色火焰烧得快，离火继续烧。",
+     "en": "It burns fast with a yellow flame and keeps burning.",
+     "ja": "黄色い炎で速く燃え、燃え続けます。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "It smells like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "很少的浅灰软灰，一捏就碎。",
+     "en": "A little soft gray ash that crumbles.",
+     "ja": "少量の柔らかい灰で、すぐ崩れます。"
+    }
+   },
+   "other": {
+    "zh": "'回收'两个字看不出来也烧不出来，只能靠证书：纤维厂的交易凭证、GRS 或 RCS 交易证书（TC）。客户要的'回收含量'和纤维厂写的口径（边角料还是旧衣、占比多少）要对上。",
+    "en": "Recycled content cannot be seen or burned out. It is proven only by documents such as the fiber maker's transaction proof and GRS or RCS transaction certificates. Make sure the buyer's recycled content claim matches the fiber maker's basis, such as pre- or post-consumer and the percentage.",
+    "ja": "リサイクルかどうかは見ても燃やしても分からず、繊維メーカーの取引証明や GRS・RCS のトランザクション証明書でしか証明できません。取引先のリサイクル含有率の主張と、メーカーの基準（裁断くずか古着か、何%か）を合わせます。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "满足品牌'回收材料'目标，故事最好讲。",
+    "en": "It meets brand recycled-material targets and has the strongest story.",
+    "ja": "ブランドのリサイクル素材目標を満たし、最も伝えやすいストーリーがあります。"
+   },
+   {
+    "zh": "性能和原生粘胶/莱赛尔接近，工艺不用大改。",
+    "en": "Performance is close to virgin viscose or lyocell, with little process change.",
+    "ja": "性能はバージンのビスコースやリヨセルに近く、工程を大きく変える必要がありません。"
+   },
+   {
+    "zh": "减少木材用量和废料填埋。",
+    "en": "It reduces wood use and textile waste going to landfill.",
+    "ja": "木材使用量と埋め立てられる繊維くずを減らせます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "贵、量少、交期长，供应商可能突然停产（Renewcell 就破产过）。",
+    "en": "It is expensive, scarce and slow, and suppliers can fail suddenly, as Renewcell did.",
+    "ja": "高価で量が少なく納期も長く、リニューセルのように供給元が突然破綻することもあります。"
+   },
+   {
+    "zh": "回收比例通常不高，宣传要说清楚比例。",
+    "en": "Recycled content is usually partial, so claims must state the percentage.",
+    "ja": "リサイクル率は一部であることが多く、表示では比率を明示する必要があります。"
+   },
+   {
+    "zh": "批次间颜色、手感可能有差异。",
+    "en": "Color and hand can vary between lots.",
+    "ja": "ロットごとに色や風合いに差が出ることがあります。"
+   }
+  ],
+  "care": {
+   "zh": "按它的基础纤维洗护：粘胶型照人棉，莱赛尔型照天丝。",
+   "en": "Care follows the base fiber: treat viscose types like rayon and lyocell types like TENCEL.",
+   "ja": "ベースの繊維に合わせます。ビスコース系はレーヨン、リヨセル系はテンセルと同じ扱いです。"
+  },
+  "uses": {
+   "zh": "品牌可持续系列的衬衫、连衣裙、T 恤、牛仔、针织衫。",
+   "en": "Shirts, dresses, T-shirts, denim and knits in brands' sustainable collections.",
+   "ja": "ブランドのサステナブルラインのシャツ、ワンピース、Tシャツ、デニム、ニットに使います。"
+  },
+  "factory": {
+   "zh": "生产工艺按基础纤维走（粘胶型防缩水和滑脱，莱赛尔型防原纤化）。重点是'链条不断'：每个环节都要拿 GRS/RCS 交易证书或纤维厂凭证，工厂自己也要有对应认证才能转证书；回收料和普通料分开存放、分开记账。大货前确认颜色批差，色点多的批次退回。",
+   "en": "Process follows the base fiber: prevent shrinkage and seam slippage for viscose types and fibrillation for lyocell types. The key is an unbroken chain. Each step needs GRS or RCS transaction certificates or fiber maker proof, and your factory needs its own certification to pass certificates on. Store and record recycled and regular materials separately. Check lot-to-lot color before bulk and reject lots with many specks.",
+   "ja": "工程はベースの繊維に合わせ、ビスコース系は縮みと目ずれ、リヨセル系はフィブリル化に注意します。大事なのは証明の連鎖を切らさないことです。各工程で GRS・RCS のトランザクション証明書かメーカーの証明が必要で、自社工場も認証を持っていないと証明を引き継げません。リサイクル材と通常材は分けて保管・記録します。量産前にロット間の色差を確認し、色点の多いロットは返品します。"
+  },
+  "hs": {
+   "code": "5504",
+   "note": {
+    "zh": "纤维按粘胶/莱赛尔短纤归 5504，'回收'不改变归类；回收棉做的溶解浆属浆料（47 章，如 4706），由纤维厂进口；纱 5510、布 5516；成衣按 61/62 章。",
+    "en": "The fiber is classified as viscose or lyocell staple under 5504; being recycled does not change this. Dissolving pulp from recycled cotton is pulp under chapter 47, such as 4706, imported by fiber makers. Yarn is 5510, woven fabric 5516, and garments chapter 61 or 62.",
+    "ja": "繊維はビスコース・リヨセル短繊維として 5504 で、リサイクルでも分類は変わりません。再生綿からの溶解パルプは第47類（4706 など）で、繊維メーカーが輸入します。糸 5510、織物 5516、衣料品は第61類・第62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维：奥地利、印度、中国；回收浆：瑞典、芬兰（在建）；面料多在中国、土耳其、葡萄牙、印度做。",
+    "en": "Fiber comes from Austria, India and China, and recycled pulp from Sweden and, in future, Finland. Fabrics are mostly made in China, Turkey, Portugal and India.",
+    "ja": "繊維はオーストリア、インド、中国、リサイクルパルプはスウェーデンと今後のフィンランドです。生地は主に中国、トルコ、ポルトガル、インドで作られます。"
+   },
+   "importers": {
+    "zh": "欧盟品牌需求最大：欧盟纺织品战略、生产者责任延伸（EPR）和生态设计规则都在推回收含量；美国、日本大品牌也有回收材料目标。",
+    "en": "EU brands lead demand, pushed by the EU textile strategy, extended producer responsibility and ecodesign rules. Large brands in the US and Japan also have recycled-material targets.",
+    "ja": "EU の繊維戦略、拡大生産者責任（EPR）、エコデザイン規則がリサイクル材の使用を後押ししており、EU ブランドの需要が最大です。米国や日本の大手ブランドにもリサイクル素材の目標があります。"
+   },
+   "how": {
+    "zh": "直接联系纤维厂（兰精、博拉、赛得利等）要指定面料商名单，或通过品牌指定供应链下单；工厂要做 GRS 或 RCS 认证才能出具交易证书。还常配 OEKO-TEX 100、FSC（木浆部分）。旧衣原料不进中国（中国禁止进口旧衣），回收浆由纤维厂自己进口。",
+    "en": "Contact fiber makers such as Lenzing, Birla or Sateri for their nominated fabric mills, or order through a brand's nominated supply chain. Your factory needs GRS or RCS certification to issue transaction certificates. OEKO-TEX Standard 100 and FSC for the wood portion are also common. Used clothing cannot be imported into China, so fiber makers import the recycled pulp themselves.",
+    "ja": "レンチング、ビルラ、サテリなどの繊維メーカーに指定生地メーカーを紹介してもらうか、ブランドの指定サプライチェーンで発注します。トランザクション証明書を出すには自社工場で GRS か RCS の認証が必要です。エコテックス100 や木材部分の FSC もよく求められます。中国は古着の輸入を禁止しているので、リサイクルパルプは繊維メーカーが自ら輸入します。"
+   },
+   "japan": {
+    "zh": "日本大品牌的可持续系列开始用 REFIBRA、Circulose 等，吊牌写回收比例。组成标签按基础纤维写：粘胶型写'レーヨン'，莱赛尔型写'再生繊維（リヨセル）'，'リサイクル'只能写在吊牌或品名里。比例说清楚，防景品表示法问题。",
+    "en": "Sustainable lines of large Japanese brands are starting to use REFIBRA and Circulose, with recycled percentages on tags. The composition label follows the base fiber: レーヨン for viscose types and 再生繊維（リヨセル） for lyocell types. The word recycled belongs on hang tags or in the product name. State percentages clearly to avoid misleading representation issues.",
+    "ja": "日本の大手ブランドのサステナブルラインでリフィブラやサーキュロースが使われ始め、下げ札にリサイクル率を書きます。組成表示はベースの繊維で、ビスコース系は「レーヨン」、リヨセル系は「再生繊維（リヨセル）」です。「リサイクル」は下げ札や品名に書きます。景品表示法対策として比率を明記します。"
+   }
+  },
+  "jp_label": "レーヨン（リヨセル系は 再生繊維（リヨセル））",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户询价",
+     "en": "Buyer inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "We need a recycled cellulosic fabric with at least twenty percent recycled content and a transaction certificate.",
+    "ja": "リサイクル率20%以上で、トランザクション証明書が出せるリサイクルセルロース生地が必要です。",
+    "zh": "我们要回收含量至少 20%、能出交易证书的回收纤维素面料。"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明认证",
+     "en": "Factory explains certification",
+     "ja": "工場が認証を説明"
+    },
+    "who": "factory",
+    "en": "Our factory is GRS certified, so we can pass the certificate through to the garments.",
+    "ja": "当社は GRS 認証を持っているので、製品まで証明書を引き継げます。",
+    "zh": "我们厂有 GRS 认证，可以把证书一路转到成衣。"
+   },
+   {
+    "scene": {
+     "zh": "供应商报交期",
+     "en": "Supplier gives lead time",
+     "ja": "仕入れ先が納期を回答"
+    },
+    "who": "supplier",
+    "en": "The recycled pulp is limited, so the lead time is longer than regular viscose.",
+    "ja": "リサイクルパルプの量が限られているので、普通のビスコースより納期が長くなります。",
+    "zh": "回收浆量有限，交期比普通粘胶长。"
+   }
+  ],
+  "pair": [
+   "viscose-rayon",
+   "lyocell-tencel",
+   "ecovero",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Lenzing Annual and Sustainability Report 2025 – Brands",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2025/company/business-model/brands.html"
+   },
+   {
+    "title": "Lenzing Annual and Sustainability Report 2023 – Circular economy practices",
+    "url": "https://reports.lenzing.com/annual-and-sustainability-report/2023/sustainability/environmental-information/resource-use-and-circular-economy/impact-risk-and-opportunity-management/circular-economy-practices.html"
+   },
+   {
+    "title": "FashionUnited – Altor rescues textile recycling company Renewcell",
+    "url": "https://fashionunited.com/executive/report/altor-rescues-textile-recycling-company-renewcell/2024060460178"
+   },
+   {
+    "title": "Textile Exchange – Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "aka",
+   "producers",
+   "trade.exporters",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ }
+]

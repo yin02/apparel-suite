@@ -1,0 +1,2004 @@
+{
+ "steps": [
+  {
+   "id": "contract-pi",
+   "order": 1,
+   "seg": "origin",
+   "name": {
+    "zh": "签合同 / 形式发票（PI）",
+    "en": "Contract / proforma invoice (PI)",
+    "ja": "契約・プロフォーマインボイス"
+   },
+   "one": {
+    "zh": "把品名、数量、单价、贸易术语、交期、目的港、付款方式写进 PI，客户回签或付定金才算定。",
+    "en": "Put item, qty, unit price, Incoterm, delivery date, destination port and payment terms on the PI; it's firm only when the buyer countersigns or pays the deposit.",
+    "ja": "品名・数量・単価・貿易条件・納期・仕向港・決済条件を PI に記載し、客先の署名か前受金で確定。"
+   },
+   "who": {
+    "zh": "工厂业务 / 跟单；日本单常是商社下订单（注文書）",
+    "en": "Factory sales / merchandiser; Japanese orders often come via a trading house purchase order",
+    "ja": "工場の営業・担当者。日本向けは商社の注文書が多い"
+   },
+   "docs": [
+    {
+     "zh": "形式发票 PI / 销售合同",
+     "en": "Proforma invoice / sales contract",
+     "ja": "プロフォーマインボイス・売買契約書"
+    },
+    {
+     "zh": "客户订单（PO / 注文書）",
+     "en": "Buyer's purchase order",
+     "ja": "注文書（PO）"
+    }
+   ],
+   "time": {
+    "zh": "一般 1–3 天来回确认；大货交期从确认 PI 起算",
+    "en": "Usually 1–3 days of back-and-forth; lead time counts from PI confirmation",
+    "ja": "確認は通常 1〜3 日。納期は PI 確定日から起算"
+   },
+   "pitfall": [
+    {
+     "zh": "贸易术语只写「FOB」不写港口：要写成「FOB Shanghai」「CIF Tokyo」，不然运费保险谁出会吵",
+     "en": "Writing just 'FOB' without a port — write 'FOB Shanghai' / 'CIF Tokyo', or freight/insurance will be disputed",
+     "ja": "「FOB」だけで港名なし→「FOB Shanghai」「CIF Tokyo」と港まで書く"
+    },
+    {
+     "zh": "PI 上的品名、单价以后要和发票、报关单一致，别随手改",
+     "en": "Description and price on the PI must later match the invoice and export declaration — don't change them casually",
+     "ja": "PI の品名・単価は後のインボイス・輸出申告と一致させる"
+    },
+    {
+     "zh": "日本客户要 RCEP 原产地证、检针证明的，签合同时就写进去",
+     "en": "If the Japanese buyer needs an RCEP C/O or needle-detection certificate, put it in the contract up front",
+     "ja": "RCEP 原産地証明書・検針証明が必要なら契約時に明記"
+    }
+   ],
+   "sources": [
+    {
+     "title": "税関 RCEP 協定 原産性を証明する書類",
+     "url": "https://www.customs.go.jp/roo/origin/rcep3.html"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "booking",
+   "order": 2,
+   "seg": "export",
+   "name": {
+    "zh": "订舱",
+    "en": "Booking",
+    "ja": "ブッキング"
+   },
+   "one": {
+    "zh": "货好前 1–2 周把件数、毛重、体积给货代订舱，拿到订舱确认（SO）上的船名、截关时间。",
+    "en": "1–2 weeks before cargo-ready, give cartons, gross weight and CBM to the forwarder; get the booking confirmation (S/O) with vessel and cut-off.",
+    "ja": "出荷 1〜2 週間前にケース数・総重量・容積をフォワーダーに伝えてブッキング、S/O で本船名とカット日を確認。"
+   },
+   "who": {
+    "zh": "FOB：客户指定货代；CIF/CFR：工厂自己找货代或船公司",
+    "en": "FOB: buyer's nominated forwarder; CIF/CFR: factory books its own forwarder or carrier",
+    "ja": "FOB は客先指定フォワーダー、CIF/CFR は工場が手配"
+   },
+   "docs": [
+    {
+     "zh": "托书 / 订舱委托（Booking request）",
+     "en": "Booking request / shipping instruction",
+     "ja": "ブッキング依頼書"
+    },
+    {
+     "zh": "订舱确认 / 进仓单（S/O）",
+     "en": "Booking confirmation / shipping order (S/O)",
+     "ja": "ブッキング確認書（S/O）"
+    }
+   ],
+   "time": {
+    "zh": "一般提前 1–2 周订；旺季和日本黄金周、盂兰盆、新年前要提前 2 周以上",
+    "en": "Usually 1–2 weeks ahead; 2+ weeks before peak season and Japan's Golden Week, Obon and New Year",
+    "ja": "通常 1〜2 週間前。繁忙期や GW・お盆・年末年始前は 2 週間以上前"
+   },
+   "pitfall": [
+    {
+     "zh": "只看开船日不看截关日：截关一般比开船早 1–3 天，过了就甩到下一班（常常晚一周）",
+     "en": "Watching sailing date but not cut-off: cut-off is usually 1–3 days before ETD; miss it and you roll to the next sailing (often +1 week)",
+     "ja": "出港日だけ見てカット日を見落とす→次の便（約 1 週間遅れ）"
+    },
+    {
+     "zh": "散货（拼柜）还有进仓截止时间，比整柜更早",
+     "en": "LCL has a CFS receiving cut-off, earlier than FCL",
+     "ja": "LCL は CFS 搬入締切があり FCL より早い"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sino-Shipping: China to Japan Shipping Calendar (cut-offs, holidays)",
+     "url": "https://www.sino-shipping.com/china-to-japan-shipping-calendar/"
+    }
+   ],
+   "unverified": [
+    "time",
+    "pitfall[0]：截关比开船早 1–3 天为行业一般说法，未找到船公司统一规定"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "trucking-loading",
+   "order": 3,
+   "seg": "origin",
+   "name": {
+    "zh": "拖车装柜 / 送仓进港",
+    "en": "Trucking, container stuffing / CFS delivery",
+    "ja": "ドレージ・バンニング／CFS 搬入"
+   },
+   "one": {
+    "zh": "整柜：拖车提空柜到厂装柜、打封条、拉回码头；拼柜：把货送到货代指定仓库。",
+    "en": "FCL: truck picks up an empty box, stuffs it at the factory, seals it and returns it to the terminal; LCL: deliver cartons to the forwarder's CFS.",
+    "ja": "FCL は空コンテナを工場でバンニングしシールして CY へ搬入。LCL はフォワーダー指定の CFS へ搬入。"
+   },
+   "who": {
+    "zh": "工厂仓管装货；车队 / 货代安排拖车",
+    "en": "Factory warehouse loads; trucking company / forwarder arranges the truck",
+    "ja": "工場倉庫が積込み、ドレージはフォワーダー手配"
+   },
+   "docs": [
+    {
+     "zh": "装箱单（P/L）",
+     "en": "Packing list",
+     "ja": "パッキングリスト"
+    },
+    {
+     "zh": "设备交接单、封条号",
+     "en": "Equipment interchange receipt, seal number",
+     "ja": "機器受渡証（EIR）・シール番号"
+    },
+    {
+     "zh": "进仓单（拼柜）",
+     "en": "CFS delivery note (LCL)",
+     "ja": "CFS 搬入票（LCL）"
+    }
+   ],
+   "time": {
+    "zh": "装一个 40 尺柜一般半天；要在截港（重柜进港截止）之前进港",
+    "en": "Stuffing a 40' usually takes half a day; gate-in must be before the CY cut-off",
+    "ja": "40ft のバンニングは通常半日。CY カットまでに搬入"
+   },
+   "pitfall": [
+    {
+     "zh": "装柜前后要拍：空柜、半柜、满柜、封条号，箱数当场点清",
+     "en": "Photograph empty / half / full container and seal no.; count cartons on the spot",
+     "ja": "空・半分・満載・シール番号を撮影し、ケース数をその場で照合"
+    },
+    {
+     "zh": "纸箱外唛要和装箱单、发票的箱号一致，日本客户会对箱号",
+     "en": "Carton marks must match the P/L and invoice carton numbers; Japanese buyers check C/Nos.",
+     "ja": "ケースマークと P/L・インボイスの C/No. を一致させる"
+    }
+   ],
+   "sources": [
+    {
+     "title": "Sino-Shipping: China to Japan Shipping Calendar (cut-offs, holidays)",
+     "url": "https://www.sino-shipping.com/china-to-japan-shipping-calendar/"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "export-declaration",
+   "order": 4,
+   "seg": "export",
+   "name": {
+    "zh": "出口报关（单一窗口）",
+    "en": "Export customs declaration (Single Window)",
+    "ja": "輸出通関（シングルウィンドウ）"
+   },
+   "one": {
+    "zh": "报关行凭发票、装箱单、报关委托书，在「单一窗口」录入报关单；要在货进监管区后、装船 24 小时以前申报。",
+    "en": "The broker files the declaration on China's Single Window with invoice, packing list and power of attorney — after cargo enters the customs area and at least 24 hours before loading.",
+    "ja": "通関業者がインボイス・P/L・委任状をもとにシングルウィンドウで申告。貨物が税関監督区域に搬入後、積込み 24 時間前までに申告。"
+   },
+   "who": {
+    "zh": "报关行（多数工厂委托）或有报关资质的工厂自己报",
+    "en": "Customs broker (most factories delegate) or a factory registered to self-declare",
+    "ja": "通関業者（多くは委託）、または登録済みの工場が自社申告"
+   },
+   "docs": [
+    {
+     "zh": "出口货物报关单（电子数据）",
+     "en": "Export goods declaration (electronic)",
+     "ja": "輸出申告書（電子データ）"
+    },
+    {
+     "zh": "商业发票、装箱单",
+     "en": "Commercial invoice, packing list",
+     "ja": "インボイス・パッキングリスト"
+    },
+    {
+     "zh": "代理报关委托书",
+     "en": "Customs brokerage power of attorney",
+     "ja": "通関委任状"
+    },
+    {
+     "zh": "申报要素（成分、针织/梭织、男女款、品牌等）",
+     "en": "Declaration elements (fibre content, knit/woven, men's/women's, brand…)",
+     "ja": "申告要素（組成・ニット/布帛・メンズ/レディース・ブランド等）"
+    }
+   ],
+   "time": {
+    "zh": "一般在截关前 1–2 天申报；经批准可在货物运入监管场所前 3 日内提前申报",
+    "en": "Usually filed 1–2 days before cut-off; with approval, advance filing is allowed within 3 days before cargo enters the customs site",
+    "ja": "通常カット 1〜2 日前に申告。承認があれば搬入前 3 日以内の事前申告も可"
+   },
+   "pitfall": [
+    {
+     "zh": "报关单品名、数量、金额和发票、装箱单不一致→查验或退单，赶不上船",
+     "en": "Mismatch of description/qty/value between declaration and invoice/P/L → inspection or rejection, missing the vessel",
+     "ja": "申告と書類の不一致→検査・差戻しで本船に間に合わない"
+    },
+    {
+     "zh": "要退税的，必须用自己公司名义报关（或拿到《代理出口货物证明》），别借别人抬头",
+     "en": "If you want the export rebate, declare in your own company's name (or obtain the agency export certificate) — don't borrow someone else's name",
+     "ja": "輸出還付を受けるなら自社名義で申告（または代理輸出証明を取得）"
+    },
+    {
+     "zh": "HS 编码按针织（61 章）/梭织（62 章）归对，归错影响退税和对方关税",
+     "en": "Classify HS correctly as knit (Ch. 61) or woven (Ch. 62); errors affect rebate and import duty",
+     "ja": "HS はニット（61 類）・布帛（62 類）を正しく分類"
+    }
+   ],
+   "sources": [
+    {
+     "title": "海关进出口货物申报管理规定（2018 年第六次修正文本，第五、八、十八条）",
+     "url": "https://www.fadada.com/article/Basics-014944"
+    },
+    {
+     "title": "中国国际贸易单一窗口",
+     "url": "https://www.singlewindow.cn/"
+    },
+    {
+     "title": "国家税务总局公告 2026 年第 5 号《出口业务增值税和消费税退（免）税管理办法》（江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12065.html"
+    }
+   ],
+   "unverified": [
+    "time 前半句「截关前 1–2 天」为行业一般做法"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "inspection-co",
+   "order": 5,
+   "seg": "export",
+   "name": {
+    "zh": "商检 / 原产地证",
+    "en": "Inspection / certificate of origin",
+    "ja": "検査・原産地証明書"
+   },
+   "one": {
+    "zh": "服装一般不用出口法检；但日本客户要 RCEP 原产地证的，要在单一窗口向海关或贸促会申请。",
+    "en": "Garments generally don't need mandatory export inspection, but if the Japanese buyer wants an RCEP C/O, apply to Customs or CCPIT via the Single Window.",
+    "ja": "衣料品は通常輸出法定検査不要。日本の客先が RCEP 原産地証明書を求める場合はシングルウィンドウで税関または貿促会に申請。"
+   },
+   "who": {
+    "zh": "工厂 / 报关行申请原产地证；客户指定的第三方验货另约",
+    "en": "Factory / broker applies for the C/O; buyer-nominated third-party inspection is booked separately",
+    "ja": "原産地証明は工場・通関業者が申請。客先指定の第三者検品は別途手配"
+   },
+   "docs": [
+    {
+     "zh": "原产地证书（RCEP / 一般原产地证 / FORM E 等）",
+     "en": "Certificate of origin (RCEP / general / Form E…)",
+     "ja": "原産地証明書（RCEP・一般・FORM E 等）"
+    },
+    {
+     "zh": "客户验货报告 / 放行通知",
+     "en": "Buyer inspection report / release",
+     "ja": "検品報告・出荷許可"
+    }
+   ],
+   "time": {
+    "zh": "原产地证一般 1–2 个工作日审核，审核通过后可在单一窗口自助打印",
+    "en": "C/O review usually 1–2 working days; after approval it can be self-printed on the Single Window",
+    "ja": "原産地証明の審査は通常 1〜2 営業日、承認後シングルウィンドウで自己印刷可"
+   },
+   "pitfall": [
+    {
+     "zh": "是否法检以当时的 HS 编码监管条件为准，报关前让报关行查一下",
+     "en": "Whether inspection applies depends on the current supervision conditions for the HS code — ask the broker to check before filing",
+     "ja": "法定検査の要否は HS の監督条件で確認"
+    },
+    {
+     "zh": "RCEP 证要货物符合原产地规则（服装一般看裁剪缝制在哪国），面料来源也可能被问",
+     "en": "RCEP C/O requires meeting rules of origin (for garments usually where cut & sewn); fabric origin may also be asked",
+     "ja": "RCEP は原産地規則を満たす必要（衣料は通常裁断・縫製国）"
+    },
+    {
+     "zh": "日本那边货值（课税价格合计）20 万日元以下可以不交原产地证",
+     "en": "In Japan, C/O submission can be omitted if total dutiable value is ¥200,000 or less",
+     "ja": "日本では課税価格合計 20 万円以下なら原産地証明の提出省略可"
+    }
+   ],
+   "sources": [
+    {
+     "title": "中华人民共和国海关进出口货物原产地证书管理规定（2024，中国政府网）",
+     "url": "https://www.gov.cn/zhengce/202408/content_6967207.htm"
+    },
+    {
+     "title": "中国日报：上海关区开出首份 RCEP 印尼原产地证书（单一窗口申请、自助打印）",
+     "url": "https://cn.chinadaily.com.cn/a/202301/04/WS63b4ec7aa3102ada8b229995.html"
+    },
+    {
+     "title": "税関 RCEP 協定 原産性を証明する書類",
+     "url": "https://www.customs.go.jp/roo/origin/rcep3.html"
+    },
+    {
+     "title": "海关总署公告 2019 年第 220 号 调整必须实施检验的进出口商品目录（香港工贸署转载）",
+     "url": "https://www.tid.gov.hk/english/aboutus/tradecircular/cic/asia/2019/files/ci2019958a.pdf"
+    }
+   ],
+   "unverified": [
+    "one：服装当前是否完全不在出口法检目录内，只找到 2019 年第 220 号（取消成人服装等进口检验）等旧公告，未核到最新目录",
+    "time：1–2 个工作日审核"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "release-loading",
+   "order": 6,
+   "seg": "export",
+   "name": {
+    "zh": "海关放行、装船",
+    "en": "Customs release & loading",
+    "ja": "輸出許可・船積み"
+   },
+   "one": {
+    "zh": "海关放行后码头才让重柜上船；船公司要在装船 24 小时前向海关报预配舱单。",
+    "en": "The terminal loads the box only after customs release; the carrier must file the pre-loading manifest 24 hours before loading.",
+    "ja": "税関の輸出許可後に本船へ積込み。船会社は積込み 24 時間前に予備マニフェストを税関へ提出。"
+   },
+   "who": {
+    "zh": "海关放行 → 码头装船；船公司 / 货代报舱单",
+    "en": "Customs releases → terminal loads; carrier / forwarder files manifest",
+    "ja": "税関許可→ターミナルが積込み、船会社・フォワーダーがマニフェスト提出"
+   },
+   "docs": [
+    {
+     "zh": "放行信息（报关单放行回执）",
+     "en": "Release notice (declaration release receipt)",
+     "ja": "輸出許可通知"
+    },
+    {
+     "zh": "预配舱单",
+     "en": "Pre-loading manifest",
+     "ja": "予備マニフェスト（積荷目録）"
+    }
+   ],
+   "time": {
+    "zh": "没被查验一般当天到 1 天放行；被查验多 1–3 天",
+    "en": "Without inspection usually same day to 1 day; inspection adds 1–3 days",
+    "ja": "検査なしなら通常当日〜1 日、検査ありで 1〜3 日追加"
+   },
+   "pitfall": [
+    {
+     "zh": "被抽中查验要开箱，箱内货物和申报对不上会被扣",
+     "en": "If selected, the box is opened; goods not matching the declaration get held",
+     "ja": "検査対象になれば開封、申告と不一致なら留め置き"
+    },
+    {
+     "zh": "放行晚了赶不上船＝甩柜，下一班的费用和延误要先说清谁承担",
+     "en": "Late release = rolled container; agree who pays extra cost and delay",
+     "ja": "許可が遅れるとロールオーバー、費用負担を事前に決める"
+    }
+   ],
+   "sources": [
+    {
+     "title": "SMBC (CHINA) NEWS 海关总署公告 2017 年第 56 号 水空运舱单监管调整（中文转载）",
+     "url": "https://www.smbc.co.jp/hojin/international/global_information/resources/pdf/smbccnrep_org089.pdf"
+    },
+    {
+     "title": "海关进出口货物申报管理规定（2018 年第六次修正文本，第五、八、十八条）",
+     "url": "https://www.fadada.com/article/Basics-014944"
+    }
+   ],
+   "unverified": [
+    "time：放行/查验天数为一般经验，非官方数据"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "bill-of-lading",
+   "order": 7,
+   "seg": "export",
+   "name": {
+    "zh": "确认提单、拿提单",
+    "en": "Confirm and obtain the B/L",
+    "ja": "B/L 確認・受領"
+   },
+   "one": {
+    "zh": "开船前核对提单草稿（收货人、通知人、品名、件数、毛重、唛头），开船后付清运杂费拿正本或电放。",
+    "en": "Before sailing check the draft B/L (consignee, notify party, description, packages, gross weight, marks); after sailing pay charges and get originals or a telex release.",
+    "ja": "出港前に B/L ドラフト（荷受人・通知先・品名・個数・総重量・マーク）を確認、出港後に費用を払い原本またはサレンダーへ。"
+   },
+   "who": {
+    "zh": "货代 / 船公司签发；工厂或跟单核对",
+    "en": "Forwarder / carrier issues; factory or merchandiser checks",
+    "ja": "フォワーダー・船会社が発行、工場が確認"
+   },
+   "docs": [
+    {
+     "zh": "提单草稿 / 正本提单（一般三份正本）",
+     "en": "Draft B/L / original B/L (usually 3 originals)",
+     "ja": "B/L ドラフト・オリジナル B/L（通常 3 通）"
+    },
+    {
+     "zh": "海运单（SWB）",
+     "en": "Sea waybill",
+     "ja": "海上運送状（SWB）"
+    }
+   ],
+   "time": {
+    "zh": "一般开船后 1–3 天出正本",
+    "en": "Originals usually issued 1–3 days after sailing",
+    "ja": "原本は通常出港後 1〜3 日"
+   },
+   "pitfall": [
+    {
+     "zh": "L/C 单子的提单内容要和信用证一字不差，否则不符点扣钱",
+     "en": "Under L/C, the B/L must match the credit exactly or you get discrepancy fees",
+     "ja": "L/C 取引では B/L を L/C と完全一致させる、さもないとディスクレ"
+    },
+    {
+     "zh": "正本发出后再改单要收改单费，草稿一定要客户也确认",
+     "en": "Amending after originals are issued costs a fee; get the buyer to confirm the draft too",
+     "ja": "原本発行後の訂正は有料、ドラフトは客先にも確認"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "release-docs",
+   "order": 8,
+   "seg": "export",
+   "name": {
+    "zh": "寄单 / 电放",
+    "en": "Send documents / telex release",
+    "ja": "書類送付・サレンダー"
+   },
+   "one": {
+    "zh": "中国→日本船程短，货常比快递单据先到，所以多用电放（サレンダー）或海运单；收到全款前别电放。",
+    "en": "China→Japan voyages are short and cargo often arrives before couriered documents, so telex release (surrender) or sea waybill is common — don't release before full payment.",
+    "ja": "中国→日本は航海が短く書類より貨物が先着するため、サレンダーや SWB が一般的。全額入金前にサレンダーしない。"
+   },
+   "who": {
+    "zh": "工厂通知货代电放；或快递正本给客户 / 银行（L/C、D/P）",
+    "en": "Factory instructs the forwarder to telex-release; or courier originals to the buyer / bank (L/C, D/P)",
+    "ja": "工場がフォワーダーにサレンダー指示、または原本を客先・銀行へ送付（L/C・D/P）"
+   },
+   "docs": [
+    {
+     "zh": "电放保函 / 电放申请",
+     "en": "Telex release request / letter of indemnity",
+     "ja": "サレンダー依頼書"
+    },
+    {
+     "zh": "盖 SURRENDERED 章的提单副本",
+     "en": "B/L copy stamped SURRENDERED",
+     "ja": "SURRENDERED 印付き B/L コピー"
+    },
+    {
+     "zh": "全套单据（发票、装箱单、原产地证、提单）",
+     "en": "Full document set (invoice, P/L, C/O, B/L)",
+     "ja": "船積書類一式（インボイス・P/L・原産地証明・B/L）"
+    }
+   ],
+   "time": {
+    "zh": "电放一般当天办完；快递单据到日本一般 2–4 天",
+    "en": "Telex release is usually same-day; courier to Japan usually 2–4 days",
+    "ja": "サレンダーは通常即日、日本への書類郵送は通常 2〜4 日"
+   },
+   "pitfall": [
+    {
+     "zh": "电放后正本提单就失去物权凭证作用，L/C、D/P、D/A 原则上不适合电放",
+     "en": "After surrender the B/L no longer works as a title document; L/C, D/P and D/A are generally unsuitable",
+     "ja": "サレンダー後の B/L は有価証券機能を失う。L/C・D/P・D/A には原則不向き"
+    },
+    {
+     "zh": "FOB 下起运港费用没结清，货代可能拒绝电放，日本那边就提不了货",
+     "en": "Under FOB, unpaid origin charges can make the forwarder refuse surrender, so Japan can't pick up",
+     "ja": "FOB で積地費用未精算だとサレンダーが止まることがある"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ocean",
+   "order": 9,
+   "seg": "main",
+   "name": {
+    "zh": "海运（起运港→目的港）",
+    "en": "Ocean transit (POL → POD)",
+    "ja": "海上輸送（積地→揚地）"
+   },
+   "one": {
+    "zh": "上海/宁波→东京、大阪一般 2–4 天；→洛杉矶一般两周上下。到港前船公司发到货通知。",
+    "en": "Shanghai/Ningbo → Tokyo or Osaka is generally 2–4 days; → Los Angeles generally around two weeks. The carrier sends an arrival notice before arrival.",
+    "ja": "上海・寧波→東京・大阪は一般に 2〜4 日、→ロサンゼルスは一般に 2 週間前後。到着前に船会社から到着案内（A/N）。"
+   },
+   "who": {
+    "zh": "船公司运输；货代跟踪船期",
+    "en": "Carrier carries; forwarder tracks the vessel",
+    "ja": "船会社が輸送、フォワーダーが動静を追跡"
+   },
+   "docs": [
+    {
+     "zh": "到货通知（Arrival Notice）",
+     "en": "Arrival notice",
+     "ja": "到着案内（A/N）"
+    }
+   ],
+   "time": {
+    "zh": "对日港到港一般 2–4 天（拼柜加上拆装一般一周左右）；对美西一般约 2 周，快船 11–12 天",
+    "en": "Japan port-to-port generally 2–4 days (LCL with consolidation about a week); US West Coast generally ~2 weeks, express ~11–12 days",
+    "ja": "日本向け港間は一般に 2〜4 日（LCL は約 1 週間）。米西岸は一般に約 2 週間"
+   },
+   "pitfall": [
+    {
+     "zh": "「航程 3 天」不等于 3 天到客户：加上截关、报关、到港清关、派送，门到门对日一般要 1–2 周",
+     "en": "'3-day voyage' ≠ 3 days to the buyer: with cut-off, clearance and delivery, door-to-door to Japan is generally 1–2 weeks",
+     "ja": "航海 3 日でも、カット・通関・配送込みで日本向けドアtoドアは一般に 1〜2 週間"
+    },
+    {
+     "zh": "跳港、甩船、台风都会延误，交期要留余量",
+     "en": "Port omissions, rollovers and typhoons cause delays — leave buffer",
+     "ja": "抜港・ロールオーバー・台風で遅延、納期に余裕を"
+    }
+   ],
+   "sources": [
+    {
+     "title": "exfreight: Shipping from China to Japan (transit times)",
+     "url": "https://www.exfreight.com/shipping-from-china-to-japan/"
+    },
+    {
+     "title": "Fluent Cargo: Shanghai → Tokyo route",
+     "url": "https://fluentcargo.com/routes/shanghai-cn/tokyo-jp"
+    },
+    {
+     "title": "LOGISTICS TODAY：SITC 上海—京浜航路改編（上海→川崎 4 日）",
+     "url": "https://www.logi-today.com/53970/amp"
+    },
+    {
+     "title": "DP World: Shipping from China to the United States",
+     "url": "https://www.dpworld.com/en/freight-routes/china-to-united-states"
+    }
+   ],
+   "unverified": [
+    "one/time：上海/宁波→东京/大阪/洛杉矶航程未能打开船公司官方船期表核实，2–4 天出自货代页面、SITC 上海→川崎 4 天出自旧新闻，洛杉矶约 2 周与快船 11–12 天出自货代/搜索摘要，均为「一般」说法",
+    "pitfall[0] 门到门 1–2 周"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "import-japan",
+   "order": 10,
+   "seg": "import",
+   "name": {
+    "zh": "日本进口通关",
+    "en": "Japan import customs clearance",
+    "ja": "日本の輸入通関"
+   },
+   "one": {
+    "zh": "货进保税区后，日本的通关业者通过 NACCS 做輸入申告，审查/查验、交关税和消费税后拿到輸入許可才能提货。",
+    "en": "After the cargo enters a bonded area, the Japanese customs broker files the import declaration via NACCS; after examination and paying duty and consumption tax, import permission is granted and cargo can be collected.",
+    "ja": "貨物が保税地域に搬入後、通関業者が NACCS で輸入申告、審査・検査と関税・消費税の納付を経て輸入許可、引取り。"
+   },
+   "who": {
+    "zh": "日本进口商 / 商社委托的通关业者（乙仲）",
+    "en": "Customs broker appointed by the Japanese importer / trading house",
+    "ja": "輸入者・商社が依頼する通関業者（乙仲）"
+   },
+   "docs": [
+    {
+     "zh": "輸入（納税）申告书",
+     "en": "Import (and tax) declaration",
+     "ja": "輸入（納税）申告書"
+    },
+    {
+     "zh": "发票（仕入書）、装箱单（包装明細書）",
+     "en": "Invoice, packing list",
+     "ja": "仕入書（インボイス）・包装明細書"
+    },
+    {
+     "zh": "提单 / 海运单（或电放）",
+     "en": "B/L / sea waybill (or surrender)",
+     "ja": "B/L・SWB（またはサレンダー）"
+    },
+    {
+     "zh": "运费、保险费明细；要协定税率时附原产地证",
+     "en": "Freight/insurance statements; C/O if claiming a preferential rate",
+     "ja": "運賃・保険料明細、EPA 税率なら原産地証明書"
+    }
+   ],
+   "time": {
+    "zh": "资料齐全、不查验的一般当天到 1–2 天",
+    "en": "With complete documents and no exam, generally same day to 1–2 days",
+    "ja": "書類が揃い検査なしなら一般に当日〜1〜2 日"
+   },
+   "pitfall": [
+    {
+     "zh": "发票上品名写太粗（只写 T-shirt）：日本要成分、针织/梭织、男女，工厂发票就要写清",
+     "en": "Too vague a description (just 'T-shirt'): Japan needs fibre, knit/woven, men's/women's — write it on your invoice",
+     "ja": "品名が粗い→組成・ニット/布帛・男女別をインボイスに明記"
+    },
+    {
+     "zh": "RCEP 证没随单寄到或有错，进口商只能按普通税率交税",
+     "en": "If the RCEP C/O is missing or wrong, the importer pays the general rate",
+     "ja": "RCEP 原産地証明の不備で一般税率適用に"
+    },
+    {
+     "zh": "其他法令要的许可（如标签以外的特殊品类）要在輸入許可前办好",
+     "en": "Other-law permits must be obtained before import permission",
+     "ja": "他法令の許可は輸入許可前に取得"
+    }
+   ],
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1101 輸入通関手続の概要",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1101_jr.htm"
+    },
+    {
+     "title": "税関 カスタムスアンサー 1102 貨物到着から貨物引取までの流れ",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1102_jr.htm"
+    },
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    },
+    {
+     "title": "JETRO 輸入通関の目的と手続きの流れ：日本",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010137.html"
+    },
+    {
+     "title": "税関 RCEP 協定 原産性を証明する書類",
+     "url": "https://www.customs.go.jp/roo/origin/rcep3.html"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "import-us",
+   "order": 11,
+   "seg": "import",
+   "name": {
+    "zh": "美国进口：ISF 10+2 与清关",
+    "en": "US import: ISF 10+2 and entry",
+    "ja": "米国輸入：ISF 10+2 と通関"
+   },
+   "one": {
+    "zh": "去美国的海运货，美国进口方要在起运港装船 24 小时前报 ISF（卖方、买方、制造商、原产国、HTS 等）；晚报或报错可能被罚。",
+    "en": "For US-bound ocean cargo, the US importer must file ISF (seller, buyer, manufacturer, country of origin, HTS…) 24 hours before lading at the foreign port; late or inaccurate filing can draw liquidated damages.",
+    "ja": "米国向け海上貨物は、輸入者が積地での本船積込み 24 時間前までに ISF（売主・買主・製造者・原産国・HTS 等）を提出。遅延・誤りは損害賠償金の対象。"
+   },
+   "who": {
+    "zh": "美国进口商 / 其报关行（customs broker）报 ISF；工厂提供制造商名址、装柜地址",
+    "en": "US importer / its customs broker files ISF; factory supplies manufacturer name/address and stuffing location",
+    "ja": "米国輸入者・ブローカーが提出、工場は製造者名・住所・バンニング場所を提供"
+   },
+   "docs": [
+    {
+     "zh": "ISF（Importer Security Filing）",
+     "en": "Importer Security Filing",
+     "ja": "ISF（輸入者セキュリティ申告）"
+    },
+    {
+     "zh": "商业发票、装箱单、提单",
+     "en": "Commercial invoice, packing list, B/L",
+     "ja": "インボイス・P/L・B/L"
+    }
+   ],
+   "time": {
+    "zh": "ISF 截止：起运港装船前 24 小时；装柜地点和拼箱人可晚到抵美前 24 小时",
+    "en": "ISF deadline: 24h before lading at origin; stuffing location and consolidator by 24h before US arrival",
+    "ja": "ISF 期限：積込み 24 時間前。バンニング場所と混載業者は米国到着 24 時間前まで"
+   },
+   "pitfall": [
+    {
+     "zh": "工厂迟迟不给制造商地址、装柜地址，客户 ISF 报不出来，船就开不了",
+     "en": "If the factory delays manufacturer and stuffing addresses, the buyer can't file ISF",
+     "ja": "工場が住所情報を出さないと ISF が出せない"
+    },
+    {
+     "zh": "每次晚报 / 报错 CBP 可索赔 5,000 美元（可减免）",
+     "en": "CBP may claim $5,000 per late/inaccurate ISF (mitigable)",
+     "ja": "遅延・誤りごとに最大 5,000 ドルの請求（減額あり）"
+    },
+    {
+     "zh": "美国对华关税变动多，税率以 USITC HTS 和 CBP 最新公告为准（详见 markets.json）",
+     "en": "US tariffs on China change often — check USITC HTS and latest CBP notices (see markets.json)",
+     "ja": "対中関税は変動が多い、最新の HTS・CBP で確認"
+    }
+   ],
+   "sources": [
+    {
+     "title": "19 CFR § 149.2 Importer Security Filing — timing (Cornell LII)",
+     "url": "https://www.law.cornell.edu/cfr/text/19/149.2"
+    },
+    {
+     "title": "Akin Gump: CBP Issues Mitigation Guidelines for ISF Liquidated Damages",
+     "url": "https://www.akingump.com/en/insights/alerts/importer-security-and-carrier-filings-update-cbp-issues-broad-mitigation-guidelines-for"
+    }
+   ],
+   "unverified": [
+    "pitfall[1]：5,000 美元出自 Akin Gump 对 CBP 2009 指南的转述，CBP 原文未打开"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "delivery",
+   "order": 12,
+   "seg": "delivery",
+   "name": {
+    "zh": "提货派送、拆柜入仓",
+    "en": "Pickup, devanning & warehouse delivery",
+    "ja": "引取り・デバンニング・倉庫搬入"
+   },
+   "one": {
+    "zh": "輸入許可后凭 D/O 从码头提柜，送到客户仓库拆柜（デバンニング）、点数入库。",
+    "en": "After import permission, collect the box from the terminal with the D/O, deliver to the buyer's warehouse, devan and count into stock.",
+    "ja": "輸入許可後、D/O でコンテナを引き取り、客先倉庫でデバンニング・検数して入庫。"
+   },
+   "who": {
+    "zh": "进口商的货代 / 陆运公司 / 仓库",
+    "en": "Importer's forwarder / trucker / warehouse",
+    "ja": "輸入側フォワーダー・ドレージ業者・倉庫"
+   },
+   "docs": [
+    {
+     "zh": "提货单（D/O）",
+     "en": "Delivery order",
+     "ja": "荷渡指図書（D/O）"
+    },
+    {
+     "zh": "装箱单（对箱数）",
+     "en": "Packing list (to check cartons)",
+     "ja": "パッキングリスト（ケース数照合）"
+    }
+   ],
+   "time": {
+    "zh": "日本港口到市内仓库一般 1–2 天",
+    "en": "Japan port to city warehouse generally 1–2 days",
+    "ja": "港から都市部倉庫まで一般に 1〜2 日"
+   },
+   "pitfall": [
+    {
+     "zh": "免费堆存期过了就有滞港费 / 滞箱费，单据晚到最容易产生",
+     "en": "After free time, demurrage/detention accrues — most often caused by late documents",
+     "ja": "フリータイム超過でデマレージ・ディテンション、書類遅れが主因"
+    },
+    {
+     "zh": "拆柜发现短少、湿损要当场拍照记录，回头找工厂索赔",
+     "en": "Shortage or water damage at devanning is photographed on the spot and claimed back to the factory",
+     "ja": "デバン時の不足・濡損はその場で記録し工場へクレーム"
+    }
+   ],
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1102 貨物到着から貨物引取までの流れ",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1102_jr.htm"
+    },
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    }
+   ],
+   "unverified": [
+    "time"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "collection",
+   "order": 13,
+   "seg": "after",
+   "name": {
+    "zh": "收汇",
+    "en": "Collecting payment",
+    "ja": "代金回収"
+   },
+   "one": {
+    "zh": "按 PI 的付款方式收尾款；要退税的出口，原则上报关出口次年 4 月 30 日前要收齐外汇。",
+    "en": "Collect the balance per the PI's payment terms; for rebate-claimed exports, proceeds should in principle be received by 30 April of the year after export.",
+    "ja": "PI の決済条件どおり残金を回収。還付を受ける輸出は原則、輸出翌年 4 月 30 日までに入金が必要。"
+   },
+   "who": {
+    "zh": "工厂财务 / 业务；银行",
+    "en": "Factory finance / sales; bank",
+    "ja": "工場の経理・営業、銀行"
+   },
+   "docs": [
+    {
+     "zh": "银行收汇水单 / 结汇记录",
+     "en": "Bank receipt / FX settlement record",
+     "ja": "入金通知・為替決済記録"
+    },
+    {
+     "zh": "L/C 或 D/P 下的全套单据",
+     "en": "Full document set under L/C or D/P",
+     "ja": "L/C・D/P の船積書類一式"
+    }
+   ],
+   "time": {
+    "zh": "T/T 尾款一般见提单副本或到港前付；合同约定收汇日晚于次年 4/30 的，最晚不超过报关出口之日起 36 个月",
+    "en": "T/T balance usually against B/L copy or before arrival; if the contract sets a later date than next 30 April, no later than 36 months from export",
+    "ja": "T/T 残金は通常 B/L コピー受領時か到着前。契約上それより遅い場合も輸出日から 36 か月以内"
+   },
+   "pitfall": [
+    {
+     "zh": "没收到尾款就电放＝货款没保障",
+     "en": "Telex-releasing before the balance is paid leaves you unsecured",
+     "ja": "残金前のサレンダーは回収リスク大"
+    },
+    {
+     "zh": "次年 4/30 前没收汇又不属于视同收汇的，已退税款要冲减交回",
+     "en": "If not collected by next 30 April and not deemed-collected, rebate already received must be reversed",
+     "ja": "期限までに未入金で例外にも当たらなければ、還付額を戻入"
+    }
+   ],
+   "sources": [
+    {
+     "title": "国家税务总局公告 2026 年第 5 号《出口业务增值税和消费税退（免）税管理办法》（江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12065.html"
+    },
+    {
+     "title": "财政部 税务总局关于出口业务增值税和消费税政策的公告（2026 年第 11 号，江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12064.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    }
+   ],
+   "unverified": [
+    "time 前半句 T/T 付款节点为行业一般做法"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "export-rebate",
+   "order": 14,
+   "seg": "after",
+   "name": {
+    "zh": "出口退税申报",
+    "en": "Export VAT rebate filing",
+    "ja": "輸出還付（増値税）申告"
+   },
+   "one": {
+    "zh": "报关出口次月起到次年 4 月 30 日前的增值税申报期内，凭报关单、出口发票等申报退（免）税；退税率查「退税率文库」。",
+    "en": "From the month after export until 30 April next year, file the VAT refund/exemption with the export declaration, export invoice etc. during VAT filing periods; check the rate in the STA rebate-rate database.",
+    "ja": "輸出翌月から翌年 4 月 30 日までの増値税申告期に、輸出申告書・輸出インボイス等で還付申告。還付率は税務総局の「退税率文庫」で確認。"
+   },
+   "who": {
+    "zh": "工厂财务（生产企业免抵退）；外贸公司（凭增值税专用发票退税）",
+    "en": "Factory finance (manufacturer exemption-credit-refund); trading company (refund on VAT special invoices)",
+    "ja": "工場経理（生産企業の免抵退）、貿易会社（増値税専用インボイスで還付）"
+   },
+   "docs": [
+    {
+     "zh": "出口货物报关单（或《代理出口货物证明》）",
+     "en": "Export declaration (or agency export certificate)",
+     "ja": "輸出申告書（または代理輸出証明）"
+    },
+    {
+     "zh": "出口发票",
+     "en": "Export invoice",
+     "ja": "輸出インボイス（発票）"
+    },
+    {
+     "zh": "增值税专用发票（外贸企业）",
+     "en": "VAT special invoices (trading companies)",
+     "ja": "増値税専用発票（貿易会社）"
+    }
+   ],
+   "time": {
+    "zh": "正常期限：次年 4 月 30 日前；逾期但在报关出口之日起 36 个月内，可附收汇材料补报；超期视同内销要交税",
+    "en": "Normal deadline: 30 April next year; after that, up to 36 months from export with collection evidence; beyond that it's treated as a domestic sale and taxed",
+    "ja": "通常期限は翌年 4 月 30 日、以後は輸出日から 36 か月以内なら入金資料付きで申告可、超過は国内販売とみなし課税"
+   },
+   "pitfall": [
+    {
+     "zh": "2026-01-01 起按税务总局公告 2026 年第 5 号新办法办，老的 2012 年第 24 号已废止",
+     "en": "From 2026-01-01 the new STA Announcement 2026 No. 5 applies; the old 2012 No. 24 is repealed",
+     "ja": "2026-01-01 から税務総局公告 2026 年第 5 号が適用、旧 2012 年第 24 号は廃止"
+    },
+    {
+     "zh": "报关单上的经营单位、品名、数量要和发票对得上，否则税务不受理",
+     "en": "Declarant, description and quantity must match the invoices or the tax office won't accept",
+     "ja": "申告書と発票の名義・品名・数量が一致しないと受理されない"
+    },
+    {
+     "zh": "服装具体退税率会调整，以退税率文库为准，不要用旧数字报价",
+     "en": "Garment rebate rates change — use the rate database, not old figures, when quoting",
+     "ja": "衣料品の還付率は変更あり、最新の文庫で確認"
+    }
+   ],
+   "sources": [
+    {
+     "title": "国家税务总局公告 2026 年第 5 号《出口业务增值税和消费税退（免）税管理办法》（江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12065.html"
+    },
+    {
+     "title": "财政部 税务总局关于出口业务增值税和消费税政策的公告（2026 年第 11 号，江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12064.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  }
+ ],
+ "documents": [
+  {
+   "id": "proforma-invoice",
+   "name": {
+    "zh": "形式发票（PI）",
+    "en": "Proforma invoice (PI)",
+    "ja": "プロフォーマインボイス"
+   },
+   "who": {
+    "zh": "工厂出，客户回签",
+    "en": "Factory issues, buyer countersigns",
+    "ja": "工場発行、客先が署名"
+   },
+   "what": {
+    "zh": "品名款号、颜色尺码、数量、单价、总价、贸易术语+港口、交期、付款方式、银行账户",
+    "en": "Style/description, colour/size, qty, unit price, total, Incoterm + port, delivery, payment terms, bank account",
+    "ja": "品名・品番・色サイズ・数量・単価・総額・貿易条件+港・納期・決済条件・口座"
+   },
+   "watch": {
+    "zh": "银行账户一旦写定不要邮件里随便改，客户收到「改账户」邮件要电话核实",
+    "en": "Don't change bank details by email; buyers should verify any 'new account' email by phone",
+    "ja": "口座変更はメールだけで行わない、電話で確認"
+   },
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    }
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "commercial-invoice",
+   "name": {
+    "zh": "商业发票",
+    "en": "Commercial invoice",
+    "ja": "コマーシャルインボイス（仕入書）"
+   },
+   "who": {
+    "zh": "工厂 / 出口方出",
+    "en": "Factory / exporter issues",
+    "ja": "工場・輸出者が発行"
+   },
+   "what": {
+    "zh": "卖方买方、发票号日期、唛头、品名（成分+针织/梭织+男女款）、HS、数量、单价、总价、贸易术语、原产国",
+    "en": "Seller/buyer, invoice no./date, marks, description (fibre + knit/woven + gender), HS, qty, unit price, total, Incoterm, origin",
+    "ja": "売主・買主、番号・日付、マーク、品名（組成・ニット/布帛・男女）、HS、数量・単価・総額、貿易条件、原産国"
+   },
+   "watch": {
+    "zh": "中国报关、日本輸入申告都用它，金额和品名要和报关单、装箱单、提单一致；不写低价",
+    "en": "Used for both Chinese export and Japanese import declarations — value and description must match declaration, P/L and B/L; never undervalue",
+    "ja": "中国輸出・日本輸入の両方で使用、申告・P/L・B/L と一致させ、過少申告しない"
+   },
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    },
+    {
+     "title": "海关进出口货物申报管理规定（2018 年第六次修正文本，第五、八、十八条）",
+     "url": "https://www.fadada.com/article/Basics-014944"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "packing-list",
+   "name": {
+    "zh": "装箱单",
+    "en": "Packing list",
+    "ja": "パッキングリスト（包装明細書）"
+   },
+   "who": {
+    "zh": "工厂出",
+    "en": "Factory issues",
+    "ja": "工場が発行"
+   },
+   "what": {
+    "zh": "箱号（C/No.）、每箱款号颜色尺码件数、净重、毛重、外箱尺寸、总体积（CBM）",
+    "en": "Carton nos., style/colour/size/qty per carton, net & gross weight, carton dimensions, total CBM",
+    "ja": "C/No.、ケースごとの品番・色・サイズ・数量、N.W.・G.W.、外箱寸法、総容積"
+   },
+   "watch": {
+    "zh": "订舱、装柜、报关、日本拆柜入库都看它；总箱数、总毛重要和提单一致",
+    "en": "Used at booking, stuffing, declaration and devanning in Japan; total cartons and G.W. must match the B/L",
+    "ja": "ブッキング・バンニング・通関・デバンで使用、総ケース数・総重量を B/L と一致"
+   },
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "export-declaration",
+   "name": {
+    "zh": "出口货物报关单",
+    "en": "Export goods declaration",
+    "ja": "輸出申告書（中国）"
+   },
+   "who": {
+    "zh": "报关行在单一窗口录入，以发货人名义申报",
+    "en": "Broker enters it on the Single Window in the shipper's name",
+    "ja": "通関業者がシングルウィンドウで荷主名義により申告"
+   },
+   "what": {
+    "zh": "境内发货人、境外收货人、运输方式、提运单号、HS 编码、申报要素、数量、成交方式（FOB/CIF）、总价、原产国、目的国",
+    "en": "Domestic shipper, overseas consignee, transport mode, B/L no., HS code, declaration elements, qty, transaction terms, value, origin, destination",
+    "ja": "国内荷送人、海外荷受人、輸送手段、B/L 番号、HS、申告要素、数量、取引条件、価格、原産国、仕向国"
+   },
+   "watch": {
+    "zh": "电子报关单与纸质有同等法律效力；它是退税的核心凭证，申报主体要用自己公司",
+    "en": "The electronic declaration has the same legal force as paper; it's the key rebate document, so declare in your own company's name",
+    "ja": "電子申告書は紙と同等の効力、還付の中核書類なので自社名義で"
+   },
+   "sources": [
+    {
+     "title": "海关进出口货物申报管理规定（2018 年第六次修正文本，第五、八、十八条）",
+     "url": "https://www.fadada.com/article/Basics-014944"
+    },
+    {
+     "title": "中国国际贸易单一窗口",
+     "url": "https://www.singlewindow.cn/"
+    },
+    {
+     "title": "国家税务总局公告 2026 年第 5 号《出口业务增值税和消费税退（免）税管理办法》（江苏税务转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12065.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "ocean-bl",
+   "name": {
+    "zh": "海运提单（正本 B/L）",
+    "en": "Ocean bill of lading (original)",
+    "ja": "船荷証券（オリジナル B/L）"
+   },
+   "who": {
+    "zh": "船公司或货代（House B/L）签发",
+    "en": "Issued by the carrier or forwarder (house B/L)",
+    "ja": "船会社またはフォワーダー（ハウス B/L）が発行"
+   },
+   "what": {
+    "zh": "托运人、收货人（记名或 TO ORDER）、通知人、船名航次、装卸港、柜号封条号、件数毛重体积、运费预付/到付、签发日（装船日）",
+    "en": "Shipper, consignee (named or TO ORDER), notify party, vessel/voyage, POL/POD, container/seal nos., packages/G.W./CBM, freight prepaid/collect, on-board date",
+    "ja": "荷送人・荷受人（記名/指図式）・通知先・船名航海番号・積揚港・コンテナ/シール番号・個数重量容積・運賃元払/着払・船積日"
+   },
+   "watch": {
+    "zh": "正本是物权凭证，谁拿正本谁提货；三份正本一份提货其余作废，要全套寄",
+    "en": "Originals are title documents — whoever holds one can take delivery; send the full set",
+    "ja": "原本は有価証券、全通をまとめて送付"
+   },
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "surrendered-bl",
+   "name": {
+    "zh": "电放提单",
+    "en": "Surrendered B/L (telex release)",
+    "ja": "サレンダード B/L（元地回収 B/L）"
+   },
+   "who": {
+    "zh": "发货人申请，船公司 / 货代在起运港收回正本后通知目的港",
+    "en": "Shipper requests; carrier/forwarder retrieves originals at origin and notifies destination",
+    "ja": "荷送人依頼で運送人が積地で原本回収、仕向地へ連絡"
+   },
+   "what": {
+    "zh": "正本上盖 SURRENDERED / TELEX RELEASE 章，发货人拿一份副本给客户；收货人凭身份付费换 D/O 提货",
+    "en": "Originals stamped SURRENDERED / TELEX RELEASE; shipper sends a copy to the buyer; consignee pays charges and gets the D/O",
+    "ja": "原本に SURRENDERED・TELEX RELEASE 印、コピーを客先へ。荷受人は費用を払い D/O を受領"
+   },
+   "watch": {
+    "zh": "不是一种提单，电放后失去物权凭证作用；收全款后再电放",
+    "en": "Not a type of B/L — it loses title function once surrendered; release only after full payment",
+    "ja": "B/L の一種ではなく有価証券機能を失う、全額入金後に"
+   },
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "sea-waybill",
+   "name": {
+    "zh": "海运单（SWB）",
+    "en": "Sea waybill (SWB)",
+    "ja": "海上運送状（SWB）"
+   },
+   "who": {
+    "zh": "船公司 / 货代签发",
+    "en": "Issued by carrier / forwarder",
+    "ja": "船会社・フォワーダーが発行"
+   },
+   "what": {
+    "zh": "内容同提单，但收货人必须记名；不是物权凭证，收货人付费即可换 D/O",
+    "en": "Like a B/L but consignee must be named; not a title document — consignee gets the D/O on paying charges",
+    "ja": "B/L と同様の記載だが荷受人は記名、有価証券ではなく費用支払で D/O"
+   },
+   "watch": {
+    "zh": "适合老客户、已收款或集团内交易；没收款前用它等于放货",
+    "en": "Suits regular customers, prepaid or intra-group trades; using it before payment is like releasing goods",
+    "ja": "常連・前払い・グループ内向き。未入金なら貨物を渡すのと同じ"
+   },
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "air-waybill",
+   "name": {
+    "zh": "空运单（AWB）",
+    "en": "Air waybill (AWB)",
+    "ja": "航空運送状（AWB）"
+   },
+   "who": {
+    "zh": "航空公司（主单 MAWB）/ 货代（分单 HAWB）",
+    "en": "Airline (master MAWB) / forwarder (house HAWB)",
+    "ja": "航空会社（MAWB）・フォワーダー（HAWB）"
+   },
+   "what": {
+    "zh": "运单号、发货人收货人、起降机场、件数、实际重量和计费重量、品名",
+    "en": "AWB no., shipper/consignee, airports, pieces, actual and chargeable weight, description",
+    "ja": "AWB 番号、荷送人・荷受人、空港、個数、実重量・賃率重量、品名"
+   },
+   "watch": {
+    "zh": "不是物权凭证，货到就交给运单上的收货人；赶交期补寄样品、小批量常用",
+    "en": "Not a title document — goods go to the named consignee; used for urgent top-ups and small lots",
+    "ja": "有価証券ではなく記名荷受人に引渡し。急ぎの追加・小口で使用"
+   },
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "co-rcep",
+   "name": {
+    "zh": "RCEP 原产地证书",
+    "en": "RCEP certificate of origin",
+    "ja": "RCEP 原産地証明書"
+   },
+   "who": {
+    "zh": "出口方在单一窗口申请，海关或贸促会签发，可自助打印",
+    "en": "Exporter applies on the Single Window; issued by Customs or CCPIT; self-print available",
+    "ja": "輸出者がシングルウィンドウで申請、税関または貿促会が発給、自己印刷可"
+   },
+   "what": {
+    "zh": "出口商、生产商、进口商、运输信息、品名、HS（6 位）、原产地标准、发票号、签证机构签章",
+    "en": "Exporter, producer, importer, transport details, description, HS (6-digit), origin criterion, invoice no., issuing body stamp",
+    "ja": "輸出者・生産者・輸入者・輸送情報・品名・HS 6 桁・原産地基準・インボイス番号・発給機関印"
+   },
+   "watch": {
+    "zh": "日本进口商靠它享受 RCEP 协定税率；日本那边课税价格合计 20 万日元以下可省提交；对中国货，日本 RCEP 的出口商自主申告目前不能用",
+    "en": "The Japanese importer uses it for the RCEP rate; can be omitted if dutiable value ≤ ¥200,000; exporter self-declaration under RCEP isn't available for Chinese goods into Japan for now",
+    "ja": "日本で RCEP 税率を受けるのに必要。課税価格 20 万円以下は省略可。中国産品は輸出者自己申告不可（現時点）"
+   },
+   "sources": [
+    {
+     "title": "中华人民共和国海关进出口货物原产地证书管理规定（2024，中国政府网）",
+     "url": "https://www.gov.cn/zhengce/202408/content_6967207.htm"
+    },
+    {
+     "title": "中国日报：上海关区开出首份 RCEP 印尼原产地证书（单一窗口申请、自助打印）",
+     "url": "https://cn.chinadaily.com.cn/a/202301/04/WS63b4ec7aa3102ada8b229995.html"
+    },
+    {
+     "title": "税関 RCEP 協定 原産性を証明する書類",
+     "url": "https://www.customs.go.jp/roo/origin/rcep3.html"
+    },
+    {
+     "title": "経済産業省 RCEP 協定 輸出者・生産者自己申告について（対象国の注記）",
+     "url": "https://www.meti.go.jp/policy/external_economy/trade_control/boekikanri/download/gensanchi/rcep_kr_jikoshinkoku.pdf"
+    }
+   ],
+   "unverified": [
+    "watch：「中国货不能用输出者自主申告」出自搜索摘要，METI PDF 原文未打开"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "co-general",
+   "name": {
+    "zh": "一般原产地证 / 其他协定原产地证（如 FORM E）",
+    "en": "Non-preferential C/O / other FTA certificates (e.g. Form E)",
+    "ja": "一般原産地証明書・その他協定の原産地証明（FORM E 等）"
+   },
+   "who": {
+    "zh": "海关或贸促会签发",
+    "en": "Issued by Customs or CCPIT",
+    "ja": "税関または貿促会が発給"
+   },
+   "what": {
+    "zh": "证明货物原产中国；FORM E 用于中国—东盟自贸协定，其他市场按客户要求",
+    "en": "Proves Chinese origin; Form E is for the China–ASEAN FTA; others per buyer request",
+    "ja": "中国原産の証明、FORM E は中国・ASEAN FTA 用"
+   },
+   "watch": {
+    "zh": "一般原产地证不能拿来享受协定税率；要哪种证先问客户，别申请错",
+    "en": "A non-preferential C/O doesn't give FTA rates; ask the buyer which one before applying",
+    "ja": "一般原産地証明では協定税率は不可、種類を客先に確認"
+   },
+   "sources": [
+    {
+     "title": "中华人民共和国海关进出口货物原产地证书管理规定（2024，中国政府网）",
+     "url": "https://www.gov.cn/zhengce/202408/content_6967207.htm"
+    }
+   ],
+   "unverified": [
+    "what：FORM E 对应中国—东盟自贸协定为常识性说法，本次未打开专门出处"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "insurance-policy",
+   "name": {
+    "zh": "保险单",
+    "en": "Insurance policy / certificate",
+    "ja": "保険証券"
+   },
+   "who": {
+    "zh": "CIF / CIP 下卖方向保险公司投保；FOB 下一般买方自己保",
+    "en": "Seller insures under CIF/CIP; under FOB the buyer usually insures",
+    "ja": "CIF・CIP は売主が付保、FOB は通常買主"
+   },
+   "what": {
+    "zh": "被保险人、保险金额、险别、船名航次、起讫港、理赔代理",
+    "en": "Insured, sum insured, coverage, vessel/voyage, from/to, claims agent",
+    "ja": "被保険者・保険金額・条件・船名・区間・クレーム代理店"
+   },
+   "watch": {
+    "zh": "L/C 一般要求按发票金额 110% 投保、险别照信用证写；签发日不能晚于提单日",
+    "en": "L/C usually requires 110% of invoice value and the stated coverage; date not later than the B/L date",
+    "ja": "L/C では通常インボイス額の 110%、日付は B/L 日以前"
+   },
+   "sources": [],
+   "unverified": [
+    "watch：110% 与日期要求为行业一般做法（UCP600/Incoterms 原文本次未打开）"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "inspection-cert",
+   "name": {
+    "zh": "检验证书 / 验货报告",
+    "en": "Inspection certificate / report",
+    "ja": "検査証明書・検品報告書"
+   },
+   "who": {
+    "zh": "客户指定第三方验货公司或客户 QC 出；检针证明由工厂出",
+    "en": "Buyer-nominated third-party inspector or buyer QC; needle-detection certificate by the factory",
+    "ja": "客先指定の検品会社・客先 QC、検針証明は工場"
+   },
+   "what": {
+    "zh": "订单号、抽样数（AQL）、缺陷数、结论 Pass/Fail、日期；日本单另附检针记录",
+    "en": "PO no., sample size (AQL), defects, Pass/Fail, date; Japanese orders add needle-detection records",
+    "ja": "PO 番号・抽取数（AQL）・欠点数・合否・日付、日本向けは検針記録"
+   },
+   "watch": {
+    "zh": "L/C 要求检验证书的，签发人和内容必须和信用证写的一样",
+    "en": "If the L/C calls for one, issuer and wording must match the credit",
+    "ja": "L/C 要求時は発行者・文言を一致させる"
+   },
+   "sources": [],
+   "unverified": [
+    "全条为行业惯例，无官方出处"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "export-license",
+   "name": {
+    "zh": "出口许可证（服装一般不用）",
+    "en": "Export licence (generally not needed for garments)",
+    "ja": "輸出許可証（衣料品は通常不要）"
+   },
+   "who": {
+    "zh": "商务部门发证；报关行查 HS 监管条件",
+    "en": "Issued by commerce authorities; broker checks HS supervision conditions",
+    "ja": "商務部門が発給、通関業者が HS の監督条件を確認"
+   },
+   "what": {
+    "zh": "受管制商品出口时随报关单提交",
+    "en": "Submitted with the declaration for controlled goods",
+    "ja": "規制品の輸出時に申告に添付"
+   },
+   "watch": {
+    "zh": "普通针织、梭织成衣一般没有许可证要求，但以报关时 HS 监管条件为准",
+    "en": "Ordinary knit/woven garments generally need no licence, but go by the HS supervision conditions at filing",
+    "ja": "一般衣料品は通常不要だが、申告時の HS 監督条件で確認"
+   },
+   "sources": [
+    {
+     "title": "中国国际贸易单一窗口",
+     "url": "https://www.singlewindow.cn/"
+    }
+   ],
+   "unverified": [
+    "watch：服装一般无出口许可证要求，未找到专门官方表述"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "isf",
+   "name": {
+    "zh": "ISF 进口安全申报（美国 10+2）",
+    "en": "Importer Security Filing (US 10+2)",
+    "ja": "ISF（米国 10+2）"
+   },
+   "who": {
+    "zh": "美国进口方（ISF importer）或其代理电子申报；船公司另报 2 项（积载图、集装箱状态）",
+    "en": "US ISF importer or agent files electronically; the carrier adds 2 sets (stow plan, container status messages)",
+    "ja": "米国の ISF 輸入者・代理人が電子提出、船会社が別途 2 項目"
+   },
+   "what": {
+    "zh": "卖方、买方、进口商编号、收货人编号、制造商/供应商、送达方、原产国、HTS 编码、装柜地点、拼箱人",
+    "en": "Seller, buyer, IOR no., consignee no., manufacturer/supplier, ship-to, country of origin, HTSUS, stuffing location, consolidator",
+    "ja": "売主・買主・輸入者番号・荷受人番号・製造者・送付先・原産国・HTS・バンニング場所・混載業者"
+   },
+   "watch": {
+    "zh": "起运港装船前 24 小时截止；工厂要尽早把制造商全称地址、装柜地址给客户",
+    "en": "Due 24h before lading at origin; factory should give full manufacturer and stuffing addresses early",
+    "ja": "積込み 24 時間前が期限、工場は製造者・バンニング住所を早めに提供"
+   },
+   "sources": [
+    {
+     "title": "19 CFR § 149.2 Importer Security Filing — timing (Cornell LII)",
+     "url": "https://www.law.cornell.edu/cfr/text/19/149.2"
+    },
+    {
+     "title": "Akin Gump: CBP Issues Mitigation Guidelines for ISF Liquidated Damages",
+     "url": "https://www.akingump.com/en/insights/alerts/importer-security-and-carrier-filings-update-cbp-issues-broad-mitigation-guidelines-for"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "jp-import-declaration",
+   "name": {
+    "zh": "日本輸入（納税）申告书",
+    "en": "Japan import (and tax) declaration",
+    "ja": "輸入（納税）申告書"
+   },
+   "who": {
+    "zh": "日本进口商委托通关业者经 NACCS 申报",
+    "en": "Filed via NACCS by the importer's customs broker",
+    "ja": "輸入者の委託で通関業者が NACCS で申告"
+   },
+   "what": {
+    "zh": "品名、税号、数量、课税价格、原产地、适用税率（如 RCEP）、关税和消费税额",
+    "en": "Description, tariff no., qty, dutiable value, origin, applied rate (e.g. RCEP), duty and consumption tax",
+    "ja": "品名・統計品目番号・数量・課税価格・原産地・適用税率（RCEP 等）・関税・消費税額"
+   },
+   "watch": {
+    "zh": "工厂不填，但发票、装箱单、原产地证的内容会被直接抄进去，错一个字都可能被问",
+    "en": "The factory doesn't file it, but your invoice, P/L and C/O feed straight into it — errors get queried",
+    "ja": "工場は作成しないが、インボイス等の内容がそのまま使われる"
+   },
+   "sources": [
+    {
+     "title": "税関 カスタムスアンサー 1101 輸入通関手続の概要",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1101_jr.htm"
+    },
+    {
+     "title": "税関 カスタムスアンサー 1107 輸入申告に必要な書類",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1107_jr.htm"
+    },
+    {
+     "title": "JETRO 輸入通関の目的と手続きの流れ：日本",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010137.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "delivery-order",
+   "name": {
+    "zh": "提货单（D/O）",
+    "en": "Delivery order (D/O)",
+    "ja": "荷渡指図書（D/O）"
+   },
+   "who": {
+    "zh": "目的港船公司 / 代理签发给收货人",
+    "en": "Issued by the carrier/agent at destination to the consignee",
+    "ja": "仕向地の船会社・代理店が荷受人へ発行"
+   },
+   "what": {
+    "zh": "凭正本提单、电放或海运单+付清到港费用换取，凭它到码头/保税区提货",
+    "en": "Exchanged for original B/L, surrender or SWB plus destination charges; used to collect cargo from terminal/bonded area",
+    "ja": "B/L 原本・サレンダー・SWB と着地費用支払で発行、保税地域から引取り"
+   },
+   "watch": {
+    "zh": "单据晚到 → D/O 换不出来 → 堆存费、滞箱费天天算",
+    "en": "Late documents → no D/O → storage and detention accrue daily",
+    "ja": "書類遅延→D/O が出ない→保管料・ディテンション"
+   },
+   "sources": [
+    {
+     "title": "JETRO サレンダードB/Lの仕組みと留意点",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010716.html"
+    },
+    {
+     "title": "JETRO サレンダードB/Lと海上運送状(Sea Waybill)の違い",
+     "url": "https://www.jetro.go.jp/world/qa/04C-070301.html"
+    }
+   ],
+   "unverified": [],
+   "checked": "2026-12-22"
+  }
+ ],
+ "terms": [
+  {
+   "zh": "订舱",
+   "en": "booking",
+   "ja": "ブッキング",
+   "kana": "ぶっきんぐ",
+   "where": {
+    "zh": "跟货代 / 船公司订船位",
+    "en": "Reserving space with the forwarder / carrier",
+    "ja": "フォワーダー・船会社へのスペース予約"
+   },
+   "when": {
+    "zh": "货好前 1–2 周，旺季更早",
+    "en": "1–2 weeks before cargo-ready; earlier in peak season",
+    "ja": "出荷 1〜2 週間前、繁忙期はさらに前"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂给日本客户的指定货代订舱",
+     "en": "Factory books with the Japanese buyer's nominated forwarder",
+     "ja": "工場が客先指定フォワーダーにブッキング"
+    },
+    "who": "forwarder",
+    "en": "Could you book 1×40HC from Shanghai to Tokyo, ETD around the 15th? 820 cartons, 7,200 kg, 62 CBM.",
+    "ja": "上海から東京、15日頃出港の便で40HCを1本ブッキングお願いします。820ケース、7,200キロ、62立米です。",
+    "zh": "麻烦订一个 40 尺高柜，上海到东京，15 号左右开船。820 箱，7200 公斤，62 方。"
+   }
+  },
+  {
+   "zh": "截关（截单 / 截补料）",
+   "en": "cut-off (documentation cut-off)",
+   "ja": "カット（書類カット）",
+   "kana": "かっと",
+   "where": {
+    "zh": "订舱确认上写的报关、提单资料截止时间",
+    "en": "Deadline for customs filing and B/L instructions on the booking confirmation",
+    "ja": "S/O 記載の通関・B/L 指示の締切"
+   },
+   "when": {
+    "zh": "一般开船前 1–3 天，以订舱确认为准",
+    "en": "Usually 1–3 days before ETD — follow the booking confirmation",
+    "ja": "通常出港 1〜3 日前、S/O に従う"
+   },
+   "talk": {
+    "scene": {
+     "zh": "货代提醒截关",
+     "en": "Forwarder reminds about cut-off",
+     "ja": "フォワーダーがカットを連絡"
+    },
+    "who": "forwarder",
+    "en": "Doc cut-off is Wednesday 12:00. Please send the SI and customs documents before then, or the box will roll to next week.",
+    "ja": "書類カットは水曜の12時です。それまでにSIと通関書類を送ってください。間に合わないと翌週の便になります。",
+    "zh": "截单是周三中午 12 点，之前把补料和报关资料发过来，不然就甩到下周的船。"
+   }
+  },
+  {
+   "zh": "截港（重柜进港截止）",
+   "en": "CY cut-off (port cut-off)",
+   "ja": "CYカット",
+   "kana": "しーわいかっと",
+   "where": {
+    "zh": "整柜进码头的最后时间；拼柜对应进仓截止（CFS カット）",
+    "en": "Last time for a loaded FCL to gate in; for LCL it's the CFS receiving cut-off",
+    "ja": "FCL の CY 搬入締切、LCL は CFS カット"
+   },
+   "when": {
+    "zh": "一般比截单稍晚或同一天，装柜拖车要按它排",
+    "en": "Usually same day or slightly after doc cut-off; plan the truck around it",
+    "ja": "書類カットと同日か少し後、ドレージはこれに合わせる"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂确认装柜时间",
+     "en": "Factory confirms stuffing time",
+     "ja": "工場がバンニング時間を確認"
+    },
+    "who": "factory",
+    "en": "CY cut-off is Thursday 17:00, so we'll stuff on Wednesday afternoon and gate in Thursday morning.",
+    "ja": "CYカットが木曜17時なので、水曜午後にバンニングして木曜午前に搬入します。",
+    "zh": "截港是周四下午 5 点，我们周三下午装柜，周四上午进港。"
+   }
+  },
+  {
+   "zh": "舱单",
+   "en": "manifest",
+   "ja": "マニフェスト（積荷目録）",
+   "kana": "まにふぇすと（つみにもくろく）",
+   "where": {
+    "zh": "船公司 / 货代向海关报的整船货物清单；中国出口要装船前 24 小时报预配舱单",
+    "en": "The carrier/forwarder's cargo list filed to customs; China requires the pre-loading manifest 24h before loading",
+    "ja": "船会社・フォワーダーが税関に出す積荷一覧、中国では積込み 24 時間前に予備マニフェスト"
+   },
+   "when": {
+    "zh": "补料（SI）给货代之后，由货代报；补料错了舱单就错",
+    "en": "Filed by the forwarder after you send the SI; a wrong SI means a wrong manifest",
+    "ja": "SI 提出後にフォワーダーが申告、SI の誤りがそのまま反映"
+   },
+   "talk": {
+    "scene": {
+     "zh": "货代要求改补料",
+     "en": "Forwarder warns about an SI change",
+     "ja": "フォワーダーが SI 修正について"
+    },
+    "who": "forwarder",
+    "en": "The manifest has already been filed. Changing the consignee now means a manifest amendment fee.",
+    "ja": "マニフェストはもう提出済みです。今から荷受人を変えるとマニフェスト訂正料がかかります。",
+    "zh": "舱单已经报了，现在改收货人要收改舱单费。"
+   }
+  },
+  {
+   "zh": "提单",
+   "en": "bill of lading (B/L)",
+   "ja": "B/L（船荷証券）",
+   "kana": "びーえる（ふなにしょうけん）",
+   "where": {
+    "zh": "船公司收货后签发：收据 + 运输合同 + 物权凭证",
+    "en": "Issued by the carrier on receipt: receipt + contract of carriage + title document",
+    "ja": "運送人が発行：受取証・運送契約・有価証券"
+   },
+   "when": {
+    "zh": "开船前核草稿，开船后出正本",
+    "en": "Check the draft before sailing; originals after sailing",
+    "ja": "出港前にドラフト確認、出港後に原本"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂请客户确认提单草稿",
+     "en": "Factory asks the buyer to confirm the draft B/L",
+     "ja": "工場が客先に B/L ドラフト確認を依頼"
+    },
+    "who": "factory",
+    "en": "Attached is the draft B/L. Please check the consignee, notify party and description and confirm by tomorrow noon.",
+    "ja": "B/Lドラフトを添付します。荷受人、通知先、品名をご確認のうえ、明日の昼までにご返信ください。",
+    "zh": "附上提单草稿，请核对收货人、通知人和品名，明天中午前回复确认。"
+   }
+  },
+  {
+   "zh": "电放",
+   "en": "telex release / surrender",
+   "ja": "サレンダー",
+   "kana": "されんだー",
+   "where": {
+    "zh": "起运港收回正本提单，目的港凭电放通知放货，不用寄正本",
+    "en": "Originals retrieved at origin; destination releases on notice — no couriering originals",
+    "ja": "積地で原本を回収し、仕向地で原本なしに引渡し"
+   },
+   "when": {
+    "zh": "对日短航线常用；收到尾款后再申请",
+    "en": "Common on short Japan routes; request after the balance is received",
+    "ja": "日本向け近距離で一般的、残金入金後に依頼"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户催电放",
+     "en": "Japanese buyer asks for surrender",
+     "ja": "客先がサレンダーを催促"
+    },
+    "who": "buyer",
+    "en": "The vessel arrives in Tokyo tomorrow. Could you arrange the surrender today? We remitted the balance this morning.",
+    "ja": "本船は明日東京に着きます。今朝残金を送金しましたので、本日中にサレンダーの手配をお願いできますか。",
+    "zh": "船明天到东京，我们今早已汇尾款，今天能安排电放吗？"
+   }
+  },
+  {
+   "zh": "拼柜（散货）",
+   "en": "LCL (less than container load)",
+   "ja": "LCL（混載）",
+   "kana": "えるしーえる（こんさい）",
+   "where": {
+    "zh": "货少装不满一个柜，送货代仓库和别人的货拼一个柜",
+    "en": "Too little for a full box — delivered to the forwarder's CFS and consolidated with others",
+    "ja": "コンテナ 1 本に満たない貨物を CFS で他社貨物と混載"
+   },
+   "when": {
+    "zh": "一般十几方以下考虑拼柜；按方（CBM）计费，多了拆拼箱时间",
+    "en": "Usually considered for under ~15 CBM; charged per CBM, adds consolidation time",
+    "ja": "十数立米以下が目安、立米建て、混載作業の日数が加わる"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂问货代拼柜还是整柜",
+     "en": "Factory asks forwarder LCL or FCL",
+     "ja": "工場が LCL か FCL か相談"
+    },
+    "who": "factory",
+    "en": "We only have 9 CBM this time. Should we go LCL, and when is the CFS cut-off?",
+    "ja": "今回は9立米しかないので、LCLで出したほうがいいですか。CFSカットはいつですか。",
+    "zh": "这次只有 9 方，走拼柜合适吗？进仓截止是哪天？"
+   }
+  },
+  {
+   "zh": "整柜",
+   "en": "FCL (full container load)",
+   "ja": "FCL（コンテナ単位）",
+   "kana": "えふしーえる",
+   "where": {
+    "zh": "一个客户的货独占一个柜（20 尺 / 40 尺 / 40 尺高柜）",
+    "en": "One shipper's cargo takes a whole box (20' / 40' / 40'HC)",
+    "ja": "1 社の貨物でコンテナ 1 本（20ft・40ft・40HC）"
+   },
+   "when": {
+    "zh": "货量大时按柜计费更省，可以在厂里装柜",
+    "en": "Cheaper per box for big volumes; can be stuffed at the factory",
+    "ja": "大口なら割安、工場でバンニング可能"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户问能不能凑整柜",
+     "en": "Buyer asks whether to fill a full container",
+     "ja": "客先が FCL にまとめられるか質問"
+    },
+    "who": "buyer",
+    "en": "If we add the next PO, can you fill a 40-foot container and ship together?",
+    "ja": "次の注文分を合わせたら、40フィート1本で一緒に出せますか。",
+    "zh": "如果把下一张单子加上，能凑满一个 40 尺柜一起走吗？"
+   }
+  },
+  {
+   "zh": "报关行",
+   "en": "customs broker",
+   "ja": "通関業者（乙仲）",
+   "kana": "つうかんぎょうしゃ（おつなか）",
+   "where": {
+    "zh": "受托替发货人 / 收货人向海关申报的公司",
+    "en": "A firm that files declarations to customs on behalf of shippers/importers",
+    "ja": "荷主に代わって税関へ申告する業者"
+   },
+   "when": {
+    "zh": "出口签委托书后交发票、装箱单、申报要素；日本那头由进口商委托",
+    "en": "For export, sign a power of attorney and give invoice, P/L and declaration elements; in Japan the importer appoints one",
+    "ja": "輸出は委任状とインボイス等を渡す、日本側は輸入者が依頼"
+   },
+   "talk": {
+    "scene": {
+     "zh": "报关行要申报要素",
+     "en": "Broker asks for declaration details",
+     "ja": "通関業者が申告要素を確認"
+    },
+    "who": "broker",
+    "en": "For the knit tops, please give us fibre content, whether men's or women's, and the brand, so we can fill in the declaration elements.",
+    "ja": "ニットトップスの申告要素として、組成、メンズかレディースか、ブランド名を教えてください。",
+    "zh": "针织上衣请给我们成分、男款还是女款、品牌，我们好填申报要素。"
+   }
+  },
+  {
+   "zh": "货代",
+   "en": "freight forwarder",
+   "ja": "フォワーダー",
+   "kana": "ふぉわーだー",
+   "where": {
+    "zh": "替货主订舱、安排拖车、报关、出提单的物流公司",
+    "en": "Logistics firm that books space, arranges trucking and clearance, and issues house B/Ls",
+    "ja": "ブッキング・ドレージ・通関手配・ハウス B/L 発行を行う物流業者"
+   },
+   "when": {
+    "zh": "FOB 单一般由客户指定；CIF 单工厂自己选",
+    "en": "Usually nominated by the buyer on FOB; chosen by the factory on CIF",
+    "ja": "FOB は客先指定、CIF は工場が選定"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户告知指定货代",
+     "en": "Buyer names the forwarder",
+     "ja": "客先が指定フォワーダーを連絡"
+    },
+    "who": "buyer",
+    "en": "For this order please use our nominated forwarder. Their Shanghai office will contact you for the booking.",
+    "ja": "今回の注文は弊社指定のフォワーダーを使ってください。上海事務所からブッキングの件で連絡が行きます。",
+    "zh": "这单请用我们指定的货代，他们上海办事处会联系你订舱。"
+   }
+  },
+  {
+   "zh": "清关（进口通关）",
+   "en": "customs clearance",
+   "ja": "通関",
+   "kana": "つうかん",
+   "where": {
+    "zh": "货物在海关办完申报、查验、交税拿到放行；日本叫「通関」，放行叫「輸入許可」",
+    "en": "Completing declaration, exam and duty payment to get release; in Japan 'tsūkan', release is 'yunyū kyoka'",
+    "ja": "申告・検査・納税を経て許可を得る手続、日本では輸入許可"
+   },
+   "when": {
+    "zh": "货进保税区后申报，资料齐一般当天到 1–2 天",
+    "en": "Filed after cargo enters the bonded area; generally same day to 1–2 days if documents are complete",
+    "ja": "保税地域搬入後に申告、書類が揃えば一般に当日〜1〜2 日"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本报关行反馈状态",
+     "en": "Japanese broker reports status",
+     "ja": "通関業者が状況報告"
+    },
+    "who": "broker",
+    "en": "Import permission was granted this afternoon. We'll pick up the container tomorrow morning.",
+    "ja": "本日午後に輸入許可が下りました。明朝コンテナを引き取ります。",
+    "zh": "今天下午已拿到进口许可，明早去提柜。"
+   }
+  },
+  {
+   "zh": "关税",
+   "en": "customs duty / tariff",
+   "ja": "関税",
+   "kana": "かんぜい",
+   "where": {
+    "zh": "进口国按税号和原产地征收；日本进口还要交消费税",
+    "en": "Charged by the import country by tariff no. and origin; Japan also collects consumption tax on imports",
+    "ja": "輸入国が品目番号・原産地で課税、日本は輸入時に消費税も"
+   },
+   "when": {
+    "zh": "报价前先查对方税则；能用 RCEP 等协定就准备原产地证",
+    "en": "Check the importer's tariff before quoting; prepare a C/O if RCEP etc. applies",
+    "ja": "見積前に税率を確認、RCEP 等が使えるなら原産地証明を準備"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户问 RCEP 能省多少",
+     "en": "Buyer asks about RCEP savings",
+     "ja": "客先が RCEP の効果を質問"
+    },
+    "who": "buyer",
+    "en": "If you provide an RCEP certificate of origin, the duty on these knit shirts will be lower, so please include it with the documents.",
+    "ja": "RCEPの原産地証明書があればこのニットシャツの関税が下がるので、書類に同封してください。",
+    "zh": "如果你们提供 RCEP 原产地证，这批针织衫关税会低一些，请随单寄来。"
+   }
+  },
+  {
+   "zh": "原产地证",
+   "en": "certificate of origin (C/O)",
+   "ja": "原産地証明書",
+   "kana": "げんさんちしょうめいしょ",
+   "where": {
+    "zh": "证明货物在哪国生产；协定原产地证（RCEP 等）能让对方享受低税率",
+    "en": "Proves where goods were made; FTA certificates (RCEP etc.) let the importer get lower duty",
+    "ja": "原産国の証明、RCEP 等の協定用は特恵税率に使用"
+   },
+   "when": {
+    "zh": "出运前在单一窗口申请，随正本单据或扫描件给客户",
+    "en": "Apply on the Single Window before shipping; send with the documents or as a scan as agreed",
+    "ja": "出荷前にシングルウィンドウで申請、書類と一緒に客先へ"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户要 RCEP 证",
+     "en": "Buyer requests an RCEP C/O",
+     "ja": "客先が RCEP 原産地証明を依頼"
+    },
+    "who": "buyer",
+    "en": "Please apply for the RCEP certificate of origin and send it together with the invoice and packing list.",
+    "ja": "RCEPの原産地証明書を取得して、インボイスとパッキングリストと一緒に送ってください。",
+    "zh": "请申请 RCEP 原产地证，和发票、装箱单一起寄过来。"
+   }
+  },
+  {
+   "zh": "出口退税",
+   "en": "export VAT rebate",
+   "ja": "輸出還付（増値税還付）",
+   "kana": "ゆしゅつかんぷ",
+   "where": {
+    "zh": "出口货物退还国内环节已交的增值税（服装按退税率文库的税率）",
+    "en": "Refund of domestic VAT already paid on exported goods (garments at the rate in the STA database)",
+    "ja": "輸出品の国内増値税を還付（衣料品は退税率文庫の率）"
+   },
+   "when": {
+    "zh": "报关出口次月起至次年 4 月 30 日前的申报期内申报",
+    "en": "File from the month after export until 30 April next year",
+    "ja": "輸出翌月から翌年 4 月 30 日までに申告"
+   },
+   "talk": {
+    "scene": {
+     "zh": "财务问跟单要单据",
+     "en": "Finance asks merchandiser for papers",
+     "ja": "経理が担当者に書類を催促"
+    },
+    "who": "factory",
+    "en": "To file the export rebate this month, I need the export declaration number and the export invoice for the Tokyo shipment.",
+    "ja": "今月輸出還付を申告するので、東京向け出荷の輸出申告番号と輸出インボイスをください。",
+    "zh": "这个月要报退税，把东京那票的报关单号和出口发票给我。"
+   }
+  },
+  {
+   "zh": "信用证",
+   "en": "letter of credit (L/C)",
+   "ja": "信用状（L/C）",
+   "kana": "しんようじょう（えるしー）",
+   "where": {
+    "zh": "买方银行承诺：卖方交出相符单据就付款",
+    "en": "The buyer's bank undertakes to pay against complying documents",
+    "ja": "買主の銀行が一致書類と引換えに支払を確約"
+   },
+   "when": {
+    "zh": "新客户、大额单常用；提单要全套正本交银行，不能电放",
+    "en": "Common with new customers and large orders; full original B/Ls go to the bank — no surrender",
+    "ja": "新規・大口で使用、B/L 原本全通を銀行へ、サレンダー不可"
+   },
+   "talk": {
+    "scene": {
+     "zh": "银行通知收到信用证",
+     "en": "Bank advises an L/C",
+     "ja": "銀行が L/C 到着を通知"
+    },
+    "who": "bank",
+    "en": "We have received an irrevocable L/C in your favour. Latest shipment date is 30 March; documents must be presented within 21 days after shipment.",
+    "ja": "貴社宛ての取消不能信用状が到着しました。船積期限は3月30日、書類は船積後21日以内に呈示してください。",
+    "zh": "收到以贵司为受益人的不可撤销信用证，最迟装运日 3 月 30 日，装运后 21 天内交单。"
+   }
+  },
+  {
+   "zh": "不符点",
+   "en": "discrepancy",
+   "ja": "ディスクレ（ディスクレパンシー）",
+   "kana": "でぃすくれ",
+   "where": {
+    "zh": "交给银行的单据和信用证条款对不上",
+    "en": "Documents presented to the bank don't comply with the L/C terms",
+    "ja": "呈示書類が L/C 条件と一致しない状態"
+   },
+   "when": {
+    "zh": "交单后银行审单时提出；会扣不符点费、要等买方接受才付款",
+    "en": "Raised by the bank on examination; fees are deducted and payment waits for buyer acceptance",
+    "ja": "銀行の書類点検で指摘、手数料控除・買主の承諾待ち"
+   },
+   "talk": {
+    "scene": {
+     "zh": "银行通知有不符点",
+     "en": "Bank notifies a discrepancy",
+     "ja": "銀行がディスクレを通知"
+    },
+    "who": "bank",
+    "en": "Discrepancy: the description on the invoice does not match the L/C. We will seek the applicant's acceptance; a discrepancy fee will be deducted.",
+    "ja": "ディスクレがあります。インボイスの品名がL/Cと一致していません。発行依頼人の承諾を求めます。ディスクレ料が差し引かれます。",
+    "zh": "有不符点：发票品名和信用证不一致。我们会征求开证申请人是否接受，并扣不符点费。"
+   }
+  },
+  {
+   "zh": "滞港费 / 滞箱费",
+   "en": "demurrage / detention",
+   "ja": "デマレージ／ディテンション",
+   "kana": "でまれーじ／でぃてんしょん",
+   "where": {
+    "zh": "免费期过后柜子在码头（滞港）或在外面（滞箱）按天收费",
+    "en": "Daily charges after free time: box in the terminal (demurrage) or outside (detention)",
+    "ja": "フリータイム超過後、CY 内（デマレージ）・CY 外（ディテンション）で日割り課金"
+   },
+   "when": {
+    "zh": "目的港单据晚到、清关卡住、电放没做时最常出现",
+    "en": "Most often when documents arrive late, clearance is stuck or surrender isn't done",
+    "ja": "書類遅延・通関停滞・サレンダー未手配で発生しやすい"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本客户抱怨产生费用",
+     "en": "Buyer complains about charges",
+     "ja": "客先が費用発生を指摘"
+    },
+    "who": "buyer",
+    "en": "Because the surrender was late, we were charged three days of demurrage. Who will bear this cost?",
+    "ja": "サレンダーが遅れたため、デマレージが3日分発生しました。この費用はどちらの負担になりますか。",
+    "zh": "因为电放晚了，产生了 3 天滞港费，这个费用谁来承担？"
+   }
+  },
+  {
+   "zh": "装柜 / 拆柜",
+   "en": "vanning / devanning (stuffing / unstuffing)",
+   "ja": "バンニング／デバンニング",
+   "kana": "ばんにんぐ／でばんにんぐ",
+   "where": {
+    "zh": "装柜在中国工厂或仓库；拆柜在日本客户仓库或 CFS",
+    "en": "Stuffing at the Chinese factory/warehouse; devanning at the Japanese warehouse or CFS",
+    "ja": "バンニングは中国工場・倉庫、デバンニングは日本の倉庫・CFS"
+   },
+   "when": {
+    "zh": "装柜在截港前；拆柜在輸入許可、提柜之后",
+    "en": "Stuffing before CY cut-off; devanning after import permission and pickup",
+    "ja": "バンニングは CY カット前、デバンは輸入許可・引取り後"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本仓库反馈拆柜结果",
+     "en": "Japanese warehouse reports devanning",
+     "ja": "倉庫がデバン結果を報告"
+    },
+    "who": "buyer",
+    "en": "Devanning is done. We counted 818 cartons against 820 on the packing list — two are short. Please check your vanning photos.",
+    "ja": "デバンニングが完了しました。パッキングリスト820ケースに対し818ケースで、2ケース不足です。バンニング時の写真をご確認ください。",
+    "zh": "拆柜完了，装箱单 820 箱，实收 818 箱，少 2 箱，请查一下装柜照片。"
+   }
+  }
+ ]
+}

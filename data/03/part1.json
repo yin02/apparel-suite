@@ -1,0 +1,3582 @@
+[
+  {
+    "id": "inquiry",
+    "order": 1,
+    "stage": "pre",
+    "name": {
+      "zh": "接单与询价报价",
+      "en": "Inquiry & quotation",
+      "ja": "引き合い・見積"
+    },
+    "read": {
+      "zh": "jiē dān yǔ xún jià bào jià",
+      "en": "/ɪnˈkwaɪəri/ & /kwoʊˈteɪʃən/",
+      "ja": "ひきあい・みつもり"
+    },
+    "one": {
+      "zh": "看懂客户的款式和要求，算清成本，报出价格和交期，拿到订单。",
+      "en": "Understand the style and requirements, cost it out, quote price and lead time, win the order.",
+      "ja": "仕様を読み込み、原価を積み上げ、単価と納期を出して受注につなげる。"
+    },
+    "who": {
+      "zh": "业务 / 跟单 + 厂长（核成本和产能）",
+      "en": "Sales / merchandiser + factory manager (cost & capacity check)",
+      "ja": "営業・担当者＋工場長（原価と生産枠の確認）"
+    },
+    "input": [
+      {
+        "zh": "客户（多为商社）发来的仕様書 / 款式图（品番、尺寸表、面辅料指定）",
+        "en": "Spec sheet / sketch from the buyer (often a trading company): style no., size chart, fabric & trims",
+        "ja": "商社からの仕様書・デザイン画（品番、寸法表、生地・付属指定）"
+      },
+      {
+        "zh": "参考样衣或照片（如有）",
+        "en": "Reference sample or photos (if any)",
+        "ja": "参考サンプル・写真（あれば）"
+      },
+      {
+        "zh": "预计数量（按色、按码）、目标价、要求交期",
+        "en": "Estimated quantity by color/size, target price, required delivery date",
+        "ja": "色別・サイズ別の予定数量、希望単価、希望納期"
+      },
+      {
+        "zh": "贸易条件（FOB / CIF 等）和币种（USD 或 JPY）",
+        "en": "Trade terms (FOB / CIF etc.) and currency (USD or JPY)",
+        "ja": "取引条件（FOB・CIFなど）と通貨（ドル建て・円建て）"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "逐条看仕様書，不懂的地方列成问题清单，一次性发给客户确认",
+        "en": "Read the spec line by line; list every unclear point and send all questions to the buyer at once",
+        "ja": "仕様書を一行ずつ確認し、不明点をまとめて一度に質問する"
+      },
+      {
+        "zh": "找面辅料供应商要价和交期（面料按米价，辅料按个/套）",
+        "en": "Get price and lead time from fabric & trim suppliers (fabric per meter, trims per piece/set)",
+        "ja": "生地屋・付属屋に単価と納期を確認（生地はメーター単価、付属は個・セット単価）"
+      },
+      {
+        "zh": "算单耗（用料）：请版师按码估算每件用布米数，加损耗",
+        "en": "Calculate fabric consumption per garment with the pattern maker, plus wastage",
+        "ja": "パタンナーと用尺（1枚あたりの生地使用量）を出し、ロスを加える"
+      },
+      {
+        "zh": "算工价：按工序估 SAM（标准工时）× 每分钟成本",
+        "en": "Calculate CM (cut & make): estimated SAM per garment × cost per minute",
+        "ja": "工賃を計算：標準時間（SAM）×分単価"
+      },
+      {
+        "zh": "把外发（印花、绣花、洗水）、检针、吊牌胶袋、验货费、运费都列进成本表，别漏",
+        "en": "Add outsourcing (print, embroidery, wash), needle detection, tags/polybags, inspection fee and freight into the cost sheet",
+        "ja": "外注（プリント・刺繍・洗い）、検針、下げ札・袋、検品費、運賃を原価表に全部入れる"
+      },
+      {
+        "zh": "排产能：确认这个交期车间排得进，面料到货时间来得及",
+        "en": "Check capacity: confirm the line can fit the delivery and fabric can arrive in time",
+        "ja": "生産枠を確認：納期にラインが空くか、生地の入荷が間に合うか"
+      },
+      {
+        "zh": "出報價單（見積書），写清有效期、MOQ、价格条件、交期起算日",
+        "en": "Issue the quotation with validity, MOQ, price terms and lead-time start date",
+        "ja": "見積書を出す：有効期限、最低ロット、価格条件、納期の起算日を明記"
+      },
+      {
+        "zh": "接单后拿到正式订单（注文書 / PO），核对品番、数量、单价、交期与报价一致",
+        "en": "On confirmation, get the formal PO and check style no., quantity, price and delivery match the quote",
+        "ja": "受注後、注文書を受け取り、品番・数量・単価・納期が見積と一致するか照合"
+      }
+    ],
+    "output": [
+      {
+        "zh": "報價單 / 成本核算表",
+        "en": "Quotation / cost sheet",
+        "ja": "見積書・原価計算表"
+      },
+      {
+        "zh": "客户正式订单（PO / 注文書）",
+        "en": "Purchase order (PO) from the buyer",
+        "ja": "注文書（PO）"
+      },
+      {
+        "zh": "问题确认记录（邮件存档）",
+        "en": "Q&A record with the buyer (saved emails)",
+        "ja": "質疑応答の記録（メール保存）"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "仕様書 / 工艺单",
+          "en": "Spec sheet / tech pack",
+          "ja": "仕様書"
+        },
+        "note": {
+          "zh": "客户给的款式说明，品番、尺寸表、缝法都在上面，后面每一步都按它做",
+          "en": "The buyer's style instructions; every later step follows it",
+          "ja": "品番・寸法・縫製仕様が載った基本資料。以降の全工程の基準"
+        }
+      },
+      {
+        "name": {
+          "zh": "報價單",
+          "en": "Quotation",
+          "ja": "見積書"
+        },
+        "note": {
+          "zh": "写明单价、贸易条件、有效期、MOQ",
+          "en": "Unit price, trade terms, validity, MOQ",
+          "ja": "単価・取引条件・有効期限・最低ロットを記載"
+        }
+      },
+      {
+        "name": {
+          "zh": "成本核算表",
+          "en": "Cost sheet / cost breakdown",
+          "ja": "原価計算表（コスト明細）"
+        },
+        "note": {
+          "zh": "面料、辅料、工价、外发、包装、运费、利润逐项列",
+          "en": "Fabric, trims, CM, outsourcing, packing, freight, margin itemized",
+          "ja": "生地・付属・工賃・外注・梱包・運賃・利益を項目別に"
+        }
+      },
+      {
+        "name": {
+          "zh": "订单 / 注文書",
+          "en": "Purchase order (PO)",
+          "ja": "注文書"
+        },
+        "note": {
+          "zh": "正式下单的依据，数量、色码、交期以它为准",
+          "en": "The binding order: quantities, colors/sizes, delivery",
+          "ja": "正式発注。数量・色サイズ・納期はこれが基準"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "接单后才发现报价漏算，做一件亏一件",
+          "en": "After winning the order, we find costs were missed and lose money on every piece",
+          "ja": "受注後に見積の計上漏れが判明し、作るほど赤字"
+        },
+        "cause": {
+          "zh": "成本表漏了外发加工、检针、验货、特殊包装或汇率变化",
+          "en": "Cost sheet missed outsourcing, needle detection, inspection, special packing, or FX movement",
+          "ja": "外注加工・検針・検品・特殊梱包・為替変動を原価に入れていなかった"
+        },
+        "fix": {
+          "zh": "马上找客户谈：有书面依据（仕様变更、追加要求）的部分申请加价；没有的只能内部消化",
+          "en": "Talk to the buyer now: request a price increase for documented spec changes; absorb the rest",
+          "ja": "仕様変更など根拠のある分は単価改定を交渉、根拠のない分は社内で吸収"
+        },
+        "prevent": {
+          "zh": "用固定的成本表模板，每项都填（没有就填 0）；报价写有效期和汇率前提",
+          "en": "Use a fixed cost-sheet template where every line must be filled (0 if none); state validity and FX basis",
+          "ja": "原価表テンプレートで全項目を埋める（該当なしは0）。有効期限と為替前提を明記"
+        },
+        "level": "major",
+        "keys": [
+          "报价漏算",
+          "亏本",
+          "cost missing",
+          "under-quoted",
+          "見積漏れ",
+          "原価割れ"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "大货出来客户说「跟要求不一样」，例如缝法、辅料、尺寸跟仕様書对不上",
+          "en": "Buyer says bulk is not as specified: stitching, trims or measurements differ from the spec",
+          "ja": "量産品が「仕様と違う」と言われる（縫製仕様・付属・寸法の不一致）"
+        },
+        "cause": {
+          "zh": "接单时仕様書没逐条看，模糊的地方自己猜了，没有书面确认",
+          "en": "Spec not checked line by line at inquiry; unclear points were guessed, not confirmed in writing",
+          "ja": "引き合い時に仕様書を精読せず、不明点を推測で進めて書面確認しなかった"
+        },
+        "fix": {
+          "zh": "拿出往来邮件对证；确实是我们错的，按客户意见返修或降价",
+          "en": "Check the email record; if our fault, rework or offer a discount as the buyer decides",
+          "ja": "メール記録を確認。当方の誤りなら手直しか値引きで対応"
+        },
+        "prevent": {
+          "zh": "问题清单一次性发、答复存档；仕様書版本号写进订单",
+          "en": "Send one consolidated Q&A list and archive replies; write the spec version on the PO",
+          "ja": "質問は一覧で送り回答を保存。仕様書の版数を注文書に記載"
+        },
+        "level": "major",
+        "keys": [
+          "规格不符",
+          "跟要求不一样",
+          "spec mismatch",
+          "not as specified",
+          "仕様違い",
+          "仕様と違う"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "交期赶不上，客户要求空运或扣款",
+          "en": "Delivery missed; buyer demands air freight or a penalty",
+          "ja": "納期遅れで、エア便切替やペナルティを要求される"
+        },
+        "cause": {
+          "zh": "报交期时没算面料生产周期、打样来回次数和车间已排的单",
+          "en": "Lead time quoted without fabric lead time, sample rounds, or existing line load",
+          "ja": "生地の生産日数・サンプル往復・既存の生産予定を考慮せずに納期を回答"
+        },
+        "fix": {
+          "zh": "立刻报告客户，给出新的出货日期和补救方案（加班、分批出货）；空运费用按责任谈",
+          "en": "Inform the buyer at once with a new ship date and recovery plan (overtime, split shipment); negotiate air-freight cost by responsibility",
+          "ja": "すぐに報告し、新出荷日と対策（残業・分納）を提示。エア代は責任区分で協議"
+        },
+        "prevent": {
+          "zh": "交期从「确认样 OK + 面料到厂」起算，并在報價單写明",
+          "en": "Count lead time from approval sample OK + fabric in-house, and say so on the quotation",
+          "ja": "納期は「承認サンプルOK＋生地入荷」起算とし、見積書に明記"
+        },
+        "level": "critical",
+        "keys": [
+          "交期延误",
+          "赶不上货期",
+          "late delivery",
+          "delay",
+          "納期遅れ",
+          "遅延"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "报价回复时间",
+          "en": "Quotation turnaround",
+          "ja": "見積回答日数"
+        },
+        "target": {
+          "zh": "一般 2–3 个工作日内",
+          "en": "Generally within 2–3 working days",
+          "ja": "一般に2〜3営業日以内"
+        }
+      },
+      {
+        "name": {
+          "zh": "报价成交率",
+          "en": "Quote-to-order rate",
+          "ja": "受注率"
+        },
+        "target": {
+          "zh": "按工厂自己的历史数据看，没有统一标准",
+          "en": "Track against your own history; no common standard",
+          "ja": "自社実績で管理（業界共通の基準はない）"
+        }
+      },
+      {
+        "name": {
+          "zh": "实际成本与报价偏差",
+          "en": "Actual vs quoted cost variance",
+          "ja": "見積原価と実績の差"
+        },
+        "target": {
+          "zh": "一般控制在 ±3% 以内",
+          "en": "Generally within ±3%",
+          "ja": "一般に±3%以内"
+        }
+      }
+    ],
+    "time": {
+      "zh": "报价一般 2–5 天；有新面料要询价、要打样的会更长",
+      "en": "Quotation usually 2–5 days; longer if new fabric or a sample is needed",
+      "ja": "見積は通常2〜5日。新規生地やサンプルが必要なら長くなる"
+    },
+    "japan": {
+      "zh": "日方多通过商社下单：品番要严格按客户编号写；报价要分项透明（面料、工价、付属分开）；交期说出去就要守，说不准宁可报保守。仕様書有改动一定要拿到改版号，口头的不算。",
+      "en": "Japanese orders usually come through trading companies: use the buyer's style no. exactly; itemized, transparent quotes are expected; a promised date must be kept, so quote conservatively. Spec changes need a revised version number—verbal changes don't count.",
+      "ja": "商社経由が多い。品番は客先番号どおりに管理。見積は生地・工賃・付属の内訳を明確に。一度回答した納期は守るのが前提なので慎重に。仕様変更は改訂版で受け取り、口頭は不可。"
+    },
+    "terms": [
+      {
+        "zh": "报价单",
+        "en": "quotation",
+        "ja": "見積書",
+        "kana": "みつもりしょ",
+        "where": {
+          "zh": "给客户报价时发出",
+          "en": "Sent to the buyer when quoting",
+          "ja": "見積提出時"
+        },
+        "when": {
+          "zh": "看完仕様書、算完成本之后",
+          "en": "After reading the spec and costing",
+          "ja": "仕様確認と原価計算の後"
+        }
+      },
+      {
+        "zh": "工价（CM）",
+        "en": "CM (cut & make)",
+        "ja": "工賃",
+        "kana": "こうちん",
+        "where": {
+          "zh": "成本表里的加工费一栏",
+          "en": "Labor line in the cost sheet",
+          "ja": "原価表の加工賃欄"
+        },
+        "when": {
+          "zh": "核成本、客户问加工费时",
+          "en": "When costing or asked for the making charge",
+          "ja": "原価計算時や加工賃を聞かれた時"
+        }
+      },
+      {
+        "zh": "单耗 / 用料",
+        "en": "fabric consumption",
+        "ja": "用尺",
+        "kana": "ようじゃく",
+        "where": {
+          "zh": "成本表、面料采购量计算",
+          "en": "Cost sheet and fabric ordering",
+          "ja": "原価表、生地発注量の計算"
+        },
+        "when": {
+          "zh": "报价前请版师估算；排料后再核实",
+          "en": "Estimated before quoting; confirmed after marker making",
+          "ja": "見積前に概算、マーカー作成後に確定"
+        }
+      },
+      {
+        "zh": "最小起订量",
+        "en": "MOQ (minimum order quantity)",
+        "ja": "最低ロット",
+        "kana": "さいていろっと",
+        "where": {
+          "zh": "报价单、跟面料商谈",
+          "en": "Quotation; talks with fabric mills",
+          "ja": "見積書、生地屋との交渉"
+        },
+        "when": {
+          "zh": "数量少、颜色多的时候一定要提",
+          "en": "Always raise it when quantity is small or colors are many",
+          "ja": "小ロット・多色の時は必ず確認"
+        }
+      },
+      {
+        "zh": "品番 / 款号",
+        "en": "style number",
+        "ja": "品番",
+        "kana": "ひんばん",
+        "where": {
+          "zh": "所有单据、吊牌、箱唛上",
+          "en": "On all documents, tags and carton marks",
+          "ja": "全ての帳票・下げ札・ケースマーク"
+        },
+        "when": {
+          "zh": "从接单起，任何沟通都先报品番",
+          "en": "From the first inquiry, quote the style no. in every message",
+          "ja": "引き合い時から、連絡は必ず品番から"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "向商社确认仕様書里的疑问",
+          "en": "Clarifying the spec with the trading company",
+          "ja": "商社に仕様の不明点を確認"
+        },
+        "who": "factory",
+        "en": "We have a few questions on style 24A-1021. Could you confirm the seam allowance and the main label position?",
+        "ja": "品番24A-1021について数点確認させてください。縫い代と織ネームの付け位置をご確認いただけますか。",
+        "zh": "关于品番 24A-1021 有几点想确认：缝份和主唛的位置能帮忙确认一下吗？"
+      },
+      {
+        "scene": {
+          "zh": "客户压价",
+          "en": "Buyer pushes for a lower price",
+          "ja": "客先からの値下げ要請"
+        },
+        "who": "buyer",
+        "en": "Your price is about 5% over our target. Is there any room?",
+        "ja": "ご提示の単価がターゲットより5%ほど高いです。何とかなりませんか。",
+        "zh": "你们的单价比我们目标价高了 5% 左右，还有空间吗？"
+      },
+      {
+        "scene": {
+          "zh": "工厂回复交期前提",
+          "en": "Factory states lead-time conditions",
+          "ja": "工場から納期の前提を回答"
+        },
+        "who": "factory",
+        "en": "Delivery is 60 days after sample approval and fabric arrival.",
+        "ja": "納期はサンプル承認および生地入荷から60日となります。",
+        "zh": "交期是确认样批复且面料到厂后 60 天。"
+      }
+    ],
+    "next": [
+      "sampling"
+    ],
+    "sources": [
+      {
+        "title": "ICC Incoterms® rules (FOB / CIF などの取引条件)",
+        "url": "https://iccwbo.org/business-solutions/incoterms-rules/"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "sampling",
+    "order": 2,
+    "stage": "pre",
+    "name": {
+      "zh": "打样（头样→修改样→确认样→产前样）",
+      "en": "Sampling (proto → fit → approval → PP sample)",
+      "ja": "サンプル作成（1st→2nd→承認→量産前）"
+    },
+    "read": {
+      "zh": "dǎ yàng",
+      "en": "/ˈsæmplɪŋ/",
+      "ja": "さんぷるさくせい"
+    },
+    "one": {
+      "zh": "按仕様書做样衣给客户看，改到客户批准，定下大货的版和做法。",
+      "en": "Make samples to spec and revise until the buyer approves; this fixes the pattern and method for bulk.",
+      "ja": "仕様どおりにサンプルを作り、承認まで修正。量産のパターンと縫製方法を確定する。"
+    },
+    "who": {
+      "zh": "跟单 + 版师 + 样衣工",
+      "en": "Merchandiser + pattern maker + sample sewer",
+      "ja": "担当者＋パタンナー＋サンプル縫製者"
+    },
+    "input": [
+      {
+        "zh": "仕様書 / 尺寸表（最新版）",
+        "en": "Latest spec sheet / size chart",
+        "ja": "最新の仕様書・寸法表"
+      },
+      {
+        "zh": "样布、样辅料（没有大货布时用代用布，要跟客户说明）",
+        "en": "Sample fabric and trims (substitute fabric only if disclosed to the buyer)",
+        "ja": "サンプル用生地・付属（代用生地の場合は客先に明示）"
+      },
+      {
+        "zh": "客户对上一轮样的修改意见（コメント）",
+        "en": "Buyer's comments on the previous sample",
+        "ja": "前回サンプルへの客先コメント"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "版师按尺寸表打纸样，先做基码（通常 M 码）",
+        "en": "Pattern maker drafts the pattern on the base size (usually M)",
+        "ja": "寸法表に基づき基本サイズ（通常M）でパターン作成"
+      },
+      {
+        "zh": "做头样，量尺寸填进尺寸对照表（要求值 / 实测值 / 差值）",
+        "en": "Sew the 1st sample; measure and fill the measurement sheet (spec / actual / diff)",
+        "ja": "1stサンプル縫製、寸法を測り「指示寸法／実寸／差」を記入"
+      },
+      {
+        "zh": "样衣 + 尺寸表 + 问题说明一起寄给客户，写好寄样单",
+        "en": "Send sample + measurement sheet + notes with a sample delivery note",
+        "ja": "サンプル・寸法表・説明を送付状と一緒に送る"
+      },
+      {
+        "zh": "收到客户评语后逐条改版，改了什么记进改版记录",
+        "en": "Revise point by point after comments and log every change",
+        "ja": "コメントを一つずつ反映し、修正内容をパターン修正記録に残す"
+      },
+      {
+        "zh": "拿到确认样（承認サンプル）的书面批复，签字封样留一件在厂",
+        "en": "Get written approval of the approval sample; seal and keep one in the factory",
+        "ja": "承認サンプルの書面承認を取り、1枚を封印して工場で保管"
+      },
+      {
+        "zh": "放码（推码）出全码纸样，需要的话做齐码样（サイズ展開）",
+        "en": "Grade the pattern to all sizes; make a size set if required",
+        "ja": "グレーディングで全サイズのパターンを作成、必要ならサイズ展開サンプル"
+      },
+      {
+        "zh": "用大货面辅料做产前样，确认大货做法再开裁",
+        "en": "Make the PP sample in bulk fabric and trims; confirm before cutting",
+        "ja": "量産の生地・付属で量産前サンプルを作り、確認後に裁断へ"
+      }
+    ],
+    "output": [
+      {
+        "zh": "客户签字的确认样 + 封样",
+        "en": "Signed approval sample + sealed sample in factory",
+        "ja": "承認サンプル（封印サンプル）"
+      },
+      {
+        "zh": "大货纸样（全码）和改版记录",
+        "en": "Graded production pattern and change log",
+        "ja": "量産パターン（全サイズ）と修正記録"
+      },
+      {
+        "zh": "产前样批复和产前会记录",
+        "en": "PP sample approval and pre-production meeting notes",
+        "ja": "量産前サンプル承認と生産前打合せの記録"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "尺寸对照表",
+          "en": "Measurement sheet",
+          "ja": "寸法表（採寸表）"
+        },
+        "note": {
+          "zh": "每轮样都填：要求值、实测值、差值、公差",
+          "en": "Filled every round: spec, actual, difference, tolerance",
+          "ja": "毎回記入：指示寸法・実寸・差・許容差"
+        }
+      },
+      {
+        "name": {
+          "zh": "客户评语 / 修改意见",
+          "en": "Sample comments",
+          "ja": "サンプルコメント"
+        },
+        "note": {
+          "zh": "客户对每轮样的意见，逐条回复改没改",
+          "en": "Buyer feedback per round; reply to each point",
+          "ja": "各回の客先指摘。項目ごとに対応結果を返す"
+        }
+      },
+      {
+        "name": {
+          "zh": "寄样单",
+          "en": "Sample delivery note",
+          "ja": "サンプル送付状"
+        },
+        "note": {
+          "zh": "写品番、样衣阶段、颜色、尺码、件数、快递单号",
+          "en": "Style no., stage, color, size, qty, courier tracking no.",
+          "ja": "品番・段階・色・サイズ・枚数・送り状番号"
+        }
+      },
+      {
+        "name": {
+          "zh": "产前会记录",
+          "en": "Pre-production meeting minutes",
+          "ja": "生産前打合せ記録"
+        },
+        "note": {
+          "zh": "跟单、裁床、车间、QC 一起开，列出难点和注意事项",
+          "en": "Merchandiser, cutting, sewing and QC review risks together",
+          "ja": "担当・裁断・縫製・検品で注意点を共有"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "样衣或大货尺寸超出公差，例如胸围大了 2 cm",
+          "en": "Sample or bulk measurements out of tolerance, e.g. chest 2 cm over",
+          "ja": "寸法が許容差外（例：胸囲が2cm大きい）"
+        },
+        "cause": {
+          "zh": "纸样没算面料缩率；或放码出错；样衣没逐项量就寄",
+          "en": "Pattern ignored fabric shrinkage, grading error, or sample sent without full measuring",
+          "ja": "パターンに縮率を見込んでいない、グレーディングミス、全箇所を採寸せず送った"
+        },
+        "fix": {
+          "zh": "按实测差值改纸样重做；大货已裁的话跟客户申请特采或返修",
+          "en": "Correct the pattern by the measured difference and remake; if bulk is cut, ask for a concession or rework",
+          "ja": "差分でパターン修正し再作成。裁断済みなら特採申請か手直し"
+        },
+        "prevent": {
+          "zh": "打样前拿到缩率数据加进纸样；寄样前所有部位都量一遍",
+          "en": "Build shrinkage into the pattern before sampling; measure every point before sending",
+          "ja": "縮率を事前にパターンへ反映、送付前に全箇所採寸"
+        },
+        "level": "major",
+        "keys": [
+          "尺寸不对",
+          "超公差",
+          "out of tolerance",
+          "measurement off",
+          "寸法違い",
+          "サイズ不良"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "大货跟确认样不一样（版型、颜色、做法）",
+          "en": "Bulk differs from the approved sample (fit, color, construction)",
+          "ja": "量産品が承認サンプルと違う（シルエット・色・縫製）"
+        },
+        "cause": {
+          "zh": "确认样用的是代用布；改版没同步到大货纸样；产前样没做或没开产前会",
+          "en": "Approval sample used substitute fabric; revisions not carried to bulk pattern; no PP sample or meeting",
+          "ja": "代用生地で承認、修正が量産パターンに未反映、量産前サンプル・打合せ未実施"
+        },
+        "fix": {
+          "zh": "拿封样逐项对比，找出差异；能返修的返修，不能的跟客户协商",
+          "en": "Compare against the sealed sample, rework what can be fixed, negotiate the rest",
+          "ja": "封印サンプルと比較し、直せる所は手直し、それ以外は協議"
+        },
+        "prevent": {
+          "zh": "必须做大货面料的产前样并书面批复后再开裁；封样挂在车间",
+          "en": "No cutting until a PP sample in bulk fabric is approved in writing; hang the sealed sample on the line",
+          "ja": "量産生地の量産前サンプルの書面承認まで裁断しない。封印サンプルをラインに掲示"
+        },
+        "level": "critical",
+        "keys": [
+          "跟样衣不一样",
+          "和确认样不符",
+          "not as approved sample",
+          "deviation from sample",
+          "サンプルと違う",
+          "承認と相違"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "打样来回太多轮，确认样迟迟出不来，大货交期被压缩",
+          "en": "Too many sample rounds; approval delayed and bulk lead time squeezed",
+          "ja": "サンプルの往復が多く承認が遅れ、量産納期が圧迫される"
+        },
+        "cause": {
+          "zh": "客户评语理解错；每轮只改部分；寄样没附尺寸表和说明",
+          "en": "Comments misread, partial fixes each round, samples sent without measurements or notes",
+          "ja": "コメントの誤解、部分的な修正、寸法表・説明なしで送付"
+        },
+        "fix": {
+          "zh": "下一轮寄样前跟客户视频或照片确认关键点；同时提前订大货面料（客户同意时）",
+          "en": "Confirm key points by photo/video call before the next round; pre-book bulk fabric if the buyer agrees",
+          "ja": "次回送付前に写真・ビデオで要点確認。客先了承の上で生地を先行手配"
+        },
+        "prevent": {
+          "zh": "评语逐条做「已改 / 未改＋原因」回复表，跟样衣一起寄",
+          "en": "Return a point-by-point 'done / not done + reason' sheet with each sample",
+          "ja": "指摘ごとに「対応済／未対応＋理由」の回答表をサンプルに添付"
+        },
+        "level": "minor",
+        "keys": [
+          "打样慢",
+          "样衣反复",
+          "sample delay",
+          "too many rounds",
+          "サンプル遅れ",
+          "サンプル差し戻し"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "确认样通过轮数",
+          "en": "Rounds to approval",
+          "ja": "承認までの回数"
+        },
+        "target": {
+          "zh": "一般 2–3 轮内拿到确认",
+          "en": "Generally approved within 2–3 rounds",
+          "ja": "一般に2〜3回以内"
+        }
+      },
+      {
+        "name": {
+          "zh": "每轮打样周期",
+          "en": "Sample turnaround per round",
+          "ja": "1回あたりのサンプル作成日数"
+        },
+        "target": {
+          "zh": "一般 5–7 天（不含寄送）",
+          "en": "Generally 5–7 days excluding courier",
+          "ja": "一般に5〜7日（輸送除く）"
+        }
+      },
+      {
+        "name": {
+          "zh": "样衣尺寸合格率",
+          "en": "Sample measurement pass rate",
+          "ja": "サンプル寸法合格率"
+        },
+        "target": {
+          "zh": "寄出前 100% 部位在公差内",
+          "en": "100% of points within tolerance before sending",
+          "ja": "送付前に全箇所許容差内"
+        }
+      }
+    ],
+    "time": {
+      "zh": "每轮做样 5–7 天＋国际快递 3–5 天；从头样到产前样一般 3–6 周",
+      "en": "5–7 days per round + 3–5 days courier; proto to PP typically 3–6 weeks",
+      "ja": "1回5〜7日＋国際宅配3〜5日。1stから量産前まで一般に3〜6週間"
+    },
+    "japan": {
+      "zh": "日方很看重：尺寸公差严格（常见 ±0.5–1 cm，以客户尺寸表为准）；做工细节（线迹、缝份处理、对条对格）；吊牌、洗标（品质表示：成分、洗涤符号按 JIS L 0001、表示者名）在样衣阶段就要确认；量产后还常要「先上げ」样（大货最先做出的几件）先寄给客户确认。",
+      "en": "Japanese buyers care about: tight tolerances (often ±0.5–1 cm, per their size chart); workmanship details (stitching, seam finishing, matching stripes); tags and care labels (fiber content, JIS L 0001 care symbols, labeler name) confirmed at sample stage; and often 'sakiage'—the first bulk pieces sent for approval before full production.",
+      "ja": "寸法の許容差が厳しい（客先寸法表による、±0.5〜1cmが多い）。縫製の細部（ステッチ、縫い代始末、柄合わせ）。品質表示（組成・JIS L 0001の取扱い表示・表示者名）はサンプル段階で確認。量産では先上げを送って確認を取ることが多い。"
+    },
+    "terms": [
+      {
+        "zh": "确认样",
+        "en": "approval sample",
+        "ja": "承認サンプル",
+        "kana": "しょうにんさんぷる",
+        "where": {
+          "zh": "客户批复、封样、车间对照",
+          "en": "Buyer approval, sealed reference, line reference",
+          "ja": "客先承認、封印、ラインでの見本"
+        },
+        "when": {
+          "zh": "改样结束、准备大货前",
+          "en": "At the end of revisions, before bulk",
+          "ja": "修正完了後、量産前"
+        }
+      },
+      {
+        "zh": "产前样",
+        "en": "PP sample (pre-production sample)",
+        "ja": "量産前サンプル",
+        "kana": "りょうさんまえさんぷる",
+        "where": {
+          "zh": "用大货面辅料做，寄客户和车间留底",
+          "en": "Made in bulk materials; sent to buyer and kept on line",
+          "ja": "量産素材で作り、客先送付と工場保管"
+        },
+        "when": {
+          "zh": "大货面料到厂后、开裁前",
+          "en": "After bulk fabric arrives, before cutting",
+          "ja": "量産生地入荷後、裁断前"
+        }
+      },
+      {
+        "zh": "先上样",
+        "en": "top of production sample (TOP)",
+        "ja": "先上げ",
+        "kana": "さきあげ",
+        "where": {
+          "zh": "大货线上最先做出的几件，寄给客户",
+          "en": "First pieces off the bulk line, sent to the buyer",
+          "ja": "量産ラインの最初の数枚を客先へ"
+        },
+        "when": {
+          "zh": "大货刚上线时",
+          "en": "Right after bulk sewing starts",
+          "ja": "量産開始直後"
+        }
+      },
+      {
+        "zh": "放码 / 推码",
+        "en": "grading",
+        "ja": "グレーディング",
+        "kana": "ぐれーでぃんぐ",
+        "where": {
+          "zh": "版房，基码纸样推出全码",
+          "en": "Pattern room: base size to all sizes",
+          "ja": "パターン室で基本サイズから全サイズへ"
+        },
+        "when": {
+          "zh": "确认样批复后",
+          "en": "After approval sample is OK",
+          "ja": "承認サンプルOK後"
+        }
+      },
+      {
+        "zh": "公差",
+        "en": "tolerance",
+        "ja": "許容差",
+        "kana": "きょようさ",
+        "where": {
+          "zh": "尺寸表每个部位后面一栏",
+          "en": "Column beside each point on the size chart",
+          "ja": "寸法表の各部位の欄"
+        },
+        "when": {
+          "zh": "量样衣、量大货、验货时",
+          "en": "Whenever measuring samples, bulk or at inspection",
+          "ja": "サンプル・量産・検品の採寸時"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "客户发来样衣评语",
+          "en": "Buyer sends sample comments",
+          "ja": "客先からのサンプルコメント"
+        },
+        "who": "buyer",
+        "en": "The body length is 1.5 cm short. Please adjust and send the 2nd sample by next Friday.",
+        "ja": "着丈が1.5cm短いです。修正の上、来週金曜までに2ndサンプルを送ってください。",
+        "zh": "衣长短了 1.5 cm，请修改后下周五前寄二次样。"
+      },
+      {
+        "scene": {
+          "zh": "工厂说明代用布",
+          "en": "Factory explains substitute fabric",
+          "ja": "工場から代用生地の説明"
+        },
+        "who": "factory",
+        "en": "This sample uses substitute fabric because the bulk fabric isn't ready yet. Color and hand feel may differ.",
+        "ja": "量産生地が未入荷のため、今回は代用生地で作成しています。色と風合いが異なる場合があります。",
+        "zh": "大货布还没到，这件用的是代用布，颜色和手感可能有差别。"
+      },
+      {
+        "scene": {
+          "zh": "客户批准确认样",
+          "en": "Buyer approves the sample",
+          "ja": "客先がサンプルを承認"
+        },
+        "who": "buyer",
+        "en": "Approved with comments. Please reflect them in the PP sample.",
+        "ja": "コメント付きで承認します。量産前サンプルに反映してください。",
+        "zh": "附带意见批准，请在产前样里改进去。"
+      }
+    ],
+    "next": [
+      "material-sourcing"
+    ],
+    "sources": [
+      {
+        "title": "消費者庁 家庭用品品質表示法（繊維製品の品質表示）",
+        "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time",
+      "japan"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "material-sourcing",
+    "order": 3,
+    "stage": "pre",
+    "name": {
+      "zh": "面辅料采购与跟进",
+      "en": "Fabric & trims sourcing and follow-up",
+      "ja": "生地・付属の手配と進捗管理"
+    },
+    "read": {
+      "zh": "miàn fǔ liào cǎi gòu",
+      "en": "/ˈfæbrɪk/ & /trɪmz/ /ˈsɔːrsɪŋ/",
+      "ja": "きじ・ふぞくのてはい"
+    },
+    "one": {
+      "zh": "按订单下面料和辅料采购单，盯颜色、质量、到货时间，保证开裁前齐料。",
+      "en": "Order fabric and trims per the PO, chase color, quality and delivery so all materials are in before cutting.",
+      "ja": "注文に合わせて生地・付属を発注し、色・品質・納期を追って裁断前に揃える。"
+    },
+    "who": {
+      "zh": "跟单 / 采购，仓库收货",
+      "en": "Merchandiser / purchasing; warehouse receives",
+      "ja": "担当者・購買、倉庫が受入"
+    },
+    "input": [
+      {
+        "zh": "客户正式订单（按色按码数量）",
+        "en": "PO with quantities by color and size",
+        "ja": "色・サイズ別数量の入った注文書"
+      },
+      {
+        "zh": "确认样的面辅料清单（BOM）和单耗",
+        "en": "BOM and consumption from the approved sample",
+        "ja": "承認サンプルの資材明細（BOM）と用尺"
+      },
+      {
+        "zh": "客户指定的色卡 / Pantone 号 / 标准色样",
+        "en": "Buyer's color standard (Pantone no. or physical swatch)",
+        "ja": "客先指定の色見本（パントーン番号・原反見本）"
+      },
+      {
+        "zh": "客户指定供应商（如商社指定的拉链、吊牌厂）",
+        "en": "Nominated suppliers (e.g. zipper or tag makers set by the buyer)",
+        "ja": "客先指定の取引先（ファスナー・下げ札など）"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "按订单数量 × 单耗 × (1 + 损耗) 算出各色面料米数，辅料按件数加备品",
+        "en": "Fabric meters = qty × consumption × (1 + allowance) per color; trims = qty + spares",
+        "ja": "生地＝数量×用尺×(1＋ロス率)を色別に、付属は数量＋予備"
+      },
+      {
+        "zh": "给面料厂下单，先要色样（Lab dip）送客户批色",
+        "en": "Place fabric order; first get lab dips for the buyer's color approval",
+        "ja": "生地を発注し、まずビーカー（ラボディップ）を客先に色承認依頼"
+      },
+      {
+        "zh": "客户批色后染厂开染，要求每缸出缸样（缸差卡）",
+        "en": "After lab dip approval, start dyeing; ask for a shade swatch from every dye lot",
+        "ja": "色承認後に染色開始、ロットごとの色見本（反見本）を取る"
+      },
+      {
+        "zh": "要面料测试报告：色牢度、缩率、成分（客户指定项目）",
+        "en": "Get fabric test reports: colorfastness, shrinkage, fiber content (as the buyer requires)",
+        "ja": "生地試験成績書を取る：堅牢度・寸法変化率・組成（客先指定項目）"
+      },
+      {
+        "zh": "辅料（拉链、纽扣、洗标、吊牌、胶袋）逐项打样确认，核对品番、尺码、成分标内容",
+        "en": "Approve each trim (zipper, buttons, care label, tags, polybags); check style no., sizes and label text",
+        "ja": "ファスナー・ボタン・品質表示・下げ札・袋を一点ずつ確認、品番・サイズ・表示内容を照合"
+      },
+      {
+        "zh": "做物料跟进表，每 2–3 天更新一次到货日期，延误马上报客户",
+        "en": "Keep a materials tracking sheet, update ETAs every 2–3 days, report delays immediately",
+        "ja": "資材進捗表を2〜3日ごとに更新、遅れはすぐ客先へ報告"
+      },
+      {
+        "zh": "到货后点数、按缸号分开入库，送验布",
+        "en": "On arrival, count, store separately by dye lot, and send to fabric inspection",
+        "ja": "入荷後に数量確認、ロット（反番）別に保管し検反へ"
+      }
+    ],
+    "output": [
+      {
+        "zh": "批色记录（Lab dip 批复）和缸样卡",
+        "en": "Lab dip approval record and dye-lot shade cards",
+        "ja": "ビーカー承認記録とロット別色見本"
+      },
+      {
+        "zh": "面料测试报告",
+        "en": "Fabric test reports",
+        "ja": "生地試験成績書"
+      },
+      {
+        "zh": "齐料入库的面辅料（按缸号分开）",
+        "en": "All materials in stock, separated by dye lot",
+        "ja": "ロット別に入庫済みの生地・付属"
+      },
+      {
+        "zh": "物料跟进表",
+        "en": "Materials tracking sheet",
+        "ja": "資材進捗表"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "面辅料清单（BOM）",
+          "en": "Bill of materials (BOM)",
+          "ja": "資材明細（BOM）"
+        },
+        "note": {
+          "zh": "每款用到的所有面料、辅料、规格、颜色、用量",
+          "en": "Every fabric and trim per style with spec, color and usage",
+          "ja": "品番ごとの全資材・規格・色・使用量"
+        }
+      },
+      {
+        "name": {
+          "zh": "采购单",
+          "en": "Purchase order to supplier",
+          "ja": "発注書"
+        },
+        "note": {
+          "zh": "发给面料厂 / 辅料厂，写明颜色、数量、交期、品质要求",
+          "en": "To mills and trim suppliers: color, qty, delivery, quality requirements",
+          "ja": "生地屋・付属屋宛：色・数量・納期・品質条件"
+        }
+      },
+      {
+        "name": {
+          "zh": "批色卡 / 缸差卡",
+          "en": "Lab dip card / shade band",
+          "ja": "ビーカー・色見本帳"
+        },
+        "note": {
+          "zh": "客户签字的颜色标准，后面验布、裁剪都拿它对色",
+          "en": "Buyer-signed color standard used later for inspection and cutting",
+          "ja": "客先サイン入りの色基準。検反・裁断で色合わせに使う"
+        }
+      },
+      {
+        "name": {
+          "zh": "面料测试报告",
+          "en": "Fabric test report",
+          "ja": "試験成績書"
+        },
+        "note": {
+          "zh": "第三方或面料厂出，客户常要求附在出货资料里",
+          "en": "From a third-party lab or mill; often required with shipping documents",
+          "ja": "第三者機関または生地屋発行。出荷書類に添付を求められることが多い"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "大货颜色跟批色样不一样，客户说色差",
+          "en": "Bulk color doesn't match the approved lab dip; buyer reports shade variation",
+          "ja": "量産の色がビーカーと違い、色ブレを指摘される"
+        },
+        "cause": {
+          "zh": "染厂没按批色样对色；对色时光源不对（没用客户指定光源）",
+          "en": "Dye house didn't match to the approved lab dip, or color checked under the wrong light source",
+          "ja": "染工場が承認色に合わせていない、または指定光源以外で色合わせした"
+        },
+        "fix": {
+          "zh": "未裁前退回复染或重染；已裁的拿缸样给客户判定能否接受",
+          "en": "If uncut, return for re-dyeing; if cut, send lot swatches for the buyer to decide",
+          "ja": "未裁断なら染め直し、裁断済みならロット見本で客先判断"
+        },
+        "prevent": {
+          "zh": "合同写明对色标准和光源（如 D65）；大货开裁前每缸出缸样给客户确认",
+          "en": "Specify color standard and light source (e.g. D65) in the order; get each lot approved before cutting",
+          "ja": "発注書に色基準と光源（D65など）を明記、裁断前に各ロットを承認取得"
+        },
+        "level": "critical",
+        "keys": [
+          "色差",
+          "颜色不对",
+          "shade variation",
+          "off shade",
+          "色ブレ",
+          "色違い"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "同一批衣服深浅不一，挂在一起能看出来",
+          "en": "Garments in the same order look different in depth when hung together",
+          "ja": "同じ注文の製品を並べると濃淡が違う"
+        },
+        "cause": {
+          "zh": "面料分了几个缸染，缸与缸之间有差（缸差），入库和裁剪没按缸号分开",
+          "en": "Fabric dyed in several lots with lot-to-lot difference; not separated by lot in store and cutting",
+          "ja": "複数ロットで染めたロット差（反違い）を、入庫・裁断で分けていない"
+        },
+        "fix": {
+          "zh": "成品按缸号分开装箱，同一箱、同一店铺不混缸；差太多的挑出",
+          "en": "Pack finished goods by lot so no carton or store mixes lots; pull out extreme pieces",
+          "ja": "製品をロット別に梱包し、同一ケース・同一店舗で混ぜない。差の大きいものは抜く"
+        },
+        "prevent": {
+          "zh": "缸差卡给客户批，限定可接受范围；仓库按缸号挂牌",
+          "en": "Have the shade band approved; label stock by lot in the warehouse",
+          "ja": "ロット見本で許容範囲を承認取得、倉庫はロット表示で管理"
+        },
+        "level": "major",
+        "keys": [
+          "缸差",
+          "深浅不一",
+          "lot shading",
+          "dye lot variation",
+          "ロット違い",
+          "反違い"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "洗后掉色、染到别的衣服上",
+          "en": "Color bleeds or stains other items after washing",
+          "ja": "洗濯で色落ち・色移りする"
+        },
+        "cause": {
+          "zh": "面料色牢度不达标，染厂固色没做好，没做测试就用了",
+          "en": "Poor colorfastness from inadequate dye fixing; fabric used without testing",
+          "ja": "染色の堅牢度不足（フィックス不良）、試験せずに使用"
+        },
+        "fix": {
+          "zh": "未裁面料退回固色处理后重测；已成衣的要报客户，可能整批不能出",
+          "en": "Return uncut fabric for fixing and retest; for finished goods, report to the buyer—the lot may not ship",
+          "ja": "未裁断生地はフィックス処理後に再試験。製品化済みは客先報告（出荷不可の可能性）"
+        },
+        "prevent": {
+          "zh": "大货面料到厂前先拿测试报告，不合格不收货；深色、红色特别注意",
+          "en": "Require a passing test report before accepting bulk fabric; extra care with dark and red shades",
+          "ja": "入荷前に試験成績書を確認、不合格は受け取らない。濃色・赤系は特に注意"
+        },
+        "level": "critical",
+        "keys": [
+          "掉色",
+          "串色",
+          "color bleeding",
+          "poor colorfastness",
+          "色落ち",
+          "色移り"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "辅料用错：洗标内容错、拉链颜色不对、吊牌品番错",
+          "en": "Wrong trims: incorrect care label text, wrong zipper color, wrong style no. on tags",
+          "ja": "付属違い：品質表示の誤記、ファスナー色違い、下げ札の品番違い"
+        },
+        "cause": {
+          "zh": "辅料订单没按 BOM 逐项核对；洗标稿没给客户确认",
+          "en": "Trim orders not checked line by line against the BOM; label artwork not approved by the buyer",
+          "ja": "BOMとの照合不足、表示の版下を客先に確認していない"
+        },
+        "fix": {
+          "zh": "重新订正确辅料，已上身的拆换；洗标错误不能出货",
+          "en": "Reorder correct trims and replace on garments; never ship with wrong care labels",
+          "ja": "正しい付属を再手配し付け替え。品質表示の誤りは出荷不可"
+        },
+        "prevent": {
+          "zh": "洗标、吊牌稿子发客户书面确认；辅料到货按 BOM 打勾核对",
+          "en": "Get written approval of label/tag artwork; tick off arriving trims against the BOM",
+          "ja": "表示・下げ札の版下は書面承認、入荷時にBOMで照合"
+        },
+        "level": "critical",
+        "keys": [
+          "辅料错",
+          "洗标错",
+          "wrong trims",
+          "wrong label",
+          "付属違い",
+          "表示ミス"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "面料迟到，开裁推迟，整个交期往后拖",
+          "en": "Fabric arrives late, cutting delayed, the whole delivery slips",
+          "ja": "生地遅れで裁断が延び、納期全体が遅れる"
+        },
+        "cause": {
+          "zh": "下单晚；批色来回多；没跟进染厂排缸",
+          "en": "Late ordering, multiple lab dip rounds, no follow-up on dye-house schedule",
+          "ja": "発注遅れ、ビーカーのやり直し、染工場の進捗未確認"
+        },
+        "fix": {
+          "zh": "先到的颜色先裁先做；跟客户商量分批出货",
+          "en": "Cut and sew colors that have arrived first; propose a split shipment",
+          "ja": "入荷済みの色から先行生産し、分納を相談"
+        },
+        "prevent": {
+          "zh": "订单一确认就下面料单；物料跟进表固定时间更新",
+          "en": "Order fabric as soon as the PO is confirmed; update the tracking sheet on a fixed schedule",
+          "ja": "受注確定と同時に生地発注、進捗表を定期更新"
+        },
+        "level": "major",
+        "keys": [
+          "面料迟到",
+          "缺料",
+          "fabric delay",
+          "late material",
+          "生地遅れ",
+          "資材遅延"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "面辅料准时到货率",
+          "en": "Materials on-time delivery",
+          "ja": "資材の納期遵守率"
+        },
+        "target": {
+          "zh": "一般要求 95% 以上",
+          "en": "Generally 95%+",
+          "ja": "一般に95%以上"
+        }
+      },
+      {
+        "name": {
+          "zh": "批色一次通过率",
+          "en": "Lab dip first-submit approval rate",
+          "ja": "ビーカー初回合格率"
+        },
+        "target": {
+          "zh": "按工厂历史数据看，越高越好",
+          "en": "Track against your own history",
+          "ja": "自社実績で管理"
+        }
+      },
+      {
+        "name": {
+          "zh": "面料采购损耗预留",
+          "en": "Fabric purchase allowance",
+          "ja": "生地発注時のロス見込み"
+        },
+        "target": {
+          "zh": "一般加 3–5%，小单、条格布更多",
+          "en": "Generally 3–5%; more for small orders or stripes/checks",
+          "ja": "一般に3〜5%、小ロットや柄物は多め"
+        }
+      }
+    ],
+    "time": {
+      "zh": "批色 1–2 周；现货布 1–2 周到厂，需要染色的一般 3–6 周；辅料 1–3 周",
+      "en": "Lab dip 1–2 weeks; stock fabric 1–2 weeks, dyed-to-order typically 3–6 weeks; trims 1–3 weeks",
+      "ja": "ビーカー1〜2週間、在庫生地1〜2週間、別染めは一般に3〜6週間、付属1〜3週間"
+    },
+    "japan": {
+      "zh": "日方特别在意：颜色要跟批色样一致、同一批不能混缸；品质表示（成分、洗涤符号、原产国、表示者）必须正确，错一个字都不能出货；有的客户要求面料符合日本家庭用品规制（如特定偶氮染料、婴幼儿用品甲醛）并附测试报告。",
+      "en": "Japanese buyers care about: color matching the approved lab dip with no lot mixing; quality labeling (fiber content, care symbols, country of origin, labeler) must be exactly right—one wrong character stops shipment; some require fabric compliance with Japan's household-goods regulations (e.g. specific azo dyes, formaldehyde for baby items) with test reports.",
+      "ja": "ビーカー通りの色、ロット混在なし。品質表示（組成・取扱い表示・原産国・表示者）は一字の誤りも出荷不可。家庭用品規制法（特定芳香族アミンを生成するアゾ染料、乳幼児用品のホルムアルデヒド等）への適合と試験成績書を求める客先もある。"
+    },
+    "terms": [
+      {
+        "zh": "批色样",
+        "en": "lab dip",
+        "ja": "ビーカー",
+        "kana": "びーかー",
+        "where": {
+          "zh": "染厂打的小色样，寄给客户批",
+          "en": "Small dyed swatch from the dye house for buyer approval",
+          "ja": "染工場が出す小さな色見本、客先承認用"
+        },
+        "when": {
+          "zh": "下面料单后、大货染色前",
+          "en": "After ordering fabric, before bulk dyeing",
+          "ja": "生地発注後、本染め前"
+        }
+      },
+      {
+        "zh": "缸差",
+        "en": "dye lot variation / lot shading",
+        "ja": "ロット差（反違い）",
+        "kana": "ろっとさ（たんちがい）",
+        "where": {
+          "zh": "面料入库、验布、裁剪、装箱",
+          "en": "Receiving, inspection, cutting, packing",
+          "ja": "入庫・検反・裁断・梱包"
+        },
+        "when": {
+          "zh": "面料分多缸生产时一定要讲",
+          "en": "Whenever fabric comes in several dye lots",
+          "ja": "複数ロットで入荷した時"
+        }
+      },
+      {
+        "zh": "色牢度",
+        "en": "colorfastness",
+        "ja": "染色堅牢度",
+        "kana": "せんしょくけんろうど",
+        "where": {
+          "zh": "面料测试报告",
+          "en": "Fabric test report",
+          "ja": "試験成績書"
+        },
+        "when": {
+          "zh": "面料到厂前要报告；深色必查",
+          "en": "Report needed before acceptance; always for dark shades",
+          "ja": "入荷前に確認、濃色は必須"
+        }
+      },
+      {
+        "zh": "辅料",
+        "en": "trims / accessories",
+        "ja": "付属",
+        "kana": "ふぞく",
+        "where": {
+          "zh": "拉链、纽扣、洗标、吊牌、胶袋等的统称",
+          "en": "Zippers, buttons, labels, tags, polybags, etc.",
+          "ja": "ファスナー・ボタン・表示・下げ札・袋など"
+        },
+        "when": {
+          "zh": "下单、到货核对、发料给车间时",
+          "en": "Ordering, receiving, issuing to the line",
+          "ja": "発注・入荷照合・ラインへの払出し"
+        }
+      },
+      {
+        "zh": "品质表示（洗标）",
+        "en": "care / content label",
+        "ja": "品質表示",
+        "kana": "ひんしつひょうじ",
+        "where": {
+          "zh": "缝在衣服里的成分和洗涤标",
+          "en": "Sewn-in fiber content and care label",
+          "ja": "製品に縫い付ける組成・取扱い表示"
+        },
+        "when": {
+          "zh": "辅料下单前稿子先给客户确认",
+          "en": "Artwork approved by the buyer before ordering",
+          "ja": "発注前に版下を客先承認"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "跟染厂催色样",
+          "en": "Chasing the dye house for lab dips",
+          "ja": "染工場にビーカーを催促"
+        },
+        "who": "factory",
+        "en": "Please send three lab dip options for navy by Wednesday. The buyer checks under D65.",
+        "ja": "ネイビーのビーカーを3案、水曜までにお願いします。客先はD65光源で確認します。",
+        "zh": "藏青色请出三个色样，周三前寄到。客户用 D65 光源看。"
+      },
+      {
+        "scene": {
+          "zh": "客户批色",
+          "en": "Buyer gives lab dip result",
+          "ja": "客先のビーカー判定"
+        },
+        "who": "buyer",
+        "en": "Option B is approved, but please make it slightly less red in bulk.",
+        "ja": "B案で承認します。本番では赤みを少し抑えてください。",
+        "zh": "B 方案批准，但大货请稍微减一点红光。"
+      },
+      {
+        "scene": {
+          "zh": "面料商通知延期",
+          "en": "Mill reports a delay",
+          "ja": "生地屋から納期遅れの連絡"
+        },
+        "who": "supplier",
+        "en": "The grey fabric is delayed, so delivery will be about five days late.",
+        "ja": "生機の入荷が遅れており、納品が5日ほど遅れる見込みです。",
+        "zh": "坯布到晚了，交货大概要推迟五天。"
+      }
+    ],
+    "next": [
+      "fabric-inspection"
+    ],
+    "sources": [
+      {
+        "title": "厚生労働省 有害物質を含有する家庭用品の規制に関する資料",
+        "url": "https://www.mhlw.go.jp/content/11120000/001470523.pdf"
+      },
+      {
+        "title": "堺市 有害物質を含有する家庭用品の規制について（基準概要）",
+        "url": "https://www.city.sakai.lg.jp/kenko/kankyoeisei/taisaku/kateiyouhin.html"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "fabric-inspection",
+    "order": 4,
+    "stage": "make",
+    "name": {
+      "zh": "验布（四分制）",
+      "en": "Fabric inspection (4-point system)",
+      "ja": "検反（4点法）"
+    },
+    "read": {
+      "zh": "yàn bù (sì fēn zhì)",
+      "en": "/ˈfæbrɪk ɪnˈspɛkʃən/",
+      "ja": "けんたん（よんてんほう）"
+    },
+    "one": {
+      "zh": "开裁前把面料过验布机，按四分制给疵点打分，判每卷合格与否，量门幅和色差。",
+      "en": "Run fabric over the inspection machine before cutting, score defects by the 4-point system, pass/fail each roll, check width and shade.",
+      "ja": "裁断前に検反機で生地を流し、4点法で欠点を採点、反ごとに合否、幅と色差を確認。"
+    },
+    "who": {
+      "zh": "验布员 / 仓库 QC",
+      "en": "Fabric inspector / warehouse QC",
+      "ja": "検反担当・倉庫QC"
+    },
+    "input": [
+      {
+        "zh": "到厂面料（按缸号分开）和面料厂码单（每卷长度、缸号）",
+        "en": "Received fabric (separated by lot) and the mill's packing list (length & lot per roll)",
+        "ja": "入荷生地（ロット別）と生地屋のパッキングリスト（反ごとの長さ・ロット）"
+      },
+      {
+        "zh": "客户批过的色样 / 缸差卡",
+        "en": "Approved lab dip / shade band",
+        "ja": "承認ビーカー・ロット見本"
+      },
+      {
+        "zh": "合格标准（客户或合同规定的每 100 平方码允许分数）",
+        "en": "Acceptance standard (points per 100 sq yd allowed by buyer or contract)",
+        "ja": "合格基準（100平方ヤードあたりの許容点数）"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "抽卷：按客户要求抽验（常见至少 10%），每个缸都要抽到；客户要求全检就全检",
+        "en": "Select rolls: at least the buyer's rate (often 10%), covering every lot; 100% if required",
+        "ja": "抜き取り：客先指定率（10%が多い）、全ロットを含める。全反検査指定なら全数"
+      },
+      {
+        "zh": "上验布机，在规定光照下看正面，发现疵点用贴纸标位置",
+        "en": "Run on the inspection machine under proper lighting; mark each defect with a sticker",
+        "ja": "検反機で所定の照明下に表面を確認、欠点にシールで印"
+      },
+      {
+        "zh": "按四分制打分：疵点 ≤3 英寸 1 分，3–6 英寸 2 分，6–9 英寸 3 分，>9 英寸或破洞 4 分",
+        "en": "Score: defect ≤3 in = 1, 3–6 in = 2, 6–9 in = 3, >9 in or any hole = 4 points",
+        "ja": "採点：3インチ以下1点、3〜6インチ2点、6〜9インチ3点、9インチ超・穴は4点"
+      },
+      {
+        "zh": "量实际长度和有效门幅（头、中、尾三处），跟码单对",
+        "en": "Measure actual length and usable width (start, middle, end); compare with the packing list",
+        "ja": "実長と有効幅（頭・中・尾の3か所）を測り、パッキングリストと照合"
+      },
+      {
+        "zh": "剪布头对色：同缸边中差、头尾差，不同缸之间对批色样",
+        "en": "Cut swatches to check side-center and end-to-end shading, and each lot against the standard",
+        "ja": "端切れで色確認：耳と中・頭と尾の差、ロット間はビーカーと比較"
+      },
+      {
+        "zh": "算每卷分数：总分 × 3600 ÷ (检验码数 × 门幅英寸) = 每 100 平方码分数",
+        "en": "Points per 100 sq yd = total points × 3600 ÷ (yards inspected × width in inches)",
+        "ja": "100平方ヤード換算＝総点数×3600÷（検反ヤード数×幅インチ）"
+      },
+      {
+        "zh": "填验布报告，不合格卷挂红牌隔离，通知跟单和面料厂",
+        "en": "Fill the inspection report; tag failed rolls red, quarantine, inform merchandiser and mill",
+        "ja": "検反報告書に記入、不合格反は赤札で隔離し、担当者と生地屋へ連絡"
+      }
+    ],
+    "output": [
+      {
+        "zh": "验布报告（每卷分数、门幅、长度、色差判定）",
+        "en": "Fabric inspection report (points, width, length, shade per roll)",
+        "ja": "検反報告書（反ごとの点数・幅・長さ・色判定）"
+      },
+      {
+        "zh": "合格面料放行单，不合格卷隔离",
+        "en": "Release of passed rolls; failed rolls quarantined",
+        "ja": "合格反の払出し許可、不合格反の隔離"
+      },
+      {
+        "zh": "缸差分组表（给裁床用）",
+        "en": "Shade grouping list for cutting",
+        "ja": "色分け表（裁断用）"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "验布报告",
+          "en": "Fabric inspection report",
+          "ja": "検反報告書"
+        },
+        "note": {
+          "zh": "每卷一行：卷号、缸号、长度、门幅、疵点分数、结论",
+          "en": "One line per roll: roll no., lot, length, width, points, result",
+          "ja": "反ごとに反番・ロット・長さ・幅・点数・判定"
+        }
+      },
+      {
+        "name": {
+          "zh": "面料码单",
+          "en": "Fabric packing list",
+          "ja": "パッキングリスト"
+        },
+        "note": {
+          "zh": "面料厂随货的单子，对实际长度用",
+          "en": "Sent by the mill; used to verify actual length",
+          "ja": "生地屋から同梱、実長の照合用"
+        }
+      },
+      {
+        "name": {
+          "zh": "缸差卡 / 色分组表",
+          "en": "Shade band / shade grouping",
+          "ja": "色見本帳・色分け表"
+        },
+        "note": {
+          "zh": "把各卷布头贴在一起分组，裁床按组用布",
+          "en": "Swatches from each roll grouped by shade; cutting uses rolls by group",
+          "ja": "各反の端切れを貼って色分け、裁断はグループ単位で使用"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "成衣上有破洞、油污、断纱、粗纱等布面疵点",
+          "en": "Finished garments have holes, oil stains, broken yarns or slubs",
+          "ja": "製品に穴・油汚れ・糸切れ・ネップなどの生地欠点がある"
+        },
+        "cause": {
+          "zh": "验布抽得太少或没验；裁剪时没避开贴了标记的疵点",
+          "en": "Too few rolls inspected or none; cutters didn't avoid marked defects",
+          "ja": "検反の抜き取り不足・未実施、裁断時にマーク済み欠点を避けなかった"
+        },
+        "fix": {
+          "zh": "挑出返修或换片；面料厂责任的按验布报告索赔",
+          "en": "Pull out for repair or panel replacement; claim against the mill with the inspection report",
+          "ja": "抜き取って手直し・パーツ交換、生地屋責任分は検反報告書でクレーム"
+        },
+        "prevent": {
+          "zh": "按比例抽验每个缸；疵点贴醒目标记，拉布时剪开或避开",
+          "en": "Inspect every lot at the agreed rate; mark defects clearly and cut around them at spreading",
+          "ja": "全ロットを所定率で検反、欠点は目立つ印をつけ延反時に除去"
+        },
+        "level": "major",
+        "keys": [
+          "布面疵点",
+          "破洞",
+          "fabric defect",
+          "hole",
+          "生地キズ",
+          "穴あき"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "一件衣服前后片、左右袖颜色不一样（边中差 / 头尾差）",
+          "en": "Front/back or left/right sleeves differ in shade within one garment (side-center or end-to-end shading)",
+          "ja": "1枚の中で前後身頃・左右袖の色が違う（耳端差・頭尾差）"
+        },
+        "cause": {
+          "zh": "验布没检查边中色差和头尾色差，裁床不知道",
+          "en": "Inspection skipped side-center and end-to-end shade checks; cutting room wasn't warned",
+          "ja": "検反で耳と中・頭と尾の色差を見ず、裁断に伝わっていない"
+        },
+        "fix": {
+          "zh": "换片：同一件的裁片换成同一位置的布",
+          "en": "Replace panels so all parts of one garment come from the same area",
+          "ja": "パーツを同じ部位の生地で裁ち直して交換"
+        },
+        "prevent": {
+          "zh": "验布时剪边、中、头、尾布样对比，有差的在报告上写明，裁床按色差排料",
+          "en": "Cut edge/center/start/end swatches; note differences on the report so cutting can plan for it",
+          "ja": "耳・中・頭・尾の端切れで比較し、差があれば報告書に記載して裁断側で対策"
+        },
+        "level": "major",
+        "keys": [
+          "边中色差",
+          "片色差",
+          "shading",
+          "side-center shading",
+          "色ブレ",
+          "耳端差"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "条格布、针织布洗后或穿着时扭向一边，条纹不正",
+          "en": "Stripes/checks or knit fabric skew to one side; stripes not straight",
+          "ja": "ストライプ・チェックや天竺が斜めにねじれ、柄が曲がる"
+        },
+        "cause": {
+          "zh": "面料纬斜 / 弓纬超标，验布时没量",
+          "en": "Excess skew or bow in the fabric; not measured at inspection",
+          "ja": "生地の斜行・目曲がりが基準超過、検反で未測定"
+        },
+        "fix": {
+          "zh": "未裁的退回面料厂整纬；已成衣的跟客户协商",
+          "en": "Return uncut fabric to the mill for straightening; negotiate for finished goods",
+          "ja": "未裁断は生地屋で矯正、製品化済みは客先と協議"
+        },
+        "prevent": {
+          "zh": "条格布和针织布每卷量纬斜，超出客户标准（常见 3–5%）就不放行",
+          "en": "Measure skew on every striped/knit roll; hold if over the buyer's limit (often 3–5%)",
+          "ja": "柄物・ニットは全反で斜行を測定、客先基準（3〜5%が多い）超過は払出し停止"
+        },
+        "level": "major",
+        "keys": [
+          "纬斜",
+          "扭曲",
+          "skew",
+          "bowing",
+          "斜行",
+          "目曲がり"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "裁剪时发现布不够，门幅比排料窄",
+          "en": "Fabric runs short at cutting; width narrower than the marker",
+          "ja": "裁断時に生地が足りない、幅がマーカーより狭い"
+        },
+        "cause": {
+          "zh": "没量实际长度和有效门幅，按码单数字直接用了",
+          "en": "Actual length and usable width not measured; packing list taken at face value",
+          "ja": "実長・有効幅を測らず、パッキングリストの数字をそのまま使った"
+        },
+        "fix": {
+          "zh": "按实际门幅重新排料；短码部分向面料厂索赔或补布",
+          "en": "Re-make the marker for the real width; claim or get make-up fabric for the shortage",
+          "ja": "実幅でマーカーを再作成、不足分は生地屋に補填・クレーム"
+        },
+        "prevent": {
+          "zh": "每卷量三处门幅，排料用最窄的有效门幅",
+          "en": "Measure width at three points per roll; make markers on the narrowest usable width",
+          "ja": "反ごとに3か所で幅を測り、最も狭い有効幅でマーカーを作る"
+        },
+        "level": "minor",
+        "keys": [
+          "布不够",
+          "门幅不足",
+          "short width",
+          "fabric shortage",
+          "幅不足",
+          "生地不足"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "每 100 平方码疵点分数",
+          "en": "Points per 100 sq yd",
+          "ja": "100平方ヤードあたりの欠点点数"
+        },
+        "target": {
+          "zh": "客户常要求单卷 ≤40 分（有的按整批平均算；针织、高档面料可能更严）",
+          "en": "Buyers commonly require ≤40 per roll (some use lot average; stricter for premium fabric)",
+          "ja": "客先要求は反ごと40点以下が多い（ロット平均の場合や、高級素材はより厳しい場合あり）"
+        }
+      },
+      {
+        "name": {
+          "zh": "抽验比例",
+          "en": "Inspection rate",
+          "ja": "検反率"
+        },
+        "target": {
+          "zh": "一般至少 10%，每缸都抽；对日订单常要求更高或全检",
+          "en": "Generally at least 10% covering all lots; Japanese orders often higher or 100%",
+          "ja": "一般に10%以上・全ロット。対日は全反検反を求められることも"
+        }
+      },
+      {
+        "name": {
+          "zh": "纬斜",
+          "en": "Skew / bow",
+          "ja": "斜行・目曲がり"
+        },
+        "target": {
+          "zh": "客户常要求 3–5% 以内（按客户标准）",
+          "en": "Commonly within 3–5% per buyer standard",
+          "ja": "客先基準で3〜5%以内が多い"
+        }
+      }
+    ],
+    "time": {
+      "zh": "一台验布机一般每天能验 1500–3000 码（看布种）；大货 10% 抽验通常 1–2 天",
+      "en": "One machine typically 1,500–3,000 yd/day depending on fabric; a 10% check on bulk usually 1–2 days",
+      "ja": "検反機1台で一般に1日1,500〜3,000ヤード（素材による）、10%抜き取りで通常1〜2日"
+    },
+    "japan": {
+      "zh": "日方很在意面料品质的书面证据：验布报告常要求随出货资料附上；对布面小疵点比欧美客户更敏感；同一件、同一批的色差几乎不容忍；检反时也要留意布里夹带的金属异物（后面要过检针）。",
+      "en": "Japanese buyers want written evidence: inspection reports often go with shipping documents; they are more sensitive to small surface defects than many Western buyers; shade differences within a garment or lot are barely tolerated; watch for metal contaminants in fabric too (garments must pass needle detection later).",
+      "ja": "検反報告書の提出を求められることが多い。小さな生地キズにも敏感。1枚内・ロット内の色差はほぼ許容されない。生地に混入した金属片にも注意（後工程で検針あり）。"
+    },
+    "terms": [
+      {
+        "zh": "验布",
+        "en": "fabric inspection",
+        "ja": "検反",
+        "kana": "けんたん",
+        "where": {
+          "zh": "仓库验布机",
+          "en": "Inspection machine in the warehouse",
+          "ja": "倉庫の検反機"
+        },
+        "when": {
+          "zh": "面料到厂后、开裁前",
+          "en": "After fabric arrives, before cutting",
+          "ja": "生地入荷後、裁断前"
+        }
+      },
+      {
+        "zh": "四分制",
+        "en": "4-point system",
+        "ja": "4点法（4ポイントシステム）",
+        "kana": "よんてんほう",
+        "where": {
+          "zh": "验布报告的打分方法",
+          "en": "Scoring method on the inspection report",
+          "ja": "検反報告書の採点方法"
+        },
+        "when": {
+          "zh": "跟客户、面料厂说合格标准时",
+          "en": "When agreeing acceptance criteria with buyer or mill",
+          "ja": "客先・生地屋と合格基準を決める時"
+        }
+      },
+      {
+        "zh": "疵点",
+        "en": "fabric defect",
+        "ja": "欠点（キズ）",
+        "kana": "けってん（きず）",
+        "where": {
+          "zh": "验布、裁剪、成衣检验",
+          "en": "Inspection, cutting, garment QC",
+          "ja": "検反・裁断・製品検品"
+        },
+        "when": {
+          "zh": "发现布面问题时",
+          "en": "When surface problems are found",
+          "ja": "生地の不具合を見つけた時"
+        }
+      },
+      {
+        "zh": "门幅",
+        "en": "fabric width (cuttable width)",
+        "ja": "生地幅（有効幅）",
+        "kana": "きじはば（ゆうこうはば）",
+        "where": {
+          "zh": "验布报告、排料",
+          "en": "Inspection report, marker making",
+          "ja": "検反報告書・マーカー作成"
+        },
+        "when": {
+          "zh": "量布和排料前",
+          "en": "Before measuring and marker making",
+          "ja": "採寸・マーカー作成前"
+        }
+      },
+      {
+        "zh": "纬斜",
+        "en": "skew / bowing",
+        "ja": "斜行・目曲がり",
+        "kana": "しゃこう・めまがり",
+        "where": {
+          "zh": "条格布、针织布检验",
+          "en": "Checking stripes, checks, knits",
+          "ja": "柄物・ニットの検査"
+        },
+        "when": {
+          "zh": "验布时量，超标不放行",
+          "en": "Measured at inspection; hold if over limit",
+          "ja": "検反時に測定、超過は止める"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "向面料厂反馈不合格",
+          "en": "Reporting failed rolls to the mill",
+          "ja": "生地屋へ不合格を連絡"
+        },
+        "who": "factory",
+        "en": "Three rolls from lot 5 failed at 52 points per 100 square yards. Please replace them.",
+        "ja": "ロット5の3反が100平方ヤードあたり52点で不合格です。交換をお願いします。",
+        "zh": "5 号缸有三卷验出来每 100 平方码 52 分，不合格，请换货。"
+      },
+      {
+        "scene": {
+          "zh": "客户要验布报告",
+          "en": "Buyer requests the report",
+          "ja": "客先が検反報告書を要求"
+        },
+        "who": "buyer",
+        "en": "Please send the fabric inspection report before you start cutting.",
+        "ja": "裁断前に検反報告書を送ってください。",
+        "zh": "开裁前请把验布报告发过来。"
+      }
+    ],
+    "next": [
+      "preshrink"
+    ],
+    "sources": [
+      {
+        "title": "ASTM D5430 Standard Test Methods for Visually Inspecting and Grading Fabrics",
+        "url": "https://store.astm.org/d5430-13r17.html"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time",
+      "todo"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "preshrink",
+    "order": 5,
+    "stage": "make",
+    "name": {
+      "zh": "预缩与缩率测试",
+      "en": "Pre-shrinking & shrinkage testing",
+      "ja": "地直し・縮率テスト"
+    },
+    "read": {
+      "zh": "yù suō yǔ suō lǜ cè shì",
+      "en": "/priːˈʃrɪŋkɪŋ/",
+      "ja": "じなおし・しゅくりつてすと"
+    },
+    "one": {
+      "zh": "开裁前测面料缩率，需要时松布或预缩，把缩率算进纸样，保证洗后尺寸。",
+      "en": "Test fabric shrinkage before cutting, relax or pre-shrink as needed, and build it into the pattern so garments hold size after washing.",
+      "ja": "裁断前に縮率を測り、必要なら放反・地直しし、パターンに反映して洗濯後の寸法を守る。"
+    },
+    "who": {
+      "zh": "技术 / 版师 + 验布 QC，送外的找第三方实验室",
+      "en": "Technician / pattern maker + fabric QC; third-party lab if outsourced",
+      "ja": "技術・パタンナー＋検反QC、外部試験は第三者機関"
+    },
+    "input": [
+      {
+        "zh": "验布合格的面料（各缸）",
+        "en": "Inspected and passed fabric from each lot",
+        "ja": "検反合格の生地（各ロット）"
+      },
+      {
+        "zh": "客户要求的洗涤方法和缩率标准（仕様書或品质要求书）",
+        "en": "Buyer's wash method and shrinkage limits (spec or quality manual)",
+        "ja": "客先指定の洗濯方法と寸法変化率の基準（仕様書・品質基準書）"
+      },
+      {
+        "zh": "洗标上的洗涤符号（按什么洗就按什么测）",
+        "en": "Care symbols on the label (test the way the label says to wash)",
+        "ja": "品質表示の取扱い表示（表示どおりの方法で試験）"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "每个缸剪一块布样（常用 50×50 cm），画好标记点（常用 35 cm 或 50 cm 间距）",
+        "en": "Cut a swatch from each lot (often 50×50 cm) and mark measuring points (often 35 or 50 cm apart)",
+        "ja": "ロットごとに試料（50×50cmが多い）を取り、標点（35cmまたは50cm間隔が多い）を記入"
+      },
+      {
+        "zh": "按洗标方法洗、烘（或蒸汽测试），再量标记点距离，算经向、纬向缩率",
+        "en": "Wash/dry per care label (or steam test), remeasure, calculate warp and weft shrinkage",
+        "ja": "表示どおり洗濯・乾燥（またはスチーム試験）し、再測定してタテ・ヨコの縮率を算出"
+      },
+      {
+        "zh": "针织布、弹力布开卷后放置松布（一般至少 24 小时）再裁",
+        "en": "Relax knit and stretch fabric unrolled (generally at least 24 hours) before cutting",
+        "ja": "ニット・ストレッチ生地は反を解いて放反（一般に24時間以上）してから裁断"
+      },
+      {
+        "zh": "缩率大或客户要求的，送预缩机 / 蒸汽预缩，预缩后再测一次",
+        "en": "If shrinkage is high or required, run through the shrinking machine / steam, then retest",
+        "ja": "縮率が大きい・客先指定の場合はスチーム地直し後、再測定"
+      },
+      {
+        "zh": "把各缸缩率交给版师，纸样按缩率放大；缸间缩率差大的要分缸出纸样",
+        "en": "Give lot shrinkage to the pattern maker to enlarge the pattern; separate patterns if lots differ a lot",
+        "ja": "縮率をパタンナーに渡しパターンに見込む。ロット間差が大きければロット別パターン"
+      },
+      {
+        "zh": "成衣洗后再测一次尺寸（成衣缩率），确认在客户公差内",
+        "en": "Wash a finished garment and remeasure (garment shrinkage) to confirm it's within tolerance",
+        "ja": "製品洗いで寸法を再測定し（製品寸法変化）、許容差内を確認"
+      }
+    ],
+    "output": [
+      {
+        "zh": "缩率测试记录（每缸经纬缩率）",
+        "en": "Shrinkage test record (warp/weft per lot)",
+        "ja": "縮率テスト記録（ロット別タテ・ヨコ）"
+      },
+      {
+        "zh": "已松布 / 已预缩、可开裁的面料",
+        "en": "Relaxed / pre-shrunk fabric ready for cutting",
+        "ja": "放反・地直し済みで裁断可能な生地"
+      },
+      {
+        "zh": "加了缩率的大货纸样",
+        "en": "Production pattern adjusted for shrinkage",
+        "ja": "縮率を見込んだ量産パターン"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "缩率测试表",
+          "en": "Shrinkage test sheet",
+          "ja": "縮率テスト表"
+        },
+        "note": {
+          "zh": "缸号、洗前洗后尺寸、经纬缩率、测试方法",
+          "en": "Lot no., before/after size, warp/weft %, method",
+          "ja": "ロット・洗濯前後寸法・タテヨコ縮率・試験方法"
+        }
+      },
+      {
+        "name": {
+          "zh": "第三方测试报告",
+          "en": "Third-party test report",
+          "ja": "第三者試験成績書"
+        },
+        "note": {
+          "zh": "客户指定时送检（如日本客户常按 JIS 方法）",
+          "en": "When the buyer requires it (Japanese buyers often specify JIS methods)",
+          "ja": "客先指定時に依頼（対日はJIS法指定が多い）"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "衣服洗一次就缩了，衣长、袖长变短",
+          "en": "Garment shrinks after one wash; body and sleeve length get shorter",
+          "ja": "1回の洗濯で縮み、着丈・袖丈が短くなる"
+        },
+        "cause": {
+          "zh": "没测缩率或纸样没加缩率；面料没预缩",
+          "en": "Shrinkage not tested or not built into the pattern; fabric not pre-shrunk",
+          "ja": "縮率未測定・パターン未反映、地直し未実施"
+        },
+        "fix": {
+          "zh": "未出货的评估能否返工（重新预缩不现实时只能跟客户谈）；已出货的按客户索赔处理",
+          "en": "Assess unshipped goods (often can't be fixed—negotiate); shipped goods handled as a claim",
+          "ja": "未出荷品は手直し可否を判断（困難なら協議）、出荷済みはクレーム対応"
+        },
+        "prevent": {
+          "zh": "每缸开裁前测缩率，结果写进裁剪指示书；产前样做成衣洗水测试",
+          "en": "Test every lot before cutting and record on the cutting order; do a garment wash test on the PP sample",
+          "ja": "全ロットを裁断前に測定し裁断指示書へ記載、量産前サンプルで製品洗い試験"
+        },
+        "level": "critical",
+        "keys": [
+          "缩水",
+          "洗后变小",
+          "shrinkage",
+          "shrank after wash",
+          "縮み",
+          "寸法変化"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "T 恤洗后侧缝扭到前面去（扭骨）",
+          "en": "T-shirt side seams twist to the front after washing (spirality / torque)",
+          "ja": "Tシャツの脇線が洗濯後に前へねじれる（斜行）"
+        },
+        "cause": {
+          "zh": "针织布纬斜 / 扭度大，没松布也没控制",
+          "en": "Knit fabric spirality not relaxed or controlled",
+          "ja": "ニット生地の斜行が大きく、放反・管理していない"
+        },
+        "fix": {
+          "zh": "未裁面料送回定型；已成衣的跟客户协商",
+          "en": "Return uncut fabric for re-setting; negotiate for finished goods",
+          "ja": "未裁断はセット直し、製品化済みは協議"
+        },
+        "prevent": {
+          "zh": "针织布洗后测扭度，超标不裁；裁剪时对准布纹",
+          "en": "Measure spirality after wash test; don't cut if over limit; align with grain at cutting",
+          "ja": "洗濯後の斜行を測定し超過なら裁断しない、裁断時は地の目を合わせる"
+        },
+        "level": "major",
+        "keys": [
+          "扭骨",
+          "侧缝扭",
+          "spirality",
+          "torque",
+          "twisting",
+          "斜行",
+          "ねじれ"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "同一批衣服尺寸有的大有的小",
+          "en": "Sizes vary within the same batch, some big some small",
+          "ja": "同じロット内で寸法がばらつく"
+        },
+        "cause": {
+          "zh": "不同缸缩率不一样，却用了同一套纸样",
+          "en": "Lots with different shrinkage cut with the same pattern",
+          "ja": "縮率の異なるロットを同じパターンで裁断"
+        },
+        "fix": {
+          "zh": "按缸量尺寸挑出超公差的，返修或报客户",
+          "en": "Measure by lot; pull out-of-tolerance pieces for rework or buyer decision",
+          "ja": "ロット別に採寸し許容外は抜き取り、手直しか客先判断"
+        },
+        "prevent": {
+          "zh": "每缸单独测缩率，差太多的分缸出纸样、分缸裁",
+          "en": "Test each lot; separate patterns and cutting by lot when they differ",
+          "ja": "ロット別に測定、差が大きければロット別パターン・裁断"
+        },
+        "level": "major",
+        "keys": [
+          "尺寸不一",
+          "大小不一",
+          "size variation",
+          "inconsistent measurements",
+          "寸法バラつき",
+          "サイズ不揃い"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "面料缩率",
+          "en": "Fabric dimensional change",
+          "ja": "寸法変化率"
+        },
+        "target": {
+          "zh": "客户常要求梭织 ±3% 以内、针织 ±5% 以内（以客户品质标准为准）",
+          "en": "Buyers commonly require within ±3% for wovens, ±5% for knits (per buyer standard)",
+          "ja": "織物±3%以内、ニット±5%以内を求める客先が多い（客先基準に従う）"
+        }
+      },
+      {
+        "name": {
+          "zh": "缸缸都测",
+          "en": "Lots tested",
+          "ja": "テスト実施ロット率"
+        },
+        "target": {
+          "zh": "100% 的缸开裁前有记录",
+          "en": "100% of lots tested before cutting",
+          "ja": "裁断前に全ロット記録"
+        }
+      },
+      {
+        "name": {
+          "zh": "松布时间",
+          "en": "Relaxation time",
+          "ja": "放反時間"
+        },
+        "target": {
+          "zh": "针织、弹力布一般至少 24 小时",
+          "en": "Generally ≥24 hours for knits and stretch fabric",
+          "ja": "ニット・ストレッチは一般に24時間以上"
+        }
+      }
+    ],
+    "time": {
+      "zh": "厂内快速洗水测试半天到 1 天；送第三方一般 3–5 个工作日；松布至少 1 天",
+      "en": "In-house wash test half a day to 1 day; third-party lab usually 3–5 working days; relaxation at least 1 day",
+      "ja": "社内洗濯試験は半日〜1日、第三者機関は通常3〜5営業日、放反は1日以上"
+    },
+    "japan": {
+      "zh": "日方常按 JIS 方法要缩率数据（成衣按 JIS L 1909，洗涤方法跟洗标上的 JIS L 0001 符号一致）；洗后尺寸、扭曲、外观都会看；缩率报告常要求跟出货资料一起交。",
+      "en": "Japanese buyers often require shrinkage data by JIS methods (garments per JIS L 1909, washing matched to the JIS L 0001 care symbols); they check size, twisting and appearance after wash; reports often go with shipping documents.",
+      "ja": "JIS法での寸法変化データ（製品はJIS L 1909、洗濯方法は表示のJIS L 0001記号に合わせる）を求められることが多い。洗濯後の寸法・斜行・外観を確認。成績書を出荷書類と提出することも。"
+    },
+    "terms": [
+      {
+        "zh": "预缩",
+        "en": "pre-shrinking",
+        "ja": "地直し",
+        "kana": "じなおし",
+        "where": {
+          "zh": "裁剪前的面料处理（蒸汽或预缩机）",
+          "en": "Fabric treatment before cutting (steam or machine)",
+          "ja": "裁断前の生地処理（スチーム・機械）"
+        },
+        "when": {
+          "zh": "缩率超标或客户要求时",
+          "en": "When shrinkage is over limit or required",
+          "ja": "縮率超過・客先指定時"
+        }
+      },
+      {
+        "zh": "缩率",
+        "en": "shrinkage / dimensional change",
+        "ja": "縮率（寸法変化率）",
+        "kana": "しゅくりつ（すんぽうへんかりつ）",
+        "where": {
+          "zh": "测试报告、纸样调整",
+          "en": "Test reports, pattern adjustment",
+          "ja": "試験成績書・パターン調整"
+        },
+        "when": {
+          "zh": "开裁前、客户问洗后尺寸时",
+          "en": "Before cutting; when asked about after-wash size",
+          "ja": "裁断前、洗濯後寸法を聞かれた時"
+        }
+      },
+      {
+        "zh": "松布",
+        "en": "fabric relaxation",
+        "ja": "放反",
+        "kana": "ほうたん",
+        "where": {
+          "zh": "裁床旁、仓库",
+          "en": "Near the cutting table, warehouse",
+          "ja": "裁断場・倉庫"
+        },
+        "when": {
+          "zh": "针织、弹力布开裁前",
+          "en": "Before cutting knits and stretch fabric",
+          "ja": "ニット・ストレッチの裁断前"
+        }
+      },
+      {
+        "zh": "扭度",
+        "en": "spirality / torque",
+        "ja": "斜行",
+        "kana": "しゃこう",
+        "where": {
+          "zh": "针织成衣洗后检查",
+          "en": "Checking knit garments after wash",
+          "ja": "ニット製品の洗濯後確認"
+        },
+        "when": {
+          "zh": "T 恤、卫衣等针织款",
+          "en": "T-shirts, sweatshirts and other knits",
+          "ja": "Tシャツ・スウェット等"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "向客户报告缩率",
+          "en": "Reporting shrinkage to the buyer",
+          "ja": "客先へ縮率を報告"
+        },
+        "who": "factory",
+        "en": "Lot 3 shows 4% shrinkage in length. We will pre-shrink it before cutting.",
+        "ja": "ロット3はタテ方向の縮率が4%でした。裁断前に地直しを行います。",
+        "zh": "3 号缸经向缩率 4%，开裁前我们会先预缩。"
+      },
+      {
+        "scene": {
+          "zh": "客户要求测试",
+          "en": "Buyer asks for testing",
+          "ja": "客先が試験を要求"
+        },
+        "who": "buyer",
+        "en": "Please test garment shrinkage according to the care label and send us the data.",
+        "ja": "取扱い表示どおりに製品の寸法変化を測定し、データを送ってください。",
+        "zh": "请按洗标方法测成衣缩率，把数据发给我们。"
+      }
+    ],
+    "next": [
+      "cutting"
+    ],
+    "sources": [
+      {
+        "title": "JIS L 1909 繊維製品の寸法変化測定方法（JSA プレビュー）",
+        "url": "https://webdesk.jsa.or.jp/preview/pre_jis_l_01909_000_000_2010_j_ed10_ch.pdf"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time",
+      "todo"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "cutting",
+    "order": 6,
+    "stage": "make",
+    "name": {
+      "zh": "排料裁剪",
+      "en": "Marker making & cutting",
+      "ja": "マーカー・裁断"
+    },
+    "read": {
+      "zh": "pái liào cái jiǎn",
+      "en": "/ˈmɑːrkər ˈmeɪkɪŋ/ & /ˈkʌtɪŋ/",
+      "ja": "まーかー・さいだん"
+    },
+    "one": {
+      "zh": "按纸样排料、拉布、裁剪，给裁片编号分扎，交给车间缝制。",
+      "en": "Make markers, spread and cut fabric, number and bundle the panels, and hand them to sewing.",
+      "ja": "マーカーを作り、延反・裁断し、パーツに番号を付けて束ね、縫製へ渡す。"
+    },
+    "who": {
+      "zh": "裁床主管 + 排料员（唛架师）+ 拉布工 / 裁剪工",
+      "en": "Cutting supervisor + marker maker + spreaders / cutters",
+      "ja": "裁断責任者＋マーカー担当＋延反・裁断作業者"
+    },
+    "input": [
+      {
+        "zh": "大货纸样（已加缩率、全码）",
+        "en": "Graded production pattern with shrinkage allowance",
+        "ja": "縮率を見込んだ全サイズの量産パターン"
+      },
+      {
+        "zh": "裁剪指示书（按色按码件数）",
+        "en": "Cutting order (quantities by color and size)",
+        "ja": "裁断指示書（色・サイズ別枚数）"
+      },
+      {
+        "zh": "验布合格、已松布 / 预缩的面料和缸差分组表",
+        "en": "Passed, relaxed/pre-shrunk fabric and shade grouping list",
+        "ja": "検反合格・放反／地直し済み生地と色分け表"
+      },
+      {
+        "zh": "产前样批复和产前会记录",
+        "en": "PP sample approval and pre-production meeting notes",
+        "ja": "量産前サンプル承認と生産前打合せ記録"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "排料：按码数搭配排唛架，注意布纹方向、倒顺毛、条格对位，算用料率",
+        "en": "Make the marker by size ratio, respecting grain, nap direction and stripe matching; calculate efficiency",
+        "ja": "サイズ配分でマーカー作成。地の目・毛並み・柄合わせに注意し、効率を算出"
+      },
+      {
+        "zh": "拉布：一床只用同一缸（或同一色组）的布，布边对齐、不拉伸，层数按布种定",
+        "en": "Spread one lot (or shade group) per lay, edges aligned, no tension; ply count by fabric type",
+        "ja": "延反：1台に同一ロット（同一色グループ）のみ、耳を揃えて引っ張らない、枚数は素材で決める"
+      },
+      {
+        "zh": "拉布时遇到验布贴的疵点要剪开接驳（避开）",
+        "en": "Cut out marked defects at spreading (splice around them)",
+        "ja": "延反時に検反でマークした欠点を切り継ぎで除く"
+      },
+      {
+        "zh": "裁剪：先裁大片再裁小片，刀要垂直，打剪口（刀眼）按纸样位置",
+        "en": "Cut large panels first, keep the knife vertical, make notches as on the pattern",
+        "ja": "大きなパーツから裁ち、刃は垂直に、ノッチをパターンどおり入れる"
+      },
+      {
+        "zh": "抽查裁片：上中下层各取几片跟纸样对，误差超出就停下来查",
+        "en": "Check top/middle/bottom plies against the pattern; stop if off",
+        "ja": "上・中・下層のパーツをパターンと照合、ズレがあれば停止して確認"
+      },
+      {
+        "zh": "编号：每层每片打同一个编号（床号-层号），同一件衣服的片必须同一层",
+        "en": "Number every ply (lay no.–ply no.) so all panels of one garment come from the same ply",
+        "ja": "番号付け：同一枚のパーツは同じ層から取るよう、台番号・層番号を付ける"
+      },
+      {
+        "zh": "分扎：按码、按色、按编号段捆扎，挂扎票，填裁床报表",
+        "en": "Bundle by size, color and number range with bundle tickets; fill the cutting report",
+        "ja": "サイズ・色・番号範囲で束ね、バンドル票を付けて裁断報告書に記入"
+      },
+      {
+        "zh": "需要外发印绣的裁片单独分出来，跟外发单一起交接",
+        "en": "Separate panels for printing/embroidery and hand them over with the outsourcing order",
+        "ja": "プリント・刺繍の外注パーツを分け、外注指示書と一緒に引き渡す"
+      }
+    ],
+    "output": [
+      {
+        "zh": "编号分扎好的裁片（附扎票）",
+        "en": "Numbered, bundled cut panels with tickets",
+        "ja": "番号付け・束ね済みのパーツ（バンドル票付き）"
+      },
+      {
+        "zh": "裁床报表（每床实裁件数、用布、余布）",
+        "en": "Cutting report (pieces cut, fabric used, leftover per lay)",
+        "ja": "裁断報告書（台ごとの裁断枚数・使用量・残反）"
+      },
+      {
+        "zh": "外发裁片交接单",
+        "en": "Handover note for outsourced panels",
+        "ja": "外注パーツ引渡し書"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "裁剪指示书",
+          "en": "Cutting order",
+          "ja": "裁断指示書"
+        },
+        "note": {
+          "zh": "写明每色每码裁多少、用哪几缸、缩率、注意事项",
+          "en": "Qty per color/size, which lots, shrinkage, special notes",
+          "ja": "色・サイズ別枚数、使用ロット、縮率、注意事項"
+        }
+      },
+      {
+        "name": {
+          "zh": "唛架图 / 排料图",
+          "en": "Marker",
+          "ja": "マーカー"
+        },
+        "note": {
+          "zh": "裁片在布上的排法，带用料率",
+          "en": "Layout of panels on fabric with efficiency",
+          "ja": "パーツの配置図、効率付き"
+        }
+      },
+      {
+        "name": {
+          "zh": "裁床报表",
+          "en": "Cutting report",
+          "ja": "裁断報告書"
+        },
+        "note": {
+          "zh": "实裁数跟订单对，短裁要马上补",
+          "en": "Compare actual cut vs order; re-cut shortages immediately",
+          "ja": "実裁断数と注文数を照合、不足はすぐ追加裁断"
+        }
+      },
+      {
+        "name": {
+          "zh": "扎票",
+          "en": "Bundle ticket",
+          "ja": "バンドル票"
+        },
+        "note": {
+          "zh": "每扎一张：款号、色、码、编号段、件数",
+          "en": "One per bundle: style, color, size, number range, qty",
+          "ja": "束ごとに品番・色・サイズ・番号範囲・枚数"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "同一件衣服上不同裁片颜色有深浅（片色差）",
+          "en": "Panels within one garment differ in shade",
+          "ja": "1枚の製品内でパーツの色が違う（パーツ色差）"
+        },
+        "cause": {
+          "zh": "没编号或编号乱了，缝制时不同层、不同缸的片配到一起；一床混了缸",
+          "en": "No numbering or mixed numbers so panels from different plies/lots were combined; lots mixed in one lay",
+          "ja": "番号付けなし・番号混在で異なる層・ロットのパーツを組み合わせた、1台にロット混在"
+        },
+        "fix": {
+          "zh": "挑出来拆片，用同一层的布补裁换片",
+          "en": "Pull out, unpick and replace panels with ones cut from the same ply",
+          "ja": "抜き取って解体し、同じ層から裁ち直したパーツと交換"
+        },
+        "prevent": {
+          "zh": "每床只用一缸；每片打编号，车间按编号配片；QC 中查时看编号",
+          "en": "One lot per lay; number every panel; sewing matches by number; inline QC checks numbers",
+          "ja": "1台1ロット、全パーツに番号、縫製は番号で組合せ、中間検査で番号確認"
+        },
+        "level": "critical",
+        "keys": [
+          "片色差",
+          "部位色差",
+          "panel shading",
+          "shade variation",
+          "パーツ色差",
+          "色ブレ"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "条纹、格子在门襟、侧缝、口袋处对不上",
+          "en": "Stripes or checks don't match at placket, side seams or pockets",
+          "ja": "前立て・脇・ポケットでストライプ・チェックが合わない"
+        },
+        "cause": {
+          "zh": "排料没按对条对格排；拉布没用针台对格；面料纬斜",
+          "en": "Marker not planned for matching, no pinning at spreading, or fabric skew",
+          "ja": "柄合わせを考慮しないマーカー、延反時のピン合わせなし、生地の斜行"
+        },
+        "fix": {
+          "zh": "关键部位单裁（先粗裁再对格精裁）换片",
+          "en": "Re-cut key parts individually (block-cut then match-cut) and replace",
+          "ja": "重要部位を粗裁ち後に柄合わせして裁ち直し交換"
+        },
+        "prevent": {
+          "zh": "条格布排料留对格余量、关键部位单裁；产前会上确认对条对格要求",
+          "en": "Add matching allowance and single-cut key parts; confirm matching rules at the PP meeting",
+          "ja": "柄合わせ分の余裕を取り重要部位は単独裁断、生産前打合せで柄合わせ基準を確認"
+        },
+        "level": "major",
+        "keys": [
+          "对条对格不准",
+          "条纹错位",
+          "pattern mismatch",
+          "stripe mismatch",
+          "柄ズレ",
+          "柄合わせ不良"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "裁片大小不一，缝出来尺寸不对或左右不对称",
+          "en": "Panels vary in size so garments are off-size or asymmetrical",
+          "ja": "パーツの大きさが不揃いで、寸法違いや左右非対称になる"
+        },
+        "cause": {
+          "zh": "拉布层数太多、刀不垂直、拉布时拉伸了布",
+          "en": "Too many plies, knife not vertical, or fabric stretched while spreading",
+          "ja": "延反枚数が多すぎる、刃が垂直でない、延反時に生地を引っ張った"
+        },
+        "fix": {
+          "zh": "抽查各层裁片，超差的修剪或重裁",
+          "en": "Check plies; trim or re-cut out-of-spec panels",
+          "ja": "各層を確認し、許容外は修正か裁ち直し"
+        },
+        "prevent": {
+          "zh": "按布种限定层数和高度；拉布不加张力；裁后抽查上中下层",
+          "en": "Limit plies/height by fabric; spread without tension; check top/middle/bottom after cutting",
+          "ja": "素材ごとに枚数・高さを制限、張力をかけずに延反、裁断後に上中下を確認"
+        },
+        "level": "major",
+        "keys": [
+          "裁片不准",
+          "左右不对称",
+          "cutting inaccuracy",
+          "asymmetry",
+          "裁断ズレ",
+          "左右差"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "裁片缺片、错码，车间配不齐；或整单短数",
+          "en": "Missing or wrong-size panels on the line; or the order comes up short",
+          "ja": "パーツ欠品・サイズ違いでラインで揃わない、または数量不足"
+        },
+        "cause": {
+          "zh": "分扎和扎票写错；裁床报表没跟订单核对",
+          "en": "Bundling or ticket errors; cutting report not checked against the order",
+          "ja": "束ね・バンドル票の誤記、裁断報告書と注文数を照合していない"
+        },
+        "fix": {
+          "zh": "按扎票查回裁床，用同缸余布补裁",
+          "en": "Trace via bundle tickets and re-cut from the same lot's remnant",
+          "ja": "バンドル票から追跡し、同ロットの残反で追加裁断"
+        },
+        "prevent": {
+          "zh": "每床裁完对报表；同缸余布留到出货后再处理",
+          "en": "Reconcile the report after every lay; keep same-lot remnants until shipment",
+          "ja": "台ごとに報告書を照合、同ロットの残反は出荷まで保管"
+        },
+        "level": "minor",
+        "keys": [
+          "缺片",
+          "短裁",
+          "missing panels",
+          "short cut",
+          "パーツ不足",
+          "数量不足"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "排料利用率",
+          "en": "Marker efficiency",
+          "ja": "マーカー効率"
+        },
+        "target": {
+          "zh": "一般 80–88%，看款式和布种",
+          "en": "Generally 80–88% depending on style and fabric",
+          "ja": "一般に80〜88%（デザイン・素材による）"
+        }
+      },
+      {
+        "name": {
+          "zh": "实际用布 vs 预算单耗",
+          "en": "Actual vs budgeted consumption",
+          "ja": "実用尺と予定用尺の差"
+        },
+        "target": {
+          "zh": "一般不超过预算",
+          "en": "Generally not over budget",
+          "ja": "一般に予定内"
+        }
+      },
+      {
+        "name": {
+          "zh": "裁片误差",
+          "en": "Cutting accuracy",
+          "ja": "裁断精度"
+        },
+        "target": {
+          "zh": "一般 ±2–3 mm 以内",
+          "en": "Generally within ±2–3 mm",
+          "ja": "一般に±2〜3mm以内"
+        }
+      }
+    ],
+    "time": {
+      "zh": "大货 5000 件一般裁剪 1–2 天（含编号分扎）；自动裁床更快",
+      "en": "Bulk of 5,000 pieces usually 1–2 days including numbering and bundling; faster with automatic cutters",
+      "ja": "量産5,000枚で一般に1〜2日（番号付け・束ね込み）、自動裁断機ならより早い"
+    },
+    "japan": {
+      "zh": "日方特别在意：同一件不允许片色差，所以编号（番号付け）几乎是必须；对条对格要求严；毛向（灯芯绒、丝绒）要一致；裁床的刀片、剪刀、别针也要管理，防止金属混入（后面检针）。",
+      "en": "Japanese buyers insist on no shade difference within a garment, so ply numbering is basically required; stripe/check matching is strict; nap direction (corduroy, velvet) must be consistent; blades, scissors and pins in cutting must be controlled to prevent metal contamination (needle detection later).",
+      "ja": "1枚内の色差は不可のため番号付けはほぼ必須。柄合わせが厳しい。コーデュロイ・ベルベット等の毛並みを揃える。刃物・はさみ・ピンも管理し金属混入を防ぐ（後工程で検針）。"
+    },
+    "terms": [
+      {
+        "zh": "排料图（唛架）",
+        "en": "marker",
+        "ja": "マーカー",
+        "kana": "まーかー",
+        "where": {
+          "zh": "裁床，铺在布上照着裁",
+          "en": "Laid on the fabric at the cutting table",
+          "ja": "裁断台で生地の上に置く"
+        },
+        "when": {
+          "zh": "开裁前",
+          "en": "Before cutting",
+          "ja": "裁断前"
+        }
+      },
+      {
+        "zh": "拉布",
+        "en": "spreading",
+        "ja": "延反",
+        "kana": "えんたん",
+        "where": {
+          "zh": "裁床",
+          "en": "Cutting table",
+          "ja": "裁断台"
+        },
+        "when": {
+          "zh": "排料后、裁剪前",
+          "en": "After marker, before cutting",
+          "ja": "マーカー後、裁断前"
+        }
+      },
+      {
+        "zh": "裁剪",
+        "en": "cutting",
+        "ja": "裁断",
+        "kana": "さいだん",
+        "where": {
+          "zh": "裁床",
+          "en": "Cutting room",
+          "ja": "裁断場"
+        },
+        "when": {
+          "zh": "拉布完成后",
+          "en": "After spreading",
+          "ja": "延反後"
+        }
+      },
+      {
+        "zh": "编号",
+        "en": "ply numbering / ticketing",
+        "ja": "番号付け",
+        "kana": "ばんごうづけ",
+        "where": {
+          "zh": "每片裁片上贴号或打号",
+          "en": "Label or stamp on each panel",
+          "ja": "各パーツにシール・印字"
+        },
+        "when": {
+          "zh": "裁剪后、分扎前",
+          "en": "After cutting, before bundling",
+          "ja": "裁断後、束ね前"
+        }
+      },
+      {
+        "zh": "倒顺毛",
+        "en": "nap direction",
+        "ja": "毛並み（毛向き）",
+        "kana": "けなみ（けむき）",
+        "where": {
+          "zh": "灯芯绒、丝绒、拉毛布排料",
+          "en": "Marker for corduroy, velvet, brushed fabric",
+          "ja": "コーデュロイ・ベルベット・起毛素材のマーカー"
+        },
+        "when": {
+          "zh": "排料前确认方向",
+          "en": "Confirm direction before marker making",
+          "ja": "マーカー作成前に方向確認"
+        }
+      },
+      {
+        "zh": "扎票",
+        "en": "bundle ticket",
+        "ja": "バンドル票",
+        "kana": "ばんどるひょう",
+        "where": {
+          "zh": "每扎裁片上",
+          "en": "On each bundle",
+          "ja": "各束"
+        },
+        "when": {
+          "zh": "分扎时",
+          "en": "At bundling",
+          "ja": "束ね時"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "跟单交代裁床",
+          "en": "Merchandiser briefs the cutting room",
+          "ja": "担当者から裁断場へ指示"
+        },
+        "who": "factory",
+        "en": "Use only lot 2 for this lay, and number every ply.",
+        "ja": "この台はロット2だけを使い、全層に番号付けをしてください。",
+        "zh": "这一床只用 2 号缸，每层都要编号。"
+      },
+      {
+        "scene": {
+          "zh": "客户问裁剪进度",
+          "en": "Buyer asks about cutting progress",
+          "ja": "客先が裁断進捗を確認"
+        },
+        "who": "buyer",
+        "en": "Has cutting started? When can we expect the first pieces off the line?",
+        "ja": "裁断は始まりましたか。先上げはいつ頃になりますか。",
+        "zh": "开裁了吗？先上样大概什么时候能出来？"
+      },
+      {
+        "scene": {
+          "zh": "工厂回复",
+          "en": "Factory replies",
+          "ja": "工場から回答"
+        },
+        "who": "factory",
+        "en": "Cutting finished yesterday. Sewing starts today, and we'll send the first pieces on Friday.",
+        "ja": "裁断は昨日完了しました。本日から縫製に入り、金曜に先上げを発送します。",
+        "zh": "昨天裁完了，今天上线缝制，周五寄先上样。"
+      }
+    ],
+    "next": [
+      "embellishment",
+      "sewing"
+    ],
+    "sources": [
+      {
+        "title": "Eurofins: Managing sharp objects safety in ready-made garment factories（刃物・金属管理）",
+        "url": "https://www.eurofins.com/en/assurance-inspection-services/articles-news/managing-sharp-objects-safety-in-ready-made-garment-factories-effectively/"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "embellishment",
+    "order": 7,
+    "stage": "make",
+    "name": {
+      "zh": "印花绣花等外发加工",
+      "en": "Printing, embroidery & other outsourced processes",
+      "ja": "プリント・刺繍などの外注加工"
+    },
+    "read": {
+      "zh": "yìn huā xiù huā wài fā jiā gōng",
+      "en": "/ɪmˈbɛlɪʃmənt/",
+      "ja": "ぷりんと・ししゅう・がいちゅうかこう"
+    },
+    "one": {
+      "zh": "把需要印花、绣花等的裁片发到外协厂加工，收回时点数验货，再回车间缝制。",
+      "en": "Send panels to subcontractors for printing/embroidery, count and inspect on return, then send to sewing.",
+      "ja": "プリント・刺繍が必要なパーツを外注先へ出し、戻りを数量・品質確認して縫製へ回す。"
+    },
+    "who": {
+      "zh": "跟单（外发负责人）+ QC，外协厂",
+      "en": "Merchandiser (outsourcing lead) + QC; subcontractor",
+      "ja": "担当者（外注管理）＋QC、外注先"
+    },
+    "input": [
+      {
+        "zh": "客户批准的印绣稿（位置、尺寸、颜色 Pantone、线色号）",
+        "en": "Approved artwork (placement, size, Pantone colors, thread numbers)",
+        "ja": "承認済みデザイン（位置・サイズ・パントーン色・糸番）"
+      },
+      {
+        "zh": "批过的印绣样（打样时确认的 strike-off）",
+        "en": "Approved print/embroidery strike-off",
+        "ja": "承認済みのプリント・刺繍見本"
+      },
+      {
+        "zh": "编号分扎好的裁片和外发交接单",
+        "en": "Numbered, bundled panels with handover note",
+        "ja": "番号付け済みパーツと外注引渡し書"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "选外协厂：确认他有客户要求的资质（如环保油墨、无偶氮）和断针管理",
+        "en": "Choose the subcontractor: confirm required compliance (eco inks, azo-free) and broken-needle control",
+        "ja": "外注先選定：客先要求の適合（環境対応インク、アゾ不使用等）と折れ針管理を確認"
+      },
+      {
+        "zh": "开外发单：款号、色、码、编号段、件数、工艺、交回日期，双方签字",
+        "en": "Issue the outsourcing order: style, color, size, number range, qty, process, return date; both sign",
+        "ja": "外注指示書：品番・色・サイズ・番号範囲・枚数・加工内容・戻り日、双方サイン"
+      },
+      {
+        "zh": "大货开机前先做首件，跟批样对位置、颜色、手感，OK 再做",
+        "en": "Approve the first piece against the strike-off (position, color, hand) before running bulk",
+        "ja": "本生産前に初品を承認見本と比較（位置・色・風合い）、OK後に量産"
+      },
+      {
+        "zh": "生产中去外协厂巡查，看位置、颜色、牢度、断针记录",
+        "en": "Visit during production: check placement, color, adhesion and broken-needle records",
+        "ja": "生産中に外注先を巡回し、位置・色・剥離・折れ針記録を確認"
+      },
+      {
+        "zh": "收回时按编号点数，跟发出数对，短少当场写在交接单上",
+        "en": "On return, count by number range against the dispatch qty; note shortages on the handover note",
+        "ja": "戻り時に番号範囲で数量照合、不足は引渡し書にその場で記載"
+      },
+      {
+        "zh": "回厂验货：抽查印花牢度（拉伸、刮擦）、绣花背面处理、污渍",
+        "en": "Inspect on return: print adhesion (stretch, scratch), embroidery backing, stains",
+        "ja": "戻り検品：プリントの伸縮・擦り確認、刺繍裏の始末、汚れ"
+      },
+      {
+        "zh": "绣花片必须过检针（或确认外协厂已检针）再进车间",
+        "en": "Embroidered panels must pass needle detection (or confirm the subcontractor did) before sewing",
+        "ja": "刺繍パーツは検針を通す（または外注先の検針を確認）してから縫製へ"
+      }
+    ],
+    "output": [
+      {
+        "zh": "加工好、点清数的裁片（按编号回扎）",
+        "en": "Processed panels counted and re-bundled by number",
+        "ja": "加工済み・数量確認済みのパーツ（番号どおり再束ね）"
+      },
+      {
+        "zh": "外发交接单（发出 / 收回 / 短少 / 次品）",
+        "en": "Outsourcing handover record (sent / returned / short / defects)",
+        "ja": "外注引渡し記録（出し・戻り・不足・不良）"
+      },
+      {
+        "zh": "外发验货记录",
+        "en": "Inspection record for outsourced work",
+        "ja": "外注品の検品記録"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "外发加工单",
+          "en": "Outsourcing order",
+          "ja": "外注指示書（加工依頼書）"
+        },
+        "note": {
+          "zh": "写清工艺要求和交回日期，附批样照片",
+          "en": "Process requirements and return date, with photos of the approved sample",
+          "ja": "加工条件・戻り日、承認見本の写真添付"
+        }
+      },
+      {
+        "name": {
+          "zh": "外发交接单",
+          "en": "Dispatch / receipt note",
+          "ja": "外注出し・戻り伝票"
+        },
+        "note": {
+          "zh": "发出、收回都点数签字，短少有据可查",
+          "en": "Count and sign both ways so shortages are traceable",
+          "ja": "出し・戻りとも数量確認サイン、不足を追跡可能に"
+        }
+      },
+      {
+        "name": {
+          "zh": "断针记录",
+          "en": "Broken needle log",
+          "ja": "折れ針記録（折れ針管理台帳）"
+        },
+        "note": {
+          "zh": "绣花厂断针要找齐碎片并登记",
+          "en": "Embroidery shop must recover all fragments and log them",
+          "ja": "刺繍工場の折れ針は破片を全回収し記録"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "印花一拉就裂、洗几次就开裂或脱落",
+          "en": "Print cracks when stretched or peels after a few washes",
+          "ja": "プリントが伸ばすと割れる、数回の洗濯で割れ・剥がれ"
+        },
+        "cause": {
+          "zh": "油墨跟面料不匹配，烘干温度或时间不够（没固化）",
+          "en": "Ink unsuitable for the fabric or insufficient curing temperature/time",
+          "ja": "インクと生地の相性不良、乾燥（キュア）の温度・時間不足"
+        },
+        "fix": {
+          "zh": "未缝的片重印或重新烘；已成衣的跟客户协商，严重的整批不能出",
+          "en": "Reprint or re-cure unsewn panels; for finished goods negotiate—serious cases can't ship",
+          "ja": "未縫製パーツは刷り直し・再キュア、製品化済みは協議（重度は出荷不可）"
+        },
+        "prevent": {
+          "zh": "首件做拉伸和洗水测试；规定烘干温度时间并在外协厂抽查",
+          "en": "Stretch and wash-test the first piece; set curing conditions and spot-check at the subcontractor",
+          "ja": "初品で伸縮・洗濯試験、キュア条件を決めて外注先で抜き取り確認"
+        },
+        "level": "major",
+        "keys": [
+          "印花开裂",
+          "印花脱落",
+          "print cracking",
+          "print peeling",
+          "プリント割れ",
+          "プリント剥がれ"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "印绣位置偏、歪，左右高低不一",
+          "en": "Print or embroidery off-position, crooked, or uneven left/right",
+          "ja": "プリント・刺繍の位置ズレ、傾き、左右の高さ違い"
+        },
+        "cause": {
+          "zh": "没给定位板 / 定位尺寸不清；外协厂没做首件确认",
+          "en": "No placement guide or unclear measurements; no first-piece approval at the subcontractor",
+          "ja": "位置決め型・寸法指示の不足、外注先で初品確認なし"
+        },
+        "fix": {
+          "zh": "挑出超差的，能补裁换片就换片",
+          "en": "Pull out-of-tolerance pieces and replace panels where possible",
+          "ja": "許容外を抜き取り、可能ならパーツ交換"
+        },
+        "prevent": {
+          "zh": "外发单写明定位尺寸（离领口 / 中线几 cm）和公差，附定位板",
+          "en": "State placement (cm from neckline/center) and tolerance on the order; supply a placement template",
+          "ja": "指示書に位置寸法（衿ぐり・中心から何cm）と許容差を明記、位置決め型を添付"
+        },
+        "level": "major",
+        "keys": [
+          "位置偏",
+          "印花歪",
+          "misplacement",
+          "off-center print",
+          "位置ズレ",
+          "プリント曲がり"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "绣花周围起皱、布面拱起",
+          "en": "Fabric puckers around the embroidery",
+          "ja": "刺繍の周りの生地がつれる・波打つ"
+        },
+        "cause": {
+          "zh": "衬纸（底衬）选错、绷布太紧或太松、针数太密",
+          "en": "Wrong backing, hoop tension wrong, or stitch density too high",
+          "ja": "芯（裏打ち）の選定ミス、枠張りの強弱、針数過多"
+        },
+        "fix": {
+          "zh": "轻微的整烫处理；严重的换片重绣",
+          "en": "Press out minor cases; re-embroider on new panels if severe",
+          "ja": "軽度はプレスで修正、重度はパーツ交換して刺し直し"
+        },
+        "prevent": {
+          "zh": "按面料选衬，首件确认；薄布降低针数密度",
+          "en": "Choose backing by fabric, approve the first piece; lower density on thin fabric",
+          "ja": "生地に合わせた芯を選び初品確認、薄地は針数を減らす"
+        },
+        "level": "minor",
+        "keys": [
+          "绣花起皱",
+          "绣花鼓包",
+          "embroidery puckering",
+          "puckering",
+          "刺繍のつれ",
+          "パッカリング"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "成衣检针响了，查出来在绣花处有断针",
+          "en": "Needle detector alarms; a broken needle found in the embroidery",
+          "ja": "検針機が反応し、刺繍部から折れ針が見つかる"
+        },
+        "cause": {
+          "zh": "绣花机断针后碎片没找齐，外协厂没有断针管理",
+          "en": "Embroidery needle broke and fragments weren't all recovered; no needle control at subcontractor",
+          "ja": "刺繍機の折れ針の破片を回収しきれていない、外注先に折れ針管理がない"
+        },
+        "fix": {
+          "zh": "该批全部重新检针，有反应的拆开取出或报废；向客户报告",
+          "en": "Re-check the whole lot; open or scrap any reacting piece; report to the buyer",
+          "ja": "ロット全数を再検針、反応品は解体・廃棄、客先へ報告"
+        },
+        "prevent": {
+          "zh": "外协厂必须有断针登记（碎片拼齐贴在记录上）；绣花片回厂先检针",
+          "en": "Subcontractors must log broken needles with all fragments taped to the record; check embroidered panels on return",
+          "ja": "外注先に折れ針台帳（破片を貼付）を義務付け、戻りの刺繍パーツは先に検針"
+        },
+        "level": "critical",
+        "keys": [
+          "断针",
+          "检针不过",
+          "broken needle",
+          "metal detected",
+          "折れ針",
+          "針混入"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "外发准时交回率",
+          "en": "On-time return from subcontractors",
+          "ja": "外注戻り納期遵守率"
+        },
+        "target": {
+          "zh": "一般要求 95% 以上",
+          "en": "Generally 95%+",
+          "ja": "一般に95%以上"
+        }
+      },
+      {
+        "name": {
+          "zh": "外发次品率",
+          "en": "Outsourced defect rate",
+          "ja": "外注不良率"
+        },
+        "target": {
+          "zh": "一般控制在 2% 以内",
+          "en": "Generally under 2%",
+          "ja": "一般に2%以内"
+        }
+      },
+      {
+        "name": {
+          "zh": "数量差异",
+          "en": "Quantity discrepancy",
+          "ja": "数量差異"
+        },
+        "target": {
+          "zh": "0 件（短少要有记录）",
+          "en": "Zero (any shortage documented)",
+          "ja": "0枚（不足は必ず記録）"
+        }
+      }
+    ],
+    "time": {
+      "zh": "一般 3–7 天（含来回运输）；复杂绣花或多色印花更久",
+      "en": "Usually 3–7 days including transport; longer for complex embroidery or multicolor prints",
+      "ja": "一般に3〜7日（輸送含む）、複雑な刺繍・多色プリントは長め"
+    },
+    "japan": {
+      "zh": "日方很在意：外发也要能追溯（哪家厂、哪批）；绣花和带金属件加工的断针管理，客户可能要看记录；油墨染料符合日本家庭用品规制（特定偶氮等），有的要求测试报告；印绣位置按指定尺寸，不能凭感觉。外发前常要先跟客户报备外协厂。",
+      "en": "Japanese buyers care about traceability of outsourced work (which shop, which batch); broken-needle control for embroidery and metal-part processes—records may be requested; inks/dyes compliant with Japan's household-goods rules (e.g. specific azo), sometimes with test reports; exact placement. Subcontractors often must be disclosed to the buyer in advance.",
+      "ja": "外注先・ロットの追跡性。刺繍や金属付属加工の折れ針管理（記録提出を求められる場合あり）。家庭用品規制法（特定アゾ等）への適合と試験成績書。位置は指定寸法どおり。外注先は事前に客先へ申告が必要なことが多い。"
+    },
+    "terms": [
+      {
+        "zh": "外发",
+        "en": "outsourcing / subcontracting",
+        "ja": "外注",
+        "kana": "がいちゅう",
+        "where": {
+          "zh": "交给厂外加工的工序",
+          "en": "Processes done outside the factory",
+          "ja": "工場外で行う加工"
+        },
+        "when": {
+          "zh": "厂里没有印花、绣花、洗水设备时",
+          "en": "When the factory lacks printing/embroidery/wash capability",
+          "ja": "社内に設備がない加工"
+        }
+      },
+      {
+        "zh": "印花",
+        "en": "screen printing",
+        "ja": "プリント",
+        "kana": "ぷりんと",
+        "where": {
+          "zh": "裁片或成衣上的图案",
+          "en": "Graphics on panels or garments",
+          "ja": "パーツ・製品の柄"
+        },
+        "when": {
+          "zh": "多数在缝制前印裁片",
+          "en": "Usually on panels before sewing",
+          "ja": "多くは縫製前のパーツに"
+        }
+      },
+      {
+        "zh": "绣花",
+        "en": "embroidery",
+        "ja": "刺繍",
+        "kana": "ししゅう",
+        "where": {
+          "zh": "电脑绣花机",
+          "en": "Computerized embroidery machines",
+          "ja": "コンピュータ刺繍機"
+        },
+        "when": {
+          "zh": "logo、标志等",
+          "en": "Logos, emblems",
+          "ja": "ロゴ・ワッペン等"
+        }
+      },
+      {
+        "zh": "首件确认",
+        "en": "first-piece approval",
+        "ja": "初品確認",
+        "kana": "しょひんかくにん",
+        "where": {
+          "zh": "外协厂开机时",
+          "en": "At the start of the subcontractor's run",
+          "ja": "外注先の生産開始時"
+        },
+        "when": {
+          "zh": "每款每色大货开始前",
+          "en": "Before bulk for each style and color",
+          "ja": "品番・色ごとの量産前"
+        }
+      },
+      {
+        "zh": "印花打样",
+        "en": "strike-off",
+        "ja": "プリント見本（ストライクオフ）",
+        "kana": "ぷりんとみほん",
+        "where": {
+          "zh": "寄客户批颜色和效果",
+          "en": "Sent to the buyer for color/effect approval",
+          "ja": "客先へ色・仕上がり承認用に送付"
+        },
+        "when": {
+          "zh": "打样阶段",
+          "en": "During sampling",
+          "ja": "サンプル段階"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "向客户报备外协厂",
+          "en": "Disclosing the subcontractor",
+          "ja": "外注先を客先へ申告"
+        },
+        "who": "factory",
+        "en": "The embroidery will be done by our subcontractor. They keep a broken-needle log, and we'll check all panels on return.",
+        "ja": "刺繍は外注先で行います。外注先は折れ針台帳で管理しており、戻り時に全パーツを検針します。",
+        "zh": "绣花交给我们的外协厂做，他们有断针登记，回来后我们会全部检针。"
+      },
+      {
+        "scene": {
+          "zh": "客户对印花位置提意见",
+          "en": "Buyer comments on print placement",
+          "ja": "客先がプリント位置を指摘"
+        },
+        "who": "buyer",
+        "en": "The print should be 8 cm below the neckline. These are about 1 cm too low.",
+        "ja": "プリントは衿ぐりから8cm下の位置です。こちらは1cmほど下がっています。",
+        "zh": "印花应该在领口下 8 cm，这几件低了 1 cm 左右。"
+      }
+    ],
+    "next": [
+      "sewing"
+    ],
+    "sources": [
+      {
+        "title": "厚生労働省 有害物質を含有する家庭用品の規制に関する資料",
+        "url": "https://www.mhlw.go.jp/content/11120000/001470523.pdf"
+      },
+      {
+        "title": "Eurofins: Managing sharp objects safety in ready-made garment factories",
+        "url": "https://www.eurofins.com/en/assurance-inspection-services/articles-news/managing-sharp-objects-safety-in-ready-made-garment-factories-effectively/"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time"
+    ],
+    "checked": "2026-12-22"
+  },
+  {
+    "id": "sewing",
+    "order": 8,
+    "stage": "make",
+    "name": {
+      "zh": "缝制（流水线、吊挂）",
+      "en": "Sewing (assembly line, hanger system)",
+      "ja": "縫製（ライン・ハンガーシステム）"
+    },
+    "read": {
+      "zh": "féng zhì",
+      "en": "/ˈsoʊɪŋ/",
+      "ja": "ほうせい"
+    },
+    "one": {
+      "zh": "按工序把裁片缝成衣服，控制线迹、尺寸和断针，产出半成品交后道。",
+      "en": "Assemble panels into garments by operation, controlling stitching, measurements and broken needles; hand over to finishing.",
+      "ja": "工程に沿ってパーツを縫い合わせ、ステッチ・寸法・折れ針を管理して後工程へ渡す。"
+    },
+    "who": {
+      "zh": "车间主任 / 组长 + 车位工 + 巡检 QC",
+      "en": "Floor manager / line leader + operators + inline QC",
+      "ja": "縫製責任者・ラインリーダー＋ミシン作業者＋巡回QC"
+    },
+    "input": [
+      {
+        "zh": "编号分扎好的裁片（含外发回来的）",
+        "en": "Numbered, bundled panels (including returned outsourced ones)",
+        "ja": "番号付け済みパーツ（外注戻り含む）"
+      },
+      {
+        "zh": "工艺单 / 縫製仕様書和产前样、封样",
+        "en": "Sewing spec and PP / sealed sample",
+        "ja": "縫製仕様書と量産前サンプル・封印サンプル"
+      },
+      {
+        "zh": "工序分析表（工序、SAM、机种、针距）",
+        "en": "Operation breakdown (operations, SAM, machine, stitch density)",
+        "ja": "工程分析表（工程・標準時間・機種・運針数）"
+      },
+      {
+        "zh": "缝纫线、衬、辅料（按 BOM 发料）",
+        "en": "Thread, interlining, trims issued per BOM",
+        "ja": "BOMどおり払い出したミシン糸・芯・付属"
+      }
+    ],
+    "todo": [
+      {
+        "zh": "开线前开产前会：讲难点、看封样、定质量重点",
+        "en": "Hold a line briefing: hard points, sealed sample, quality focus",
+        "ja": "ライン立ち上げ前に打合せ：難所・封印サンプル・品質重点"
+      },
+      {
+        "zh": "按工序表排线、调机：针距（SPI / 针数每 3 cm）、线张力、针号跟面料匹配",
+        "en": "Balance the line and set machines: stitch density, thread tension, needle size for the fabric",
+        "ja": "工程表でライン編成・ミシン調整：運針数、糸調子、針番手を生地に合わせる"
+      },
+      {
+        "zh": "发针：按台登记新针，断针以旧换新，碎片拼齐登记",
+        "en": "Needle control: log needles per machine; replace only by returning the old one; recover all fragments of broken needles",
+        "ja": "針管理：台ごとに登録、交換は旧針と引換え、折れ針は破片を揃えて記録"
+      },
+      {
+        "zh": "首件：每道工序第一件给组长 / QC 看，整件第一件量尺寸，对封样",
+        "en": "First piece: leader/QC checks each operation's first piece; measure the first full garment against the sealed sample",
+        "ja": "初品：各工程の1枚目をリーダー・QCが確認、完成1枚目を採寸し封印サンプルと比較"
+      },
+      {
+        "zh": "巡检：QC 每小时每道工序抽看几件，问题当场停下改",
+        "en": "Inline QC: check pieces at each operation every hour; stop and correct on the spot",
+        "ja": "巡回検査：毎時各工程を抜き取り確認、不具合はその場で止めて修正"
+      },
+      {
+        "zh": "按编号配片，不同编号的片不能缝在一起",
+        "en": "Match panels by number; never combine different numbers",
+        "ja": "番号どおりに組み合わせ、異なる番号のパーツは縫い合わせない"
+      },
+      {
+        "zh": "做好先上样寄客户确认（如要求）",
+        "en": "Send top-of-production (sakiage) pieces to the buyer if required",
+        "ja": "先上げを客先に送付（要求がある場合）"
+      },
+      {
+        "zh": "每天记产量和次品数（日报），下线交后道",
+        "en": "Record daily output and defects; hand completed pieces to finishing",
+        "ja": "日々の生産数・不良数を日報に記録し、後工程へ渡す"
+      }
+    ],
+    "output": [
+      {
+        "zh": "缝好的半成品（待锁眼钉扣 / 整烫）",
+        "en": "Sewn garments awaiting buttonholing / finishing",
+        "ja": "縫製済み品（ボタンホール・仕上げ待ち）"
+      },
+      {
+        "zh": "生产日报（产量、次品、返修）",
+        "en": "Daily production report (output, defects, rework)",
+        "ja": "生産日報（生産数・不良・手直し）"
+      },
+      {
+        "zh": "断针登记记录",
+        "en": "Broken needle log",
+        "ja": "折れ針管理台帳"
+      },
+      {
+        "zh": "先上样（如客户要求）",
+        "en": "Top-of-production samples if required",
+        "ja": "先上げサンプル（要求時）"
+      }
+    ],
+    "docs": [
+      {
+        "name": {
+          "zh": "工艺单",
+          "en": "Sewing specification",
+          "ja": "縫製仕様書"
+        },
+        "note": {
+          "zh": "缝法、针距、缝份、线号，挂在线头",
+          "en": "Construction, stitch density, seam allowance, thread; posted at the line",
+          "ja": "縫い方・運針数・縫い代・糸番、ラインに掲示"
+        }
+      },
+      {
+        "name": {
+          "zh": "工序分析表",
+          "en": "Operation breakdown",
+          "ja": "工程分析表"
+        },
+        "note": {
+          "zh": "每道工序的 SAM 和机种，用来排线、算产能",
+          "en": "SAM and machine per operation, for line balancing and capacity",
+          "ja": "工程ごとの標準時間・機種、ライン編成と能力計算用"
+        }
+      },
+      {
+        "name": {
+          "zh": "断针登记表",
+          "en": "Broken needle log",
+          "ja": "折れ針管理台帳"
+        },
+        "note": {
+          "zh": "日期、机台、工人、碎片是否找齐、处理结果",
+          "en": "Date, machine, operator, all fragments found?, action",
+          "ja": "日付・機台・作業者・破片回収の有無・処置"
+        }
+      },
+      {
+        "name": {
+          "zh": "巡检记录",
+          "en": "Inline inspection record",
+          "ja": "巡回検査記録"
+        },
+        "note": {
+          "zh": "按工序记次品类型和数量",
+          "en": "Defect types and counts by operation",
+          "ja": "工程別の不良内容と数"
+        }
+      }
+    ],
+    "problems": [
+      {
+        "symptom": {
+          "zh": "线迹中间漏了几针（跳线）",
+          "en": "Stitches missing in the seam (skipped stitches)",
+          "ja": "縫い目の途中で目が飛んでいる"
+        },
+        "cause": {
+          "zh": "针弯了或针号不对、针和旋梭配合不好、弹力布没用球头针",
+          "en": "Bent or wrong needle, poor needle–hook timing, no ball-point needle on knits",
+          "ja": "針の曲がり・番手違い、釜と針のタイミング不良、ニットにボールポイント針を使っていない"
+        },
+        "fix": {
+          "zh": "拆掉重缝；查同一机台做过的全部检查",
+          "en": "Unpick and resew; check everything that machine produced",
+          "ja": "解いて縫い直し、同じ機台の生産分を全数確認"
+        },
+        "prevent": {
+          "zh": "按面料选针（针织用球头针）；定时换针；机修每天点检",
+          "en": "Choose needles by fabric (ball-point for knits); change needles on schedule; daily mechanic checks",
+          "ja": "生地に合う針（ニットはボールポイント）、定期交換、毎日の機械点検"
+        },
+        "level": "major",
+        "keys": [
+          "跳线",
+          "跳针",
+          "skipped stitch",
+          "skip stitch",
+          "目飛び"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "缝线周围起皱、不平（缝皱）",
+          "en": "Seams pucker and won't lie flat",
+          "ja": "縫い目がつれて波打つ"
+        },
+        "cause": {
+          "zh": "线张力太紧、针距太密、送布不均、薄料没用细针细线",
+          "en": "Tension too tight, stitches too dense, uneven feed, heavy needle/thread on fine fabric",
+          "ja": "糸調子が強すぎる、運針が細かすぎる、送り不良、薄地に太い針・糸"
+        },
+        "fix": {
+          "zh": "轻微的整烫改善；严重的拆了重缝",
+          "en": "Press out minor cases; resew severe ones",
+          "ja": "軽度はプレスで修正、重度は縫い直し"
+        },
+        "prevent": {
+          "zh": "开线前按面料调张力和针距，首件确认",
+          "en": "Set tension and density for the fabric before starting; approve the first piece",
+          "ja": "立ち上げ前に生地に合わせて調整し、初品確認"
+        },
+        "level": "major",
+        "keys": [
+          "缝皱",
+          "起皱",
+          "seam puckering",
+          "pucker",
+          "縫いつれ",
+          "パッカリング"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "缝线一拉就断、开线，或缝口处布料滑开（爆口）",
+          "en": "Thread breaks or seams open; fabric slips at the seam",
+          "ja": "縫い糸が切れてほつれる、縫い目で生地が滑って開く"
+        },
+        "cause": {
+          "zh": "线太细 / 质量差、针距太稀、缝份太窄、锁边没包住",
+          "en": "Thread too fine or poor, stitch too long, seam allowance too narrow, overlock not catching",
+          "ja": "糸が細い・品質不良、運針が粗い、縫い代が狭い、ロックが掛かっていない"
+        },
+        "fix": {
+          "zh": "拆了加宽缝份重缝或加固；查同批",
+          "en": "Resew with wider allowance or reinforce; check the same batch",
+          "ja": "縫い代を広げて縫い直し・補強、同ロットを確認"
+        },
+        "prevent": {
+          "zh": "按客户要求定针距和缝份；滑脱风险大的面料先做缝口强力测试",
+          "en": "Set density and allowance per buyer spec; test seam strength on slippery fabrics first",
+          "ja": "客先基準で運針数・縫い代を設定、滑りやすい生地は事前に縫い目強度を試験"
+        },
+        "level": "major",
+        "keys": [
+          "开线",
+          "爆口",
+          "seam slippage",
+          "open seam",
+          "縫い目滑脱",
+          "ほつれ"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "断针碎片没找到，衣服里可能有针",
+          "en": "Broken needle fragment missing; may be inside a garment",
+          "ja": "折れ針の破片が見つからず、製品内に残っている恐れ"
+        },
+        "cause": {
+          "zh": "断针管理不严：换针不交旧针、碎片没拼齐就继续生产",
+          "en": "Weak needle control: new needles issued without the old one; production continued without all fragments",
+          "ja": "針管理の不徹底：旧針と引換えずに交換、破片を揃えずに生産継続"
+        },
+        "fix": {
+          "zh": "立刻停机，搜机台和周围；找不到的把该机台当时那几扎全部隔离检针",
+          "en": "Stop immediately and search; if not found, quarantine and needle-check every bundle from that machine at that time",
+          "ja": "即停止して機台周辺を捜索、見つからなければ該当時間の束を隔離して全数検針"
+        },
+        "prevent": {
+          "zh": "一人一针以旧换新，断针碎片贴在登记表上；车间禁止散放针、别针",
+          "en": "One-for-one needle exchange, fragments taped to the log; no loose needles or pins on the floor",
+          "ja": "針は1対1交換、破片を台帳に貼付、ライン上に針・ピンを放置しない"
+        },
+        "level": "critical",
+        "keys": [
+          "断针",
+          "针残留",
+          "broken needle",
+          "needle fragment",
+          "折れ針",
+          "針混入"
+        ]
+      },
+      {
+        "symptom": {
+          "zh": "尺寸不对、左右不对称（如袖长左右差）",
+          "en": "Wrong measurements or asymmetry (e.g. sleeve lengths differ)",
+          "ja": "寸法違い、左右差（袖丈の左右違いなど）"
+        },
+        "cause": {
+          "zh": "缝份吃多吃少、拉伸面料、没按剪口对位",
+          "en": "Inconsistent seam allowance, stretching the fabric, notches not matched",
+          "ja": "縫い代の不揃い、生地の伸ばし縫い、ノッチ合わせをしていない"
+        },
+        "fix": {
+          "zh": "超公差的拆了重缝",
+          "en": "Resew pieces out of tolerance",
+          "ja": "許容外は縫い直し"
+        },
+        "prevent": {
+          "zh": "用导向器控制缝份；首件和巡检都量关键尺寸",
+          "en": "Use guides for seam allowance; measure key points at first piece and inline",
+          "ja": "ガイドで縫い代を一定に、初品と巡回で主要寸法を測る"
+        },
+        "level": "major",
+        "keys": [
+          "尺寸不对",
+          "左右不对称",
+          "out of tolerance",
+          "asymmetry",
+          "寸法違い",
+          "左右差"
+        ]
+      }
+    ],
+    "kpi": [
+      {
+        "name": {
+          "zh": "一次合格率",
+          "en": "First-pass yield",
+          "ja": "直行率"
+        },
+        "target": {
+          "zh": "一般 95% 以上",
+          "en": "Generally 95%+",
+          "ja": "一般に95%以上"
+        }
+      },
+      {
+        "name": {
+          "zh": "百件缺陷数（DHU）",
+          "en": "Defects per hundred units (DHU)",
+          "ja": "100枚あたり不良数"
+        },
+        "target": {
+          "zh": "一般 5 以下，越低越好",
+          "en": "Generally ≤5",
+          "ja": "一般に5以下"
+        }
+      },
+      {
+        "name": {
+          "zh": "线效率",
+          "en": "Line efficiency",
+          "ja": "ライン効率"
+        },
+        "target": {
+          "zh": "一般 60–75%（产出 SAM ÷ 投入工时）",
+          "en": "Generally 60–75% (SAM produced ÷ minutes worked)",
+          "ja": "一般に60〜75%（産出標準時間÷投入時間）"
+        }
+      },
+      {
+        "name": {
+          "zh": "断针碎片找回率",
+          "en": "Broken needle fragment recovery",
+          "ja": "折れ針破片回収率"
+        },
+        "target": {
+          "zh": "100%（找不到要有隔离记录）",
+          "en": "100% (otherwise documented quarantine)",
+          "ja": "100%（未回収は隔離記録必須）"
+        }
+      }
+    ],
+    "time": {
+      "zh": "看款式：一条 30–40 人的线做 T 恤一般每天 800–1500 件，衬衫 300–600 件；5000 件衬衫约 1–2 周",
+      "en": "Depends on style: a 30–40 operator line typically does 800–1,500 T-shirts or 300–600 shirts per day; 5,000 shirts about 1–2 weeks",
+      "ja": "品目次第：30〜40人のラインでTシャツ1日800〜1,500枚、シャツ300〜600枚が目安。シャツ5,000枚で約1〜2週間"
+    },
+    "japan": {
+      "zh": "日方最在意：断针管理（折れ針管理台帳、針の1対1交換），因为出货前要过检针、日本市场对针混入零容忍；线迹细节（针距、线头、缝份处理）；同一件不能片色差；先上げ样要按时寄；客户或商社常来巡厂看台帐。",
+      "en": "Japanese buyers care most about broken-needle control (needle log, one-for-one exchange) since garments must pass needle detection and Japan has zero tolerance for needle contamination; stitch details (density, loose threads, seam finishing); no shade difference within a garment; on-time sakiage samples; buyers or trading companies often visit and check the logs.",
+      "ja": "最重視は折れ針管理（折れ針管理台帳・針の1対1交換）。出荷前に検針があり、針混入は絶対不可。運針数・糸始末・縫い代始末などの細部、1枚内の色差なし、先上げの期日厳守。商社・客先の工場巡回で台帳確認されることが多い。"
+    },
+    "terms": [
+      {
+        "zh": "缝制",
+        "en": "sewing",
+        "ja": "縫製",
+        "kana": "ほうせい",
+        "where": {
+          "zh": "车间流水线",
+          "en": "Sewing floor",
+          "ja": "縫製ライン"
+        },
+        "when": {
+          "zh": "裁片到线后",
+          "en": "After panels reach the line",
+          "ja": "パーツがラインに届いた後"
+        }
+      },
+      {
+        "zh": "针距",
+        "en": "stitch density (SPI)",
+        "ja": "運針数",
+        "kana": "うんしんすう",
+        "where": {
+          "zh": "工艺单、首件检查（日方常按每 3 cm 几针）",
+          "en": "Spec sheet and first-piece check (Japanese specs often per 3 cm)",
+          "ja": "縫製仕様書・初品確認（3cmあたりの針数で指定が多い）"
+        },
+        "when": {
+          "zh": "调机和检查线迹时",
+          "en": "When setting machines and checking stitches",
+          "ja": "ミシン調整・ステッチ確認時"
+        }
+      },
+      {
+        "zh": "断针管理",
+        "en": "broken needle control",
+        "ja": "折れ針管理",
+        "kana": "おればりかんり",
+        "where": {
+          "zh": "车间、绣花、钉扣等所有用针的地方",
+          "en": "Everywhere needles are used: sewing, embroidery, button attaching",
+          "ja": "縫製・刺繍・ボタン付けなど針を使う全工程"
+        },
+        "when": {
+          "zh": "整个生产期间，客户巡厂必查",
+          "en": "Throughout production; always checked on buyer visits",
+          "ja": "生産期間中ずっと。工場監査で必ず確認"
+        }
+      },
+      {
+        "zh": "吊挂系统",
+        "en": "hanger system (UPS)",
+        "ja": "ハンガーシステム",
+        "kana": "はんがーしすてむ",
+        "where": {
+          "zh": "车间里用吊架把裁片送到各工位",
+          "en": "Overhead conveyor delivering panels to each station",
+          "ja": "パーツを吊って各工程へ搬送する装置"
+        },
+        "when": {
+          "zh": "大货、款式稳定时效率高",
+          "en": "Efficient for bulk with stable styles",
+          "ja": "量産・定番品で効率的"
+        }
+      },
+      {
+        "zh": "一次合格率",
+        "en": "first-pass yield",
+        "ja": "直行率",
+        "kana": "ちょっこうりつ",
+        "where": {
+          "zh": "生产日报、质量会",
+          "en": "Daily report, quality meetings",
+          "ja": "生産日報・品質会議"
+        },
+        "when": {
+          "zh": "每天看，客户审厂时也问",
+          "en": "Daily; also asked during audits",
+          "ja": "毎日確認、監査でも聞かれる"
+        }
+      },
+      {
+        "zh": "工序分析",
+        "en": "operation breakdown",
+        "ja": "工程分析",
+        "kana": "こうていぶんせき",
+        "where": {
+          "zh": "排线、算工价",
+          "en": "Line balancing, labor costing",
+          "ja": "ライン編成・工賃計算"
+        },
+        "when": {
+          "zh": "大货上线前",
+          "en": "Before bulk starts",
+          "ja": "量産開始前"
+        }
+      }
+    ],
+    "talk": [
+      {
+        "scene": {
+          "zh": "客户巡厂查断针记录",
+          "en": "Buyer audits the needle log",
+          "ja": "客先が工場巡回で折れ針台帳を確認"
+        },
+        "who": "buyer",
+        "en": "Can I see your broken needle log for this line?",
+        "ja": "このラインの折れ針管理台帳を見せていただけますか。",
+        "zh": "能看一下这条线的断针登记吗？"
+      },
+      {
+        "scene": {
+          "zh": "QC 叫车位改",
+          "en": "QC asks an operator to fix stitching",
+          "ja": "QCが作業者に修正を指示"
+        },
+        "who": "factory",
+        "en": "There are skipped stitches on this seam. Please change the needle and resew these pieces.",
+        "ja": "この縫い目に目飛びがあります。針を交換して、この分を縫い直してください。",
+        "zh": "这条线有跳线，换针，把这几件重缝。"
+      },
+      {
+        "scene": {
+          "zh": "向客户报产量",
+          "en": "Reporting progress to the buyer",
+          "ja": "客先へ進捗報告"
+        },
+        "who": "factory",
+        "en": "We're producing about 600 pieces a day, so sewing will finish by the 15th.",
+        "ja": "現在1日約600枚のペースで、縫製は15日に完了予定です。",
+        "zh": "现在每天大约 600 件，缝制 15 号能完成。"
+      }
+    ],
+    "next": [
+      "buttonhole"
+    ],
+    "sources": [
+      {
+        "title": "ISO 4915:1991 Textiles — Stitch types — Classification and terminology",
+        "url": "https://www.iso.org/standard/10932.html"
+      },
+      {
+        "title": "Eurofins: Managing sharp objects safety in ready-made garment factories",
+        "url": "https://www.eurofins.com/en/assurance-inspection-services/articles-news/managing-sharp-objects-safety-in-ready-made-garment-factories-effectively/"
+      }
+    ],
+    "unverified": [
+      "kpi",
+      "time"
+    ],
+    "checked": "2026-12-22"
+  }
+]

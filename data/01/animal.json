@@ -1,0 +1,3203 @@
+[
+ {
+  "id": "wool",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "羊毛",
+   "en": "Wool",
+   "ja": "毛（ウール）"
+  },
+  "read": {
+   "zh": "yáng máo",
+   "en": "/wʊl/",
+   "ja": "け / ウール"
+  },
+  "aka": {
+   "zh": "绵羊毛；粗纺叫「粗梳毛」，精纺叫「精梳毛」",
+   "en": "Sheep's wool; woollen (carded) and worsted (combed) yarns",
+   "ja": "羊毛・ウール；紡毛（ぼうもう）と梳毛（そもう）"
+  },
+  "one": {
+   "zh": "从绵羊身上剪下来的毛，保暖、吸湿、有弹性，会缩绒。",
+   "en": "Fiber sheared from sheep. It is warm, absorbs moisture, springs back, and can felt.",
+   "ja": "羊から刈り取った毛です。暖かく吸湿性があり、弾力がありますが、縮絨します。"
+  },
+  "source": {
+   "zh": "每年剪一次羊毛（原毛），原毛带油脂和草杂，要先洗毛（去羊毛脂）。纤维长的走精梳做「精纺」（西装料、薄针织），短的走粗梳做「粗纺」（大衣呢、粗针毛衣）。",
+   "en": "Sheep are sheared about once a year. Greasy wool is scoured to remove lanolin and dirt. Long fibers are combed into worsted yarn for suiting and fine knits. Shorter fibers are carded into woollen yarn for coats and chunky knits.",
+   "ja": "羊は年に一回ほど毛刈りされます。原毛は洗毛して脂やゴミを落とします。長い繊維は梳毛糸にしてスーツ地や薄手ニットに、短い繊維は紡毛糸にしてコート地や太番手ニットに使います。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "澳大利亚",
+     "en": "Australia",
+     "ja": "オーストラリア"
+    },
+    "note": {
+     "zh": "世界最大羊毛产地，细支美利奴为主（IWTO 数据，见 Wool 2030 文件）",
+     "en": "The world's largest wool producer, mostly fine Merino (IWTO data cited in the Wool 2030 paper).",
+     "ja": "世界最大の羊毛産地で、細番手のメリノが中心です（IWTOデータ、Wool 2030資料）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "第二大产地，多为中粗羊毛；同时是全球最大原毛进口和加工国",
+     "en": "Second largest producer, mostly medium to coarse wool. Also the biggest importer and processor of raw wool.",
+     "ja": "第二の産地で、中〜太い羊毛が中心です。原毛の最大の輸入・加工国でもあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "新西兰",
+     "en": "New Zealand",
+     "ja": "ニュージーランド"
+    },
+    "note": {
+     "zh": "以粗支杂交羊毛为主，多做地毯和家纺",
+     "en": "Mainly coarser crossbred wool, used a lot for carpets and interiors.",
+     "ja": "太めのクロスブレッド羊毛が中心で、カーペットやインテリアに多く使われます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "南非、阿根廷、乌拉圭",
+     "en": "South Africa, Argentina, Uruguay",
+     "ja": "南アフリカ・アルゼンチン・ウルグアイ"
+    },
+    "note": {
+     "zh": "南半球的美利奴产地，量比澳洲小很多",
+     "en": "Southern Hemisphere Merino producers, much smaller than Australia.",
+     "ja": "南半球のメリノ産地ですが、量はオーストラリアよりずっと少ないです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "英国、土耳其等",
+     "en": "United Kingdom, Turkey and others",
+     "ja": "イギリス・トルコなど"
+    },
+    "note": {
+     "zh": "粗支羊毛为主，英国羊毛常做粗花呢",
+     "en": "Mostly coarse wool. British wool is often used for tweed.",
+     "ja": "太番手中心で、英国羊毛はツイードによく使われます。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "温暖、蓬松、有弹性，捏一把松手会弹回；粗支的会扎皮肤。",
+    "en": "Warm, lofty and springy. Squeeze it and it bounces back. Coarse grades feel prickly on skin.",
+    "ja": "暖かくふっくらして弾力があります。握って離すと戻ります。太い番手は肌にチクチクします。"
+   },
+   "look": {
+    "zh": "哑光到柔光，表面有细小毛羽；精纺布面清晰、纹路干净，粗纺布面毛茸茸。",
+    "en": "Matte to soft luster with fine surface hairs. Worsted cloth shows a clean weave. Woollen cloth looks fuzzy.",
+    "ja": "マットから柔らかな光沢で、表面に細かな毛羽があります。梳毛は織り目がすっきり、紡毛は毛羽立った表情です。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下表面有鳞片；在 5% 氢氧化钠（NaOH）沸液里会溶解；水滴开始会停在表面不吸（防水性），过一会才渗下去。",
+    "en": "Under a microscope you can see scales. It dissolves in boiling 5% sodium hydroxide. A water drop beads up at first, then slowly soaks in.",
+    "ja": "顕微鏡でスケール（鱗片）が見えます。5%の水酸化ナトリウム沸騰液で溶けます。水滴は最初はじかれ、しばらくしてから染み込みます。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 3,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "保暖性好，湿了也还保暖",
+    "en": "Very warm, and still warm when damp.",
+    "ja": "保温性が高く、湿っても暖かいです。"
+   },
+   {
+    "zh": "吸湿不闷，不容易有汗臭",
+    "en": "Absorbs moisture without feeling clammy and resists odor.",
+    "ja": "吸湿性があり蒸れにくく、においがこもりにくいです。"
+   },
+   {
+    "zh": "弹性好，挂一晚皱纹能自己恢复",
+    "en": "Good resilience. Creases recover after hanging overnight.",
+    "ja": "弾力があり、一晩吊るせばシワが戻ります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "热水 + 搓揉会缩绒、变硬变小",
+    "en": "Hot water and rubbing make it felt and shrink.",
+    "ja": "お湯ともみ洗いで縮絨し、硬く小さくなります。"
+   },
+   {
+    "zh": "容易起球、虫蛀",
+    "en": "Pills easily and can be eaten by moths.",
+    "ja": "毛玉ができやすく、虫に食われます。"
+   },
+   {
+    "zh": "粗支扎皮肤，有人过敏",
+    "en": "Coarse grades itch, and some people react to it.",
+    "ja": "太い番手はチクチクし、合わない人もいます。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或洗衣机羊毛档，中性洗剂，不要拧，平铺阴干；西装大衣干洗。防虫要收纳前洗干净。",
+   "en": "Hand wash in cold water or use the wool cycle with neutral detergent. Do not wring. Dry flat in the shade. Dry clean suits and coats. Clean before storing to prevent moths.",
+   "ja": "冷水で手洗いか、洗濯機のウールコースで中性洗剤を使います。絞らずに平干しで陰干しします。スーツやコートはドライクリーニングです。保管前に洗って防虫します。"
+  },
+  "uses": {
+   "zh": "毛衣、西装、大衣、裤料、围巾、袜子、内衣（细支）",
+   "en": "Sweaters, suits, coats, trousers, scarves, socks and fine base layers.",
+   "ja": "セーター、スーツ、コート、パンツ地、マフラー、靴下、細番手の肌着。"
+  },
+  "factory": {
+   "zh": "裁剪前要预缩（蒸呢或放置回潮 24 小时），否则烫完会缩；整烫用蒸汽、垫布，直接压熨斗会出极光（亮印）。毛衣要做洗涤缩率测试，客户一般要求长宽缩率在 ±3% 以内（按合同）。缝线用涤纶包芯线，针号 11–14，针织毛衫要防断纱破洞。",
+   "en": "Pre-shrink before cutting by steaming or relaxing the fabric for 24 hours, or it will shrink after pressing. Press with steam and a press cloth. A bare iron leaves shiny marks. Run wash shrinkage tests on knitwear. Buyers often ask for length and width within plus or minus three percent, per contract. Use polyester core-spun thread and size 11 to 14 needles, and watch for broken yarns and holes in knits.",
+   "ja": "裁断前に地のし（スチームか24時間放置）をしないと、プレス後に縮みます。プレスはスチームと当て布で。直接アイロンを当てるとアタリ（テカリ）が出ます。ニットは洗濯収縮率を試験し、タテヨコ±3%以内を求められることが多いです（契約次第）。糸はポリエステルのコアスパン、針は11〜14番。ニットは糸切れや穴に注意します。"
+  },
+  "hs": {
+   "code": "5112",
+   "note": {
+    "zh": "原毛 5101，毛条 5105，毛纱 5106–5110，粗纺毛织物 5111、精纺毛织物 5112；成衣按主要成分归 61 章（针织）/ 62 章（梭织）。",
+    "en": "Raw wool 5101, tops 5105, yarn 5106 to 5110, woollen fabric 5111, worsted fabric 5112. Garments go to Chapter 61 for knits and 62 for wovens by main fiber.",
+    "ja": "原毛は5101、トップは5105、糸は5106〜5110、紡毛織物は5111、梳毛織物は5112です。衣料品は主な素材で61類（ニット）か62類（布帛）に分類されます。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原毛：澳大利亚、新西兰、南非；毛条/毛纱/面料：中国、意大利；毛衫成衣：中国、意大利。",
+    "en": "Raw wool from Australia, New Zealand and South Africa. Tops, yarn and fabric from China and Italy. Knitwear from China and Italy.",
+    "ja": "原毛はオーストラリア、ニュージーランド、南アフリカ。トップ・糸・生地は中国とイタリア。ニット製品は中国とイタリアです。"
+   },
+   "importers": {
+    "zh": "原毛最大买家是中国（澳毛大部分去了中国加工）；成衣消费在欧盟、美国、日本，寒冷地区和正装市场需求大。",
+    "en": "China buys most raw wool, including most Australian wool, for processing. Garment demand is in the EU, US and Japan, driven by cold climates and tailoring.",
+    "ja": "原毛の最大の買い手は中国で、豪州産の多くが中国で加工されます。製品の需要はEU、米国、日本で、寒冷地とスーツ需要が中心です。"
+   },
+   "how": {
+    "zh": "证书：RWS（负责任羊毛标准，禁止 mulesing 割皮）、ZQ、GRS（再生羊毛）、OEKO-TEX。原毛跨境属动物源产品要检疫（中国海关 GACC、日本動物検疫所），洗净毛/毛条一般条件放宽。买纱买布：江苏张家港、浙江桐乡（毛衫）、内蒙古；展会 Pitti Filati、Première Vision、Intertextile 上海、Spinexpo。",
+    "en": "Certificates: RWS, which bans mulesing, plus ZQ, GRS for recycled wool, and OEKO-TEX. Greasy wool is an animal product and needs quarantine at China customs and Japan's Animal Quarantine Service. Scoured wool and tops usually face lighter rules. Buy yarn and fabric in Zhangjiagang, Tongxiang for knitwear, and Inner Mongolia, or at Pitti Filati, Première Vision, Intertextile Shanghai and Spinexpo.",
+    "ja": "認証はRWS（ミュールシング禁止）、ZQ、GRS（リサイクルウール）、OEKO-TEX。原毛は動物由来品で、中国税関や日本の動物検疫所の検疫が必要です。洗い上げ毛やトップは条件が緩むことが多いです。糸・生地は張家港、桐郷（ニット）、内モンゴル、展示会はピッティ・フィラーティ、プルミエール・ヴィジョン、インターテキスタイル上海、スピンエキスポで探します。"
+   },
+   "japan": {
+    "zh": "日本客户把羊毛当秋冬主力：UNIQLO 美利奴毛衫、百货西装品牌、尾州（一宫）毛料是国产标杆。越来越多品牌要「ノンミュールシング」证明和 RWS；可家洗（ウォッシャブル）是卖点，会要求按 JIS L 1930 洗涤后测缩率。",
+    "en": "Japanese buyers treat wool as the core of autumn and winter. Think Uniqlo Merino knits, department store suits, and Bishu wool cloth as the domestic benchmark. More brands want non-mulesed proof and RWS. Machine washable wool sells, and buyers test shrinkage after washing to JIS L 1930.",
+    "ja": "日本では秋冬の主力素材です。ユニクロのメリノニット、百貨店のスーツブランド、尾州（一宮）の毛織物が国内の基準です。ノンミュールシングの証明やRWSを求めるブランドが増えています。ウォッシャブルは売りになり、JIS L 1930の洗濯後に寸法変化を測られます。"
+   }
+  },
+  "jp_label": "毛（表示名として「羊毛」「ウール」も可）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "What is the micron of this wool yarn, and is it RWS certified?",
+    "ja": "このウール糸は何ミクロンですか。RWS認証は取れていますか。",
+    "zh": "这个羊毛纱是多少微米的？有 RWS 认证吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The sweaters shrank about five percent after one wash. Did you test the shrinkage?",
+    "ja": "一回洗っただけでセーターが5%くらい縮みました。収縮率の試験はしましたか。",
+    "zh": "毛衣洗一次就缩了 5% 左右，你们做缩率测试了吗？"
+   },
+   {
+    "scene": {
+     "zh": "整烫",
+     "en": "Pressing",
+     "ja": "仕上げ"
+    },
+    "who": "factory",
+    "en": "We will press with steam and a cloth so there are no shiny marks.",
+    "ja": "テカリが出ないよう、当て布をしてスチームでプレスします。",
+    "zh": "我们会垫布用蒸汽烫，不会烫出亮印。"
+   }
+  ],
+  "pair": [
+   "merino",
+   "cashmere",
+   "polyester",
+   "nylon"
+  ],
+  "sources": [
+   {
+    "title": "Wool 2030 Discussion Paper (cites IWTO estimates of Australia's share)",
+    "url": "https://2030.wool.com/globalassets/2030/documents/GD3821-WCG-Wool-2030-Discussion-Paper-1-5.pdf"
+   },
+   {
+    "title": "DNFI – Wool (citing IWTO data)",
+    "url": "https://dnfi.org/?p=1432"
+   },
+   {
+    "title": "Textile Exchange – Responsible Wool Standard",
+    "url": "https://textileexchange.org/responsible-wool-standard/"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "merino",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "美利奴羊毛",
+   "en": "Merino wool",
+   "ja": "メリノウール"
+  },
+  "read": {
+   "zh": "měi lì nú",
+   "en": "/məˈriːnoʊ wʊl/",
+   "ja": "めりのうーる"
+  },
+  "aka": {
+   "zh": "细支羊毛；超细美利奴（≤17.5 微米）；ZQ、Woolmark 是常见标志",
+   "en": "Fine wool; superfine Merino under 17.5 microns; ZQ and Woolmark are common marks.",
+   "ja": "細番手ウール、スーパーファインメリノ（17.5ミクロン以下）。ZQやウールマークがよく使われます。"
+  },
+  "one": {
+   "zh": "美利奴羊的细毛，比普通羊毛细、软，贴身不扎。",
+   "en": "Fine wool from Merino sheep. It is finer and softer than ordinary wool and can be worn next to skin.",
+   "ja": "メリノ種の羊の細い毛です。普通の羊毛より細く柔らかく、肌に直接着られます。"
+  },
+  "source": {
+   "zh": "来自美利奴品种绵羊，纤维一般 15–24 微米（普通羊毛常在 25 微米以上）。剪毛、洗毛后多走精梳，纺成高支精纺纱，做薄针织和西装料。",
+   "en": "It comes from Merino sheep, with fibers usually 15 to 24 microns, while ordinary wool is often over 25. After shearing and scouring it is mostly combed into fine worsted yarn for light knits and suiting.",
+   "ja": "メリノ種の羊から取れ、繊維は15〜24ミクロンほどです（普通の羊毛は25ミクロン以上が多い）。毛刈り・洗毛のあと、主に梳毛で細番手の糸にし、薄手ニットやスーツ地にします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "澳大利亚",
+     "en": "Australia",
+     "ja": "オーストラリア"
+    },
+    "note": {
+     "zh": "美利奴的绝对主产地，细支服装用毛大部分来自这里（IWTO 数据，见 Wool 2030 文件）",
+     "en": "The dominant source of Merino. Most fine apparel wool comes from here (IWTO data in the Wool 2030 paper).",
+     "ja": "メリノの圧倒的な主産地で、衣料用の細番手ウールの大半がここから来ます（IWTOデータ、Wool 2030資料）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "南非",
+     "en": "South Africa",
+     "ja": "南アフリカ"
+    },
+    "note": {
+     "zh": "第二梯队，非 mulesing 的比例高",
+     "en": "Second tier, with a high share of non-mulesed wool.",
+     "ja": "第二グループで、ノンミュールシングの比率が高いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国（新疆、内蒙古）",
+     "en": "China (Xinjiang, Inner Mongolia)",
+     "ja": "中国（新疆・内モンゴル）"
+    },
+    "note": {
+     "zh": "有中国美利奴，但细支高端仍靠进口澳毛；新疆来源要注意 UFLPA",
+     "en": "China has its own Merino, but fine grades still rely on Australian imports. Xinjiang origin raises UFLPA issues.",
+     "ja": "中国メリノもありますが、高級細番手は豪州産の輸入に頼ります。新疆産はUFLPAに注意。"
+    }
+   },
+   {
+    "country": {
+     "zh": "阿根廷、乌拉圭、新西兰",
+     "en": "Argentina, Uruguay, New Zealand",
+     "ja": "アルゼンチン・ウルグアイ・ニュージーランド"
+    },
+    "note": {
+     "zh": "量小，新西兰 ZQ 美利奴主打可追溯",
+     "en": "Smaller volumes. New Zealand ZQ Merino is known for traceability.",
+     "ja": "量は少なめ。ニュージーランドのZQメリノはトレーサビリティが売りです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "细、软、滑，贴脖子不扎；比普通羊毛轻薄。",
+    "en": "Fine, soft and smooth. It does not itch on the neck. Lighter than regular wool.",
+    "ja": "細くて柔らかく滑らかで、首に当ててもチクチクしません。普通の羊毛より軽いです。"
+   },
+   "look": {
+    "zh": "柔和光泽，布面细腻，薄针织常见 18G 以上天竺。",
+    "en": "Soft luster and a fine surface. Light knits are often 18 gauge or finer jersey.",
+    "ja": "柔らかな光沢で表面がきめ細かいです。薄手ニットは18ゲージ以上の天竺が多いです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "和普通羊毛化学性质一样，燃烧和溶解分不出来；要靠细度测试（OFDA / 激光细度仪 Laserscan，单位微米）和吊牌上的微米数。",
+    "en": "Chemically it is the same as wool, so burn and solubility tests cannot tell them apart. Use fiber diameter testing such as OFDA or Laserscan, and check the micron on the tag.",
+    "ja": "化学的には普通の羊毛と同じで、燃焼や溶解では区別できません。OFDAやレーザースキャンで繊維径を測り、下げ札のミクロン表示を確認します。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 4,
+   "warmth": 4,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 2,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "贴身不扎，适合内衣、T 恤、运动底层",
+    "en": "Next to skin without itch. Good for base layers, tees and sportswear.",
+    "ja": "肌に直接着てもチクチクしません。肌着、Tシャツ、ベースレイヤー向きです。"
+   },
+   {
+    "zh": "调温、抗臭，户外品牌爱用",
+    "en": "Regulates temperature and resists odor, so outdoor brands love it.",
+    "ja": "温度調整と防臭性があり、アウトドアブランドに人気です。"
+   },
+   {
+    "zh": "做「可机洗」处理（Superwash）后好打理",
+    "en": "Easy care once treated as machine washable, called superwash.",
+    "ja": "スーパーウォッシュ加工で家庭洗濯しやすくなります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "细支纤维强度低，薄针织容易破洞、起球",
+    "en": "Fine fibers are weak, so light knits can hole and pill.",
+    "ja": "細い繊維は強度が低く、薄手ニットは穴あきや毛玉が出やすいです。"
+   },
+   {
+    "zh": "价格比普通羊毛高一截，随澳毛拍卖价波动",
+    "en": "Costs noticeably more than regular wool and follows Australian auction prices.",
+    "ja": "普通の羊毛より高く、豪州のオークション相場で値動きします。"
+   },
+   {
+    "zh": "Superwash 用氯化 + 树脂，环保客户会问",
+    "en": "Superwash uses chlorine and resin, which eco-minded buyers question.",
+    "ja": "スーパーウォッシュは塩素と樹脂を使うため、環境志向の顧客に聞かれます。"
+   }
+  ],
+  "care": {
+   "zh": "Superwash 款可洗衣机羊毛档冷水；未处理的手洗、平铺晾。不要烘干、不要漂白。",
+   "en": "Superwash items can go in the wool cycle in cold water. Untreated items should be hand washed and dried flat. No tumble drying and no bleach.",
+   "ja": "スーパーウォッシュ品は洗濯機のウールコースで水洗い。未加工品は手洗いで平干し。乾燥機と漂白剤は使いません。"
+  },
+  "uses": {
+   "zh": "薄毛衫、贴身 T 恤、运动底层、袜子、高支西装料",
+   "en": "Fine sweaters, next-to-skin tees, base layers, socks and fine suiting.",
+   "ja": "薄手セーター、肌着Tシャツ、ベースレイヤー、靴下、高番手スーツ地。"
+  },
+  "factory": {
+   "zh": "细支针织（18G 以上）线圈细，缝合要用细针（针号 9–11）和小针距，避免跳针、针洞。套口前回潮，整烫低温蒸汽不压死。注意起球测试（ISO 12945 / JIS L 1076），客户常要求 3 级以上；Superwash 批次之间手感和缩率可能不同，大货前要复测。",
+   "en": "Fine knits at 18 gauge and above have small loops. Use size 9 to 11 needles and short stitches to avoid skipped stitches and needle holes. Let panels relax before linking, and press with low steam without flattening. Pilling tests to ISO 12945 or JIS L 1076 often need grade 3 or above. Superwash lots can differ in hand and shrinkage, so retest before bulk.",
+   "ja": "18ゲージ以上の細かいニットは、9〜11番の細い針と細かい運針で目飛びや針穴を防ぎます。リンキング前に湿気を戻し、低温スチームで押さえずに仕上げます。ピリング試験（ISO 12945・JIS L 1076）は3級以上を求められることが多いです。スーパーウォッシュはロットで風合いや収縮率が変わるので、量産前に再試験します。"
+  },
+  "hs": {
+   "code": "5107",
+   "note": {
+    "zh": "原毛同羊毛 5101；精梳毛纱 5107；精纺面料 5112；美利奴在 HS 里不单列，按羊毛归类。成衣按 61/62 章。",
+    "en": "Raw wool is 5101 and worsted yarn 5107, worsted fabric 5112. HS has no separate line for Merino, so it is classed as wool. Garments go to Chapter 61 or 62.",
+    "ja": "原毛は羊毛と同じ5101、梳毛糸は5107、梳毛織物は5112です。HSにメリノ専用の分類はなく、羊毛として扱います。衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原毛：澳大利亚为主，南非次之；纱线：中国、意大利；成衣：中国、越南、意大利。",
+    "en": "Raw wool mostly from Australia, then South Africa. Yarn from China and Italy. Garments from China, Vietnam and Italy.",
+    "ja": "原毛は主にオーストラリア、次に南アフリカ。糸は中国とイタリア、製品は中国、ベトナム、イタリアです。"
+   },
+   "importers": {
+    "zh": "中国大量进口澳毛加工；成品市场在欧美日，户外和机能内衣（Icebreaker、Smartwool 等）把需求拉高。",
+    "en": "China imports Australian wool in volume to process it. Finished goods sell in Europe, the US and Japan, with outdoor and performance base layers driving demand.",
+    "ja": "中国が豪州産を大量に輸入して加工します。製品市場は欧米と日本で、アウトドアや機能性肌着が需要を引っ張っています。"
+   },
+   "how": {
+    "zh": "证书：RWS、ZQ、Woolmark（羊毛标志，需按 IWTO/Woolmark 测试）、「非 mulesing」声明（NM / ceased mulesing）、OEKO-TEX。原毛进中国要检疫和进口许可。纱线可从新澳、南山智尚等纺纱厂和意大利纺纱厂买；浙江桐乡、江苏江阴有大量细针毛衫厂。",
+    "en": "Certificates: RWS, ZQ, Woolmark with tests to IWTO and Woolmark methods, a non-mulesed or ceased mulesing declaration, and OEKO-TEX. Greasy wool needs quarantine and an import permit in China. Buy yarn from large Chinese spinners and Italian mills. Tongxiang and Jiangyin have many fine-gauge knitwear factories.",
+    "ja": "認証はRWS、ZQ、ウールマーク（IWTO・ウールマーク方式の試験が必要）、ノンミュールシング宣言、OEKO-TEX。原毛は中国で検疫と輸入許可が必要です。糸は中国やイタリアの大手紡績から、細ゲージのニット工場は桐郷や江陰に多いです。"
+   },
+   "japan": {
+    "zh": "日本对美利奴需求很稳：UNIQLO「エクストラファインメリノ」、无印良品、各家百货针织品牌。日本客户会问微米数、是否 non-mulesing、是否可家洗（ウォッシャブル）、起球等级，样品就要附检测报告。",
+    "en": "Japanese demand is steady: Uniqlo extra fine Merino, Muji and department store knit brands. Buyers ask about micron, non-mulesing, washability and pilling grade, and want test reports with samples.",
+    "ja": "日本ではメリノの需要が安定しています。ユニクロのエクストラファインメリノ、無印良品、百貨店のニットブランドなどです。ミクロン数、ノンミュールシング、ウォッシャブル、ピリング等級を聞かれ、サンプルの段階で試験報告書を求められます。"
+   }
+  },
+  "jp_label": "毛（表示名として「羊毛」「ウール」も可。「メリノ」は指定用語ではないので付記扱い）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル"
+    },
+    "who": "buyer",
+    "en": "Please use 18.5 micron non-mulesed Merino for the 2nd sample.",
+    "ja": "セカンドサンプルは18.5ミクロンのノンミュールシングメリノでお願いします。",
+    "zh": "二次样请用 18.5 微米、非 mulesing 的美利奴。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "buyer",
+    "en": "The pilling test came back grade 2. We need grade 3 or better.",
+    "ja": "ピリング試験が2級でした。3級以上が必要です。",
+    "zh": "起球测试结果是 2 级，我们要求 3 级以上。"
+   },
+   {
+    "scene": {
+     "zh": "报价",
+     "en": "Quotation",
+     "ja": "見積もり"
+    },
+    "who": "factory",
+    "en": "The yarn price follows the Australian wool market, so this quote is valid for two weeks.",
+    "ja": "糸値は豪州ウール相場に連動するので、この見積もりの有効期限は2週間です。",
+    "zh": "纱价跟着澳毛行情走，这个报价有效期两周。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "cashmere",
+   "nylon",
+   "mulberry-silk"
+  ],
+  "sources": [
+   {
+    "title": "Wool 2030 Discussion Paper (cites IWTO estimates of Australia's share)",
+    "url": "https://2030.wool.com/globalassets/2030/documents/GD3821-WCG-Wool-2030-Discussion-Paper-1-5.pdf"
+   },
+   {
+    "title": "Textile Exchange – Responsible Wool Standard",
+    "url": "https://textileexchange.org/responsible-wool-standard/"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "cashmere",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "山羊绒",
+   "en": "Cashmere",
+   "ja": "カシミヤ"
+  },
+  "read": {
+   "zh": "shān yáng róng",
+   "en": "/ˈkæʒ.mɪər/",
+   "ja": "かしみや"
+  },
+  "aka": {
+   "zh": "羊绒、开司米；「软黄金」",
+   "en": "Kashmir goat down; nicknamed soft gold in Chinese",
+   "ja": "カシミア（表記ゆれ）、カシミヤ山羊の産毛"
+  },
+  "one": {
+   "zh": "山羊冬天贴皮长的细绒，又轻又暖又软，最贵的常用毛之一。",
+   "en": "The fine undercoat a goat grows for winter. Light, warm, soft, and one of the most expensive common fibers.",
+   "ja": "山羊が冬に皮膚近くに生やす細い産毛です。軽く暖かく柔らかく、よく使う毛の中で最も高価な部類です。"
+  },
+  "source": {
+   "zh": "春天山羊换毛时用梳子梳下绒毛（原绒），一只羊一年只出几百克。原绒要分梳去掉粗毛（无毛绒），再纺纱。国际惯例：平均细度 ≤19 微米才能叫羊绒（美国羊毛标签法也这样定义）。",
+   "en": "In spring, when goats molt, herders comb out the down. One goat gives only a few hundred grams a year. The raw fiber is dehaired to remove coarse guard hair, then spun. By common practice, and under US labeling law, cashmere must average 19 microns or less.",
+   "ja": "春の換毛期に櫛で産毛をすき取ります。一頭から年に数百グラムしか取れません。原毛は刺し毛を取り除く分梳（デヘア）をしてから紡績します。平均19ミクロン以下でないとカシミヤとは呼べないのが国際的な慣行で、米国の表示法も同じ定義です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国（内蒙古为主，另有新疆、辽宁等）",
+     "en": "China (mainly Inner Mongolia, also Xinjiang and Liaoning)",
+     "ja": "中国（主に内モンゴル、ほか新疆・遼寧など）"
+    },
+    "note": {
+     "zh": "世界最大产地，来源不同估计约占六到七成（World Bank 博客称约 70%）",
+     "en": "The largest producer, at roughly 60 to 70 percent by various estimates. A World Bank blog says about 70 percent.",
+     "ja": "世界最大の産地で、推計によりおよそ6〜7割です（世界銀行のブログでは約70%）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "蒙古国",
+     "en": "Mongolia",
+     "ja": "モンゴル"
+    },
+    "note": {
+     "zh": "第二大产地（UNDP 报告），原绒大量卖到中国加工，部分被当作「中国羊绒」销售",
+     "en": "Second largest producer (UNDP report). Much raw fiber is sold to China for processing, and some is sold on as Chinese.",
+     "ja": "第二の産地です（UNDP報告）。原毛の多くが中国で加工され、一部は中国産として売られます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "阿富汗、伊朗",
+     "en": "Afghanistan, Iran",
+     "ja": "アフガニスタン・イラン"
+    },
+    "note": {
+     "zh": "量较小，偏粗、颜色深",
+     "en": "Smaller volumes, coarser and darker.",
+     "ja": "量は少なめで、太めで色が濃いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度（拉达克 Pashmina）、尼泊尔",
+     "en": "India (Ladakh pashmina), Nepal",
+     "ja": "インド（ラダックのパシュミナ）・ネパール"
+    },
+    "note": {
+     "zh": "量很小，做高价手工披肩",
+     "en": "Very small volumes, used for pricey handmade shawls.",
+     "ja": "量はごくわずかで、高価な手織りストールに使います。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常软、滑、糯，轻；捏紧松开回弹慢一点但很柔。",
+    "en": "Very soft, smooth and light, with a buttery feel. It springs back gently.",
+    "ja": "非常に柔らかく、なめらかで軽く、ぬめり感があります。弾力はやわらかめです。"
+   },
+   "look": {
+    "zh": "柔和的丝光，布面细腻有绒感；大衣呢常做「顺毛」处理，有方向。",
+    "en": "Soft silky sheen with a fine fuzzy surface. Coat cloth is often brushed in one direction, so it has a nap.",
+    "ja": "柔らかな絹のような光沢で、表面に細かい毛羽があります。コート地は毛並みをそろえる仕上げが多く、方向性があります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "和羊毛、牦牛绒烧起来一样，靠燃烧分不出真假。要送检：光学显微镜/电镜看鳞片（羊绒鳞片薄、边缘光滑、间距大），或 DNA 检测。常见掺假：掺细羊毛、牦牛绒，或标 100% 实际只有 50–70%。",
+    "en": "It burns like wool or yak, so a burn test cannot spot fakes. Send it to a lab for light or electron microscopy of the scales, which are thin, smooth-edged and widely spaced in cashmere, or for DNA testing. Common fraud is blending in fine wool or yak, or labeling 100 percent when it is only 50 to 70.",
+    "ja": "ウールやヤクと同じ燃え方なので、燃焼では見分けられません。光学顕微鏡や電子顕微鏡でスケールを見るか（カシミヤは薄く縁がなめらかで間隔が広い）、DNA検査に出します。よくある偽装は細いウールやヤクを混ぜる、100%表示で実は50〜70%しかない、などです。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 1,
+   "durable": 2,
+   "shrink": 2,
+   "price": 5
+  },
+  "pros": [
+   {
+    "zh": "同等重量下比羊毛暖，很轻",
+    "en": "Warmer than wool for its weight, and very light.",
+    "ja": "同じ重さならウールより暖かく、とても軽いです。"
+   },
+   {
+    "zh": "贴肤柔软不扎，卖点强、溢价高",
+    "en": "Soft on skin without itch, a strong selling point with a high premium.",
+    "ja": "肌触りが柔らかくチクチクせず、売りやすく高値が取れます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "很容易起球、磨损，袖口腋下先坏",
+    "en": "Pills and wears quickly, starting at cuffs and underarms.",
+    "ja": "毛玉や擦り切れが出やすく、袖口や脇から傷みます。"
+   },
+   {
+    "zh": "价格高且波动大，掺假多，要送检",
+    "en": "Expensive, volatile, and often adulterated, so it needs testing.",
+    "ja": "高価で値動きが大きく、偽装が多いので検査が必要です。"
+   },
+   {
+    "zh": "过度放牧导致草原退化，品牌有可持续压力",
+    "en": "Overgrazing damages grasslands, so brands face sustainability pressure.",
+    "ja": "過放牧による草原の劣化で、ブランドは持続可能性を問われています。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或干洗，羊绒专用洗剂，平铺阴干；起球用羊绒梳轻梳，不要硬拔。叠放不要挂。",
+   "en": "Hand wash cold or dry clean with a cashmere shampoo. Dry flat in the shade. Remove pills gently with a cashmere comb, never pull. Fold, do not hang.",
+   "ja": "冷水で手洗いかドライクリーニング、専用洗剤を使い平干しで陰干しします。毛玉はカシミヤ用ブラシでやさしく取り、引っ張りません。吊るさずたたんで保管します。"
+  },
+  "uses": {
+   "zh": "毛衫、围巾披肩、大衣呢、针织配件、高端西装混纺",
+   "en": "Sweaters, scarves and shawls, coat cloth, knit accessories, and blends for fine suiting.",
+   "ja": "セーター、マフラー・ストール、コート地、ニット小物、高級スーツの混紡。"
+  },
+  "factory": {
+   "zh": "投产前每批纱都要有成分检测报告（显微镜法，常按 ISO 17751 / AATCC 20A），混纺比例写进合同，偏差按日本 ±5% 规则（同为「毛」的纤维间）。缩绒（洗缩）工序决定手感，时间温度要按确认样做；起球是头号投诉，要在缩绒和后整理上控制。下脚料和回料别混进 100% 款。",
+   "en": "Every yarn lot needs a fiber content report by microscopy, usually ISO 17751 or AATCC 20A. Put the blend ratio in the contract. In Japan the tolerance between hair fibers that are all labeled 毛 is plus or minus five percent. The milling step sets the hand, so match time and temperature to the approved sample. Pilling is the top complaint, so control it in milling and finishing. Keep waste and recycled fiber out of 100 percent styles.",
+   "ja": "糸はロットごとに顕微鏡法（ISO 17751やAATCC 20Aが多い）の混用率試験報告を取り、混率は契約書に書きます。日本では「毛」同士の繊維間で±5%の許容差があります。縮絨（ミリング）で風合いが決まるので、確認サンプルの時間と温度に合わせます。ピリングが一番のクレーム原因で、縮絨と仕上げで管理します。残糸や反毛を100%品に混ぜないこと。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "原绒（未梳）5102.11（克什米尔山羊毛），无毛绒/绒条 5105.31，纱 5108，面料按毛织物 5111/5112；毛衫成衣 6110。",
+    "en": "Raw cashmere is 5102.11 for Kashmir goat hair. Dehaired fiber and tops are 5105.31, yarn 5108, fabric 5111 or 5112, and sweaters 6110.",
+    "ja": "原毛は5102.11（カシミヤ山羊の毛）、デヘア毛・トップは5105.31、糸は5108、生地は5111か5112、セーターは6110です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原绒、无毛绒、纱线、毛衫：中国、蒙古国；高档纱和面料：意大利（Loro Piana、Cariaggi 等）、苏格兰。",
+    "en": "Raw and dehaired fiber, yarn and sweaters from China and Mongolia. Luxury yarn and cloth from Italy and Scotland.",
+    "ja": "原毛・デヘア毛・糸・セーターは中国とモンゴル。高級糸と生地はイタリアやスコットランドです。"
+   },
+   "importers": {
+    "zh": "意大利、英国是欧洲主要进口国（UNDP 报告：2016 年两国占欧洲消费量 97% 以上）；成品市场在欧美、日本、中国国内。",
+    "en": "Italy and the UK are Europe's main importers; the UNDP report says they took over 97 percent of European volume in 2016. Finished goods sell in Europe, the US, Japan and China itself.",
+    "ja": "イタリアと英国が欧州の主要輸入国です（UNDP報告では2016年に欧州消費量の97%超）。製品は欧米、日本、中国国内で売れます。"
+   },
+   "how": {
+    "zh": "证书/标准：Good Cashmere Standard（AbTF）、SFA（可持续纤维联盟）、GRS（再生羊绒）、Textile Exchange 正在推的统一标准。原绒属动物源产品，进出口要检疫；藏羚羊绒（沙图什 shahtoosh）是 CITES 附录 I，严禁交易，「超细羊绒披肩」要防混。每批送检成分，日本客户常指定日本毛织物检测机构（如ケケン、ボーケン）。货源：内蒙古鄂尔多斯、河北清河（分梳集散地）、浙江桐乡/大朗（毛衫）。",
+    "en": "Standards include the Good Cashmere Standard, the Sustainable Fibre Alliance, GRS for recycled cashmere, and a unified standard Textile Exchange is developing. Raw cashmere is an animal product and needs quarantine. Tibetan antelope wool, shahtoosh, is on CITES Appendix I and banned, so watch ultra fine shawls. Test content on every lot; Japanese buyers often name labs such as Kaken or Boken. Source in Ordos in Inner Mongolia, Qinghe in Hebei for dehairing, and Tongxiang or Dalang for knitwear.",
+    "ja": "規格はグッドカシミヤスタンダード、SFA、GRS（リサイクルカシミヤ）、テキスタイル・エクスチェンジが進める統一基準などです。原毛は動物由来品なので検疫が必要です。チルー（チベットカモシカ）の毛シャトゥーシュはワシントン条約附属書Iで取引禁止なので、超極細ストールに注意します。ロットごとに混用率試験をし、日本の取引先はケケンやボーケンを指定することが多いです。産地はオルドス（内モンゴル）、清河（河北、分梳の集散地）、桐郷や大朗（ニット）です。"
+   },
+   "japan": {
+    "zh": "日本消费者认「カシミヤ100%」，从 UNIQLO 平价羊绒到百货高端都有。日本很重视混用率真实，曾多次曝出羊绒含量不符被召回；客户会要求第三方检测报告，并关心起球等级和是否 SFA/GCS。",
+    "en": "Japanese shoppers trust cashmere 100 percent labels, from Uniqlo's affordable cashmere to department store luxury. Japan takes content accuracy seriously and there have been recalls for false cashmere content. Buyers ask for third-party test reports and care about pilling grade and SFA or GCS.",
+    "ja": "日本の消費者は「カシミヤ100%」を重視し、ユニクロの手頃なカシミヤから百貨店の高級品まで市場があります。混用率の正しさに厳しく、カシミヤ混率の不当表示で回収になった例もあります。第三者の試験報告、ピリング等級、SFAやGCSの有無を聞かれます。"
+   }
+  },
+  "jp_label": "毛（カシミヤ）／表示名「カシミヤ」",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "Can you guarantee 100 percent cashmere with a fiber test report for each lot?",
+    "ja": "ロットごとに混用率の試験報告書を付けて、カシミヤ100%を保証できますか。",
+    "zh": "你们能保证 100% 羊绒，每批都附成分检测报告吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "Our lab found yak fiber in the 100 percent cashmere sweaters.",
+    "ja": "カシミヤ100%のセーターから、検査でヤクの毛が見つかりました。",
+    "zh": "我们实验室在 100% 羊绒毛衫里测出了牦牛绒。"
+   },
+   {
+    "scene": {
+     "zh": "供应商报价",
+     "en": "Supplier quote",
+     "ja": "仕入れ先の見積もり"
+    },
+    "who": "supplier",
+    "en": "This yarn is 15.5 micron Inner Mongolian cashmere, 2/26 Nm, and the price has gone up this season.",
+    "ja": "この糸は内モンゴル産15.5ミクロンのカシミヤで、2/26番手です。今シーズンは値上がりしています。",
+    "zh": "这个纱是内蒙古 15.5 微米羊绒，2/26 公支，这一季涨价了。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "yak",
+   "mulberry-silk",
+   "camel-hair"
+  ],
+  "sources": [
+   {
+    "title": "UNDP Mongolia – Sustainable Cashmere from Mongolia: A Market Assessment",
+    "url": "https://www.undp.org/sites/g/files/zskgke326/files/migration/mn/Sustainable-Cashmere-from-Mongolia---A-Market-Assessment.pdf"
+   },
+   {
+    "title": "World Bank Blog – Mongolian Cashmere",
+    "url": "https://blogs.worldbank.org/en/psd/mongolian-cashmere-softer-than-a-baby-s-bottom"
+   },
+   {
+    "title": "US FTC – Wool Products Labeling Act / Rules (cashmere definition)",
+    "url": "https://www.ftc.gov/legal-library/browse/rules/wool-products-labeling-act"
+   },
+   {
+    "title": "CITES Appendices",
+    "url": "https://cites.org/eng/app/appendices.php"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "mohair",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "马海毛",
+   "en": "Mohair",
+   "ja": "モヘヤ"
+  },
+  "read": {
+   "zh": "mǎ hǎi máo",
+   "en": "/ˈmoʊ.heər/",
+   "ja": "もへや"
+  },
+  "aka": {
+   "zh": "安哥拉山羊毛（注意：不是安哥拉兔毛）；幼马海（Kid Mohair）更细",
+   "en": "Hair of the Angora goat, not the Angora rabbit. Kid mohair is the finer grade.",
+   "ja": "アンゴラ山羊の毛（アンゴラ兎とは別物）。キッドモヘヤはより細い等級です。"
+  },
+  "one": {
+   "zh": "安哥拉山羊的长毛，亮、毛茸茸、耐穿，做蓬松毛衫和西装料。",
+   "en": "Long hair from the Angora goat. Lustrous, fluffy and hard wearing, used for fuzzy knits and suiting.",
+   "ja": "アンゴラ山羊の長い毛です。光沢があり、ふわふわで丈夫。起毛感のあるニットやスーツ地に使います。"
+  },
+  "source": {
+   "zh": "安哥拉山羊一年剪两次毛。小羊第一次剪的叫幼马海（Kid，约 23–27 微米），成年羊的更粗。纤维长、表面鳞片平，所以亮、不太缩绒。常和锦纶、羊毛混纺，做「刷毛」马海毛衫。",
+   "en": "Angora goats are shorn twice a year. The first clips from young goats are kid mohair, about 23 to 27 microns, and adult hair is coarser. The fiber is long with flat scales, so it shines and felts less. It is often blended with nylon or wool and brushed for fuzzy knits.",
+   "ja": "アンゴラ山羊は年に二回毛刈りします。子山羊の最初の毛がキッドモヘヤ（約23〜27ミクロン）で、成山羊の毛はもっと太いです。繊維が長くスケールが平らなので光沢があり、縮絨しにくいです。ナイロンやウールと混紡し、起毛させたモヘヤニットによく使います。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "南非",
+     "en": "South Africa",
+     "ja": "南アフリカ"
+    },
+    "note": {
+     "zh": "世界最大产地，2022 年约占 51%（Mohair South Africa），2023 年业内称约 54%（AramcoWorld）；东开普省为主",
+     "en": "The largest producer, about 51 percent in 2022 per Mohair South Africa and about 54 percent in 2023 per AramcoWorld. Mostly in the Eastern Cape.",
+     "ja": "世界最大の産地で、2022年は約51%（Mohair South Africa）、2023年は約54%（AramcoWorld）。主に東ケープ州です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "莱索托",
+     "en": "Lesotho",
+     "ja": "レソト"
+    },
+    "note": {
+     "zh": "2022 年约占 16%（Mohair South Africa），和南非合计约三分之二",
+     "en": "About 16 percent in 2022 per Mohair South Africa. With South Africa, about two thirds of world output.",
+     "ja": "2022年は約16%（Mohair South Africa）で、南アフリカと合わせて世界の約3分の2です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国（得克萨斯）",
+     "en": "United States (Texas)",
+     "ja": "米国（テキサス）"
+    },
+    "note": {
+     "zh": "历史产地，量已大幅下降",
+     "en": "A traditional source, now much smaller.",
+     "ja": "伝統的な産地ですが、量は大きく減っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其、阿根廷",
+     "en": "Turkey, Argentina",
+     "ja": "トルコ・アルゼンチン"
+    },
+    "note": {
+     "zh": "土耳其安卡拉是安哥拉山羊原产地；产量较小",
+     "en": "Ankara in Turkey is the breed's homeland. Output is small.",
+     "ja": "トルコのアンカラが品種の原産地です。生産量は少なめです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、有弹性、略硬挺；刷毛款很蓬松，长毛容易掉。",
+    "en": "Smooth, springy and a little crisp. Brushed versions are very fluffy and shed long hairs.",
+    "ja": "なめらかで弾力があり、少しハリがあります。起毛品はとてもふわふわで、長い毛が抜けやすいです。"
+   },
+   "look": {
+    "zh": "明显的丝样光泽（比羊毛亮），刷毛后有长长的飘毛；染色鲜艳。",
+    "en": "A clear silky luster, brighter than wool. Brushed fabric has long floating hairs. Dyes come out vivid.",
+    "ja": "ウールより強い絹のような光沢があります。起毛すると長い毛がふわっと出ます。発色が鮮やかです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下鳞片很薄、几乎不重叠，比羊毛平；成分要送检。水洗不太缩绒但会掉毛。",
+    "en": "Under a microscope the scales are thin and barely overlap, flatter than wool. Send it out for content testing. It felts little in washing but sheds.",
+    "ja": "顕微鏡ではスケールが薄くほとんど重ならず、ウールより平らです。混用率は検査に出します。洗っても縮絨しにくいですが、毛抜けします。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 4,
+   "stretch": 3,
+   "wrinkle": 5,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 4,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "光泽好、显色漂亮",
+    "en": "Beautiful luster and color.",
+    "ja": "光沢と発色がきれいです。"
+   },
+   {
+    "zh": "轻、蓬松，同样克重看起来更厚",
+    "en": "Light and lofty, so it looks thicker for its weight.",
+    "ja": "軽くてふんわりしていて、同じ目付でも厚く見えます。"
+   },
+   {
+    "zh": "耐磨、抗皱，夏季西装料（马海毛混纺）挺括",
+    "en": "Hard wearing and crease resistant. Mohair blend summer suiting stays crisp.",
+    "ja": "丈夫でシワになりにくく、モヘヤ混の夏スーツ地はハリがあります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "刷毛款掉毛，粘在别的衣服上",
+    "en": "Brushed styles shed onto other clothes.",
+    "ja": "起毛品は毛抜けして他の服に付きます。"
+   },
+   {
+    "zh": "贴脖子会有点扎（成年毛更明显）",
+    "en": "Can prickle on the neck, especially adult hair.",
+    "ja": "首元は少しチクチクします（成山羊の毛は特に）。"
+   },
+   {
+    "zh": "2018 年动保组织曝光后，部分品牌停用或要求 RMS",
+    "en": "After a 2018 animal rights exposé, some brands dropped it or require RMS.",
+    "ja": "2018年の動物保護団体の告発後、使用をやめたりRMSを求めるブランドがあります。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或干洗，不要搓，平铺阴干；刷毛款可用宽齿梳顺毛。",
+   "en": "Hand wash cold or dry clean. Do not rub. Dry flat in the shade. Brush fuzzy styles with a wide comb.",
+   "ja": "冷水手洗いかドライクリーニング。こすらず平干しで陰干しします。起毛品は目の粗いブラシで整えます。"
+  },
+  "uses": {
+   "zh": "蓬松毛衫、开衫、围巾、毯子、夏季西装（马海毛 + 羊毛）、大衣呢",
+   "en": "Fluffy sweaters and cardigans, scarves, throws, summer suiting blended with wool, and coat cloth.",
+   "ja": "ふわふわのセーターやカーディガン、マフラー、ブランケット、ウール混の夏スーツ地、コート地。"
+  },
+  "factory": {
+   "zh": "刷毛马海毛衫：掉毛是第一投诉，要控制刷毛程度并做掉毛测试（胶带法或客户方法）。车间飞毛多，深浅色要分区生产防沾色毛。纱线多为马海 + 锦纶，锦纶比例写进标签；缝合要松一点，防线圈被拉出。",
+   "en": "For brushed mohair knits, shedding is the top complaint. Control the brushing level and run a shedding test, by tape or the buyer's method. There is a lot of loose fiber, so make dark and light colors in separate areas to avoid contamination. Yarns are usually mohair and nylon, so show the nylon ratio on the label. Sew with a little ease so loops are not pulled out.",
+   "ja": "起毛モヘヤニットは毛抜けが一番のクレームです。起毛の強さを管理し、テープ法や取引先指定の方法で毛抜け試験をします。工場内に毛が舞うので、濃色と淡色は場所を分けて色移りを防ぎます。糸はモヘヤとナイロンが多く、ナイロンの混率も表示します。縫製は少しゆとりを持たせ、ループが引き出されないようにします。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "原毛 5102.19（其他细动物毛）；毛条 5105.39；纱 5108；面料 5111/5112（按毛织物）；成衣 61/62 章。",
+    "en": "Raw mohair is 5102.19 as other fine animal hair, tops 5105.39, yarn 5108, fabric 5111 or 5112, and garments in Chapter 61 or 62.",
+    "ja": "原毛は5102.19（その他の繊獣毛）、トップは5105.39、糸は5108、生地は5111か5112、衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原毛和毛条：南非（伊丽莎白港拍卖）、莱索托；纱线：意大利、英国、中国。",
+    "en": "Raw fiber and tops from South Africa via Port Elizabeth auctions, and Lesotho. Yarn from Italy, the UK and China.",
+    "ja": "原毛とトップは南アフリカ（ポートエリザベスの競り）とレソト。糸はイタリア、英国、中国です。"
+   },
+   "importers": {
+    "zh": "原毛主要卖到意大利、中国、英国加工；成品市场在欧洲、日本、美国，秋冬「蓬松针织」流行时需求大增。",
+    "en": "Raw fiber goes mainly to Italy, China and the UK for processing. Finished goods sell in Europe, Japan and the US, with demand jumping when fuzzy knits are in fashion.",
+    "ja": "原毛は主にイタリア、中国、英国で加工されます。製品は欧州、日本、米国で売れ、ふわふわニットが流行ると需要が大きく伸びます。"
+   },
+   "how": {
+    "zh": "证书：RMS（负责任马海毛标准，Textile Exchange）、OEKO-TEX、GRS（再生）。原毛属动物源产品要检疫。南非拍卖由经纪商（如 BKB、OVK）组织，工厂一般向纺纱厂买现成马海纱；国内看江苏、浙江的花式纱厂，展会 Pitti Filati、Spinexpo。",
+    "en": "Certificates: RMS from Textile Exchange, OEKO-TEX and GRS for recycled. Raw fiber needs animal product quarantine. South African auctions run through brokers such as BKB and OVK, and most factories simply buy mohair yarn from spinners. In China look to fancy yarn mills in Jiangsu and Zhejiang, or at Pitti Filati and Spinexpo.",
+    "ja": "認証はRMS（テキスタイル・エクスチェンジ）、OEKO-TEX、GRS（リサイクル）。原毛は動物由来品の検疫が必要です。南アフリカの競りはBKBやOVKなどのブローカー経由で、工場は普通、紡績からモヘヤ糸を買います。中国では江蘇や浙江のファンシーヤーン工場、展示会はピッティ・フィラーティやスピンエキスポです。"
+   },
+   "japan": {
+    "zh": "日本女装和选品店（セレクトショップ）秋冬常用「キッドモヘヤ」蓬松针织；客户会问是否 RMS、掉毛测试结果、锦纶比例。标签上 Kid 只能当付记，指定用语仍是「毛」。",
+    "en": "Japanese womenswear and select shops use kid mohair fuzzy knits every autumn and winter. Buyers ask about RMS, shedding test results and nylon ratio. Kid can only be added as a note on the label; the designated term is still 毛.",
+    "ja": "日本のレディースやセレクトショップでは、秋冬にキッドモヘヤのふわふわニットが定番です。RMSの有無、毛抜け試験の結果、ナイロン混率を聞かれます。表示で「キッド」は付記扱いで、指定用語は「毛」です。"
+   }
+  },
+  "jp_label": "毛（モヘヤ）／表示名「モヘヤ」",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル"
+    },
+    "who": "buyer",
+    "en": "Please make the sample in kid mohair and nylon, and keep the brushing soft.",
+    "ja": "サンプルはキッドモヘヤとナイロンで、起毛は柔らかめにしてください。",
+    "zh": "样衣用幼马海加锦纶，刷毛做软一点。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "Customers say the mohair sweater sheds a lot onto their coats.",
+    "ja": "モヘヤのセーターの毛がコートにたくさん付くと、お客様から言われています。",
+    "zh": "顾客反映马海毛衣掉毛很厉害，都粘在大衣上。"
+   },
+   {
+    "scene": {
+     "zh": "供应商",
+     "en": "Supplier",
+     "ja": "仕入れ先"
+    },
+    "who": "supplier",
+    "en": "This yarn is RMS certified, and we can send the transaction certificate with the shipment.",
+    "ja": "この糸はRMS認証品で、出荷時にトランザクション証明書をお送りできます。",
+    "zh": "这个纱有 RMS 认证，出货时可以附交易证书（TC）。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "nylon",
+   "alpaca",
+   "angora"
+  ],
+  "sources": [
+   {
+    "title": "Mohair South Africa – industry update April 2023 (SA 51%, Lesotho 16% of world mohair, 2022)",
+    "url": "https://mohair.co.za/mohair-blog/tag/clip+composition"
+   },
+   {
+    "title": "AramcoWorld – Mohair: The Diamond Fiber (2025)",
+    "url": "https://www.aramcoworld.com/articles/2025/mj25/mohair-the-diamond-fiber"
+   },
+   {
+    "title": "Textile Exchange – Responsible Mohair Standard",
+    "url": "https://textileexchange.org/responsible-mohair-standard/"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "alpaca",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "羊驼毛",
+   "en": "Alpaca",
+   "ja": "アルパカ"
+  },
+  "read": {
+   "zh": "yáng tuó máo",
+   "en": "/ælˈpæk.ə/",
+   "ja": "あるぱか"
+  },
+  "aka": {
+   "zh": "阿尔帕卡；Baby Alpaca（细度等级，不是小羊驼）；Suri 苏利（长直毛品种）、Huacaya 华卡约（卷毛品种）",
+   "en": "Baby alpaca is a fineness grade, not a baby animal. Suri is the long straight-haired breed; Huacaya is the crimpy one.",
+   "ja": "ベビーアルパカは細さの等級で、子どもの毛ではありません。スリは長くまっすぐな毛の品種、ワカヤは縮れのある品種です。"
+  },
+  "one": {
+   "zh": "南美羊驼的毛，比羊毛暖、滑、不太扎，没有羊毛脂。",
+   "en": "Hair from South American alpacas. Warmer and smoother than wool, less itchy, and free of lanolin.",
+   "ja": "南米のアルパカの毛です。ウールより暖かくなめらかで、チクチクしにくく、ラノリンを含みません。"
+  },
+  "source": {
+   "zh": "安第斯高原（海拔 3500 米以上）放养，一年剪一次。纤维中间有空腔（髓质），所以轻又暖。按细度分级：Royal（≤19 微米）、Baby（约 22.5）、Superfine（约 25.5）等。",
+   "en": "Alpacas graze the Andes above about 3,500 meters and are shorn once a year. Many fibers have a hollow core, which makes them light and warm. Grades go by fineness: Royal under 19 microns, Baby about 22.5, Superfine about 25.5, and so on.",
+   "ja": "標高3500メートル以上のアンデス高原で放牧され、年に一回毛刈りします。繊維の中心に空洞（髄）があるので軽くて暖かいです。等級は細さで分け、ロイヤル（19ミクロン以下）、ベビー（約22.5）、スーパーファイン（約25.5）などがあります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "秘鲁",
+     "en": "Peru",
+     "ja": "ペルー"
+    },
+    "note": {
+     "zh": "世界约 80% 的羊驼在秘鲁（秘鲁外贸旅游部，Andina 报道），普诺、阿雷基帕是中心",
+     "en": "About 80 percent of the world's alpacas live in Peru, per Peru's trade ministry via Andina. Puno and Arequipa are the centers.",
+     "ja": "世界のアルパカの約80%がペルーにいます（ペルー通商観光省、Andina報道）。プーノとアレキパが中心です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "玻利维亚",
+     "en": "Bolivia",
+     "ja": "ボリビア"
+    },
+    "note": {
+     "zh": "第二大产地",
+     "en": "Second largest source.",
+     "ja": "第二の産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "智利",
+     "en": "Chile",
+     "ja": "チリ"
+    },
+    "note": {
+     "zh": "量小",
+     "en": "Small volumes.",
+     "ja": "量は少なめです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "澳大利亚、新西兰、美国",
+     "en": "Australia, New Zealand, United States",
+     "ja": "オーストラリア・ニュージーランド・米国"
+    },
+    "note": {
+     "zh": "有养殖，但量很小",
+     "en": "Some farming, but very small volumes.",
+     "ja": "飼育はありますが、量はごくわずかです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比羊毛滑、凉一点，有垂坠感；细等级贴肤不扎，粗的有刺痒。",
+    "en": "Slicker and a little cooler than wool, with good drape. Fine grades do not itch; coarse ones prickle.",
+    "ja": "ウールよりぬめりがあって少しひんやりし、落ち感があります。細い等級はチクチクせず、太いものはチクチクします。"
+   },
+   "look": {
+    "zh": "柔和丝光；天然色很多（白、米、棕、灰、黑），可以不染色直接用；刷毛款毛长。",
+    "en": "Soft silky sheen. It comes in many natural colors, white, fawn, brown, grey and black, which can be used undyed. Brushed versions have long hair.",
+    "ja": "柔らかな絹のような光沢です。白、ベージュ、茶、グレー、黒など天然色が多く、無染色でも使えます。起毛品は毛足が長いです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下鳞片薄、部分纤维有髓腔，可以和羊毛区分；成分送检。没有羊毛脂，对羊毛脂过敏的人可穿。",
+    "en": "Under a microscope the scales are thin and some fibers are hollow, which sets it apart from wool. Send it out for content testing. It has no lanolin, so people allergic to lanolin can wear it.",
+    "ja": "顕微鏡ではスケールが薄く、一部の繊維に髄があるのでウールと区別できます。混用率は検査に出します。ラノリンがないので、ラノリンが合わない人も着られます。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "同重量比羊毛暖，轻",
+    "en": "Warmer than wool for its weight, and light.",
+    "ja": "同じ重さならウールより暖かく軽いです。"
+   },
+   {
+    "zh": "天然色多，可做无染色环保故事",
+    "en": "Many natural colors make an undyed eco story possible.",
+    "ja": "天然色が多く、無染色の環境ストーリーが作れます。"
+   },
+   {
+    "zh": "光泽好、不太起球（比羊绒好）",
+    "en": "Good luster and pills less than cashmere.",
+    "ja": "光沢があり、カシミヤより毛玉になりにくいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "弹性差，针织容易被撑长、下垂",
+    "en": "Low elasticity, so knits stretch out and sag.",
+    "ja": "弾力が弱く、ニットは伸びて垂れやすいです。"
+   },
+   {
+    "zh": "刷毛款掉毛",
+    "en": "Brushed styles shed.",
+    "ja": "起毛品は毛抜けします。"
+   },
+   {
+    "zh": "等级混乱，「Baby Alpaca」常被滥用",
+    "en": "Grading is messy and baby alpaca is often overused.",
+    "ja": "等級があいまいで、「ベビーアルパカ」が乱用されがちです。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或干洗，平铺阴干，不要挂（会被拉长）。",
+   "en": "Hand wash cold or dry clean. Dry flat in the shade. Do not hang, or it will stretch.",
+   "ja": "冷水手洗いかドライクリーニング。平干しで陰干しし、伸びるので吊るしません。"
+  },
+  "uses": {
+   "zh": "毛衫、开衫、大衣呢、围巾、毯子、袜子",
+   "en": "Sweaters, cardigans, coat cloth, scarves, throws and socks.",
+   "ja": "セーター、カーディガン、コート地、マフラー、ブランケット、靴下。"
+  },
+  "factory": {
+   "zh": "羊驼纱弹性小，针织要加一点羊毛或锦纶，或把组织织密一点，防止成衣挂起来变长；做吊挂测试（量洗前洗后衣长）。刷毛款同马海毛要做掉毛测试、深浅色分区。保持纱线批号一致，天然色批差大。",
+   "en": "Alpaca yarn has little stretch, so add some wool or nylon or knit tighter to stop garments growing on the hanger. Run a hanging test, measuring length before and after. Brushed styles need shedding tests and separate areas for dark and light colors, like mohair. Keep yarn lots consistent because natural colors vary.",
+   "ja": "アルパカ糸は伸縮が少ないので、ウールやナイロンを少し混ぜるか、編地を詰めて吊るしたときの伸びを防ぎます。吊り下げ試験（洗濯前後の着丈）をします。起毛品はモヘヤ同様、毛抜け試験と濃淡色の作業場所分けが必要です。天然色はロット差が大きいので糸ロットをそろえます。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "原毛 5102.19（其他细动物毛，含羊驼）；纱 5108；面料 5111/5112；成衣按 61/62 章。",
+    "en": "Raw alpaca is 5102.19 under other fine animal hair, yarn 5108, fabric 5111 or 5112, and garments in Chapter 61 or 62.",
+    "ja": "原毛は5102.19（その他の繊獣毛、アルパカを含む）、糸は5108、生地は5111か5112、衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "秘鲁（毛条、纱线、成衣都出，阿雷基帕的 Michell、Inca Tops 是大纺纱厂）；中国、意大利做二次加工。",
+    "en": "Peru exports tops, yarn and garments; Michell and Inca Tops in Arequipa are the big spinners. China and Italy do further processing.",
+    "ja": "ペルーはトップ、糸、製品まで輸出し、アレキパのミシェルやインカトップスが大手紡績です。中国とイタリアが二次加工をします。"
+   },
+   "importers": {
+    "zh": "中国、意大利（纺纱织布）；欧美日成品市场，秋冬和户外。",
+    "en": "China and Italy for spinning and weaving. Finished goods sell in Europe, the US and Japan, for winter and outdoor wear.",
+    "ja": "中国とイタリアが紡績・製織をします。製品は欧米と日本で、秋冬やアウトドア向けです。"
+   },
+   "how": {
+    "zh": "证书：RAS（负责任羊驼标准，Textile Exchange）、OEKO-TEX、GRS。原毛属动物源产品要检疫。注意小羊驼（vicuña，骆马毛）是 CITES 管控物种，只有带合法标记的南美出口才能交易，别和羊驼混淆。秘鲁出口成衣可享受和日本的 EPA 优惠（需原产地证）。",
+    "en": "Certificates: RAS from Textile Exchange, OEKO-TEX and GRS. Raw fiber needs animal product quarantine. Vicuña is a CITES-controlled species and can only be traded with legal South American markings, so do not mix it up with alpaca. Peruvian garments can get preferential tariffs into Japan under the Japan-Peru EPA with a certificate of origin.",
+    "ja": "認証はRAS（テキスタイル・エクスチェンジ）、OEKO-TEX、GRS。原毛は動物由来品の検疫が必要です。ビキューナはワシントン条約の規制対象で、正規の表示がある南米からの輸出品しか取引できないので、アルパカと混同しないこと。ペルー製品は日ペルーEPAで原産地証明があれば特恵税率を使えます。"
+   },
+   "japan": {
+    "zh": "日本从 UNIQLO 到选品店都卖「アルパカ混」毛衫和大衣，卖点是轻、暖、天然色。客户会问 RAS、等级（Baby / Royal）、吊挂变长测试。指定用语是「毛」，可写「毛（アルパカ）」或「アルパカ」。",
+    "en": "In Japan, from Uniqlo to select shops, alpaca blend knits and coats sell on lightness, warmth and natural color. Buyers ask about RAS, the grade such as baby or royal, and hanging stretch tests. The designated term is 毛, written as 毛（アルパカ） or アルパカ.",
+    "ja": "日本ではユニクロからセレクトショップまで、アルパカ混のニットやコートを軽さ・暖かさ・天然色で売っています。RAS、等級（ベビー・ロイヤル）、吊り伸び試験を聞かれます。指定用語は「毛」で、「毛（アルパカ）」か「アルパカ」と書きます。"
+   }
+  },
+  "jp_label": "毛（アルパカ）／表示名「アルパカ」",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "Is this baby alpaca, and is it RAS certified?",
+    "ja": "これはベビーアルパカですか。RAS認証はありますか。",
+    "zh": "这是 Baby 等级的羊驼毛吗？有 RAS 认证吗？"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "buyer",
+    "en": "After hanging for a day, the cardigan got three centimeters longer.",
+    "ja": "一日吊るしたら、カーディガンの着丈が3センチ伸びました。",
+    "zh": "挂了一天，开衫衣长长了 3 厘米。"
+   },
+   {
+    "scene": {
+     "zh": "工厂建议",
+     "en": "Factory suggestion",
+     "ja": "工場からの提案"
+    },
+    "who": "factory",
+    "en": "We suggest adding twenty percent wool so the knit keeps its shape.",
+    "ja": "形が崩れないよう、ウールを20%混ぜることをご提案します。",
+    "zh": "我们建议加 20% 羊毛，这样织物不容易变形。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "mohair",
+   "nylon",
+   "cashmere"
+  ],
+  "sources": [
+   {
+    "title": "Andina – Peru is home to approximately 80% of world's alpaca population",
+    "url": "https://andina.pe/ingles/noticia-peru-is-home-to-approximately-80-of-worlds-alpaca-population-1102076.aspx"
+   },
+   {
+    "title": "Peru.info – Peru is the world's leading producer of alpaca fiber",
+    "url": "https://peru.info/en-us/foreign-trade/news/7/32/peru-is-the-world-s-leading-producer-of-alpaca-fiber"
+   },
+   {
+    "title": "Textile Exchange – Responsible Alpaca Standard",
+    "url": "https://textileexchange.org/responsible-alpaca-standard/"
+   },
+   {
+    "title": "CITES Appendices",
+    "url": "https://cites.org/eng/app/appendices.php"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "angora",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "安哥拉兔毛",
+   "en": "Angora (rabbit hair)",
+   "ja": "アンゴラ"
+  },
+  "read": {
+   "zh": "ān gē lā tù máo",
+   "en": "/æŋˈɡɔːr.ə/",
+   "ja": "あんごら"
+  },
+  "aka": {
+   "zh": "兔毛；注意和马海毛（安哥拉山羊）区分",
+   "en": "Rabbit hair. Do not confuse it with mohair, which comes from the Angora goat.",
+   "ja": "うさぎの毛。モヘヤ（アンゴラ山羊）と区別します。"
+  },
+  "one": {
+   "zh": "安哥拉兔的长绒毛，极轻极暖、毛茸茸，但动物福利争议大，很多品牌已禁用。",
+   "en": "Long fluffy hair of the Angora rabbit. Extremely light and warm, but its animal welfare record is controversial and many brands have banned it.",
+   "ja": "アンゴラうさぎの長い毛です。とても軽く暖かくふわふわですが、動物福祉の問題が大きく、多くのブランドが使用をやめています。"
+  },
+  "source": {
+   "zh": "安哥拉兔每 3 个月左右采一次毛，可以剪、梳或拔（拔毛是争议焦点）。纤维细（约 11–15 微米）、中空、很滑，单独难纺，常混羊毛或锦纶。",
+   "en": "Angora rabbits are harvested about every three months by shearing, combing or plucking, and plucking is the core of the controversy. The fiber is fine, about 11 to 15 microns, hollow and slippery, so it is hard to spin alone and is usually blended with wool or nylon.",
+   "ja": "アンゴラうさぎは約3か月ごとに、刈る・すく・抜く方法で採毛します。抜き取りが批判の中心です。繊維は細く（約11〜15ミクロン）中空でつるつるしているため単独では紡ぎにくく、ウールやナイロンと混ぜます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "世界绝大部分产量（常见说法约九成，见 Wikipedia 引述）；山东、浙江等地为主",
+     "en": "Most of world output; a figure of about 90 percent is often cited, as on Wikipedia. Mainly Shandong and Zhejiang.",
+     "ja": "世界の大半を生産しています（よく約9割と言われる、Wikipediaなど）。主に山東や浙江です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "智利、阿根廷",
+     "en": "Chile, Argentina",
+     "ja": "チリ・アルゼンチン"
+    },
+    "note": {
+     "zh": "量小",
+     "en": "Small volumes.",
+     "ja": "量は少なめです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "法国、匈牙利等欧洲国家",
+     "en": "France, Hungary and other European countries",
+     "ja": "フランス・ハンガリーなど欧州"
+    },
+    "note": {
+     "zh": "传统产地，量很小",
+     "en": "Traditional sources with very small volumes.",
+     "ja": "伝統的な産地ですが、量はごくわずかです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常轻、软、暖，滑溜溜；一摸就感觉毛会粘手。",
+    "en": "Very light, soft, warm and slippery. Hairs stick to your hand at a touch.",
+    "ja": "とても軽く柔らかく暖かく、つるつるです。触ると毛が手に付きます。"
+   },
+   "look": {
+    "zh": "长飘毛、雾状光晕感（halo），白色为主；掉毛明显。",
+    "en": "Long floating hairs with a misty halo, mostly white. It sheds visibly.",
+    "ja": "長い毛が浮いて霧のようなハロー感があり、白が中心です。毛抜けが目立ちます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下中空、髓腔呈梯子状，很好认；成分送检。静电大。",
+    "en": "Under a microscope it is hollow with a ladder-like core, easy to identify. Send it out for content testing. It builds static.",
+    "ja": "顕微鏡で見ると中空で、はしご状の髄があり見分けやすいです。混用率は検査に出します。静電気が起きやすいです。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 1,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "极轻，保暖性非常高",
+    "en": "Extremely light with very high warmth.",
+    "ja": "非常に軽く、保温性がとても高いです。"
+   },
+   {
+    "zh": "毛茸茸的视觉效果强",
+    "en": "Strong fluffy look.",
+    "ja": "ふわふわ感が強く出ます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "动物福利争议：2013 年 PETA 曝光活体拔毛后，H&M、Inditex（ZARA）、Gap 等大量品牌宣布停用",
+    "en": "Animal welfare: after PETA's 2013 video of live plucking, many brands such as H&M, Inditex and Gap stopped using it.",
+    "ja": "動物福祉：2013年にPETAが生きたままの抜毛を告発し、H&M、インディテックス（ZARA）、Gapなど多くのブランドが使用中止を発表しました。"
+   },
+   {
+    "zh": "掉毛、粘衣服，强度低、易毡化",
+    "en": "Sheds onto clothes, is weak, and felts easily.",
+    "ja": "毛抜けして服に付き、強度が低く、フェルト化しやすいです。"
+   },
+   {
+    "zh": "目前没有被广泛认可的福利认证，供应链难追溯",
+    "en": "No widely accepted welfare certification exists, and the supply chain is hard to trace.",
+    "ja": "広く認められた動物福祉認証がなく、サプライチェーンの追跡が難しいです。"
+   }
+  ],
+  "care": {
+   "zh": "干洗或冷水轻手洗，不要搓揉；平铺晾干；可放冰箱冷冻减轻掉毛（民间做法）。",
+   "en": "Dry clean, or hand wash gently in cold water without rubbing. Dry flat. Some people freeze it to reduce shedding.",
+   "ja": "ドライクリーニングか、冷水でもまずにやさしく手洗い。平干しします。毛抜けを減らすため冷凍する人もいます。"
+  },
+  "uses": {
+   "zh": "毛衫、围巾、帽子、手套、保暖内衣（护膝护腰）",
+   "en": "Sweaters, scarves, hats, gloves and thermal wear such as knee and back warmers.",
+   "ja": "セーター、マフラー、帽子、手袋、腹巻きやひざ当てなどの保温インナー。"
+  },
+  "factory": {
+   "zh": "接单前先确认客户的动物福利政策——很多品牌合同里直接写「禁止安哥拉」，误用会整单退货。若做：纱一般 ≤70% 兔毛混羊毛/锦纶，掉毛测试必做，车间飞毛重要隔离；静电大，缝制前回潮。",
+   "en": "Before accepting an order, confirm the buyer's animal welfare policy. Many contracts ban angora outright, and using it by mistake can get the whole order rejected. If you do make it, yarns are usually no more than 70 percent angora blended with wool or nylon. Always run shedding tests and isolate the loose fiber in the workshop. It is static, so condition it before sewing.",
+   "ja": "受注前に取引先の動物福祉ポリシーを確認します。契約で「アンゴラ禁止」と明記するブランドが多く、誤って使うと全数返品になりえます。作る場合、糸はアンゴラ70%以下でウールかナイロン混が一般的です。毛抜け試験は必須で、飛び毛は作業場で隔離します。静電気が強いので縫製前に調湿します。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "原毛 5102.19（安哥拉兔毛属「其他细动物毛」）；纱 5108；成衣按主要成分归 61/62 章。",
+    "en": "Raw angora is 5102.19 as other fine animal hair, yarn 5108, and garments in Chapter 61 or 62 by main fiber.",
+    "ja": "原毛は5102.19（その他の繊獣毛）、糸は5108、衣料品は主な素材で61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国为主（原毛、纱线、成品）。",
+    "en": "Mainly China, for raw fiber, yarn and finished goods.",
+    "ja": "主に中国で、原毛・糸・製品まで輸出します。"
+   },
+   "importers": {
+    "zh": "欧洲（意大利、德国）纺纱和保暖内衣市场、日本；但因品牌禁用，需求比 2013 年前明显萎缩。",
+    "en": "Europe, mainly Italian spinners and German thermal wear, and Japan. Demand has shrunk clearly since brands banned it in 2013.",
+    "ja": "欧州（イタリアの紡績、ドイツの保温肌着）と日本です。ただし2013年以降のブランドの使用中止で、需要ははっきり減っています。"
+   },
+   "how": {
+    "zh": "目前没有 Textile Exchange 的安哥拉标准；买家只能靠农场审核和供应商声明（无拔毛）。原毛属动物源产品要检疫。不涉及 CITES（家兔）。大部分国际快时尚品牌已列入禁用清单，接单前查客户的 RSL 或动物材料政策。",
+    "en": "Textile Exchange has no angora standard, so buyers rely on farm audits and supplier declarations of no plucking. Raw fiber needs animal product quarantine. CITES does not apply, as these are domestic rabbits. Most international fast fashion brands list angora as banned, so check the buyer's restricted list or animal materials policy before taking an order.",
+    "ja": "テキスタイル・エクスチェンジにアンゴラの基準はなく、農場監査とサプライヤーの「抜毛なし」宣言に頼るしかありません。原毛は動物由来品の検疫が必要です。家うさぎなのでワシントン条約は関係ありません。国際的なファストファッションの多くが禁止リストに入れているので、受注前に取引先の規制リストや動物素材ポリシーを確認します。"
+   },
+   "japan": {
+    "zh": "日本仍有少量需求（保暖小物、腹巻、部分女装），但大型连锁多已不用。日本客户对动物福利询问越来越多，最好事先确认能不能用。",
+    "en": "Japan still has some demand for warm accessories, belly warmers and some womenswear, but most big chains have dropped it. Japanese buyers increasingly ask about animal welfare, so confirm upfront whether angora is allowed.",
+    "ja": "日本では保温小物や腹巻き、一部のレディースに少し需要がありますが、大手チェーンの多くは使っていません。動物福祉についての質問が増えているので、使ってよいか事前に確認しましょう。"
+   }
+  },
+  "jp_label": "毛（アンゴラ）／表示名「アンゴラ」",
+  "talk": [
+   {
+    "scene": {
+     "zh": "确认政策",
+     "en": "Policy check",
+     "ja": "方針確認"
+    },
+    "who": "factory",
+    "en": "Before we sample, can you confirm that angora is allowed under your animal welfare policy?",
+    "ja": "サンプルの前に、御社の動物福祉ポリシーでアンゴラが使用可能かご確認いただけますか。",
+    "zh": "打样前，能确认一下贵司的动物福利政策允许用安哥拉兔毛吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户回复",
+     "en": "Buyer reply",
+     "ja": "取引先の返答"
+    },
+    "who": "buyer",
+    "en": "No, angora is on our banned list. Please suggest a substitute with a similar fluffy look.",
+    "ja": "いいえ、アンゴラは禁止リストに入っています。似たふわふわ感の代替素材を提案してください。",
+    "zh": "不行，安哥拉在我们的禁用清单上。请推荐一个效果相近的毛茸茸替代材料。"
+   },
+   {
+    "scene": {
+     "zh": "替代方案",
+     "en": "Alternative",
+     "ja": "代替案"
+    },
+    "who": "factory",
+    "en": "We can use brushed nylon and wool yarn to get a similar halo.",
+    "ja": "ナイロンとウールの起毛糸で、近いハロー感が出せます。",
+    "zh": "我们可以用锦纶加羊毛的刷毛纱，做出类似的毛雾感。"
+   }
+  ],
+  "pair": [
+   "mohair",
+   "wool",
+   "nylon"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia – Angora wool",
+    "url": "https://en.wikipedia.org/wiki/Angora_wool"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "camel-hair",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "驼绒",
+   "en": "Camel hair",
+   "ja": "キャメル（らくだ）"
+  },
+  "read": {
+   "zh": "tuó róng",
+   "en": "/ˈkæm.əl heər/",
+   "ja": "きゃめる / らくだ"
+  },
+  "aka": {
+   "zh": "骆驼绒、驼毛；双峰驼的底绒；「骆驼色（camel）」这个颜色就来自它",
+   "en": "Bactrian camel down. The color name camel comes from it.",
+   "ja": "フタコブラクダの産毛。色名の「キャメル」はここから来ています。"
+  },
+  "one": {
+   "zh": "双峰驼身上的细绒，轻、暖、天然驼色，多做大衣。",
+   "en": "Fine down from Bactrian camels. Light, warm and naturally camel colored, mostly used for coats.",
+   "ja": "フタコブラクダの細い産毛です。軽く暖かく、天然のキャメル色で、主にコートに使います。"
+  },
+  "source": {
+   "zh": "春季骆驼换毛时自然脱落或收集，再分梳去掉粗毛，留下细绒（约 16–20 微米）。天然颜色从浅驼到深棕，高档大衣常不染色。",
+   "en": "In spring, camels shed their winter coat and the hair is collected, then dehaired to leave the fine down, about 16 to 20 microns. Natural colors range from light tan to dark brown, and fine coats are often left undyed.",
+   "ja": "春の換毛期に抜けた毛を集め、分梳で刺し毛を取り除いて細い産毛（約16〜20ミクロン）を残します。天然色は薄いキャメルから濃い茶色まであり、高級コートは無染色が多いです。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "蒙古国",
+     "en": "Mongolia",
+     "ja": "モンゴル"
+    },
+    "note": {
+     "zh": "主要产地之一，戈壁地区双峰驼",
+     "en": "One of the main sources, from Bactrian camels in the Gobi.",
+     "ja": "主要産地の一つで、ゴビ地域のフタコブラクダです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国（内蒙古、新疆、甘肃）",
+     "en": "China (Inner Mongolia, Xinjiang, Gansu)",
+     "ja": "中国（内モンゴル・新疆・甘粛）"
+    },
+    "note": {
+     "zh": "主要产地和加工地；新疆来源注意 UFLPA",
+     "en": "A main source and processing base. Xinjiang origin raises UFLPA issues.",
+     "ja": "主要な産地・加工地です。新疆産はUFLPAに注意。"
+    }
+   },
+   {
+    "country": {
+     "zh": "哈萨克斯坦等中亚国家",
+     "en": "Kazakhstan and other Central Asian countries",
+     "ja": "カザフスタンなど中央アジア"
+    },
+    "note": {
+     "zh": "量较小",
+     "en": "Smaller volumes.",
+     "ja": "量は少なめです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "软、暖、轻，比羊毛滑；大衣呢有绒面。",
+    "en": "Soft, warm and light, smoother than wool. Coat cloth has a brushed face.",
+    "ja": "柔らかく暖かく軽く、ウールよりなめらかです。コート地は起毛面があります。"
+   },
+   "look": {
+    "zh": "天然驼色到棕色，柔和光泽；纯驼绒大衣颜色均匀偏暖。",
+    "en": "Natural tan to brown with a soft sheen. Pure camel coats have an even, warm color.",
+    "ja": "天然のキャメル〜茶色で柔らかな光沢があります。純キャメルのコートは色が均一で温かみがあります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下鳞片不明显、有断续髓腔，颜色在纤维内部；成分送检，市面「驼绒大衣」常是驼绒 + 羊毛混纺。",
+    "en": "Under a microscope the scales are faint and there is a broken medulla, with color inside the fiber. Send it out for testing; many camel coats are actually camel and wool blends.",
+    "ja": "顕微鏡ではスケールが目立たず、断続的な髄があり、色が繊維の内部にあります。混用率は検査に出します。市販のキャメルコートの多くはウール混です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "轻而暖，大衣穿着不压肩",
+    "en": "Light and warm, so coats do not weigh on the shoulders.",
+    "ja": "軽くて暖かく、コートが肩に重くありません。"
+   },
+   {
+    "zh": "天然驼色，不染色也好看，环保故事好讲",
+    "en": "Looks good undyed in its natural camel color, a good eco story.",
+    "ja": "無染色の天然キャメル色が美しく、環境ストーリーにしやすいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "颜色有限（染浅色困难）",
+    "en": "Limited colors; it is hard to dye light shades.",
+    "ja": "色が限られ、淡色に染めるのが難しいです。"
+   },
+   {
+    "zh": "价格高，混纺比例容易虚标",
+    "en": "Expensive, and blend ratios are easily overstated.",
+    "ja": "高価で、混率が水増しされやすいです。"
+   },
+   {
+    "zh": "耐磨一般，袖口领口会磨亮",
+    "en": "Average abrasion resistance; cuffs and collars wear shiny.",
+    "ja": "耐摩耗性は普通で、袖口や襟がテカります。"
+   }
+  ],
+  "care": {
+   "zh": "干洗；穿后用软毛刷顺毛刷，挂宽肩衣架。",
+   "en": "Dry clean. Brush with the nap using a soft brush after wearing and hang on a wide hanger.",
+   "ja": "ドライクリーニング。着用後は柔らかいブラシで毛並みに沿ってブラッシングし、幅広のハンガーに掛けます。"
+  },
+  "uses": {
+   "zh": "大衣、西装外套、围巾、毛衫，也做被子填充（驼绒被）",
+   "en": "Coats, jackets, scarves, sweaters and quilt filling.",
+   "ja": "コート、ジャケット、マフラー、セーター、布団の詰め物。"
+  },
+  "factory": {
+   "zh": "大衣呢有绒毛方向（顺毛/倒毛），排料必须同向，否则不同衣片颜色深浅不一（阴阳色）。整烫用蒸汽悬烫、不压平绒面。成分检测必做，混纺比例按合同；纯驼绒大衣批与批之间天然色有差，要按缸号分配。",
+   "en": "Coat cloth has a nap direction, so lay all pieces one way or panels will look different shades. Steam without pressing flat to protect the pile. Always test fiber content and follow the contracted blend. Natural color varies between lots, so allocate by dye lot even for undyed cloth.",
+   "ja": "コート地には毛並みの方向があるので、裁断はすべて一方向にそろえないとパーツごとに色が違って見えます（色ブレ）。仕上げは浮かせてスチームし、毛足を押しつぶしません。混用率試験は必須で、混率は契約どおりに。天然色はロット差があるので、反ごとに振り分けます。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "原毛 5102.19（其他细动物毛，含骆驼绒）；粗毛 5102.20；纱 5108；面料 5111/5112；大衣 6201/6202。",
+    "en": "Raw camel down is 5102.19 as other fine animal hair and coarse hair 5102.20. Yarn 5108, fabric 5111 or 5112, coats 6201 or 6202.",
+    "ja": "原毛は5102.19（その他の繊獣毛）、粗い毛は5102.20、糸は5108、生地は5111か5112、コートは6201か6202です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原绒/无毛绒：蒙古国、中国；面料：意大利、中国；成衣：中国、意大利。",
+    "en": "Raw and dehaired fiber from Mongolia and China. Fabric from Italy and China. Garments from China and Italy.",
+    "ja": "原毛とデヘア毛はモンゴルと中国、生地はイタリアと中国、製品は中国とイタリアです。"
+   },
+   "importers": {
+    "zh": "意大利、英国（高档大衣呢），日本、欧美成品市场。",
+    "en": "Italy and the UK for luxury coat cloth, plus finished goods markets in Japan, Europe and the US.",
+    "ja": "イタリアと英国が高級コート地向け、製品市場は日本と欧米です。"
+   },
+   "how": {
+    "zh": "目前没有广泛使用的驼绒专门认证；可做 GRS（再生）和 OEKO-TEX。原绒是动物源产品，要检疫。野生双峰驼是濒危物种，但商业驼绒来自家养骆驼；产地证明和追溯资料要留好。货源：内蒙古、宁夏、河北清河（分梳）。",
+    "en": "There is no widely used camel hair certification, but GRS for recycled fiber and OEKO-TEX are possible. Raw fiber is an animal product and needs quarantine. Wild Bactrian camels are endangered, but commercial fiber comes from domestic camels, so keep origin and traceability records. Source in Inner Mongolia, Ningxia and Qinghe in Hebei.",
+    "ja": "キャメル専用の広く使われる認証はありませんが、GRS（リサイクル）やOEKO-TEXは取れます。原毛は動物由来品で検疫が必要です。野生のフタコブラクダは絶滅危惧種ですが、商業用は家畜のラクダなので、産地とトレーサビリティの記録を残します。産地は内モンゴル、寧夏、河北の清河です。"
+   },
+   "japan": {
+    "zh": "日本秋冬「キャメルコート」是经典款，百货和选品店都有。标签写「毛（らくだ）」或「らくだ」「キャメル」；颜色名 camel 不等于材质，客户会特别注意别误导。",
+    "en": "In Japan the camel coat is an autumn-winter classic at department stores and select shops. Label it 毛（らくだ）, らくだ or キャメル. Buyers are careful that the color name camel is not mistaken for the fiber.",
+    "ja": "日本では秋冬のキャメルコートが定番で、百貨店やセレクトショップにあります。表示は「毛（らくだ）」「らくだ」「キャメル」。色名のキャメルと素材を混同させないよう注意されます。"
+   }
+  },
+  "jp_label": "毛（らくだ）／表示名「らくだ」「キャメル」",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "Is this coat fabric pure camel hair or a blend with wool?",
+    "ja": "このコート地はキャメル100%ですか、それともウール混ですか。",
+    "zh": "这块大衣呢是纯驼绒还是和羊毛混纺的？"
+   },
+   {
+    "scene": {
+     "zh": "裁剪",
+     "en": "Cutting",
+     "ja": "裁断"
+    },
+    "who": "factory",
+    "en": "We cut all pieces in one direction because the fabric has a nap.",
+    "ja": "毛並みがあるので、全パーツを一方向で裁断します。",
+    "zh": "这料有绒毛方向，所有衣片都按同一个方向裁。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "buyer",
+    "en": "The left and right fronts look like different shades.",
+    "ja": "左右の前身頃で色が違って見えます。",
+    "zh": "左右前片看起来颜色深浅不一样。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "cashmere",
+   "yak"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia – Camel hair",
+    "url": "https://en.wikipedia.org/wiki/Camel_hair"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "yak",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "牦牛绒",
+   "en": "Yak down",
+   "ja": "ヤク"
+  },
+  "read": {
+   "zh": "máo niú róng",
+   "en": "/jæk daʊn/",
+   "ja": "やく"
+  },
+  "aka": {
+   "zh": "牦牛毛（粗毛）和牦牛绒（底绒）是两回事；Khullu（蒙语）",
+   "en": "Yak hair (coarse) and yak down (fine undercoat) are different things. Khullu is the Mongolian name.",
+   "ja": "ヤクの刺し毛と産毛（ヤクダウン）は別物です。モンゴル語ではフル（Khullu）。"
+  },
+  "one": {
+   "zh": "高原牦牛的底绒，手感接近羊绒、价格便宜不少，天然棕色。",
+   "en": "The undercoat of highland yaks. It feels close to cashmere at a lower price and is naturally brown.",
+   "ja": "高原のヤクの産毛です。カシミヤに近い手触りで価格はかなり安く、天然の茶色です。"
+  },
+  "source": {
+   "zh": "青藏高原、蒙古高原上的牦牛，春季换毛时梳下或收集底绒，分梳去粗毛后得到约 16–20 微米的细绒。天然色多为棕、灰、黑，白牦牛绒少且贵。",
+   "en": "Yaks on the Tibetan and Mongolian plateaus shed in spring, and the undercoat is combed or collected, then dehaired to leave fine down of about 16 to 20 microns. Most is brown, grey or black; white yak is rare and costly.",
+   "ja": "チベット高原やモンゴル高原のヤクが春に換毛する時期に産毛をすき取り、分梳して約16〜20ミクロンの細い毛にします。天然色は茶・グレー・黒が多く、白は少なく高価です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国（青海、西藏、四川、甘肃）",
+     "en": "China (Qinghai, Tibet, Sichuan, Gansu)",
+     "ja": "中国（青海・チベット・四川・甘粛）"
+    },
+    "note": {
+     "zh": "世界大部分牦牛在中国，是最大产地和加工地",
+     "en": "Most of the world's yaks are in China, the largest producer and processor.",
+     "ja": "世界のヤクの大半が中国にいて、最大の産地・加工地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "蒙古国",
+     "en": "Mongolia",
+     "ja": "モンゴル"
+    },
+    "note": {
+     "zh": "第二大产地，有专做牦牛绒的品牌和合作社",
+     "en": "Second largest source, with dedicated yak brands and cooperatives.",
+     "ja": "第二の産地で、ヤク専門ブランドや協同組合があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "尼泊尔、不丹、印度（拉达克）",
+     "en": "Nepal, Bhutan, India (Ladakh)",
+     "ja": "ネパール・ブータン・インド（ラダック）"
+    },
+    "note": {
+     "zh": "量小，多为手工制品",
+     "en": "Small volumes, mostly handmade goods.",
+     "ja": "量は少なく、主に手工芸品です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "软、暖，接近羊绒但略干、略重一点。",
+    "en": "Soft and warm, close to cashmere but a little drier and heavier.",
+    "ja": "柔らかく暖かく、カシミヤに近いですが少し乾いた感じで重みがあります。"
+   },
+   "look": {
+    "zh": "天然棕灰色为主，光泽比羊绒弱；浅色款多为漂白或白牦牛绒。",
+    "en": "Mostly natural brown or grey, with less luster than cashmere. Light colors are bleached or white yak.",
+    "ja": "天然の茶色やグレーが中心で、光沢はカシミヤより控えめです。淡色品は漂白か白ヤクです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩、往回缩，不熔化",
+     "en": "It curls and shrinks away from the flame. It does not melt.",
+     "ja": "炎に近づけると縮れて離れます。溶けません。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧头发/烧羽毛的焦臭味",
+     "en": "Smell of burning hair or feathers",
+     "ja": "髪の毛（羽毛）が焦げたような臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "显微镜下和羊绒很像，色素在纤维里；靠专业检测（显微镜 + DNA）区分。它最常见的「身份」是被掺进羊绒里冒充羊绒。",
+    "en": "Under a microscope it looks a lot like cashmere, with pigment inside the fiber, so labs use microscopy and DNA to tell them apart. Its most common disguise is being blended into fake cashmere.",
+    "ja": "顕微鏡ではカシミヤとよく似ていて、色素が繊維の中にあります。専門の検査（顕微鏡とDNA）で見分けます。カシミヤに混ぜて偽装されるのが一番多い使われ方です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 5,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "手感接近羊绒，价格低一截",
+    "en": "Feels close to cashmere at a noticeably lower price.",
+    "ja": "カシミヤに近い手触りで価格はかなり安いです。"
+   },
+   {
+    "zh": "天然深色，可不染色，故事好讲（高原、游牧）",
+    "en": "Natural dark colors can stay undyed, with a good highland and nomad story.",
+    "ja": "天然の濃色を無染色で使え、高原や遊牧のストーリーが語れます。"
+   },
+   {
+    "zh": "起球比羊绒少一些",
+    "en": "Pills a little less than cashmere.",
+    "ja": "カシミヤより少し毛玉ができにくいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "颜色以深色为主，浅色、鲜艳色难做",
+    "en": "Mostly dark, so light or bright colors are hard.",
+    "ja": "濃色が中心で、淡色や鮮やかな色は難しいです。"
+   },
+   {
+    "zh": "名声被「掺进羊绒」拖累，客户会怀疑",
+    "en": "Its use in fake cashmere hurts its image, and buyers may be suspicious.",
+    "ja": "カシミヤへの混入で評判が落ちていて、疑われることがあります。"
+   },
+   {
+    "zh": "热水搓揉会缩绒",
+    "en": "Felts in hot water with rubbing.",
+    "ja": "お湯でもむと縮絨します。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或干洗，平铺阴干，同羊绒。",
+   "en": "Hand wash cold or dry clean and dry flat in the shade, like cashmere.",
+   "ja": "カシミヤと同じく、冷水手洗いかドライクリーニングで平干し陰干しします。"
+  },
+  "uses": {
+   "zh": "毛衫、围巾、帽子手套、袜子、户外中层",
+   "en": "Sweaters, scarves, hats and gloves, socks and outdoor mid layers.",
+   "ja": "セーター、マフラー、帽子・手袋、靴下、アウトドアのミドルレイヤー。"
+  },
+  "factory": {
+   "zh": "工厂里最大的风险是「同车间同时做羊绒和牦牛绒」：回料、飞毛混进 100% 羊绒款，检测就会不合格。要分线、分区、清机，纱线标签清楚。成品标签必须如实写牦牛绒，不能写成羊绒。",
+   "en": "The biggest factory risk is making cashmere and yak in the same room. Waste or loose yak fiber in a 100 percent cashmere style will fail testing. Use separate lines and areas, clean machines between runs, and label yarns clearly. Finished labels must say yak, never cashmere.",
+   "ja": "工場での最大のリスクは、同じ場所でカシミヤとヤクを同時に作ることです。回収糸や飛び毛がカシミヤ100%品に混ざると、検査で不合格になります。ライン・場所を分け、機械を清掃し、糸のラベルを明確にします。製品表示はヤクと正しく書き、カシミヤとは書けません。"
+  },
+  "hs": {
+   "code": "5102",
+   "note": {
+    "zh": "牦牛绒原毛归 5102.19（其他细动物毛）；粗牦牛毛 5102.20；纱 5108；成衣按 61/62 章。",
+    "en": "Raw yak down goes under 5102.19 as other fine animal hair and coarse yak hair under 5102.20. Yarn 5108, garments in Chapter 61 or 62.",
+    "ja": "ヤクの産毛は5102.19（その他の繊獣毛）、粗い毛は5102.20、糸は5108、衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（无毛绒、纱、毛衫），蒙古国（纱和成品）。",
+    "en": "China for dehaired fiber, yarn and knitwear; Mongolia for yarn and finished goods.",
+    "ja": "中国がデヘア毛・糸・ニット、モンゴルが糸と製品を輸出します。"
+   },
+   "importers": {
+    "zh": "欧美户外和小众可持续品牌、日本选品店；整体是小众但在增长的市场。",
+    "en": "Outdoor and niche sustainable brands in Europe and the US, and Japanese select shops. It is small but growing.",
+    "ja": "欧米のアウトドアや小規模なサステナブルブランド、日本のセレクトショップです。小さいながら伸びている市場です。"
+   },
+   "how": {
+    "zh": "可做 GRS、OEKO-TEX；没有专门的牦牛绒认证。原绒属动物源产品要检疫。注意：野牦牛（Bos mutus）在 CITES 附录 I，商业牦牛绒必须来自家养牦牛并能证明。货源：青海西宁、河北清河的分梳厂。",
+    "en": "GRS and OEKO-TEX are possible; there is no yak specific certification. Raw fiber needs animal product quarantine. Wild yak, Bos mutus, is on CITES Appendix I, so commercial fiber must come from domestic yaks and you should be able to prove it. Source from dehairing mills in Xining in Qinghai and Qinghe in Hebei.",
+    "ja": "GRSやOEKO-TEXは取れますが、ヤク専用の認証はありません。原毛は動物由来品の検疫が必要です。野生ヤク（Bos mutus）はワシントン条約附属書Iなので、商業用は家畜ヤク由来であることを証明できるようにします。産地は青海の西寧や河北の清河の分梳工場です。"
+   },
+   "japan": {
+    "zh": "日本选品店和户外品牌偶尔用「ヤク」做卖点（比羊绒便宜、天然色）。标签写「毛（ヤク）」；如果混在羊绒里不标出来，在日本是不当表示，风险很大。",
+    "en": "Japanese select shops and outdoor brands sometimes sell on yak as cheaper than cashmere and naturally colored. Label it 毛（ヤク）. Hiding yak in a cashmere label is misleading labeling in Japan and very risky.",
+    "ja": "日本のセレクトショップやアウトドアブランドが、カシミヤより手頃で天然色という売りでヤクを使うことがあります。表示は「毛（ヤク）」。カシミヤに混ぜて表示しないのは不当表示で、リスクが大きいです。"
+   }
+  },
+  "jp_label": "毛（ヤク）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "We want a cheaper option than cashmere. Can you offer a yak and wool blend?",
+    "ja": "カシミヤより安い選択肢がほしいです。ヤクとウールの混紡を提案できますか。",
+    "zh": "我们想要比羊绒便宜的方案，能做牦牛绒和羊毛混纺吗？"
+   },
+   {
+    "scene": {
+     "zh": "生产管理",
+     "en": "Production control",
+     "ja": "生産管理"
+    },
+    "who": "factory",
+    "en": "We run yak and cashmere on separate lines so the fibers do not mix.",
+    "ja": "繊維が混ざらないよう、ヤクとカシミヤはラインを分けて生産します。",
+    "zh": "牦牛绒和羊绒分开两条线生产，防止纤维混进去。"
+   },
+   {
+    "scene": {
+     "zh": "标签",
+     "en": "Labeling",
+     "ja": "表示"
+    },
+    "who": "buyer",
+    "en": "Please put yak on the care label exactly as tested.",
+    "ja": "試験結果どおり、品質表示にヤクと明記してください。",
+    "zh": "请按检测结果，在标签上如实写明牦牛绒。"
+   }
+  ],
+  "pair": [
+   "cashmere",
+   "wool",
+   "camel-hair"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia – Yak fiber",
+    "url": "https://en.wikipedia.org/wiki/Yak_fiber"
+   },
+   {
+    "title": "CITES Appendices",
+    "url": "https://cites.org/eng/app/appendices.php"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "mulberry-silk",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "桑蚕丝",
+   "en": "Mulberry silk",
+   "ja": "絹（シルク）"
+  },
+  "read": {
+   "zh": "sāng cán sī",
+   "en": "/ˈmʌl.bər.i sɪlk/",
+   "ja": "きぬ / しるく"
+  },
+  "aka": {
+   "zh": "真丝、家蚕丝；面料按「姆米（momme）」论厚薄，如 16、19、22 姆米真丝双绉",
+   "en": "Real silk, cultivated silk. Fabric weight is given in momme, such as 16, 19 or 22 momme crepe de chine.",
+   "ja": "本絹、家蚕絹。生地の厚さは匁（もんめ）で表し、16匁・19匁・22匁のクレープデシンなどがあります。"
+  },
+  "one": {
+   "zh": "家蚕吐的长丝，最亮最滑的天然纤维，贴身舒服但娇气。",
+   "en": "The long filament spun by domesticated silkworms. The most lustrous, smooth natural fiber, comfortable but delicate.",
+   "ja": "家蚕が吐く長い糸です。最も光沢がありなめらかな天然繊維で、肌触りはよいですがデリケートです。"
+  },
+  "source": {
+   "zh": "家蚕吃桑叶结茧，一个茧能抽出约 1000 米以上的连续长丝。缫丝得到生丝，再精练（脱胶）去掉丝胶，才有柔软光泽。断丝、次茧可纺成绢丝或䌷丝。",
+   "en": "Domestic silkworms eat mulberry leaves and spin cocoons, each giving a continuous filament of roughly a kilometer or more. Reeling gives raw silk, and degumming removes the sericin to bring out softness and luster. Broken filaments and waste cocoons are spun into spun silk or noil.",
+   "ja": "家蚕は桑の葉を食べて繭を作り、一つの繭から千メートル前後以上の長い糸が取れます。繰糸で生糸にし、精練でセリシンを落とすと柔らかな光沢が出ます。くず繭や切れた糸は絹紡糸や紬糸にします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "世界最大生丝产地和出口国（国际蚕丝委员会 ISC 统计）；浙江、江苏、广西、四川为主",
+     "en": "The largest producer and exporter of raw silk (International Sericultural Commission data). Mainly Zhejiang, Jiangsu, Guangxi and Sichuan.",
+     "ja": "世界最大の生糸の産地・輸出国です（国際養蚕委員会の統計）。主に浙江、江蘇、広西、四川です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "第二大产地，也是最大消费国（纱丽）；桑蚕丝和野蚕丝都有",
+     "en": "Second largest producer and the biggest consumer, for saris. Produces both mulberry and wild silks.",
+     "ja": "第二の産地で、サリー需要で最大の消費国です。家蚕絹と野蚕絹の両方を作ります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "乌兹别克斯坦",
+     "en": "Uzbekistan",
+     "ja": "ウズベキスタン"
+    },
+    "note": {
+     "zh": "中亚最大产地",
+     "en": "The largest producer in Central Asia.",
+     "ja": "中央アジア最大の産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南、泰国、巴西",
+     "en": "Vietnam, Thailand, Brazil",
+     "ja": "ベトナム・タイ・ブラジル"
+    },
+    "note": {
+     "zh": "巴西生丝品质高，长期供应日本",
+     "en": "Brazilian raw silk is high quality and has long supplied Japan.",
+     "ja": "ブラジルの生糸は品質が高く、長く日本に供給されています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、软、凉，攥一把有「丝鸣」（咯吱声）；重磅真丝有垂坠感。",
+    "en": "Smooth, soft and cool. Squeezing it gives a faint crunch called scroop. Heavy silk drapes well.",
+    "ja": "なめらかで柔らかく、ひんやりします。握るとキュッという絹鳴りがします。厚手はドレープ性があります。"
+   },
+   "look": {
+    "zh": "珍珠般柔和光泽，比涤纶仿真丝的光更「润」不刺眼；缎面正面亮、反面哑。",
+    "en": "A soft pearly luster, mellower than polyester imitations. Satin is bright on the face and matte on the back.",
+    "ja": "真珠のような柔らかな光沢で、ポリエステルの模造品よりしっとりしています。サテンは表がつややか、裏はマットです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩，不熔化",
+     "en": "It curls away from the flame and does not melt.",
+     "ja": "炎に近づけると縮れて離れ、溶けません。"
+    },
+    "flame": {
+     "zh": "燃烧慢，遇火卷缩，离火后自己熄灭或缓慢续燃",
+     "en": "Burns slowly, curls from flame, self-extinguishes or smoulders when removed",
+     "ja": "ゆっくり燃え、炎から縮れて離れ、炎から外すと自然に消えるかくすぶる"
+    },
+    "smell": {
+     "zh": "烧头发味，比羊毛稍淡",
+     "en": "Burning-hair smell, slightly milder than wool",
+     "ja": "髪の毛が焦げた臭い（ウールよりやや弱い）"
+    },
+    "ash": {
+     "zh": "黑褐色小圆球，易碎成粉",
+     "en": "Small dark brown bead, crushes easily to powder",
+     "ja": "黒褐色の小さな玉で、簡単に粉状につぶれる"
+    }
+   },
+   "other": {
+    "zh": "涤纶仿真丝一烧就分：涤纶熔化、冒黑烟、结硬珠。显微镜下真丝是三角形截面的长丝。在次氯酸钠（漂白水）里会溶解，所以不能漂白。",
+    "en": "A burn test spots polyester fakes: polyester melts, gives black smoke and leaves a hard bead. Under a microscope silk is a triangular filament. It dissolves in sodium hypochlorite bleach, so never bleach it.",
+    "ja": "ポリエステルの模造品は燃やせばわかります。ポリエステルは溶けて黒い煙を出し、硬い玉が残ります。顕微鏡では三角断面の長繊維です。次亜塩素酸ナトリウム（塩素系漂白剤）で溶けるので、漂白はできません。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 2,
+   "shrink": 2,
+   "price": 5
+  },
+  "pros": [
+   {
+    "zh": "光泽高级，显档次",
+    "en": "Luxurious luster that signals quality.",
+    "ja": "高級感のある光沢で、格が上がります。"
+   },
+   {
+    "zh": "亲肤、吸湿、冬暖夏凉",
+    "en": "Gentle on skin, absorbs moisture, warm in winter and cool in summer.",
+    "ja": "肌にやさしく吸湿性があり、冬暖かく夏涼しいです。"
+   },
+   {
+    "zh": "轻薄，染色鲜艳",
+    "en": "Light and thin, with vivid dye results.",
+    "ja": "軽く薄く、鮮やかに染まります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "怕汗、怕晒：汗渍发黄、日晒褪色",
+    "en": "Sensitive to sweat and sun: sweat stains yellow and sunlight fades it.",
+    "ja": "汗と日光に弱く、汗じみで黄ばみ、日光で色あせます。"
+   },
+   {
+    "zh": "易皱、易勾丝、湿摩擦色牢度差",
+    "en": "Wrinkles, snags and has poor wet rub fastness.",
+    "ja": "シワや引っかけが起きやすく、湿摩擦堅ろう度が低いです。"
+   },
+   {
+    "zh": "水洗会缩、失光、出现白霜（灰伤）",
+    "en": "Washing can shrink it, dull it and cause whitish chafe marks.",
+    "ja": "水洗いで縮み、光沢が落ち、白っぽいスレ（白化）が出ます。"
+   }
+  ],
+  "care": {
+   "zh": "干洗或冷水中性洗剂轻手洗，不要拧，阴干；中低温垫布熨。不能用含氯漂白剂。",
+   "en": "Dry clean, or hand wash gently in cold water with neutral detergent. Do not wring. Dry in the shade. Iron at low to medium heat with a press cloth. Never use chlorine bleach.",
+   "ja": "ドライクリーニングか、冷水と中性洗剤でやさしく手洗い。絞らずに陰干しし、中低温で当て布アイロン。塩素系漂白剤は使えません。"
+  },
+  "uses": {
+   "zh": "衬衫、连衣裙、睡衣、内衣、围巾、领带、和服、高档里料",
+   "en": "Blouses, dresses, sleepwear, lingerie, scarves, ties, kimono and luxury linings.",
+   "ja": "ブラウス、ワンピース、パジャマ、ランジェリー、スカーフ、ネクタイ、着物、高級裏地。"
+  },
+  "factory": {
+   "zh": "裁剪：布滑会跑位，铺薄纸夹裁或用真空台，用细针（针号 9–11）、细线、小针距，防抽丝、缝缩和针洞。缝口要做「滑脱（seam slippage）」测试，薄绉类最容易被投诉。整烫温度控制在中低温、垫布，防止极光和水渍。重点测：湿摩擦色牢度、汗渍色牢度、水洗尺寸变化。",
+   "en": "Cutting: silk slips, so cut between tissue paper or on a vacuum table. Sew with size 9 to 11 needles, fine thread and short stitches to avoid pulls, puckering and needle holes. Test seam slippage; thin crepes get the most complaints. Press at low to medium heat with a press cloth to avoid shine and water spots. Key tests are wet rub fastness, perspiration fastness and dimensional change after washing.",
+   "ja": "裁断は生地が滑るので、薄紙に挟むかバキュームテーブルを使います。縫製は9〜11番の細い針、細い糸、細かい運針で、引きつれ・縫いじわ・針穴を防ぎます。縫い目滑脱（目ずれ）の試験をし、薄手のクレープが特にクレームになりやすいです。仕上げは中低温で当て布をし、テカリや水じみを防ぎます。重点試験は湿摩擦堅ろう度、汗堅ろう度、洗濯寸法変化です。"
+  },
+  "hs": {
+   "code": "5007",
+   "note": {
+    "zh": "蚕茧 5001，生丝 5002，废丝 5003，丝纱 5004–5006，丝织物 5007；成衣按 61/62 章。",
+    "en": "Cocoons 5001, raw silk 5002, silk waste 5003, yarn 5004 to 5006, and woven silk fabric 5007. Garments in Chapter 61 or 62.",
+    "ja": "繭は5001、生糸は5002、くず糸は5003、絹糸は5004〜5006、絹織物は5007。衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "生丝、绸缎：中国（浙江湖州、杭州，江苏苏州、盛泽）为主；意大利科莫做高端印花丝绸。",
+    "en": "Raw silk and silk fabric mainly from China, around Huzhou, Hangzhou, Suzhou and Shengze. Como in Italy does luxury printed silk.",
+    "ja": "生糸と絹織物は主に中国（浙江の湖州・杭州、江蘇の蘇州・盛沢）。イタリアのコモが高級プリントシルクを手がけます。"
+   },
+   "importers": {
+    "zh": "印度（纱丽，生丝大量进口）、意大利（科莫）、日本（和服、领带）、欧美成衣市场。",
+    "en": "India imports lots of raw silk for saris. Italy for Como, Japan for kimono and ties, and Western garment markets.",
+    "ja": "インドはサリー用に生糸を大量輸入します。イタリア（コモ）、日本（着物・ネクタイ）、欧米の衣料市場です。"
+   },
+   "how": {
+    "zh": "证书：OEKO-TEX、GOTS（有机丝）、bluesign（染整）。生丝等级按 ISC / 国标分 6A–3A 等。茧和生丝属动物源产品，进出口部分国家要检疫。货源：浙江湖州、杭州丝绸市场，江苏盛泽（东方丝绸市场），四川南充；展会 Intertextile 上海、Première Vision。",
+    "en": "Certificates: OEKO-TEX, GOTS for organic silk, and bluesign for dyeing. Raw silk is graded from 6A down to 3A by ISC and national standards. Cocoons and raw silk are animal products and some countries require quarantine. Source in Huzhou and Hangzhou silk markets, Shengze in Jiangsu, and Nanchong in Sichuan, or at Intertextile Shanghai and Première Vision.",
+    "ja": "認証はOEKO-TEX、GOTS（オーガニックシルク）、bluesign（染色加工）。生糸はISCや国家規格で6A〜3Aなどに格付けされます。繭と生糸は動物由来品で、国によって検疫が必要です。産地は湖州や杭州のシルク市場、江蘇の盛沢、四川の南充、展示会はインターテキスタイル上海やプルミエール・ヴィジョンです。"
+   },
+   "japan": {
+    "zh": "日本是传统丝绸大国（西阵、丹后、桐生），现在生丝大多靠进口（中国、巴西）。和服、领带、高档女装、「シルク混」内衣需求稳定。客户会盯湿摩擦和汗渍色牢度（JIS L 0849、JIS L 0848）、缝口滑脱，以及「家庭洗濯可否」的洗涤标志。",
+    "en": "Japan is a traditional silk country, with Nishijin, Tango and Kiryu, but now imports most raw silk from China and Brazil. Kimono, ties, premium womenswear and silk blend innerwear have steady demand. Buyers watch wet rub and perspiration fastness to JIS L 0849 and JIS L 0848, seam slippage, and whether the care label allows home washing.",
+    "ja": "日本は西陣・丹後・桐生などの伝統的な絹の国ですが、今は生糸の多くを中国やブラジルから輸入しています。着物、ネクタイ、高級婦人服、シルク混インナーの需要は安定しています。湿摩擦と汗の堅ろう度（JIS L 0849・JIS L 0848）、縫い目滑脱、家庭洗濯の可否を厳しく見られます。"
+   }
+  },
+  "jp_label": "絹（表示名として「シルク」「SILK」も可）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "We need 19 momme silk crepe de chine. What is your MOQ per color?",
+    "ja": "19匁のシルククレープデシンが必要です。色ごとのミニマムはいくつですか。",
+    "zh": "我们要 19 姆米的真丝双绉，每个颜色起订量多少？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The seams on the silk blouse are pulling apart at the armhole.",
+    "ja": "シルクブラウスの袖ぐりの縫い目が目ずれしています。",
+    "zh": "真丝衬衫袖窿的缝口滑开了。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The wet rubbing result for the navy is grade 2 to 3, so we will add a fixing treatment.",
+    "ja": "ネイビーの湿摩擦が2〜3級なので、フィックス加工を追加します。",
+    "zh": "藏青色湿摩擦只有 2–3 级，我们会加一道固色处理。"
+   }
+  ],
+  "pair": [
+   "tussah-silk",
+   "polyester",
+   "cotton",
+   "cashmere"
+  ],
+  "sources": [
+   {
+    "title": "International Sericultural Commission (INSERCO)",
+    "url": "https://www.inserco.org/en/node/77"
+   },
+   {
+    "title": "New trends in the global silk production in the period 2011-2022 (Scientific Papers Series Management, Economic Engineering in Agriculture, Vol.24/1)",
+    "url": "https://managementjournal.usamv.ro/pdf/vol.24_1/Art78.pdf"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "tussah-silk",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "柞蚕丝",
+   "en": "Tussah silk",
+   "ja": "柞蚕絹（タッサーシルク）"
+  },
+  "read": {
+   "zh": "zuò cán sī",
+   "en": "/ˈtʌs.ə sɪlk/",
+   "ja": "さくさんけん / たっさーしるく"
+  },
+  "aka": {
+   "zh": "野蚕丝、tussah / tussore / tasar；山东绸、辽宁柞丝绸",
+   "en": "Wild silk; spelled tussah, tussore or tasar. Shantung-type and Liaoning tussah fabrics.",
+   "ja": "野蚕絹、タッサー・トゥッソール。山東絹（シャンタン）や遼寧の柞蚕絹など。"
+  },
+  "one": {
+   "zh": "吃柞树叶的野蚕吐的丝，天然米黄色、略粗、有粗节，质朴感强。",
+   "en": "Silk from wild silkworms that feed on oak leaves. Naturally beige, a little coarser and slubby, with a rustic look.",
+   "ja": "クヌギなどの葉を食べる野蚕の絹です。天然のベージュ色で少し太く節があり、素朴な風合いです。"
+  },
+  "source": {
+   "zh": "柞蚕在山林里放养（中国辽宁、河南等，印度另有 tasar 蚕），茧比家蚕大、颜色深。丝中含单宁，天然米黄/浅褐色，丝条扁平、粗细不匀。因为难漂白，常保持本色或染深色。",
+   "en": "Tussah silkworms are raised outdoors on oak trees, mainly in Liaoning and Henan in China, while India has its own tasar silkworms. The cocoons are bigger and darker than mulberry ones. Tannins give the silk a natural beige to light brown tone, and the filament is flat and uneven. It is hard to bleach, so it is usually left natural or dyed dark.",
+   "ja": "柞蚕は山林で放し飼いにされ（中国の遼寧・河南など。インドには別種のタサール蚕）、繭は家蚕より大きく色が濃いです。タンニンを含むため天然のベージュ〜薄茶色で、糸は平たく太さが不均一です。漂白しにくいので、生成りのまま使うか濃色に染めます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国辽宁",
+     "en": "Liaoning, China",
+     "ja": "中国・遼寧"
+    },
+    "note": {
+     "zh": "中国是世界最大柞蚕丝产地，辽宁占大头，丹东是集散中心",
+     "en": "China is the largest tussah producer and Liaoning supplies most of it. Dandong is the trading hub.",
+     "ja": "中国は世界最大の柞蚕絹の産地で、その大半が遼寧です。丹東が集散地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国河南、山东等",
+     "en": "Henan, Shandong and other parts of China",
+     "ja": "中国・河南・山東など"
+    },
+    "note": {
+     "zh": "河南南阳一带有柞蚕放养，山东以织「山东绸」闻名",
+     "en": "Henan, around Nanyang, raises tussah, and Shandong is known for weaving shantung-type silk.",
+     "ja": "河南の南陽周辺で柞蚕が飼われ、山東はシャンタン絹の織物で知られます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度（贾坎德、恰蒂斯加尔等）",
+     "en": "India (Jharkhand, Chhattisgarh and others)",
+     "ja": "インド（ジャールカンド・チャッティースガルなど）"
+    },
+    "note": {
+     "zh": "Tasar 丝产地，物种不同（Antheraea mylitta），多做纱丽和手工织物",
+     "en": "Produces tasar silk from a different species, Antheraea mylitta, mostly for saris and handwoven cloth.",
+     "ja": "別種（Antheraea mylitta）のタサール絹の産地で、主にサリーや手織り布に使います。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比桑蚕丝粗、干、硬挺，有颗粒感；不如桑蚕丝滑。",
+    "en": "Coarser, drier and stiffer than mulberry silk, with a grainy feel. Less slippery.",
+    "ja": "家蚕絹より太く、乾いた感じでハリがあり、ざらつきがあります。なめらかさは劣ります。"
+   },
+   "look": {
+    "zh": "天然米黄色，光泽较暗、偏「哑」；布面有粗节（竹节感），山东绸效果明显。",
+    "en": "Natural beige with a duller sheen and visible slubs, especially in shantung-type cloth.",
+    "ja": "天然のベージュで光沢は控えめ、布面に節（ネップ）があり、シャンタン調がはっきり出ます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩，不熔化",
+     "en": "It curls away from the flame and does not melt.",
+     "ja": "炎に近づけると縮れて離れ、溶けません。"
+    },
+    "flame": {
+     "zh": "燃烧慢，遇火卷缩，离火后自己熄灭或缓慢续燃",
+     "en": "Burns slowly, curls from flame, self-extinguishes or smoulders when removed",
+     "ja": "ゆっくり燃え、炎から縮れて離れ、炎から外すと自然に消えるかくすぶる"
+    },
+    "smell": {
+     "zh": "烧头发味，比羊毛稍淡",
+     "en": "Burning-hair smell, slightly milder than wool",
+     "ja": "髪の毛が焦げた臭い（ウールよりやや弱い）"
+    },
+    "ash": {
+     "zh": "黑褐色小圆球，易碎成粉",
+     "en": "Small dark brown bead, crushes easily to powder",
+     "ja": "黒褐色の小さな玉で、簡単に粉状につぶれる"
+    }
+   },
+   "other": {
+    "zh": "显微镜下截面扁平（家蚕丝是三角形）；沾水易出水渍印。和桑蚕丝同属「丝」，成分检测常只报「丝」，要区分需显微镜。",
+    "en": "Under a microscope the cross section is flat, while mulberry silk is triangular. Water drops leave marks easily. Content tests often just report silk, so telling the two apart needs microscopy.",
+    "ja": "顕微鏡では断面が平たく、家蚕絹は三角形です。水滴でシミになりやすいです。混用率試験では「絹」とだけ出ることが多く、区別には顕微鏡が必要です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 3,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "天然本色，粗犷质朴，适合自然风设计",
+    "en": "Natural color and a rustic look, good for natural-style designs.",
+    "ja": "天然の色で素朴な風合いがあり、ナチュラル系のデザインに向きます。"
+   },
+   {
+    "zh": "比桑蚕丝耐磨、更厚实",
+    "en": "More abrasion resistant and heavier than mulberry silk.",
+    "ja": "家蚕絹より擦れに強く、厚みがあります。"
+   },
+   {
+    "zh": "价格通常比同类桑蚕丝低",
+    "en": "Usually cheaper than comparable mulberry silk.",
+    "ja": "同等の家蚕絹より一般的に安いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "难漂白、难染浅色、鲜艳色",
+    "en": "Hard to bleach and hard to dye light or bright colors.",
+    "ja": "漂白しにくく、淡色や鮮やかな色に染めにくいです。"
+   },
+   {
+    "zh": "沾水出水渍（水迹印），易皱",
+    "en": "Water spots easily and wrinkles.",
+    "ja": "水じみが出やすく、シワになりやすいです。"
+   },
+   {
+    "zh": "粗细不匀，批次差异大",
+    "en": "Uneven filament and large lot-to-lot variation.",
+    "ja": "太さが不均一で、ロット差が大きいです。"
+   }
+  ],
+  "care": {
+   "zh": "干洗为主；不要喷水熨烫，低温垫布干烫。",
+   "en": "Dry clean. Do not spray water when ironing; iron dry at low heat with a press cloth.",
+   "ja": "ドライクリーニングが基本。霧吹きはせず、低温で当て布をしてドライアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "夏季西装、外套、衬衫、连衣裙、手袋、家纺（窗帘、靠垫）",
+   "en": "Summer jackets, coats, shirts, dresses, bags and home textiles such as curtains and cushions.",
+   "ja": "夏のジャケット、コート、シャツ、ワンピース、バッグ、カーテンやクッションなどのインテリア。"
+  },
+  "factory": {
+   "zh": "整烫不能喷水、不能用湿蒸汽直接打（会出水渍），用低温干烫垫布。粗节是特征不是疵点，要在验货标准里写清楚，否则客户会当成疵点退货。批差大，大货按卷对色，同一件衣服只用同一卷。",
+   "en": "Do not spray or blast wet steam when pressing, or water marks appear; press dry at low heat with a cloth. Slubs are a feature, not a defect, so write that into the inspection standard or the buyer may reject them. Lots vary a lot, so shade by roll and cut each garment from a single roll.",
+   "ja": "仕上げで霧吹きや湿ったスチームを直接当てると水じみが出るので、低温で当て布のドライアイロンにします。節は特徴であって欠点ではないことを検品基準に明記しないと、不良として返品されます。ロット差が大きいので反ごとに色合わせし、一着は同じ反から裁ちます。"
+  },
+  "hs": {
+   "code": "5007",
+   "note": {
+    "zh": "柞蚕茧 5001，柞蚕生丝 5002，丝纱 5004–5006，柞丝绸 5007（与桑蚕丝同章，柞蚕丝绸细目在 5007.10/5007.20 下另有本国细分）；成衣按 61/62 章。",
+    "en": "Cocoons 5001, raw tussah silk 5002, yarn 5004 to 5006, and fabric 5007, in the same chapter as mulberry silk; national tariff lines may split tussah further. Garments in Chapter 61 or 62.",
+    "ja": "繭は5001、生糸は5002、糸は5004〜5006、織物は5007で家蚕絹と同じ類です（国別の細分で柞蚕を分ける場合あり）。衣料品は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（辽宁丹东、山东）为主；印度主要内销。",
+    "en": "Mainly China, from Dandong in Liaoning and Shandong. India mostly sells at home.",
+    "ja": "主に中国（遼寧の丹東、山東）。インドは主に国内向けです。"
+   },
+   "importers": {
+    "zh": "意大利、日本、韩国、欧洲家纺和自然风品牌；整体是小众市场。",
+    "en": "Italy, Japan, Korea, and European home textile and natural style brands. A niche market overall.",
+    "ja": "イタリア、日本、韓国、欧州のインテリアやナチュラル系ブランドです。全体としてはニッチな市場です。"
+   },
+   "how": {
+    "zh": "证书：OEKO-TEX；野蚕丝有时被宣传为「和平丝 / peace silk」（蛾出茧后再缫），要有证据才能宣称。茧和生丝进出口部分国家需检疫。货源：辽宁丹东、山东（周村、王村）的柞丝绸厂；也可找苏州、盛泽的贸易商。",
+    "en": "Certificates: OEKO-TEX. Wild silk is sometimes marketed as peace silk, reeled after the moth leaves the cocoon, but you need proof to make that claim. Cocoons and raw silk need quarantine in some countries. Source from tussah mills in Dandong in Liaoning and in Shandong, or from traders in Suzhou and Shengze.",
+    "ja": "認証はOEKO-TEX。野蚕絹は「ピースシルク」（蛾が出た後の繭を使う）として売られることがありますが、主張するには根拠が必要です。繭と生糸は国によって検疫が必要です。産地は遼寧の丹東や山東の柞蚕絹工場、または蘇州・盛沢の商社です。"
+   },
+   "japan": {
+    "zh": "日本客户把它当「天然素材 / ナチュラル」系面料，用于夏季外套、和装小物、家居。标签和桑蚕丝一样写「絹」；要说明粗节和水渍特性，最好附注意标签（「水濡れ注意」）。",
+    "en": "Japanese buyers see it as a natural-style fabric for summer outerwear, Japanese accessories and home goods. It is labeled 絹 like mulberry silk. Explain the slubs and water spotting, ideally with a caution tag about getting wet.",
+    "ja": "日本ではナチュラル系の素材として、夏の羽織り物、和装小物、インテリアに使われます。表示は家蚕絹と同じ「絹」です。節や水じみの特性を説明し、「水濡れ注意」などの注意表示を付けるのが望ましいです。"
+   }
+  },
+  "jp_label": "絹",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル"
+    },
+    "who": "buyer",
+    "en": "We like the natural color of this tussah silk. Can you keep it undyed?",
+    "ja": "このタッサーシルクの生成りの色が気に入りました。無染色のままでいけますか。",
+    "zh": "我们喜欢这块柞蚕丝的本色，可以不染色直接用吗？"
+   },
+   {
+    "scene": {
+     "zh": "验货标准",
+     "en": "Inspection standard",
+     "ja": "検品基準"
+    },
+    "who": "factory",
+    "en": "The slubs are natural to tussah, so please do not count them as defects.",
+    "ja": "節は柞蚕絹の特徴なので、不良としてカウントしないでください。",
+    "zh": "粗节是柞蚕丝本身的特点，请不要算作疵点。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "There are water marks on the jacket fronts after pressing.",
+    "ja": "プレス後、ジャケットの前身頃に水じみが出ています。",
+    "zh": "熨烫后夹克前片出现了水渍印。"
+   }
+  ],
+  "pair": [
+   "mulberry-silk",
+   "linen",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia – Tussar silk",
+    "url": "https://en.wikipedia.org/wiki/Tussar_silk"
+   },
+   {
+    "title": "International Sericultural Commission (INSERCO)",
+    "url": "https://www.inserco.org/en/node/77"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語、羽毛は JIS L 0216・L 1903 に基づく旨の案内あり）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "down",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "羽绒",
+   "en": "Down",
+   "ja": "ダウン（羽毛）"
+  },
+  "read": {
+   "zh": "yǔ róng",
+   "en": "/daʊn/",
+   "ja": "だうん / うもう"
+  },
+  "aka": {
+   "zh": "鸭绒、鹅绒；含绒量 90/10 指「绒子 90%、羽毛 10%」；朵绒",
+   "en": "Duck down, goose down. 90/10 means 90 percent down clusters and 10 percent feathers.",
+   "ja": "ダックダウン、グースダウン。90/10は「ダウン90%・フェザー10%」の意味です。"
+  },
+  "one": {
+   "zh": "鸭、鹅胸腹部的绒朵，做保暖填充，比同重量任何填充都暖。",
+   "en": "The fluffy clusters from the breast of ducks and geese, used as insulation that is warmer for its weight than any other fill.",
+   "ja": "アヒルやガチョウの胸のふわふわした羽毛で、同じ重さなら他のどの中わたよりも暖かい詰め物です。"
+  },
+  "source": {
+   "zh": "主要是肉用鸭鹅屠宰的副产品：收集羽毛后水洗、除尘、分毛（把绒朵和片羽分开）、烘干消毒。按含绒量（绒子占比）和蓬松度分级。活拔（live plucking）是福利红线，RDS 禁止。",
+   "en": "Down is mainly a by-product of ducks and geese raised for meat. Feathers are washed, dedusted, sorted to separate clusters from feathers, then dried and sanitized. It is graded by down content and fill power. Live plucking is the welfare red line and RDS bans it.",
+   "ja": "主に食肉用のアヒル・ガチョウの副産物です。羽毛を洗浄・除塵し、ダウンとフェザーを選別して乾燥・殺菌します。ダウン混率とかさ高（フィルパワー）で等級を分けます。生きたままの採毛（ライブプラッキング）は動物福祉の一線で、RDSは禁止しています。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国（安徽六安、江苏、浙江萧山、广东、河南、江西等）",
+     "en": "China (Lu'an in Anhui, Jiangsu, Xiaoshan in Zhejiang, Guangdong, Henan, Jiangxi)",
+     "ja": "中国（安徽の六安、江蘇、浙江の蕭山、広東、河南、江西など）"
+    },
+    "note": {
+     "zh": "世界大部分羽绒来自中国：IDFL 表格约 76.7%，中国羽绒工业协会称更高（China Daily 报道）；以鸭绒为主",
+     "en": "Most of the world's down comes from China: about 76.7 percent in an IDFL table, and higher per the China Feather and Down Industrial Association as reported by China Daily. Mostly duck down.",
+     "ja": "世界のダウンの大半は中国産です。IDFLの表では約76.7%、中国羽絨工業協会はさらに高い数字を挙げています（China Daily報道）。主にダックダウンです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "波兰、匈牙利",
+     "en": "Poland, Hungary",
+     "ja": "ポーランド・ハンガリー"
+    },
+    "note": {
+     "zh": "欧洲高品质鹅绒（「匈牙利白鹅绒」「波兰鹅绒」是卖点）",
+     "en": "High quality European goose down; Hungarian and Polish goose down are selling points.",
+     "ja": "欧州の高品質グースダウンで、「ハンガリー産」「ポーランド産」が売りになります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾、越南、泰国",
+     "en": "Taiwan, Vietnam, Thailand",
+     "ja": "台湾・ベトナム・タイ"
+    },
+    "note": {
+     "zh": "加工和鸭绒供应",
+     "en": "Processing and duck down supply.",
+     "ja": "加工とダックダウンの供給。"
+    }
+   },
+   {
+    "country": {
+     "zh": "法国、加拿大、俄罗斯等",
+     "en": "France, Canada, Russia and others",
+     "ja": "フランス・カナダ・ロシアなど"
+    },
+    "note": {
+     "zh": "量小、偏高端鹅绒",
+     "en": "Smaller, premium goose down.",
+     "ja": "量は少なく、高級グースダウン中心です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "压下去很快回弹，越蓬越好；隔着布能捏到软绒朵，捏到硬梗说明羽毛（片羽）多。",
+    "en": "Press it and it springs back fast; the loftier the better. Through the shell you should feel soft clusters. Hard quills mean more feathers.",
+    "ja": "押すとすぐに戻り、ふくらみが大きいほど良品です。生地越しに柔らかいダウンボールを感じ、硬い羽軸があればフェザーが多い証拠です。"
+   },
+   "look": {
+    "zh": "绒朵是一团放射状细丝没有硬梗；羽毛有羽轴。白鹅绒/白鸭绒用于浅色面料，灰绒用于深色。",
+    "en": "A down cluster is a ball of fine radiating filaments with no quill; feathers have a shaft. White down goes in light shells, grey in dark ones.",
+    "ja": "ダウンは羽軸のない放射状の細い毛の塊で、フェザーには羽軸があります。白ダウンは淡色、グレーダウンは濃色の生地に使います。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火会卷缩",
+     "en": "It curls away from the flame.",
+     "ja": "炎に近づけると縮れます。"
+    },
+    "flame": {
+     "zh": "靠近火焰会卷缩，燃烧慢、火焰小，离火后常自己熄灭",
+     "en": "Curls away from flame, burns slowly with a small flame, usually self-extinguishes when removed",
+     "ja": "炎に近づけると縮れ、ゆっくり小さな炎で燃え、炎から離すと自然に消えることが多い"
+    },
+    "smell": {
+     "zh": "烧羽毛的焦臭味",
+     "en": "Smell of burning feathers.",
+     "ja": "羽毛が焦げた臭い"
+    },
+    "ash": {
+     "zh": "黑色、不规则的小脆块，用手一捻就碎成粉（不是硬珠子）",
+     "en": "Black, irregular brittle bead that crushes to powder between fingers (not a hard bead)",
+     "ja": "黒くもろい不定形の塊で、指でつぶすと粉状になる（硬い玉にはならない）"
+    }
+   },
+   "other": {
+    "zh": "成品不能烧：要送检含绒量、蓬松度、清洁度（浊度）、耗氧量、气味。国际常用 IDFB 方法；日本按 JIS L 1903 测，蓬松度单位 dp（cm³/g）；美国 fill power 单位 in³/oz，两套数字不能直接比，下单要写清用哪个方法。",
+    "en": "You cannot burn a finished jacket. Send fill to the lab for down content, fill power, cleanliness by turbidity, oxygen number and odor. IDFB methods are common internationally. Japan tests to JIS L 1903 and gives fill power in dp, cubic centimeters per gram, while the US uses cubic inches per ounce. The numbers are not directly comparable, so state the method in the order.",
+    "ja": "製品は燃やせないので、ダウン混率、かさ高、清浄度（透視度）、酸素計数、臭気を検査に出します。国際的にはIDFB法、日本はJIS L 1903で、かさ高はdp（cm³/g）です。米国のフィルパワーはin³/ozなので数字は単純比較できません。発注時に試験方法を明記します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 2,
+   "warmth": 5,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 5,
+   "durable": 3,
+   "shrink": 4,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "同重量最暖，压缩后能回弹，好收纳",
+    "en": "Warmest for its weight and packs small, then lofts back.",
+    "ja": "同じ重さで最も暖かく、圧縮してもふくらみが戻り、収納しやすいです。"
+   },
+   {
+    "zh": "透气，不闷",
+    "en": "Breathable, not stuffy.",
+    "ja": "通気性があり蒸れにくいです。"
+   },
+   {
+    "zh": "耐用，保养好能穿很多年",
+    "en": "Durable; with care it lasts many years.",
+    "ja": "耐久性があり、手入れすれば長年使えます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "湿了会塌、失去保暖",
+    "en": "Collapses and loses warmth when wet.",
+    "ja": "濡れるとつぶれて保温性を失います。"
+   },
+   {
+    "zh": "钻绒（跑绒）是最常见投诉",
+    "en": "Down leaking through the fabric is the most common complaint.",
+    "ja": "ダウン抜け（吹き出し）が一番多いクレームです。"
+   },
+   {
+    "zh": "动物福利（活拔、强制填喂）和禽流感检疫风险",
+    "en": "Animal welfare issues such as live plucking and force feeding, plus avian flu quarantine risk.",
+    "ja": "生きたままの採毛や強制給餌などの動物福祉問題と、鳥インフルエンザによる検疫リスクがあります。"
+   }
+  ],
+  "care": {
+   "zh": "用羽绒专用洗剂，洗衣机轻柔档或手洗，彻底漂清；低温烘干并放网球拍打，直到完全干透，否则结块发臭。也可送专业店。",
+   "en": "Use a down wash on a gentle cycle or by hand, and rinse well. Tumble dry low with tennis balls until fully dry, or it will clump and smell. Or use a professional cleaner.",
+   "ja": "ダウン専用洗剤で洗濯機の弱水流か手洗いし、よくすすぎます。テニスボールを入れて低温で完全に乾かさないと、固まって臭くなります。専門店に出すのも手です。"
+  },
+  "uses": {
+   "zh": "羽绒服、羽绒背心、羽绒裤、睡袋、被子枕头",
+   "en": "Down jackets, vests, pants, sleeping bags, duvets and pillows.",
+   "ja": "ダウンジャケット、ダウンベスト、ダウンパンツ、寝袋、羽毛布団・枕。"
+  },
+  "factory": {
+   "zh": "① 面料要防绒：高密梭织 + 防绒涂层/轧光，做钻绒测试（转鼓法等）；缝线针眼也会跑绒，用细针（针号 9–11）、防绒线或热压/无缝工艺。② 充绒间要密闭、负压、按格称重，每格充绒量公差常控制在 ±3% 左右（按客户）。③ 每批绒都要有检测报告（含绒量、蓬松度、清洁度、气味），和 RDS 交易证书（TC）对应。④ 浅色面料要用白绒，防透色。",
+   "en": "1. The shell must be downproof: high density weaving with a downproof coating or calendering, plus a leakage test such as the tumble method. Needle holes leak too, so use size 9 to 11 needles, downproof thread, or bonded seamless construction. 2. The filling room should be enclosed and under negative pressure, with fill weighed per baffle; tolerance per baffle is often about plus or minus three percent, depending on the buyer. 3. Every lot of down needs a test report for content, fill power, cleanliness and odor, matched to its RDS transaction certificate. 4. Use white down in light shells so it does not show through.",
+   "ja": "① 生地はダウンプルーフに：高密度織物にダウンプルーフコーティングやカレンダー加工をし、ダウン抜け試験（タンブラー法など）をします。針穴からも抜けるので、9〜11番の細い針、専用糸、圧着・シームレス仕様を使います。② 充填室は密閉・負圧にし、ブロックごとに計量します。1ブロックの充填量の許容差は±3%前後が多いです（取引先次第）。③ ダウンはロットごとに混率・かさ高・清浄度・臭気の試験報告を取り、RDSのトランザクション証明書と照合します。④ 淡色の生地には白ダウンを使い、透けを防ぎます。"
+  },
+  "hs": {
+   "code": "0505",
+   "note": {
+    "zh": "羽毛羽绒原料归 0505（第 5 章，动物产品）；羽绒服按面料归 6201/6202（梭织外套）或 6101/6102（针织）；羽绒被 9404。",
+    "en": "Raw down and feathers are 0505 in Chapter 5, animal products. Down jackets go by shell under 6201 or 6202 for wovens, or 6101 or 6102 for knits. Duvets are 9404.",
+    "ja": "羽毛・ダウンの原料は0505（第5類、動物性生産品）です。ダウンジャケットは表地により6201・6202（布帛）か6101・6102（ニット）、羽毛布団は9404です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "羽绒原料和羽绒服：中国遥遥领先；欧洲（波兰、匈牙利）出口高端鹅绒；越南、孟加拉、印尼做羽绒服加工。",
+    "en": "China leads by far in raw down and down jackets. Poland and Hungary export premium goose down. Vietnam, Bangladesh and Indonesia assemble down jackets.",
+    "ja": "原料もダウンジャケットも中国が圧倒的です。ポーランドやハンガリーが高級グースダウンを輸出し、ベトナム・バングラデシュ・インドネシアがダウンジャケットを縫製します。"
+   },
+   "importers": {
+    "zh": "日本、美国、欧洲、韩国：冬季服装和寝具需求；日本、德国是羽绒被大市场。",
+    "en": "Japan, the US, Europe and Korea for winter clothing and bedding. Japan and Germany are big duvet markets.",
+    "ja": "日本、米国、欧州、韓国が冬物衣料と寝具で需要があり、日本とドイツは羽毛布団の大きな市場です。"
+   },
+   "how": {
+    "zh": "证书：RDS（负责任羽绒标准，禁止活拔和强制填喂）或 Global TDS；回收羽绒用 GRS。检测机构：IDFL 等。原料羽绒属动物源产品，进出口要检疫并附消毒/加工证明；禽流感疫区会临时禁运。中国国标 GB/T 14272-2021 要求羽绒服绒子含量 ≥50%。货源：安徽六安、浙江萧山（羽绒产业带），江苏高邮。",
+    "en": "Certificates: RDS, which bans live plucking and force feeding, or Global TDS; GRS for recycled down. Labs include IDFL. Raw down is an animal product and needs quarantine plus a sanitizing or processing certificate, and avian flu outbreaks can trigger temporary bans. China's standard GB/T 14272-2021 requires at least 50 percent down clusters for a garment to be called a down jacket. Source in Lu'an in Anhui, Xiaoshan in Zhejiang and Gaoyou in Jiangsu.",
+    "ja": "認証はRDS（生きたままの採毛と強制給餌を禁止）かGlobal TDS、リサイクルダウンはGRSです。検査機関はIDFLなど。原料ダウンは動物由来品で、検疫と消毒・加工証明が必要で、鳥インフルエンザの発生地域からは一時的に輸入停止になります。中国のGB/T 14272-2021では、ダウンジャケットと名乗るにはダウンボール50%以上が必要です。産地は安徽の六安、浙江の蕭山、江蘇の高郵です。"
+   },
+   "japan": {
+    "zh": "日本客户最关心：标签上的「ダウン○%・フェザー○%」要和检测一致（按 JIS L 1903 测），dp 值（常见卖点如 600fp 或「○○dp 以上」，要说清测法）、RDS、清洁度和气味（日本对臭味投诉很多）。羽绒被另有「日本羽毛製品協同組合」的标签（ゴールドラベル）。",
+    "en": "Japanese buyers care most that the ダウン○%・フェザー○% label matches test results to JIS L 1903, about the dp value and which method gives the selling number, about RDS, and about cleanliness and odor, since odor complaints are common in Japan. Duvets also have a separate quality label, the Gold Label, from the Japan Down Products Cooperative.",
+    "ja": "日本の取引先が一番気にするのは、「ダウン○%・フェザー○%」の表示がJIS L 1903の試験結果と合っていること、dp値（どの試験法の数字か）、RDS、清浄度と臭いです（日本では臭いのクレームが多い）。羽毛布団には日本羽毛製品協同組合のゴールドラベルもあります。"
+   }
+  },
+  "jp_label": "詰め物：ダウン90%・フェザー10%（指定用語は「羽毛」、表示名「ダウン」「フェザー」）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "We need RDS certified white duck down, 90/10, with at least 650 fill power.",
+    "ja": "RDS認証のホワイトダックダウン90/10で、フィルパワー650以上が必要です。",
+    "zh": "我们要 RDS 认证的白鸭绒，90/10，蓬松度 650 以上。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "Down is coming through the seams on the shoulders.",
+    "ja": "肩の縫い目からダウンが吹き出しています。",
+    "zh": "肩部缝线处在钻绒。"
+   },
+   {
+    "scene": {
+     "zh": "供应商",
+     "en": "Supplier",
+     "ja": "仕入れ先"
+    },
+    "who": "supplier",
+    "en": "Each lot comes with an IDFL test report and an RDS transaction certificate.",
+    "ja": "ロットごとにIDFLの試験報告書とRDSのトランザクション証明書を付けます。",
+    "zh": "每批都附 IDFL 检测报告和 RDS 交易证书。"
+   }
+  ],
+  "pair": [
+   "nylon",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange – Responsible Down Standard",
+    "url": "https://textileexchange.org/responsible-down-standard/"
+   },
+   {
+    "title": "IDFL – Originating source of down and feathers worldwide",
+    "url": "https://idfl.com/?p=574"
+   },
+   {
+    "title": "China Daily (2024-12) – China's down and feather industry share",
+    "url": "https://www.chinadaily.com.cn/a/202412/11/WS6758f63ba310f1265a1d2441_2.html"
+   },
+   {
+    "title": "消費者庁 – 繊維の名称を示す用語（指定用語、羽毛は JIS L 0216・L 1903 に基づく旨の案内あり）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "leather",
+  "kind": "fiber",
+  "group": "animal",
+  "name": {
+   "zh": "皮革",
+   "en": "Leather",
+   "ja": "革（レザー）"
+  },
+  "read": {
+   "zh": "pí gé",
+   "en": "/ˈleð.ər/",
+   "ja": "かわ / れざー"
+  },
+  "aka": {
+   "zh": "真皮；牛皮、羊皮（绵羊 lambskin / 山羊 goatskin）、猪皮；头层皮 / 二层皮；人造革（PU、PVC）不是真皮",
+   "en": "Genuine leather: cowhide, lambskin, goatskin, pigskin; full grain or top grain versus split. PU and PVC faux leather are not leather.",
+   "ja": "本革。牛革、羊革（ラム・ゴート）、豚革。銀付き革と床革。PUやPVCの合成皮革は革ではありません。"
+  },
+  "one": {
+   "zh": "动物皮经鞣制变成的材料，做外套、裤子和服装辅料（包边、贴标、腰牌）。",
+   "en": "Animal hide made stable by tanning, used for jackets and trousers and for trims such as piping, patches and labels.",
+   "ja": "動物の皮をなめして作る素材で、ジャケットやパンツ、パイピングやワッペン・革ラベルなどの付属に使います。"
+  },
+  "source": {
+   "zh": "多为肉类工业副产品的原皮（盐腌皮）→ 浸水、脱毛、片皮（头层/二层）→ 鞣制（铬鞣最常见，另有植鞣、无铬鞣）→ 染色加脂 → 涂饰。服装革要求薄而软，常用羊皮、薄牛皮。",
+   "en": "Most raw hides are by-products of the meat industry and arrive salted. They are soaked, dehaired, split into grain and split layers, then tanned, most often with chromium, though vegetable and chrome-free tanning exist. Then they are dyed, fat-liquored and finished. Garment leather must be thin and soft, so lambskin and light cowhide are common.",
+   "ja": "原皮の多くは食肉産業の副産物で、塩蔵されて届きます。水戻し・脱毛・分割（銀面・床）をし、なめし（クロムなめしが最も多く、ほかタンニンなめしやクロムフリー）、染色・加脂・仕上げをします。衣料用は薄く柔らかい革が必要で、羊革や薄い牛革が多いです。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大的制革和皮革制品生产国之一，也大量进口原皮",
+     "en": "One of the largest tanning and leather goods producers, and a large importer of raw hides.",
+     "ja": "最大級のなめし・革製品の生産国で、原皮の輸入も多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "高端制革中心（阿尔齐尼亚诺、托斯卡纳圣克罗切）",
+     "en": "The center of premium tanning, in Arzignano and Santa Croce in Tuscany.",
+     "ja": "高級なめしの中心地（アルツィニャーノ、トスカーナのサンタクローチェ）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴西、美国",
+     "en": "Brazil, United States",
+     "ja": "ブラジル・米国"
+    },
+    "note": {
+     "zh": "牛原皮/蓝湿皮主要出口国",
+     "en": "Major exporters of cattle hides and wet blue.",
+     "ja": "牛の原皮やウェットブルーの主要輸出国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、巴基斯坦、孟加拉",
+     "en": "India, Pakistan, Bangladesh",
+     "ja": "インド・パキスタン・バングラデシュ"
+    },
+    "note": {
+     "zh": "羊皮、山羊皮和皮衣出口多",
+     "en": "Big exporters of sheep and goat leather and leather garments.",
+     "ja": "羊革・山羊革と革衣料の輸出が多いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "有温度、软中带韧，按下去有自然褶纹（「皱」会散开），有皮味。",
+    "en": "Feels warm, soft yet firm. Pressing it makes natural fine wrinkles that spread out, and it smells of leather.",
+    "ja": "温かみがあり、柔らかくてコシがあります。押すと自然な細かいシワが広がり、革の匂いがします。"
+   },
+   "look": {
+    "zh": "头层皮有不规则毛孔和自然纹路，每张都不一样；PU 的纹路是规则重复的。看切口：真皮断面是纤维状，PU 断面能看到底布。",
+    "en": "Full grain shows irregular pores and natural grain, different on every hide, while PU grain repeats evenly. At the cut edge, leather looks fibrous; PU shows a fabric backing.",
+    "ja": "銀付き革は不規則な毛穴と自然なシボがあり、一枚ごとに違います。PUのシボは規則的に繰り返します。切り口を見ると、本革は繊維状、PUは基布が見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不熔化，会收缩卷曲",
+     "en": "It does not melt near the flame; it shrinks and curls.",
+     "ja": "炎に近づけても溶けず、縮れて反ります。"
+    },
+    "flame": {
+     "zh": "难点燃、烧得慢，离火即灭",
+     "en": "Hard to light, burns slowly and goes out when removed.",
+     "ja": "燃えにくくゆっくり燃え、炎から離すと消えます。"
+    },
+    "smell": {
+     "zh": "烧头发 / 烧皮子的焦味；PU 是塑料味",
+     "en": "Smells of burnt hair or leather. PU smells like plastic.",
+     "ja": "髪の毛や革が焦げた臭い。PUはプラスチックの臭いです。"
+    },
+    "ash": {
+     "zh": "碳化变黑变脆，一捏就碎；PU 会熔成黏块",
+     "en": "Chars black and brittle and crumbles. PU melts into a sticky lump.",
+     "ja": "黒く炭化してもろく、指でつぶれます。PUは溶けてベタベタの塊になります。"
+    }
+   },
+   "other": {
+    "zh": "水滴测试：真皮（未重涂饰）会慢慢吸水变深色，PU 不吸。实验室可测六价铬、偶氮、甲醛、PCP 等；鉴别动物种类看粒面毛孔排列。",
+    "en": "Water test: uncoated leather slowly absorbs a drop and darkens; PU does not. Labs test for hexavalent chromium, azo dyes, formaldehyde and PCP. The species shows in the pore pattern of the grain.",
+    "ja": "水滴テスト：厚い仕上げのない本革はゆっくり吸って色が濃くなり、PUは吸いません。試験所で六価クロム、アゾ染料、ホルムアルデヒド、PCPなどを測れます。動物の種類は銀面の毛穴の並びで見分けます。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 4,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 5,
+   "durable": 5,
+   "shrink": 3,
+   "price": 5
+  },
+  "pros": [
+   {
+    "zh": "耐磨、耐穿，越穿越有味道",
+    "en": "Tough and long lasting, and it ages well.",
+    "ja": "丈夫で長持ちし、着るほど味が出ます。"
+   },
+   {
+    "zh": "挡风、保暖、有档次",
+    "en": "Windproof, warm and upscale.",
+    "ja": "風を通さず暖かく、高級感があります。"
+   },
+   {
+    "zh": "做辅料（皮标、包边）能提升单品质感",
+    "en": "As a trim, a leather patch or piping lifts the perceived quality.",
+    "ja": "付属（革ラベルやパイピング）にすると製品の質感が上がります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "怕水、怕热：沾水变硬、高温收缩",
+    "en": "Hates water and heat: it stiffens when wet and shrinks with heat.",
+    "ja": "水と熱に弱く、濡れると硬くなり、高温で縮みます。"
+   },
+   {
+    "zh": "每张皮大小、色差、伤残不同，利用率低",
+    "en": "Each hide varies in size, shade and defects, so yield is low.",
+    "ja": "一枚ごとに大きさ・色・キズが違い、歩留まりが低いです。"
+   },
+   {
+    "zh": "铬鞣污染、牛皮与毁林相关，环保压力大",
+    "en": "Chrome tanning pollution and links between cattle and deforestation create environmental pressure.",
+    "ja": "クロムなめしの汚染や牛と森林破壊の関係で、環境面の圧力が大きいです。"
+   }
+  ],
+  "care": {
+   "zh": "不能水洗，送皮革专业清洁；定期上皮革护理油；挂宽肩衣架、避光通风保存，防霉。",
+   "en": "Do not wash in water; use a leather specialist. Condition regularly. Hang on a wide hanger and store away from light with ventilation to prevent mold.",
+   "ja": "水洗いはできず、革専門のクリーニングに出します。定期的に保革クリームを塗り、幅広ハンガーに掛けて光を避け風通しよく保管し、カビを防ぎます。"
+  },
+  "uses": {
+   "zh": "皮夹克、机车夹克、皮裤皮裙；辅料：皮标（腰牌）、包边、拉链头、肘贴",
+   "en": "Leather jackets, biker jackets, trousers and skirts. Trims: leather patches and waist labels, piping, zipper pulls and elbow patches.",
+   "ja": "レザージャケット、ライダースジャケット、パンツやスカート。付属：革パッチ（腰ラベル）、パイピング、ファスナーの引き手、エルボーパッチ。"
+  },
+  "factory": {
+   "zh": "① 按张验皮、按色分批，裁剪避开伤残和松面，同一件衣服用同一批色。② 缝制用皮革专用针（楔形针尖）、大针距（约 3–4 mm），针洞无法回退，车错就报废；不能用大头针，只能用夹子。③ 皮标/皮包边用在梭织衣服上时，要测水洗后的沾色（皮料掉色到面料）和收缩，日本客户常因「革パッチ色移り」投诉。④ 测六价铬（如日本客户或欧盟 REACH 限值）。",
+   "en": "1. Inspect each hide, sort by shade, cut around defects and loose grain, and keep one garment in one shade lot. 2. Sew with wedge-point leather needles and long stitches of about 3 to 4 millimeters. Needle holes cannot be undone, so a mistake scraps the panel. Use clips, never pins. 3. When leather patches or piping go on washable garments, test color transfer and shrinkage after washing; Japanese buyers often complain about leather patch bleeding. 4. Test hexavalent chromium against the buyer's or EU REACH limits.",
+   "ja": "① 革は一枚ずつ検反して色で分け、キズやルーズ（銀浮き）を避けて裁断し、一着は同じ色ロットで作ります。② 縫製は革用針（くさび形の針先）で、運針は約3〜4mmと大きめにします。針穴は戻せないので縫い間違いは廃棄です。まち針は使えず、クリップを使います。③ 革パッチやパイピングを洗える衣類に付ける場合、洗濯後の色移りと縮みを試験します。日本では「革パッチの色移り」のクレームが多いです。④ 六価クロムを取引先基準やEUのREACH規制値で試験します。"
+  },
+  "hs": {
+   "code": "4203",
+   "note": {
+    "zh": "原皮 4101–4103，鞣制革 4104–4113（牛皮 4104/4107，绵羊皮 4105，山羊皮 4106）；皮革服装和衣着附件 4203（第 42 章）；人造革服装不在这里，按 61/62 或 3926 等归类。",
+    "en": "Raw hides 4101 to 4103, tanned leather 4104 to 4113 (cattle 4104 or 4107, sheep 4105, goat 4106). Leather clothing and accessories are 4203 in Chapter 42. Faux leather garments are not here; they go under 61, 62 or plastics such as 3926.",
+    "ja": "原皮は4101〜4103、なめし革は4104〜4113（牛4104・4107、羊4105、山羊4106）。革製の衣類と付属品は4203（第42類）。合成皮革の衣類はここではなく、61・62類やプラスチックの3926などに分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原皮/蓝湿皮：美国、巴西、澳大利亚；成品革：意大利、中国、巴西、印度；皮衣：中国、印度、巴基斯坦、土耳其。",
+    "en": "Raw hides and wet blue from the US, Brazil and Australia. Finished leather from Italy, China, Brazil and India. Leather garments from China, India, Pakistan and Turkey.",
+    "ja": "原皮とウェットブルーは米国・ブラジル・豪州、仕上げ革はイタリア・中国・ブラジル・インド、革衣料は中国・インド・パキスタン・トルコです。"
+   },
+   "importers": {
+    "zh": "中国、越南、意大利大量进口原皮和半成品革；成品皮衣市场在欧美、日本、俄罗斯。",
+    "en": "China, Vietnam and Italy import lots of hides and semi-finished leather. Leather garments sell in Europe, the US, Japan and Russia.",
+    "ja": "中国・ベトナム・イタリアが原皮や半製品を大量に輸入し、革衣料は欧米・日本・ロシアで売れます。"
+   },
+   "how": {
+    "zh": "证书：LWG（皮革工作组，制革厂环境审核，金/银/铜级）；无铬鞣、植鞣声明；EUDR（欧盟零毁林法规）把牛皮纳入，出口欧盟要能追溯到牧场。原皮属动物源产品，需检疫（口蹄疫等）。鳄鱼、蟒蛇、鸵鸟（部分）等异种皮要 CITES 许可证。货源：河北辛集、浙江海宁（皮革城）、广州花都狮岭（皮具）；展会 APLF（香港）、Lineapelle（米兰）、ACLE 上海国际皮革展。",
+    "en": "Certificates: LWG, the Leather Working Group's environmental audit of tanneries, rated gold, silver or bronze, plus chrome-free or vegetable-tanned claims. The EU deforestation regulation, EUDR, covers cattle leather, so exports to the EU must trace back to the farm. Raw hides are animal products and need quarantine for diseases like foot and mouth. Exotic skins such as crocodile, python and some ostrich need CITES permits. Source in Xinji in Hebei, Haining in Zhejiang, and Shiling in Guangzhou, or at APLF Hong Kong, Lineapelle Milan and ACLE Shanghai.",
+    "ja": "認証はLWG（レザーワーキンググループ、タンナーの環境監査でゴールド・シルバー・ブロンズ）、クロムフリーやタンニンなめしの表示など。EUの森林破壊防止規則（EUDR）が牛革を対象にしているので、EU向けは牧場まで遡れる必要があります。原皮は動物由来品で、口蹄疫などの検疫が必要です。ワニ、ニシキヘビ、一部のダチョウなどのエキゾチックレザーはワシントン条約の許可書が必要です。産地は河北の辛集、浙江の海寧、広州の獅嶺、展示会はAPLF（香港）、リネアペッレ（ミラノ）、ACLE（上海）です。"
+   },
+   "japan": {
+    "zh": "日本有自己的制革产地（兵库县姬路、龙野，东京墨田），日本对牛皮等皮革进口实行关税配额（TQ）制度，配额外税率较高，进口革和革制品要先查配额和税率。日本客户最常见要求：皮标色移、六价铬、PU 和真皮标签区分。",
+    "en": "Japan has its own tanning centers in Himeji and Tatsuno in Hyogo, and Sumida in Tokyo. Japan applies tariff quotas to leather imports, with higher rates outside the quota, so check quota and duty before importing leather or leather goods. Common buyer demands are no color transfer from patches, hexavalent chromium tests, and clear labeling of real versus PU leather.",
+    "ja": "日本には兵庫県の姫路・たつの、東京の墨田などのなめし産地があります。日本は革の輸入に関税割当（TQ）制度をとっていて、枠外税率が高いので、革や革製品の輸入前に割当と税率を確認します。よくある要求は、革パッチの色移り、六価クロム、本革とPUの表示の区別です。"
+   }
+  },
+  "jp_label": "牛革・羊革など（繊維ではないため繊維製品品質表示規程の指定用語はなし。革製衣料は雑貨工業品品質表示規程で表示）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Inquiry",
+     "ja": "引き合い"
+    },
+    "who": "buyer",
+    "en": "Is the patch real cowhide, and does the tannery have an LWG rating?",
+    "ja": "このパッチは本革の牛革ですか。タンナーはLWGの格付けを持っていますか。",
+    "zh": "这个皮标是真牛皮吗？制革厂有 LWG 评级吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "After washing, the brown leather patch stained the white denim.",
+    "ja": "洗濯したら、茶色の革パッチが白いデニムに色移りしました。",
+    "zh": "洗完以后，棕色皮标把白色牛仔布染色了。"
+   },
+   {
+    "scene": {
+     "zh": "报价",
+     "en": "Quotation",
+     "ja": "見積もり"
+    },
+    "who": "factory",
+    "en": "Leather yield is lower than fabric, so we add about twenty percent for waste.",
+    "ja": "革は生地より歩留まりが悪いので、ロス分として約20%上乗せしています。",
+    "zh": "皮料利用率比布低，我们加了大约 20% 的损耗。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia – Leather",
+    "url": "https://en.wikipedia.org/wiki/Leather"
+   },
+   {
+    "title": "Leather Working Group",
+    "url": "https://www.leatherworkinggroup.com/"
+   },
+   {
+    "title": "CITES Appendices",
+    "url": "https://cites.org/eng/app/appendices.php"
+   },
+   {
+    "title": "消費者庁 – 雑貨工業品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/laws/quality_labeling_sundry/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade",
+   "jp_label"
+  ],
+  "checked": "2026-12-22"
+ }
+]

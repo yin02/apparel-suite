@@ -1,0 +1,3076 @@
+[
+ {
+  "id": "cotton",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "棉",
+   "en": "Cotton",
+   "ja": "綿（コットン）"
+  },
+  "read": {
+   "zh": "mián",
+   "en": "/ˈkɒt.ən/",
+   "ja": "めん / コットン"
+  },
+  "aka": {
+   "zh": "棉花、普棉（细绒棉，陆地棉）；精梳棉、普梳棉是纺纱工艺不同",
+   "en": "Upland cotton; combed cotton and carded cotton refer to how the yarn is spun.",
+   "ja": "綿・コットン；アップランド綿。コーマ糸とカード糸は紡績方法の違いです。"
+  },
+  "one": {
+   "zh": "棉籽上长的纤维，最常用的天然纤维，吸汗、亲肤、好染色。",
+   "en": "The fiber that grows on cotton seeds. It absorbs sweat, feels soft and dyes well.",
+   "ja": "綿の種についている繊維です。汗をよく吸い、肌ざわりがよく、染まりやすいです。"
+  },
+  "source": {
+   "zh": "棉桃裂开后采摘籽棉，轧花机把纤维和棉籽分开得到皮棉，打包成棉包（1 包约 218 公斤）。纺纱厂开松、梳棉（要更细更光就再精梳），纺成棉纱，再织成梭织布或针织布。",
+   "en": "Seed cotton is picked from the open boll. A gin separates the fiber from the seed and the lint is pressed into bales of about 218 kilograms. Spinning mills open and card the fiber, comb it for finer yarn, and spin it into yarn for woven or knit fabric.",
+   "ja": "開いたコットンボールから実綿を摘み取ります。繰綿機で種と繊維を分けて、約218キロのベールにします。紡績工場で開綿・カードをかけ、細い糸にはコーマをかけて綿糸にし、織物や編み地にします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "2025/26 年度预计 3350 万包，约占全球 28%，主产区新疆（USDA ERS 2025 年 12 月）",
+     "en": "About 33.5 million bales in 2025/26, around 28% of world output, mostly from Xinjiang (USDA ERS, Dec 2025).",
+     "ja": "2025/26年度は約3,350万俵で世界の約28%、主産地は新疆です（USDA ERS 2025年12月）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "预计 2400 万包，约占 20%；单产低，种植面积全球最大",
+     "en": "About 24.0 million bales, around 20%. Yields are low but the planted area is the largest in the world.",
+     "ja": "約2,400万俵で約20%です。単収は低いですが作付面積は世界最大です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴西",
+     "en": "Brazil",
+     "ja": "ブラジル"
+    },
+    "note": {
+     "zh": "预计 1875 万包，创纪录；连续三年全球第一大出口国",
+     "en": "A record 18.75 million bales, and the top exporter for the third season in a row.",
+     "ja": "過去最高の1,875万俵で、3年連続の最大輸出国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国",
+     "en": "United States",
+     "ja": "アメリカ"
+    },
+    "note": {
+     "zh": "约 1430 万包，大部分出口；另有少量长绒棉（匹马）",
+     "en": "About 14.3 million bales, mostly exported, plus a small crop of extra-long staple Pima.",
+     "ja": "約1,430万俵で大半を輸出します。超長綿のピマも少量あります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦、澳大利亚",
+     "en": "Pakistan, Australia",
+     "ja": "パキスタン・オーストラリア"
+    },
+    "note": {
+     "zh": "巴基斯坦约 500 万包（自用为主）；澳大利亚约 450 万包，几乎全出口、品质高",
+     "en": "Pakistan about 5.0 million bales, mostly used at home. Australia about 4.5 million bales, almost all exported, high quality.",
+     "ja": "パキスタンは約500万俵で主に国内消費、オーストラリアは約450万俵でほぼ全量輸出の高品質綿です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "柔软、温和，不滑也不凉；用力攥一下松开会留皱。",
+    "en": "Soft and mild, neither slippery nor cool. Squeeze it hard and it stays creased.",
+    "ja": "柔らかく、すべすべでもひんやりでもありません。強く握るとシワが残ります。"
+   },
+   "look": {
+    "zh": "哑光，布面有细小毛羽；普梳纱布面毛一些，精梳纱更光洁。丝光处理后有柔和光泽。",
+    "en": "Matte with fine surface fuzz. Carded yarn looks hairier, combed yarn looks cleaner. Mercerized cotton has a soft sheen.",
+    "ja": "マットで表面に細かな毛羽があります。カード糸は毛羽が多く、コーマ糸はすっきりしています。シルケット加工すると柔らかな光沢が出ます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "显微镜下是扁平带状、有天然扭曲（转曲）；水滴一滴马上吸进去；溶于 70% 硫酸，不溶于丙酮。",
+    "en": "Under a microscope it looks like a flat twisted ribbon. A water drop soaks in at once. It dissolves in 70% sulfuric acid but not in acetone.",
+    "ja": "顕微鏡では天然のよじれがある扁平なリボン状です。水滴はすぐ吸い込みます。70%硫酸に溶け、アセトンには溶けません。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "吸汗、亲肤，不容易过敏，婴童装首选",
+    "en": "Absorbs sweat and is gentle on skin, the first choice for baby clothes.",
+    "ja": "汗をよく吸い肌にやさしく、ベビー服の定番です。"
+   },
+   {
+    "zh": "好染色、好印花，颜色选择多",
+    "en": "Dyes and prints easily, so color options are wide.",
+    "ja": "染色もプリントもしやすく、色の選択肢が多いです。"
+   },
+   {
+    "zh": "价格稳定、货源多，各种支数和组织都买得到",
+    "en": "Stable price and many suppliers. You can buy any yarn count and construction.",
+    "ja": "価格が安定していて仕入れ先が多く、どんな番手や組織も手に入ります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易皱，洗后要熨",
+    "en": "Wrinkles easily and needs ironing after washing.",
+    "ja": "シワになりやすく、洗濯後にアイロンが必要です。"
+   },
+   {
+    "zh": "不做预缩会缩水，针织更明显",
+    "en": "Shrinks unless pre-shrunk, especially knits.",
+    "ja": "防縮加工をしないと縮み、特にニットは目立ちます。"
+   },
+   {
+    "zh": "湿了干得慢，运动出汗多时会贴身发凉",
+    "en": "Dries slowly. When you sweat a lot it clings and feels cold.",
+    "ja": "乾きが遅く、汗を多くかくと肌に張り付いて冷えます。"
+   }
+  ],
+  "care": {
+   "zh": "可机洗，深浅分开，40°C 以下；翻面洗减少磨白；中温熨烫；不要长时间暴晒，深色会褪。",
+   "en": "Machine wash at 40°C or below, separate darks and lights, and wash inside out. Iron at medium heat. Avoid long direct sun, which fades dark colors.",
+   "ja": "40°C以下で洗濯機洗いができます。濃色と淡色は分け、裏返して洗います。アイロンは中温で、濃色は長時間の直射日光で色あせます。"
+  },
+  "uses": {
+   "zh": "T 恤、卫衣、衬衫、牛仔、内衣、睡衣、婴童装、毛巾、床品。",
+   "en": "T-shirts, sweatshirts, shirts, denim, underwear, pajamas, baby wear, towels and bedding.",
+   "ja": "Tシャツ、スウェット、シャツ、デニム、肌着、パジャマ、ベビー服、タオル、寝具。"
+  },
+  "factory": {
+   "zh": "开裁前先测缩率（洗一次量长宽），针织汗布不做预缩常见缩 5% 以上，日本客户一般要求洗后在 3% 以内（以客户规格书为准），纸样要按实测缩率放量。深色要看摩擦色牢度（JIS L 0849），湿摩 2 级以下容易被投诉掉色、染内衣。针织汗布容易扭度（洗后侧缝跑到前面），要看布的扭度测试。婴幼儿（24 个月以下）用品甲醛要求未检出，后整理柔软剂、树脂要选对。",
+   "en": "Test shrinkage before cutting by washing a sample and measuring it. Jersey that is not pre-shrunk often shrinks over 5%, while Japanese buyers usually want 3% or less after washing, so check the spec sheet and grade the pattern to the measured shrinkage. For dark colors check rubbing fastness to JIS L 0849. Wet rubbing at grade 2 or lower often leads to complaints about color transfer. Jersey can twist after washing so the side seam moves to the front, so check the spirality test. For babies under 24 months, formaldehyde must be not detected, so choose softeners and resins carefully.",
+   "ja": "裁断前に一度洗って縮率を測ります。防縮していない天竺は5%以上縮むことが多く、日本向けは洗濯後3%以内が一般的なので、仕様書を確認し実測の縮率でパターンに見込みを入れます。濃色は摩擦堅ろう度（JIS L 0849）を確認します。湿摩擦2級以下は色移りのクレームになりやすいです。天竺は洗うと斜行して脇線が前に回るので、斜行テストを確認します。24か月以下の乳幼児用はホルムアルデヒド「検出せず」が条件なので、柔軟剤や樹脂の選定に注意します。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "原棉 5201，棉纱 5205–5207，棉梭织布 5208–5212（5208 是含棉 85% 以上、每平米 200 克以下），针织布 60 章；成衣按主要成分归 61 章（针织）/ 62 章（梭织）。",
+    "en": "Raw cotton is 5201, cotton yarn is 5205 to 5207, and woven cotton fabric is 5208 to 5212. Heading 5208 covers fabric with 85% or more cotton weighing 200 grams per square meter or less. Knit fabric is in chapter 60. Garments go to chapter 61 for knits or 62 for wovens by main fiber.",
+    "ja": "原綿は5201、綿糸は5205〜5207、綿織物は5208〜5212です。5208は綿85%以上で1平方メートル200グラム以下の織物です。編み地は60類です。衣類は主な素材で61類（ニット）か62類（布帛）に分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原棉：巴西（2025/26 约占全球贸易 33%）、美国、澳大利亚、印度。棉纱、棉布：中国、印度、巴基斯坦、越南。",
+    "en": "Raw cotton: Brazil, about 33% of world trade in 2025/26, then the United States, Australia and India. Yarn and fabric: China, India, Pakistan and Vietnam.",
+    "ja": "原綿はブラジル（2025/26年度で世界貿易の約33%）、アメリカ、オーストラリア、インド。綿糸と綿布は中国、インド、パキスタン、ベトナムです。"
+   },
+   "importers": {
+    "zh": "原棉进口最多是越南、孟加拉（纺织成衣产能大、自己不种棉），其次巴基斯坦、中国、土耳其。棉制成衣的最终市场是美国、欧盟、日本。",
+    "en": "The biggest raw cotton importers are Vietnam and Bangladesh, which have large garment industries but grow no cotton, followed by Pakistan, China and Turkey. The end markets for cotton garments are the US, the EU and Japan.",
+    "ja": "原綿の最大輸入国は、縫製産業が大きく綿を栽培しないベトナムとバングラデシュで、次いでパキスタン、中国、トルコです。綿製品の最終市場はアメリカ、EU、日本です。"
+   },
+   "how": {
+    "zh": "买布去柯桥（中国轻纺城）、广州中大、上海 Intertextile 展会；买纱看棉纱产地证明。证书常用 OEKO-TEX Standard 100、BCI（Better Cotton）、有机棉看 GOTS/OCS。出口美国要注意 UFLPA：含新疆棉被推定强迫劳动会被扣货，要能出完整的棉花溯源文件。",
+    "en": "Buy fabric at Keqiao China Textile City, Guangzhou Zhongda, or the Intertextile Shanghai fair, and ask for the origin of the yarn. Common certificates are OEKO-TEX Standard 100, Better Cotton, and GOTS or OCS for organic. For the US, watch UFLPA. Goods with Xinjiang cotton are presumed to use forced labor and can be detained, so you need full traceability documents back to the cotton.",
+    "ja": "生地は柯橋の中国軽紡城、広州中大市場、上海のインターテキスタイル展で探します。糸の原産地も確認します。認証はOEKO-TEX Standard 100、Better Cotton、オーガニックならGOTSやOCSです。米国向けはUFLPAに注意が必要で、新疆綿を含むと強制労働と推定され差し止められるため、綿までさかのぼる追跡書類が必要です。"
+   },
+   "japan": {
+    "zh": "日本是棉的成熟市场，客户最在意手感、缩率、色牢度和起球，常指定支数（如 30 支、40 支精梳）和产地（美棉、澳棉）。UNIQLO、无印良品、GU 等大量用棉，也有不少品牌要求原棉溯源或排除新疆棉，接单前问清楚。",
+    "en": "Japan is a mature cotton market. Buyers care most about hand feel, shrinkage, color fastness and pilling, and often specify the yarn count, such as 30s or 40s combed, and the cotton origin, such as US or Australian. UNIQLO, MUJI and GU use a lot of cotton, and some brands require cotton traceability or exclude Xinjiang cotton, so ask before taking the order.",
+    "ja": "日本は綿の成熟市場で、風合い・縮率・堅ろう度・毛玉を特に重視し、30番手や40番手コーマなどの番手や、米綿・豪綿などの産地を指定することが多いです。ユニクロ、無印良品、GUなどが綿を大量に使い、原綿のトレーサビリティや新疆綿の排除を求めるブランドもあるので、受注前に確認します。"
+   }
+  },
+  "jp_label": "綿",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价、要布样",
+     "en": "Asking for a swatch",
+     "ja": "スワッチ依頼"
+    },
+    "who": "buyer",
+    "en": "Could you send me a swatch of the 40s combed cotton jersey?",
+    "ja": "40番手コーマ綿天竺のスワッチを送っていただけますか。",
+    "zh": "能寄一块 40 支精梳棉汗布的布样给我吗？"
+   },
+   {
+    "scene": {
+     "zh": "打样后确认缩率",
+     "en": "Checking shrinkage after sampling",
+     "ja": "サンプル後の縮率確認"
+    },
+    "who": "factory",
+    "en": "After one wash the length shrank four percent, so we will pre-shrink the fabric before cutting.",
+    "ja": "一回洗いで着丈が4%縮んだので、裁断前に生地を防縮します。",
+    "zh": "洗一次衣长缩了 4%，所以裁剪前我们先把布做预缩。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉掉色",
+     "en": "Complaint about color transfer",
+     "ja": "色移りのクレーム"
+    },
+    "who": "buyer",
+    "en": "The navy T-shirt stained a white shirt in the wash. Please check the wet rubbing fastness.",
+    "ja": "紺のTシャツが洗濯で白いシャツに色移りしました。湿摩擦堅ろう度を確認してください。",
+    "zh": "藏青色 T 恤洗的时候把白衬衫染了，请查一下湿摩擦色牢度。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "organic-cotton",
+   "supima-pima",
+   "linen",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "USDA ERS — Cotton and Wool Outlook (CWS-25k, Dec 2025)",
+    "url": "https://www.ers.usda.gov/topics/crops/cotton-and-wool/market-outlook"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   },
+   {
+    "title": "U.S. CBP — Uyghur Forced Labor Prevention Act",
+    "url": "https://www.cbp.gov/trade/forced-labor/UFLPA"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "organic-cotton",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "有机棉",
+   "en": "Organic cotton",
+   "ja": "オーガニックコットン"
+  },
+  "read": {
+   "zh": "yǒu jī mián",
+   "en": "/ɔːˈɡæn.ɪk ˈkɒt.ən/",
+   "ja": "オーガニックコットン"
+  },
+  "aka": {
+   "zh": "认证有机棉；「转换期棉」（in-conversion）是正在转有机、还不能叫有机的棉",
+   "en": "Certified organic cotton. In-conversion cotton is grown on land still moving to organic and cannot be sold as organic.",
+   "ja": "認証オーガニックコットン。転換期綿（イン・コンバージョン）は有機へ移行中の畑の綿で、オーガニックとは呼べません。"
+  },
+  "one": {
+   "zh": "按有机农业标准种、有认证的棉，纤维本身和普通棉一样。",
+   "en": "Cotton grown to certified organic farming rules. The fiber itself is the same as regular cotton.",
+   "ja": "有機農業の基準で栽培され認証を受けた綿です。繊維そのものは普通の綿と同じです。"
+  },
+  "source": {
+   "zh": "不用化学合成农药、化肥和转基因种子，地要先过 3 年左右的转换期。从农场、轧花、纺纱、织布、染整到成衣，每一环都要有认证和交易证书（TC），链条断了就不能再叫有机。",
+   "en": "It is grown without synthetic pesticides, chemical fertilizers or GM seed, after the land goes through a conversion period of about three years. Every step from farm, gin, spinning, weaving and dyeing to the garment needs certification and a transaction certificate. If the chain breaks, it can no longer be called organic.",
+   "ja": "化学合成農薬・化学肥料・遺伝子組み換え種子を使わず、約3年の転換期間を経た畑で栽培します。農場・繰綿・紡績・織布・染色・縫製まで各工程に認証と取引証明書（TC）が必要で、途中で途切れるとオーガニックと名乗れません。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "2020/21 年约占全球有机棉 38%，最大产地，但该年数据可信度低（Textile Exchange 2022）",
+     "en": "About 38% of global organic cotton in 2020/21, the largest producer, though data confidence for that year is low (Textile Exchange 2022).",
+     "ja": "2020/21年度に世界の約38%を占める最大産地ですが、この年のデータ信頼度は低いとされています（Textile Exchange 2022）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "约 24%，同时是 GOTS 认证工厂数最多的国家之一",
+     "en": "About 24%, and also one of the countries with the most GOTS-certified facilities.",
+     "ja": "約24%で、GOTS認証工場数が最も多い国の一つでもあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "约 10%，主要在新疆",
+     "en": "About 10%, mainly in Xinjiang.",
+     "ja": "約10%で、主に新疆です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "吉尔吉斯斯坦",
+     "en": "Kyrgyzstan",
+     "ja": "キルギス"
+    },
+    "note": {
+     "zh": "约 9%",
+     "en": "About 9%.",
+     "ja": "約9%です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "坦桑尼亚、哈萨克斯坦、塔吉克斯坦、美国",
+     "en": "Tanzania, Kazakhstan, Tajikistan, United States",
+     "ja": "タンザニア・カザフスタン・タジキスタン・アメリカ"
+    },
+    "note": {
+     "zh": "分别约 6%、4%、4%、2%；以上八国合计约 97%",
+     "en": "About 6%, 4%, 4% and 2%. These eight countries make up about 97%.",
+     "ja": "それぞれ約6%、4%、4%、2%で、上位8か国で約97%です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "和普通棉一样；很多有机棉产品不做重化学整理，手感偏自然、略干。",
+    "en": "The same as regular cotton. Many organic products skip heavy chemical finishing, so they can feel natural and a little dry.",
+    "ja": "普通の綿と同じです。強い化学仕上げをしないことが多く、ナチュラルでややドライな手触りになりがちです。"
+   },
+   "look": {
+    "zh": "看外观分不出来；不漂白的「原色」有机棉偏米黄、有小棉籽壳点（ネップ），这是正常的。",
+    "en": "You cannot tell by looking. Unbleached organic cotton is off-white with small seed-coat specks, which is normal.",
+    "ja": "見た目では区別できません。未晒しのものは生成り色で、小さな種皮のかすが見えますが、正常です。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "燃烧、显微镜都和普通棉一样，不能用物理方法鉴别；只能看认证：GOTS / OCS 的交易证书（TC）、证书编号可在认证机构官网查。有争议时可以做转基因检测（GMO 筛查）。",
+    "en": "Burn and microscope tests are the same as regular cotton, so physical tests cannot prove it. You can only check certification, such as GOTS or OCS transaction certificates, and look up the certificate number on the certifier's website. If in doubt, a GMO screening test can help.",
+    "ja": "燃焼試験や顕微鏡では普通の綿と同じで、物理的には見分けられません。GOTSやOCSの取引証明書（TC）を確認し、認証番号を認証機関のサイトで照会します。疑わしい場合は遺伝子組み換えの検査をします。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "环保、可讲故事，欧美日品牌的可持续系列都要",
+    "en": "Good for the environment and easy to market. Sustainable lines in Europe, the US and Japan ask for it.",
+    "ja": "環境にやさしく訴求しやすいので、欧米や日本のサステナブルラインで求められます。"
+   },
+   {
+    "zh": "GOTS 连染料、助剂都管，对婴童装、敏感肌是卖点",
+    "en": "GOTS also controls dyes and chemicals, which is a selling point for baby wear and sensitive skin.",
+    "ja": "GOTSは染料や薬剤まで管理するので、ベビー服や敏感肌向けの訴求になります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比普通棉贵，常见贵 10%–30%（看支数和量）",
+    "en": "More expensive than regular cotton, often 10 to 30 percent more depending on count and volume.",
+    "ja": "普通の綿より高く、番手や量によりますが1〜3割ほど高いことが多いです。"
+   },
+   {
+    "zh": "要全链条认证和 TC，文件多、交期长；印度曾出过认证造假",
+    "en": "Needs certification and transaction certificates for the whole chain, which means more paperwork and longer lead times. There have been certification fraud cases in India.",
+    "ja": "全工程の認証とTCが必要で書類が多く納期も長くなります。インドでは認証の偽装事件もありました。"
+   }
+  ],
+  "care": {
+   "zh": "和普通棉一样；原色未漂白的更怕漂白剂，用中性洗剂。",
+   "en": "Same as regular cotton. Unbleached goods should avoid bleach, so use a neutral detergent.",
+   "ja": "普通の綿と同じです。未晒しのものは漂白剤を避け、中性洗剤を使います。"
+  },
+  "uses": {
+   "zh": "婴童装、内衣、T 恤、睡衣、毛巾、环保袋、品牌的可持续系列。",
+   "en": "Baby wear, underwear, T-shirts, pajamas, towels, tote bags and brands' sustainable lines.",
+   "ja": "ベビー服、肌着、Tシャツ、パジャマ、タオル、エコバッグ、ブランドのサステナブルライン。"
+  },
+  "factory": {
+   "zh": "工厂要有自己的 GOTS 或 OCS 认证（或在品牌的认证范围内）才能在成品上标有机。有机布和普通布要分区存放、单独开裁、裁片和余料都记账，盘点要对得上，审核会查物料平衡。GOTS 产品的辅料（线、标、印花浆）也有限制，别随便用普通的。",
+   "en": "The factory itself must hold GOTS or OCS certification, or be inside the brand's scope, before the product can be labeled organic. Store organic and regular fabric apart, cut them separately, and record cut parts and leftovers so the stock balances, because the audit checks the mass balance. GOTS products also limit trims such as thread, labels and print paste, so do not use ordinary ones.",
+   "ja": "製品にオーガニックと表示するには、工場自身がGOTSかOCSの認証を持つ（またはブランドの認証範囲に入る）必要があります。オーガニック生地と普通の生地は分けて保管し、別々に裁断し、裁片や残反も記録して在庫を合わせます。監査でマスバランスを確認されます。GOTS製品は縫い糸、ネーム、プリント糊などの副資材にも制限があるので、普通のものを使わないでください。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "海关不区分有机和普通，编码和普通棉相同：原棉 5201、纱 5205、梭织布 5208–5212、针织布 60 章，成衣归 61 / 62 章。",
+    "en": "Customs does not separate organic from regular cotton. The codes are the same: raw cotton 5201, yarn 5205, woven fabric 5208 to 5212, knit fabric chapter 60, and garments chapter 61 or 62.",
+    "ja": "税関はオーガニックと普通綿を区別せず、コードは同じです。原綿5201、糸5205、織物5208〜5212、編み地60類、衣類は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "有机棉纱、布：印度、土耳其、中国、孟加拉、巴基斯坦（OCS / GOTS 认证工厂多的国家）。",
+    "en": "Organic yarn and fabric come from India, Turkey, China, Bangladesh and Pakistan, the countries with many OCS and GOTS facilities.",
+    "ja": "オーガニック糸や生地はインド、トルコ、中国、バングラデシュ、パキスタンなど、OCSやGOTS認証工場が多い国から来ます。"
+   },
+   "importers": {
+    "zh": "需求最大的是欧洲（德国、北欧等，可持续采购要求严）、美国和日本；品牌承诺用「更可持续的棉」带动需求。",
+    "en": "Demand is highest in Europe, such as Germany and the Nordics with strict sustainable sourcing, then the US and Japan. Brand pledges to use more sustainable cotton drive demand.",
+    "ja": "需要が最も大きいのはドイツや北欧などサステナブル調達が厳しい欧州で、次にアメリカと日本です。ブランドのサステナブル綿の目標が需要を押し上げています。"
+   },
+   "how": {
+    "zh": "找有 GOTS 或 OCS 证书的纱厂、布厂，在 GOTS 官网数据库查证书有效期和范围。每批货要拿交易证书（TC）。日本有日本有机棉协会（JOCA）的认证体系可参考。出口美国同样受 UFLPA 约束。",
+    "en": "Find spinners and mills with GOTS or OCS certificates and check the validity and scope in the GOTS database. Get a transaction certificate for every shipment. In Japan, the Japan Organic Cotton Association, JOCA, also runs a certification scheme. Shipments to the US are still subject to UFLPA.",
+    "ja": "GOTSかOCS認証を持つ紡績・織布工場を探し、GOTSのデータベースで有効期限と範囲を確認します。出荷ごとに取引証明書を取ります。日本には日本オーガニックコットン協会（JOCA）の認証制度もあります。米国向けはUFLPAの対象です。"
+   },
+   "japan": {
+    "zh": "日本客户很认 GOTS，婴童装、内衣、无印良品类的生活杂货用得多。组成标签只能写「綿 100%」，「オーガニックコットン」要写在吊牌或标签的其它位置，并且要有认证支撑，不然有虚假表示风险。",
+    "en": "Japanese buyers trust GOTS, and organic cotton is common in baby wear, underwear and MUJI-style lifestyle goods. The composition label can only say cotton 100%. The words organic cotton go on the hang tag or elsewhere on the label, and must be backed by certification, or you risk a misleading claim.",
+    "ja": "日本の取引先はGOTSを重視し、ベビー服、肌着、無印良品のような生活雑貨でよく使われます。組成表示は「綿100%」としか書けず、「オーガニックコットン」は下げ札やラベルの別の場所に書き、認証の裏付けが必要です。ないと不当表示のリスクがあります。"
+   }
+  },
+  "jp_label": "綿",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价时确认证书",
+     "en": "Checking the certificate when quoting",
+     "ja": "見積もり時の認証確認"
+    },
+    "who": "buyer",
+    "en": "Is this yarn GOTS certified, and can you issue a transaction certificate for each shipment?",
+    "ja": "この糸はGOTS認証ですか。出荷ごとに取引証明書を発行できますか。",
+    "zh": "这款纱有 GOTS 认证吗？每批货都能开交易证书吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明分开管理",
+     "en": "Factory explaining segregation",
+     "ja": "工場が分別管理を説明"
+    },
+    "who": "factory",
+    "en": "We store the organic fabric in a separate area and record every cut panel for the mass balance.",
+    "ja": "オーガニック生地は別の場所に保管し、マスバランスのために裁片をすべて記録しています。",
+    "zh": "有机布我们单独放一个区，每片裁片都记账做物料平衡。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "hemp",
+   "linen"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange — Organic Cotton Market Report 2022",
+    "url": "https://textileexchange.org/knowledge-center/reports/organic-cotton-market-report-2022/"
+   },
+   {
+    "title": "Global Organic Textile Standard (GOTS)",
+    "url": "https://global-standard.org/"
+   },
+   {
+    "title": "日本オーガニックコットン協会（JOCA）",
+    "url": "https://joca.gr.jp/"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "trade.japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "supima-pima",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "匹马棉 / 苏比马棉（长绒棉）",
+   "en": "Pima / Supima cotton",
+   "ja": "ピマ綿・スーピマ綿（超長綿）"
+  },
+  "read": {
+   "zh": "pǐ mǎ mián / sū bǐ mǎ mián",
+   "en": "/ˈpiː.mə/ · /suːˈpiː.mə/",
+   "ja": "ピマめん / スーピマめん"
+  },
+  "aka": {
+   "zh": "超长绒棉（ELS）、海岛棉种；SUPIMA® 是美国苏比马协会的商标，只给 100% 美国产匹马棉用。秘鲁匹马、新疆长绒棉也是同一个棉种。",
+   "en": "Extra-long staple (ELS) cotton, Gossypium barbadense. SUPIMA® is the trademark of the Supima association and is only for 100% American-grown Pima. Peruvian Pima and Xinjiang long-staple are the same species.",
+   "ja": "超長綿（ELS）、海島綿系。SUPIMA®はアメリカのスーピマ協会の商標で、100%米国産ピマ綿にだけ使えます。ペルーピマや新疆長絨綿も同じ種です。"
+  },
+  "one": {
+   "zh": "纤维特别长的棉，纱更细更匀，布更顺滑、有光泽、不易起球。",
+   "en": "Cotton with extra-long fibers. The yarn is finer and more even, and the fabric is smoother, shinier and pills less.",
+   "ja": "繊維がとても長い綿です。糸が細く均一になり、生地はなめらかで光沢があり毛玉ができにくいです。"
+  },
+  "source": {
+   "zh": "海岛棉种，纤维长度一般在 35 毫米（约 1-3/8 英寸）以上，普通陆地棉约 25–30 毫米。美国的匹马棉主要种在西部（加州、亚利桑那等），用辊式轧花减少损伤，常纺 60 支以上的精梳纱。",
+   "en": "It is Gossypium barbadense, with fibers usually 35 millimeters, about 1 and 3/8 inches, or longer, compared with about 25 to 30 millimeters for upland cotton. American Pima grows mainly in the West, such as California and Arizona. It is roller-ginned to avoid damage and is often spun into combed yarn of 60s or finer.",
+   "ja": "海島綿系で、繊維長は一般に35ミリ（約1-3/8インチ）以上、アップランド綿は約25〜30ミリです。米国のピマは主にカリフォルニアやアリゾナなど西部で栽培され、繊維を傷めないようローラージンで繰綿し、60番手以上のコーマ糸によく使われます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "美国",
+     "en": "United States",
+     "ja": "アメリカ"
+    },
+    "note": {
+     "zh": "2025/26 年长绒棉预计 37.8 万包，主要在西部（USDA ERS）；只有这里的才能叫 SUPIMA",
+     "en": "About 378,000 bales of ELS cotton in 2025/26, mainly in the West (USDA ERS). Only this cotton can be called SUPIMA.",
+     "ja": "2025/26年度の超長綿は約37.8万俵で主に西部です（USDA ERS）。スーピマを名乗れるのはここの綿だけです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国（新疆）",
+     "en": "China (Xinjiang)",
+     "ja": "中国（新疆）"
+    },
+    "note": {
+     "zh": "新疆阿克苏等地产长绒棉，量大，出口美国受 UFLPA 限制",
+     "en": "Xinjiang, around Aksu, grows long-staple cotton in large volumes. Exports to the US are restricted by UFLPA.",
+     "ja": "新疆アクス周辺で長絨綿を多く生産します。米国向けはUFLPAの制限を受けます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "埃及",
+     "en": "Egypt",
+     "ja": "エジプト"
+    },
+    "note": {
+     "zh": "吉扎系列长绒棉，另见埃及棉条目",
+     "en": "Giza ELS varieties. See the Egyptian cotton entry.",
+     "ja": "ギザ系の超長綿です。エジプト綿の項目を参照してください。"
+    }
+   },
+   {
+    "country": {
+     "zh": "秘鲁、以色列、印度等",
+     "en": "Peru, Israel, India and others",
+     "ja": "ペルー・イスラエル・インドなど"
+    },
+    "note": {
+     "zh": "秘鲁匹马在南美针织业有名；量都较小",
+     "en": "Peruvian Pima is well known in South American knitwear. Volumes are small.",
+     "ja": "ペルーピマは南米のニット業界で有名ですが、量は少ないです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比普通棉更滑、更软、有垂感，摸起来接近丝光棉。",
+    "en": "Smoother, softer and more drapey than regular cotton, close to mercerized cotton.",
+    "ja": "普通の綿よりなめらかで柔らかく、落ち感があり、シルケット綿に近い手触りです。"
+   },
+   "look": {
+    "zh": "布面毛羽少、纹路干净，有柔和光泽，颜色更饱满。",
+    "en": "Less surface fuzz, a clean surface, a soft sheen and richer color.",
+    "ja": "毛羽が少なく表面がきれいで、柔らかな光沢があり、色がより鮮やかに出ます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "燃烧和普通棉一样，靠眼看分不出棉种。拆纱量纤维长度（手扯长度）有参考价值，正式要靠认证和溯源：SUPIMA 有授权许可和溯源检测，看授权证书与采购单据。",
+    "en": "It burns like regular cotton and you cannot see the species. Pulling fibers from the yarn to measure length gives a hint, but proof comes from certification and traceability. SUPIMA has a license program and traceability testing, so check the license and purchase documents.",
+    "ja": "燃焼は普通の綿と同じで、見た目では品種は分かりません。糸をほぐして繊維長を測ると参考になりますが、証明は認証と追跡です。スーピマにはライセンス制度と追跡検査があるので、ライセンス証と購買書類を確認します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "能纺细支纱，布更薄、更滑、更有光泽",
+    "en": "Can be spun into fine yarn, making fabric thinner, smoother and shinier.",
+    "ja": "細番手の糸が引けるので、生地が薄く、なめらかで光沢があります。"
+   },
+   {
+    "zh": "强度高、毛羽少，比普通棉耐穿、不易起球",
+    "en": "Strong with little fuzz, so it lasts longer and pills less than regular cotton.",
+    "ja": "強度が高く毛羽が少ないので、普通の綿より長持ちし毛玉ができにくいです。"
+   },
+   {
+    "zh": "「スーピマ」「超長綿」在日本是熟悉的卖点",
+    "en": "Supima and ELS cotton are familiar selling points in Japan.",
+    "ja": "「スーピマ」「超長綿」は日本で定着した訴求ポイントです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "贵，原棉价明显高于陆地棉",
+    "en": "Expensive. Raw fiber costs clearly more than upland cotton.",
+    "ja": "高価で、原綿価格はアップランド綿よりかなり高いです。"
+   },
+   {
+    "zh": "真假混用多，没有溯源很难证明",
+    "en": "Blending and false claims are common, and without traceability it is hard to prove.",
+    "ja": "混ぜ物や偽表示が多く、追跡なしでは証明が難しいです。"
+   }
+  ],
+  "care": {
+   "zh": "同普通棉，建议网袋、翻面、低温烘干或晾干，保持光泽。",
+   "en": "Same as regular cotton. Use a laundry net, wash inside out, and tumble dry low or line dry to keep the sheen.",
+   "ja": "普通の綿と同じです。ネットに入れ、裏返して洗い、低温乾燥か陰干しで光沢を保ちます。"
+  },
+  "uses": {
+   "zh": "高端 T 恤、细支衬衫、POLO 衫、内衣、床品、毛巾。",
+   "en": "Premium T-shirts, fine shirts, polos, underwear, bedding and towels.",
+   "ja": "高級Tシャツ、細番手シャツ、ポロシャツ、肌着、寝具、タオル。"
+  },
+  "factory": {
+   "zh": "布薄、表面滑，裁床要压好防止层间滑移；缝制用细针（如 9–11 号）和细线，针脚太密容易起皱（パッカリング）。吊牌写「SUPIMA」要有苏比马的授权（品牌或纱厂负责），工厂要留好纱、布的采购单据，被抽检时能拿出来。",
+   "en": "The fabric is thin and slippery, so hold the lay down well on the cutting table to stop layers shifting. Sew with fine needles, about size 9 to 11, and fine thread. Stitches that are too dense cause puckering. A SUPIMA hang tag needs a license from the Supima association, held by the brand or the spinner, and the factory should keep yarn and fabric purchase records in case of an audit.",
+   "ja": "生地が薄く滑りやすいので、延反時にしっかり押さえて層ずれを防ぎます。縫製は9〜11番程度の細い針と細い糸を使い、運針が細かすぎるとパッカリングが出ます。下げ札に「SUPIMA」と入れるにはスーピマ協会のライセンス（ブランドか紡績が取得）が必要で、工場は抜き取り検査に備えて糸と生地の購買記録を保管します。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "长绒棉原棉也在 5201（部分国家税则按纤维长度再细分子目），纱 5205、梭织布 5208–5212，成衣 61 / 62 章。",
+    "en": "ELS raw cotton is also 5201, and some national tariffs split subheadings by staple length. Yarn is 5205, woven fabric 5208 to 5212, and garments chapter 61 or 62.",
+    "ja": "超長綿の原綿も5201で、国によっては繊維長で細分します。糸は5205、織物は5208〜5212、衣類は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "美国（匹马原棉主要出口亚洲纺纱厂）、埃及、秘鲁；细支长绒棉纱主要来自日本、中国、印度、意大利等纱厂。",
+    "en": "The United States exports most Pima fiber to Asian spinners, plus Egypt and Peru. Fine ELS yarn comes from spinners in Japan, China, India and Italy.",
+    "ja": "米国はピマ原綿の多くをアジアの紡績に輸出し、エジプトやペルーも輸出します。細番手の超長綿糸は日本、中国、インド、イタリアなどの紡績から供給されます。"
+   },
+   "importers": {
+    "zh": "印度、中国、巴基斯坦、越南的高端纺纱厂进口原棉；成品需求在日本、美国、欧洲的中高端品牌。",
+    "en": "Premium spinners in India, China, Pakistan and Vietnam import the fiber. Finished-goods demand is from mid to high-end brands in Japan, the US and Europe.",
+    "ja": "インド、中国、パキスタン、ベトナムの高級紡績が原綿を輸入し、製品の需要は日本、米国、欧州の中高級ブランドです。"
+   },
+   "how": {
+    "zh": "找有 SUPIMA 授权的纱厂或布商，要授权证明和溯源文件；在 Supima 官网可以查授权商。展会：上海 Intertextile、东京 JFW（Japan Fashion Week）面料展。",
+    "en": "Find spinners or mills licensed by Supima and ask for the license and traceability documents. Licensees are listed on the Supima website. Fairs include Intertextile Shanghai and the JFW textile fair in Tokyo.",
+    "ja": "スーピマのライセンスを持つ紡績や生地商を探し、ライセンス証と追跡書類をもらいます。公式サイトでライセンシーを確認できます。展示会は上海インターテキスタイルや東京のJFWテキスタイルフェアです。"
+   },
+   "japan": {
+    "zh": "日本客户非常认「スーピマコットン」「超長綿」，UNIQLO 的 SUPIMA T 恤就是代表。标签组成只写「綿」，品种名写在吊牌上。日本纱厂（如细支纱）品质高，客户有时会指定日本纱。",
+    "en": "Japanese buyers strongly recognize Supima cotton and ELS cotton. UNIQLO's Supima T-shirt is a typical example. The composition label just says cotton, and the variety goes on the hang tag. Japanese spinners make high-quality fine yarn, and buyers sometimes specify Japanese yarn.",
+    "ja": "日本の取引先は「スーピマコットン」「超長綿」をよく知っていて、ユニクロのスーピマTシャツが代表例です。組成表示は「綿」だけで、品種名は下げ札に書きます。日本の紡績の細番手糸は品質が高く、指定されることもあります。"
+   }
+  },
+  "jp_label": "綿",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Quotation",
+     "ja": "見積もり"
+    },
+    "who": "buyer",
+    "en": "We need a sixty-count Supima jersey. Can your mill provide the Supima license?",
+    "ja": "60番手のスーピマ天竺が必要です。スーピマのライセンスを提示できますか。",
+    "zh": "我们要 60 支的苏比马汗布，你们能提供苏比马的授权吗？"
+   },
+   {
+    "scene": {
+     "zh": "缝制问题说明",
+     "en": "Explaining a sewing issue",
+     "ja": "縫製上の問題説明"
+    },
+    "who": "factory",
+    "en": "The fabric is very thin, so we changed to a size nine needle to stop the puckering.",
+    "ja": "生地がとても薄いので、パッカリングを防ぐため9番針に替えました。",
+    "zh": "布很薄，为了不起皱我们换成了 9 号针。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "egyptian-giza",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "USDA ERS — Cotton and Wool Outlook (CWS-25k, Dec 2025)",
+    "url": "https://www.ers.usda.gov/topics/crops/cotton-and-wool/market-outlook"
+   },
+   {
+    "title": "SUPIMA — official site",
+    "url": "https://supima.com/"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "egyptian-giza",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "埃及棉（吉扎长绒棉）",
+   "en": "Egyptian cotton (Giza)",
+   "ja": "エジプト綿（ギザ綿）"
+  },
+  "read": {
+   "zh": "āi jí mián / jí zā",
+   "en": "/ɪˈdʒɪp.ʃən ˈkɒt.ən/ · /ˈɡiː.zə/",
+   "ja": "エジプトめん / ギザめん"
+  },
+  "aka": {
+   "zh": "Giza 45、Giza 87、Giza 92、Giza 96 等品种编号（数字是品种，不是支数）；Egyptian Cotton™ 是注册商标，由埃及棉协会（CEA）管理授权",
+   "en": "Variety numbers such as Giza 45, 87, 92 and 96. The number is the variety, not the yarn count. Egyptian Cotton™ is a registered trademark licensed by the Cotton Egypt Association (CEA).",
+   "ja": "ギザ45、87、92、96などの品種番号があります（数字は品種で、番手ではありません）。Egyptian Cotton™は登録商標で、エジプト綿協会（CEA）がライセンスを管理しています。"
+  },
+  "one": {
+   "zh": "埃及尼罗河三角洲种的长绒棉，用来纺高支纱，做高档衬衫和床品。",
+   "en": "Extra-long staple cotton from Egypt's Nile Delta, spun into fine yarn for luxury shirts and bedding.",
+   "ja": "エジプトのナイルデルタで育つ超長綿で、細番手の糸にして高級シャツや寝具に使います。"
+  },
+  "source": {
+   "zh": "和匹马棉同属海岛棉，埃及约有十来个品种，分超长绒、长绒和中短绒三类。超长绒的吉扎品种手工采摘较多，纤维细长有光泽，纺 80–100 支以上的精梳纱，做细平布（ブロード）、府绸。",
+   "en": "Like Pima it is Gossypium barbadense. Egypt grows about ten varieties in three classes: extra-long staple, long staple, and medium-short staple. ELS Giza varieties are largely hand-picked. The fiber is fine, long and lustrous, and is spun into combed yarn of 80s to 100s or finer for broadcloth and poplin.",
+   "ja": "ピマ綿と同じ海島綿系で、エジプトには超長綿・長綿・中短綿の3区分で約10品種があります。超長綿のギザ系は手摘みが多く、細く長く光沢のある繊維で、80〜100番手以上のコーマ糸にしてブロードやポプリンを織ります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "埃及",
+     "en": "Egypt",
+     "ja": "エジプト"
+    },
+    "note": {
+     "zh": "唯一产地，主要在尼罗河三角洲；只有埃及种植的棉才能用 Egyptian Cotton 商标（CEA）",
+     "en": "The only origin, mainly the Nile Delta. Only cotton grown in Egypt may use the Egyptian Cotton trademark (CEA).",
+     "ja": "唯一の産地で、主にナイルデルタです。エジプトで栽培された綿だけがEgyptian Cotton商標を使えます（CEA）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "（参考）苏丹",
+     "en": "(Reference) Sudan",
+     "ja": "（参考）スーダン"
+    },
+    "note": {
+     "zh": "也种海岛棉，但不能叫埃及棉",
+     "en": "Also grows barbadense cotton, but it cannot be called Egyptian cotton.",
+     "ja": "海島綿も栽培しますが、エジプト綿とは呼べません。"
+    }
+   },
+   {
+    "country": {
+     "zh": "（加工地）印度、巴基斯坦、意大利、日本",
+     "en": "(Processing) India, Pakistan, Italy, Japan",
+     "ja": "（加工地）インド・パキスタン・イタリア・日本"
+    },
+    "note": {
+     "zh": "埃及原棉大多出口到这些国家的纱厂纺成高支纱",
+     "en": "Most Egyptian raw cotton is exported to spinners in these countries for fine yarn.",
+     "ja": "エジプト原綿の多くはこれらの国の紡績に輸出され、細番手糸になります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常顺滑、细腻，薄而有身骨，比普通棉衬衫布凉爽。",
+    "en": "Very smooth and fine, thin yet with body, and cooler than ordinary cotton shirting.",
+    "ja": "とてもなめらかで繊細、薄くてもハリがあり、普通の綿シャツ地より涼しい手触りです。"
+   },
+   "look": {
+    "zh": "布面细密、几乎没有毛羽，丝般光泽；高支府绸对着光看纱很匀。",
+    "en": "A dense surface with almost no fuzz and a silky luster. Hold fine poplin up to the light and the yarn looks very even.",
+    "ja": "目が詰まり毛羽がほとんどなく、絹のような光沢があります。細番手ポプリンを光にかざすと糸がとても均一です。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "物理方法分不出产地。正式证明靠 CEA 授权证书和 DNA 检测（CEA 委托 Bureau Veritas 做，可以抽查纱、布、成品）。",
+    "en": "Physical tests cannot show the origin. Proof comes from the CEA license and DNA testing, which CEA runs with Bureau Veritas on yarn, fabric or finished goods.",
+    "ja": "物理試験では産地は分かりません。証明はCEAのライセンス証とDNA検査で、CEAがビューローベリタスと糸・生地・製品を検査します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 2,
+   "price": 5
+  },
+  "pros": [
+   {
+    "zh": "能纺 100 支以上，衬衫布又薄又挺又有光泽",
+    "en": "Can be spun beyond 100s, making shirting thin, crisp and lustrous.",
+    "ja": "100番手以上も引けるので、シャツ地が薄くハリと光沢があります。"
+   },
+   {
+    "zh": "「ギザ」「エジプト綿」在日本高端衬衫里是熟悉的卖点",
+    "en": "Giza and Egyptian cotton are familiar selling points for premium shirts in Japan.",
+    "ja": "「ギザ」「エジプト綿」は日本の高級シャツで定着した訴求です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "贵，而且 Giza 45 这类顶级品种产量很少",
+    "en": "Expensive, and top varieties like Giza 45 are produced in very small amounts.",
+    "ja": "高価で、ギザ45のような最高級品種は生産量がごくわずかです。"
+   },
+   {
+    "zh": "冒充多：2016 年美国 Target 就因供应商的「埃及棉」床品造假而下架",
+    "en": "Fakes are common. In 2016 Target in the US pulled bedding after its supplier's Egyptian cotton claim was found false.",
+    "ja": "偽物が多く、2016年には米ターゲットが仕入先の「エジプト綿」寝具の偽装で販売を中止しました。"
+   }
+  ],
+  "care": {
+   "zh": "衬衫类 30–40°C 洗，网袋，不要高温烘干；趁半干熨烫效果最好。",
+   "en": "Wash shirts at 30 to 40°C in a net, and do not tumble dry hot. Iron while still slightly damp for the best result.",
+   "ja": "シャツは30〜40°Cでネットに入れて洗い、高温の乾燥機は避けます。半乾きでアイロンをかけるのが一番きれいです。"
+  },
+  "uses": {
+   "zh": "高档衬衫（ブロード、ポプリン）、床单被套、高端毛巾、细支 T 恤。",
+   "en": "Premium shirts in broadcloth or poplin, sheets and duvet covers, luxury towels and fine T-shirts.",
+   "ja": "高級シャツ（ブロード・ポプリン）、シーツ・カバー類、高級タオル、細番手Tシャツ。"
+  },
+  "factory": {
+   "zh": "高支薄布容易缝皱，用 9–11 号细针、60 支以上细线，针距调到每 3 厘米 14–16 针左右（按客户要求），面线张力调松。熨烫温度过高会发黄，用垫布。要标「埃及棉」或用商标，品牌和供应链要有 CEA 授权，工厂留好纱、布的发票和证书，被做 DNA 抽检时能对得上。",
+   "en": "Fine thin fabric puckers easily. Use size 9 to 11 needles and fine thread of 60s or finer, set about 14 to 16 stitches per 3 centimeters as the buyer specifies, and loosen the top thread tension. Too much iron heat turns it yellow, so use a pressing cloth. To claim Egyptian cotton or use the logo, the brand and supply chain need a CEA license, and the factory should keep yarn and fabric invoices and certificates so they match a DNA spot check.",
+   "ja": "細番手の薄地は縫いじわが出やすいので、9〜11番の細い針と60番以上の細い糸を使い、運針は客先指示に合わせて3センチ14〜16針程度にし、上糸張力を緩めます。アイロン温度が高すぎると黄変するので当て布をします。「エジプト綿」の表示やロゴ使用にはブランドとサプライチェーンのCEAライセンスが必要で、工場はDNA抜き取り検査に合うよう糸と生地の請求書と証明書を保管します。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "原棉 5201（各国税则常按纤维长度细分，如 1-3/8 英寸以上），纱 5205，梭织布 5208（每平米 200 克以下）/ 5209，成衣 61 / 62 章。",
+    "en": "Raw cotton is 5201, and national tariffs often split by staple length, such as 1 and 3/8 inches or more. Yarn is 5205, woven fabric is 5208 at 200 grams per square meter or less, or 5209. Garments are chapter 61 or 62.",
+    "ja": "原綿は5201で、各国の税表では1-3/8インチ以上など繊維長で細分されることが多いです。糸は5205、織物は5208（1平方メートル200グラム以下）か5209、衣類は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "原棉：埃及。吉扎高支纱和衬衫布：意大利、日本、印度、巴基斯坦、中国的高端纱厂和织厂。",
+    "en": "Raw fiber comes from Egypt. Fine Giza yarn and shirting come from premium spinners and weavers in Italy, Japan, India, Pakistan and China.",
+    "ja": "原綿はエジプトです。ギザの細番手糸やシャツ地はイタリア、日本、インド、パキスタン、中国の高級紡績・織布が供給します。"
+   },
+   "importers": {
+    "zh": "印度、巴基斯坦、中国、孟加拉的纺纱厂买原棉；成品需求在欧美日的高档衬衫、酒店床品。",
+    "en": "Spinners in India, Pakistan, China and Bangladesh buy the fiber. Finished-goods demand is in premium shirts and hotel bedding in Europe, the US and Japan.",
+    "ja": "インド、パキスタン、中国、バングラデシュの紡績が原綿を買い、製品の需要は欧米と日本の高級シャツやホテル寝具です。"
+   },
+   "how": {
+    "zh": "找有 CEA 授权的纱厂、布厂（CEA 官网可查），合同写清品种（Giza 几号）、支数和比例；每批要授权证明，必要时委托 DNA 检测。展会：Première Vision（巴黎）、上海 Intertextile、Heimtextil（家纺）。",
+    "en": "Find CEA-licensed spinners and mills, listed on the CEA website. Write the variety number, yarn count and percentage in the contract. Get license proof for every lot and order DNA testing if needed. Fairs include Première Vision Paris, Intertextile Shanghai and Heimtextil for home textiles.",
+    "ja": "CEAのライセンスを持つ紡績・織布をCEAサイトで探し、契約に品種番号・番手・混率を明記します。ロットごとにライセンス証を取り、必要ならDNA検査を依頼します。展示会はプルミエール・ヴィジョン（パリ）、上海インターテキスタイル、ハイムテキスタイル（ホームテキスタイル）です。"
+   },
+   "japan": {
+    "zh": "日本衬衫品牌、百货的定制衬衫常用「ギザ45」「ギザ87」等名字做卖点；组成标签只写「綿」，品种名写吊牌。客户会要 CEA 授权和纱厂证明。",
+    "en": "Japanese shirt brands and department-store made-to-order shirts often sell on names like Giza 45 or Giza 87. The composition label only says cotton, and the variety goes on the hang tag. Buyers will ask for the CEA license and spinner documents.",
+    "ja": "日本のシャツブランドや百貨店のオーダーシャツは「ギザ45」「ギザ87」などの名前を訴求に使います。組成表示は「綿」だけで、品種名は下げ札に書きます。CEAライセンスと紡績の証明を求められます。"
+   }
+  },
+  "jp_label": "綿",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价、确认品种",
+     "en": "Confirming the variety",
+     "ja": "品種の確認"
+    },
+    "who": "buyer",
+    "en": "Is this broadcloth woven from Giza 87, and can you show the Egyptian Cotton license?",
+    "ja": "このブロードはギザ87で織られていますか。エジプト綿のライセンスを見せていただけますか。",
+    "zh": "这块细平布是 Giza 87 织的吗？能给我们看埃及棉的授权吗？"
+   },
+   {
+    "scene": {
+     "zh": "验货发现缝皱",
+     "en": "Puckering found at inspection",
+     "ja": "検品で縫いじわ"
+    },
+    "who": "buyer",
+    "en": "The side seams are puckered. Please lower the thread tension and use a finer needle.",
+    "ja": "脇の縫い目にパッカリングが出ています。糸調子を緩めて、細い針に替えてください。",
+    "zh": "侧缝有缝皱，请把线张力调松，换细一点的针。"
+   }
+  ],
+  "pair": [
+   "supima-pima",
+   "cotton",
+   "linen"
+  ],
+  "sources": [
+   {
+    "title": "WIPO — Cotton from the Land of the Pharaohs (Cotton Egypt Association)",
+    "url": "https://www.wipo.int/web/ip-advantage/w/stories/cotton-from-the-land-of-the-pharaos"
+   },
+   {
+    "title": "Cotton Egypt Association",
+    "url": "https://www.cottonegyptassociation.com/"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers",
+   "cons"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "linen",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "亚麻",
+   "en": "Linen (flax)",
+   "ja": "麻（リネン・亜麻）"
+  },
+  "read": {
+   "zh": "yà má",
+   "en": "/ˈlɪn.ɪn/ · /flæks/",
+   "ja": "あま / リネン"
+  },
+  "aka": {
+   "zh": "亚麻布、linen；植物叫 flax（亚麻）。欧洲认证有 European Flax®、Masters of Linen®。国内说的「麻」多数是亚麻，也可能是苎麻，要问清楚",
+   "en": "Linen is the fabric, flax is the plant. European certifications include European Flax® and Masters of Linen®. In China, 麻 often means linen but can mean ramie, so ask.",
+   "ja": "リネンは布、フラックスは植物の名前です。欧州の認証にEuropean Flax®とMasters of Linen®があります。中国で「麻」と言うと多くはリネンですが、ラミーのこともあるので確認します。"
+  },
+  "one": {
+   "zh": "亚麻茎里的韧皮纤维，凉爽、吸湿快干、越洗越软，但很容易皱。",
+   "en": "Bast fiber from the flax stem. Cool, absorbs and releases moisture fast, gets softer with washing, but wrinkles very easily.",
+   "ja": "亜麻の茎から取れる靭皮繊維です。涼しく、吸湿・速乾性があり、洗うほど柔らかくなりますが、とてもシワになりやすいです。"
+  },
+  "source": {
+   "zh": "亚麻拔起后铺在田里「雨露沤麻」（让微生物分解胶质），再打麻（scutching）分出长纤维和短纤维（短麻）。长麻走湿纺纺细纱，织衬衫、裤料；短麻纺粗纱。欧洲主要种植，纺纱织布大多在中国。",
+   "en": "Flax is pulled and left in the field for dew retting, where microbes break down the gum. Scutching then separates long fiber from short tow. Long fiber is wet-spun into fine yarn for shirting and trousers, while tow makes coarser yarn. It is mostly grown in Europe and mostly spun and woven in China.",
+   "ja": "亜麻は引き抜いて畑に広げ、露浸け（微生物でペクチンを分解）します。その後スカッチングで長繊維と短繊維（トウ）に分けます。長繊維は湿式紡績で細い糸にしてシャツ地やパンツ地に、トウは太い糸にします。栽培は主に欧州、紡績と製織は主に中国です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "法国",
+     "en": "France",
+     "ja": "フランス"
+    },
+    "note": {
+     "zh": "最大产地；2024 年亚麻播种面积约 16.2 万公顷（欧洲亚麻·大麻联盟）",
+     "en": "The largest producer. About 162,000 hectares of flax were sown in 2024 (Alliance for European Flax-Linen & Hemp).",
+     "ja": "最大の産地で、2024年の作付面積は約16.2万ヘクタールです（欧州亜麻・麻連盟）。"
+    }
+   },
+   {
+    "country": {
+     "zh": "比利时",
+     "en": "Belgium",
+     "ja": "ベルギー"
+    },
+    "note": {
+     "zh": "约 2 万公顷；和法国、荷兰合计占全球长麻纤维约四分之三",
+     "en": "About 20,000 hectares. With France and the Netherlands, about three quarters of the world's long flax fiber.",
+     "ja": "約2万ヘクタールで、フランス・オランダと合わせて世界の長繊維の約4分の3を占めます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "荷兰",
+     "en": "Netherlands",
+     "ja": "オランダ"
+    },
+    "note": {
+     "zh": "约 3600 公顷",
+     "en": "About 3,600 hectares.",
+     "ja": "約3,600ヘクタールです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "白俄罗斯、俄罗斯、中国（黑龙江）等",
+     "en": "Belarus, Russia, China (Heilongjiang) and others",
+     "ja": "ベラルーシ・ロシア・中国（黒竜江）など"
+    },
+    "note": {
+     "zh": "也种亚麻，品质和量都不如西欧",
+     "en": "Also grow flax, but quality and volume are below Western Europe.",
+     "ja": "亜麻を栽培していますが、品質も量も西欧には及びません。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "凉、硬挺、有点粗；攥一下松开皱痕很深，洗过的亚麻更软。",
+    "en": "Cool, crisp and a little rough. Squeeze it and deep creases stay. Washed linen is softer.",
+    "ja": "ひんやりしてハリがあり、少しざらつきます。握るとくっきりシワが残ります。洗いをかけたリネンは柔らかいです。"
+   },
+   "look": {
+    "zh": "布面有粗细不匀的竹节（スラブ）和小疙瘩，是天然特征；有自然的哑光光泽，颜色常带灰米色（原色叫「生成り」）。",
+    "en": "The surface has uneven slubs and small knots, which are natural. It has a soft natural luster, and the undyed color is grayish beige.",
+    "ja": "糸の太さにムラ（スラブ）や小さな節があり、これは天然の特徴です。自然な鈍い光沢があり、生成りは灰色がかったベージュです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "拆一根纱看，纤维长、有竹节；显微镜下纤维有横向的「节」（像竹子）。水滴吸得很快，湿了强度反而变高。要区分亚麻和苎麻、汉麻，靠送检（显微镜看截面），手感很难分。",
+    "en": "Pull a yarn and you see long fibers with slubs. Under a microscope the fibers have cross-marks like bamboo nodes. Water soaks in quickly, and it gets stronger when wet. To tell linen from ramie or hemp, send it to a lab for a cross-section check. Touch alone is not reliable.",
+    "ja": "糸をほぐすと繊維が長くスラブがあります。顕微鏡では竹の節のような横線が見えます。水はすぐ吸い、濡れると強度が上がります。ラミーやヘンプとの区別は検査機関で断面を見る必要があり、手触りだけでは困難です。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 5,
+   "warmth": 1,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 5,
+   "durable": 4,
+   "shrink": 2,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "夏天最凉快，吸汗、干得快",
+    "en": "The coolest summer fiber. Absorbs sweat and dries fast.",
+    "ja": "夏に一番涼しく、汗を吸ってすぐ乾きます。"
+   },
+   {
+    "zh": "结实、不起球，越洗越软",
+    "en": "Strong, does not pill, and gets softer with each wash.",
+    "ja": "丈夫で毛玉ができず、洗うほど柔らかくなります。"
+   },
+   {
+    "zh": "「天然、高级、慢生活」形象，日本很吃这一套",
+    "en": "Has a natural, upscale, slow-living image that sells well in Japan.",
+    "ja": "ナチュラルで上質、ていねいな暮らしのイメージがあり、日本でとても人気です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "非常容易皱，一坐就皱",
+    "en": "Wrinkles very easily, even just from sitting.",
+    "ja": "とてもシワになりやすく、座るだけでシワが入ります。"
+   },
+   {
+    "zh": "缩水明显，没水洗过的布洗后缩得多",
+    "en": "Shrinks noticeably, especially fabric that was not pre-washed.",
+    "ja": "縮みやすく、洗い加工していない生地は特に縮みます。"
+   },
+   {
+    "zh": "折痕处容易磨白、磨破；弹性差",
+    "en": "Fold lines wear white and can break. Very little stretch.",
+    "ja": "折り目が白く擦れたり切れたりしやすく、伸縮性がほとんどありません。"
+   }
+  ],
+  "care": {
+   "zh": "30–40°C 轻柔洗，深色单独洗；不要拧太狠，抖开晾干；半干时中高温熨烫。洗涤剂别用含荧光增白剂的（原色、浅色会变白发蓝）。",
+   "en": "Wash gently at 30 to 40°C and wash dark colors separately. Do not wring hard. Shake out and line dry, then iron at medium-high heat while slightly damp. Avoid detergent with optical brighteners, which can change natural and pale colors.",
+   "ja": "30〜40°Cでやさしく洗い、濃色は分けて洗います。強く絞らず、振ってシワを伸ばして干し、半乾きで中高温のアイロンをかけます。生成りや淡色は蛍光増白剤入りの洗剤で色が変わるので避けます。"
+  },
+  "uses": {
+   "zh": "夏季衬衫、裤子、连衣裙、西装外套（夏季）、围裙、桌布、床品。",
+   "en": "Summer shirts, trousers, dresses, summer jackets, aprons, table linen and bedding.",
+   "ja": "夏のシャツ、パンツ、ワンピース、サマージャケット、エプロン、テーブルリネン、寝具。"
+  },
+  "factory": {
+   "zh": "先问布是否已经水洗（ワッシャー加工），未水洗的缩率常在 3% 以上，要先预缩或成衣后洗。亚麻布纱容易滑移，袖窿、裆缝受力处要做缝口滑移测试（JIS L 1096），缝份留够、用合适针距。熨烫高温会出极光（テカリ），用垫布；竹节和粗细不匀是天然特征，要在合同里写明不算疵点。裁剪前布要回缩、放平，纬斜要先整理。",
+   "en": "Ask whether the fabric is already washed. Unwashed linen often shrinks 3% or more, so pre-shrink it or garment-wash after sewing. Linen yarns slip easily, so test seam slippage to JIS L 1096 at stress points such as the armhole and crotch, leave enough seam allowance and use the right stitch length. High iron heat leaves shine marks, so use a pressing cloth. Slubs and uneven yarn are natural, so write in the contract that they are not defects. Let the fabric relax and lie flat before cutting, and correct bowed or skewed weft first.",
+   "ja": "まず生地がワッシャー加工済みか確認します。未洗いのリネンは3%以上縮むことが多いので、防縮するか製品洗いにします。リネンは糸がずれやすいので、袖ぐりや股など負荷がかかる部分は縫い目滑脱試験（JIS L 1096）をし、縫い代を十分とり適切な運針にします。高温のアイロンはテカリが出るので当て布をします。スラブや糸ムラは天然の特徴なので、契約で欠点としないことを明記します。裁断前に放反して平らにし、地の目の斜行を直します。"
+  },
+  "hs": {
+   "code": "5309",
+   "note": {
+    "zh": "亚麻原料 5301，亚麻纱 5306，亚麻梭织布 5309（含亚麻 85% 以上为 5309.1x，以下为 5309.2x）；针织布 60 章；成衣按主要成分归 61 / 62 章。",
+    "en": "Raw flax is 5301, flax yarn is 5306, and woven flax fabric is 5309, split into 85% or more flax and less than 85%. Knit fabric is chapter 60, and garments are chapter 61 or 62 by main fiber.",
+    "ja": "亜麻原料は5301、亜麻糸は5306、亜麻織物は5309で、亜麻85%以上かそれ未満で分かれます。編み地は60類、衣類は主な素材で61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "亚麻原料：法国、比利时（大部分出口中国纺纱）。亚麻纱、亚麻布：中国最大，其次立陶宛、意大利、白俄罗斯等。",
+    "en": "Raw flax comes from France and Belgium, and most of it goes to China for spinning. China is the largest exporter of linen yarn and fabric, followed by Lithuania, Italy, Belarus and others.",
+    "ja": "亜麻原料はフランスとベルギーで、多くは中国に輸出され紡績されます。リネン糸と生地は中国が最大で、リトアニア、イタリア、ベラルーシなどが続きます。"
+   },
+   "importers": {
+    "zh": "原料最大买家是中国；亚麻成衣和家纺的需求在欧洲、美国、日本，夏季和度假风商品。",
+    "en": "China is the biggest buyer of raw flax. Demand for linen garments and home textiles is in Europe, the US and Japan, for summer and resort goods.",
+    "ja": "原料の最大の買い手は中国です。リネン衣料やホームテキスタイルの需要は欧州、米国、日本で、夏物やリゾート向けです。"
+   },
+   "how": {
+    "zh": "国内亚麻布找浙江绍兴（柯桥）、黑龙江、江苏等产区布商；要欧洲原料就要 European Flax® 或 Masters of Linen® 认证和溯源。证书常配 OEKO-TEX。展会：上海 Intertextile、巴黎 Première Vision。",
+    "en": "In China, look for linen mills around Shaoxing Keqiao in Zhejiang, Heilongjiang and Jiangsu. For European fiber, ask for European Flax® or Masters of Linen® certification and traceability, usually along with OEKO-TEX. Fairs include Intertextile Shanghai and Première Vision Paris.",
+    "ja": "中国では浙江省紹興（柯橋）、黒竜江、江蘇などのリネン生地商を探します。欧州産原料ならEuropean Flax®かMasters of Linen®の認証と追跡を求め、通常OEKO-TEXも付けます。展示会は上海インターテキスタイルとパリのプルミエール・ヴィジョンです。"
+   },
+   "japan": {
+    "zh": "日本对亚麻需求稳定，春夏的衬衫、连衣裙、生活杂货很多（像 fog linen work、无印良品）。客户常指定「フレンチリネン」「ベルギーリネン」，会要产地证明；组成标签可以写「麻」「亜麻」或「リネン」。",
+    "en": "Japan has steady demand for linen, with many spring-summer shirts, dresses and lifestyle goods, such as fog linen work and MUJI. Buyers often ask for French or Belgian linen and want proof of origin. The composition label may say 麻, 亜麻 or リネン.",
+    "ja": "日本ではリネンの需要が安定していて、春夏のシャツ、ワンピース、生活雑貨（fog linen workや無印良品など）が多いです。「フレンチリネン」「ベルギーリネン」の指定が多く、産地証明を求められます。組成表示は「麻」「亜麻」「リネン」のどれでも使えます。"
+   }
+  },
+  "jp_label": "麻（または「亜麻」「リネン」）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价指定产地",
+     "en": "Specifying origin when quoting",
+     "ja": "産地を指定した見積もり"
+    },
+    "who": "buyer",
+    "en": "We want French linen with a washer finish. Can you provide the European Flax certificate?",
+    "ja": "ワッシャー加工のフレンチリネンが欲しいです。ヨーロピアンフラックスの証明書を出せますか。",
+    "zh": "我们要做过水洗的法国亚麻，能提供 European Flax 证书吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂解释竹节",
+     "en": "Factory explaining slubs",
+     "ja": "工場がスラブを説明"
+    },
+    "who": "factory",
+    "en": "These slubs are a natural feature of linen, not a weaving defect.",
+    "ja": "このスラブはリネンの天然の特徴で、織りキズではありません。",
+    "zh": "这些竹节是亚麻的天然特征，不是织疵。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉缝口开裂",
+     "en": "Complaint about seam slippage",
+     "ja": "縫い目滑脱のクレーム"
+    },
+    "who": "buyer",
+    "en": "The back seam of the trousers is pulling apart. Please run a seam slippage test and add more seam allowance.",
+    "ja": "パンツの後ろ股の縫い目が開いています。縫い目滑脱試験をして、縫い代を増やしてください。",
+    "zh": "裤子后裆缝被拉开了，请做缝口滑移测试，缝份再留多一点。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "ramie",
+   "hemp",
+   "viscose-rayon"
+  ],
+  "sources": [
+   {
+    "title": "Alliance for European Flax-Linen & Hemp — Economic Observatory 2024",
+    "url": "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory/2024-flax-hemp-market-figures"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "trade.exporters",
+   "trade.importers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "ramie",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "苎麻",
+   "en": "Ramie",
+   "ja": "苧麻（ラミー）"
+  },
+  "read": {
+   "zh": "zhù má",
+   "en": "/ˈræm.i/",
+   "ja": "ちょま / ラミー"
+  },
+  "aka": {
+   "zh": "中国草、白苎麻；日本传统叫「からむし」。国内说的「棉麻」很多是棉 + 苎麻",
+   "en": "China grass. In Japan it is traditionally called karamushi. Many Chinese fabrics sold as 棉麻 are cotton and ramie.",
+   "ja": "チャイナグラス。日本では古くから「からむし」と呼ばれます。中国の「棉麻」生地は綿とラミーの混紡が多いです。"
+  },
+  "one": {
+   "zh": "苎麻茎皮的纤维，又白又亮、很结实，凉爽但发硬、扎皮肤。",
+   "en": "Fiber from the ramie stem bark. White, shiny and very strong. Cool but stiff and a little prickly.",
+   "ja": "苧麻の茎の皮から取れる繊維です。白く光沢があり、とても丈夫です。涼しいですが硬く、少しチクチクします。"
+  },
+  "source": {
+   "zh": "苎麻是多年生植物，一年能收 2–3 次。剥下茎皮刮成「原麻」，原麻胶质很多，要用化学「脱胶」（碱煮）才能纺纱。纤维是天然纤维里最长的之一，单纤维可达十几厘米。",
+   "en": "Ramie is a perennial and can be cut two or three times a year. The stem bark is stripped and scraped into raw ramie. It has a lot of gum, so it must be chemically degummed by alkali boiling before spinning. Its single fibers are among the longest natural fibers, often over ten centimeters.",
+   "ja": "苧麻は多年草で、年に2〜3回収穫できます。茎の皮をはいで原麻にしますが、ガム質が多いのでアルカリで煮る化学的な脱ガムが必要です。単繊維は天然繊維でも最も長い部類で、10センチを超えることもあります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "绝对主产地，湖南、四川、湖北、江西等；种植面积占全球九成以上的说法常见，但缺一手统计",
+     "en": "By far the main producer, in Hunan, Sichuan, Hubei and Jiangxi. It is often said to have over 90% of the world's ramie area, but primary statistics are lacking.",
+     "ja": "圧倒的な主産地で、湖南、四川、湖北、江西などです。世界の作付面積の9割以上とよく言われますが、一次統計は確認できていません。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴西",
+     "en": "Brazil",
+     "ja": "ブラジル"
+    },
+    "note": {
+     "zh": "有一定产量",
+     "en": "Some production.",
+     "ja": "一定の生産があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "菲律宾、老挝、印度等",
+     "en": "Philippines, Laos, India and others",
+     "ja": "フィリピン・ラオス・インドなど"
+    },
+    "note": {
+     "zh": "小量",
+     "en": "Small amounts.",
+     "ja": "少量です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本（传统工艺）",
+     "en": "Japan (traditional crafts)",
+     "ja": "日本（伝統工芸）"
+    },
+    "note": {
+     "zh": "福岛昭和村种植「からむし」，用于新潟的越后上布、小千谷缩（联合国非遗），量极小",
+     "en": "Showa Village in Fukushima grows karamushi for Echigo-jofu and Ojiya-chijimi in Niigata, listed by UNESCO. The volume is tiny.",
+     "ja": "福島県昭和村で「からむし」を栽培し、新潟の越後上布・小千谷縮（ユネスコ無形文化遺産）に使われます。量はごくわずかです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "硬挺、冰凉、滑，比亚麻更硬，贴身会有点扎。",
+    "en": "Crisp, cool and smooth, stiffer than linen, and a bit prickly against skin.",
+    "ja": "ハリがあり、ひんやりとなめらかで、リネンより硬く、肌に当たると少しチクチクします。"
+   },
+   "look": {
+    "zh": "比亚麻更白、更有丝光，竹节较少；布面有细小硬毛羽。",
+    "en": "Whiter and shinier than linen with fewer slubs, and small stiff hairs on the surface.",
+    "ja": "リネンより白く光沢があり、スラブは少なめで、表面に細く硬い毛羽があります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "显微镜下纤维很宽、有节和纵向条纹，横截面扁椭圆、中间有空腔；和亚麻要送检才能分清。折起来用力压，折痕处容易断（伸长率低）。",
+    "en": "Under a microscope the fibers are wide with nodes and lengthwise streaks, and the cross-section is a flat oval with a hollow center. A lab test is needed to separate it from linen. Fold it and press hard and the fold tends to break because it hardly stretches.",
+    "ja": "顕微鏡では繊維が太く、節と縦の筋があり、断面は中空のある扁平な楕円形です。リネンとの区別は検査が必要です。強く折ると伸びが少ないため折り目で切れやすいです。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 4,
+   "warmth": 1,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "强度很高，湿了更强",
+    "en": "Very strong, and stronger when wet.",
+    "ja": "強度が非常に高く、濡れるとさらに強くなります。"
+   },
+   {
+    "zh": "凉爽、干得快，光泽好、染色鲜亮",
+    "en": "Cool and quick-drying, with good luster and bright colors.",
+    "ja": "涼しく速乾で、光沢があり発色も鮮やかです。"
+   },
+   {
+    "zh": "比亚麻便宜，常和棉混纺做夏季衬衫、针织",
+    "en": "Cheaper than linen and often blended with cotton for summer shirts and knits.",
+    "ja": "リネンより安く、綿と混紡して夏のシャツやニットによく使われます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "硬、扎，敏感皮肤不舒服",
+    "en": "Stiff and prickly, uncomfortable for sensitive skin.",
+    "ja": "硬くチクチクするので、敏感肌には向きません。"
+   },
+   {
+    "zh": "很容易皱，折痕处易断",
+    "en": "Wrinkles very easily and breaks along sharp folds.",
+    "ja": "とてもシワになりやすく、折り目で切れやすいです。"
+   },
+   {
+    "zh": "弹性差，针织品洗后容易变形",
+    "en": "Little elasticity, so knits lose shape after washing.",
+    "ja": "弾力が乏しく、ニットは洗うと型崩れしやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "和亚麻一样轻柔水洗，避免长时间折叠存放（折痕会断）；挂着晾干，中高温熨烫。",
+   "en": "Wash gently like linen. Avoid storing it folded for a long time because fold lines can break. Hang to dry and iron at medium-high heat.",
+   "ja": "リネンと同様にやさしく洗います。折り目が切れるので長期間たたんだまま保管しないでください。吊り干しして中高温でアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "夏季衬衫、棉麻混纺针织衫、窗帘桌布、和服用的「上布」、夏季西装。",
+   "en": "Summer shirts, cotton-ramie knit tops, curtains and table linen, jofu fabric for kimono, and summer suits.",
+   "ja": "夏のシャツ、綿ラミーのニット、カーテンやテーブルクロス、着物の上布、夏のスーツ。"
+  },
+  "factory": {
+   "zh": "纤维硬，缝制时针容易打断纱，用圆头或细针；折叠包装不要压太死，长途运输后折痕处可能起白痕甚至断纱。棉麻混纺布要确认到底是亚麻还是苎麻，标签写错会被日本客户退货。苎麻扎皮肤的投诉多，领口、袖口等贴肤处可以建议客户用纯棉滚边或里布。",
+   "en": "The fiber is stiff, so needles can cut the yarn. Use ball-point or fine needles. Do not fold packages too tightly, because after a long shipment the folds can turn white or even break. For cotton blends, confirm whether the 麻 is linen or ramie, because a wrong label means returns from Japanese buyers. Itch complaints are common, so suggest cotton binding or lining at the collar and cuffs where it touches skin.",
+   "ja": "繊維が硬く、縫製時に針が糸を切りやすいので、ボールポイントや細い針を使います。包装時に強く折りたたむと、長距離輸送後に折り目が白くなったり糸切れしたりします。綿麻混の生地はリネンかラミーかを必ず確認し、表示を間違えると日本の取引先から返品になります。チクチクのクレームが多いので、衿ぐりや袖口など肌に触れる部分は綿のバインダーや裏地を提案します。"
+  },
+  "hs": {
+   "code": "5311",
+   "note": {
+    "zh": "苎麻原料归 5305（其它植物纺织纤维），苎麻纱 5308，苎麻梭织布 5311；成衣按主要成分归 61 / 62 章。注意：亚麻是 53.01 / 53.06 / 53.09，别混。",
+    "en": "Raw ramie is 5305, other vegetable textile fibers. Ramie yarn is 5308 and woven ramie fabric is 5311. Garments are chapter 61 or 62 by main fiber. Do not mix it up with linen, which is 5301, 5306 and 5309.",
+    "ja": "ラミー原料は5305（その他の植物性紡織用繊維）、ラミー糸は5308、ラミー織物は5311です。衣類は主な素材で61類か62類です。リネンは5301・5306・5309なので混同しないでください。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国是苎麻纱、苎麻布的主要出口国；菲律宾、巴西出口少量原料。",
+    "en": "China is the main exporter of ramie yarn and fabric. The Philippines and Brazil export small amounts of raw fiber.",
+    "ja": "中国がラミー糸と生地の主な輸出国です。フィリピンとブラジルが原料を少量輸出します。"
+   },
+   "importers": {
+    "zh": "日本、韩国、欧洲买苎麻和苎麻混纺布做夏季服装；日本有消夏需求和传统和服用途。",
+    "en": "Japan, Korea and Europe buy ramie and ramie blends for summer clothing. Japan has both cool-summer demand and traditional kimono use.",
+    "ja": "日本、韓国、欧州が夏物衣料用にラミーやラミー混を購入します。日本は夏の涼感需要と着物の伝統的な用途があります。"
+   },
+   "how": {
+    "zh": "国内找湖南（益阳、沅江）、四川（达州）、江西（宜春）的苎麻纺织厂。注意脱胶是高污染工序，要问清环保合规，客户可能查 ZDHC / OEKO-TEX。",
+    "en": "In China, look for ramie mills in Hunan around Yiyang and Yuanjiang, Sichuan around Dazhou, and Jiangxi around Yichun. Degumming is a heavily polluting process, so check environmental compliance, since buyers may ask for ZDHC or OEKO-TEX.",
+    "ja": "中国では湖南（益陽・沅江）、四川（達州）、江西（宜春）のラミー紡織工場を探します。脱ガムは環境負荷の高い工程なので環境対応を確認します。取引先はZDHCやOEKO-TEXを確認することがあります。"
+   },
+   "japan": {
+    "zh": "日本人对苎麻有传统好感（越後上布、小千谷縮），夏季衬衫、和装、生活杂货都用。组成标签可写「麻」「苧麻」或「ラミー」；和亚麻都写「麻」时客户可能要求注明具体是哪种。",
+    "en": "Japanese people have a traditional fondness for ramie, such as Echigo-jofu and Ojiya-chijimi, and use it for summer shirts, kimono and lifestyle goods. The composition label can say 麻, 苧麻 or ラミー. If both linen and ramie are labeled 麻, buyers may ask you to state which one.",
+    "ja": "日本では越後上布や小千谷縮など苧麻に伝統的な親しみがあり、夏のシャツ、和装、生活雑貨に使われます。組成表示は「麻」「苧麻」「ラミー」のいずれも可能です。リネンも「麻」と書けるので、どちらか明記を求められることがあります。"
+   }
+  },
+  "jp_label": "麻（または「苧麻」「ラミー」）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "确认是哪种麻",
+     "en": "Confirming which bast fiber",
+     "ja": "どの麻かの確認"
+    },
+    "who": "buyer",
+    "en": "Is the fifty-five percent bast fiber in this blend linen or ramie? We need it for the care label.",
+    "ja": "この混紡の麻55%はリネンですか、ラミーですか。品質表示に必要です。",
+    "zh": "这个混纺里的 55% 麻是亚麻还是苎麻？我们做洗标要用。"
+   },
+   {
+    "scene": {
+     "zh": "客户反映扎",
+     "en": "Customer says it itches",
+     "ja": "チクチクの指摘"
+    },
+    "who": "buyer",
+    "en": "Customers say the ramie collar feels itchy. Can we change the neck binding to cotton?",
+    "ja": "ラミーの衿がチクチクするという声があります。衿ぐりのバインダーを綿に変えられますか。",
+    "zh": "顾客说苎麻领口扎脖子，领口滚边能换成棉的吗？"
+   }
+  ],
+  "pair": [
+   "linen",
+   "cotton",
+   "hemp"
+  ],
+  "sources": [
+   {
+    "title": "FAO — Resources of natural fibre plants",
+    "url": "https://www.fao.org/4/w7734e/w7734e04.htm"
+   },
+   {
+    "title": "Wikipedia — Ramie",
+    "url": "https://en.wikipedia.org/wiki/Ramie"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers",
+   "trade.how"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "hemp",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "汉麻（工业大麻）",
+   "en": "Hemp",
+   "ja": "ヘンプ（大麻）"
+  },
+  "read": {
+   "zh": "hàn má",
+   "en": "/hemp/",
+   "ja": "ヘンプ / たいま"
+  },
+  "aka": {
+   "zh": "火麻、线麻、工业大麻（THC 很低，不是毒品大麻）；日本传统叫「大麻」，业界一般说「ヘンプ」避免误会",
+   "en": "Industrial hemp, very low in THC and not a drug. Japan traditionally calls it taima, but the trade says hemp to avoid confusion.",
+   "ja": "産業用ヘンプ（THCが非常に少なく、薬物ではありません）。日本では伝統的に「大麻」と呼びますが、誤解を避けて業界では「ヘンプ」と言います。"
+  },
+  "one": {
+   "zh": "大麻茎皮的韧皮纤维，比亚麻更粗更结实，透气、耐磨、抗紫外线。",
+   "en": "Bast fiber from the hemp stem. Coarser and stronger than linen, breathable, hard-wearing and UV resistant.",
+   "ja": "大麻の茎から取れる靭皮繊維です。リネンより太く丈夫で、通気性・耐摩耗性・UVカット性があります。"
+  },
+  "source": {
+   "zh": "工业大麻长得快、少用农药。收割后沤麻、剥皮、脱胶得到纤维，纤维比亚麻粗、木质素多，常和棉混纺（如棉 55% / 汉麻 45%）降低粗硬感。也有做成汉麻粘胶的，那就算再生纤维了。",
+   "en": "Industrial hemp grows fast with few pesticides. After harvest it is retted, decorticated and degummed. The fiber is coarser than flax with more lignin, so it is often blended with cotton, such as 55% cotton and 45% hemp, to soften it. Hemp can also be made into viscose, which then counts as a regenerated fiber.",
+   "ja": "産業用ヘンプは成長が早く農薬が少なくて済みます。収穫後に浸水・剥皮・脱ガムして繊維にします。亜麻より太くリグニンが多いので、綿55%・ヘンプ45%のように綿と混紡して硬さを和らげることが多いです。ヘンプからビスコースを作ることもあり、その場合は再生繊維になります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "全球最大汉麻纤维产地，约占近一半（USDA FAS 2019）；主产云南、黑龙江",
+     "en": "The largest hemp fiber producer, with nearly half of world supply (USDA FAS 2019). Main areas are Yunnan and Heilongjiang.",
+     "ja": "世界最大のヘンプ繊維産地で、供給の半分近くを占めます（USDA FAS 2019）。主産地は雲南と黒竜江です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "法国",
+     "en": "France",
+     "ja": "フランス"
+    },
+    "note": {
+     "zh": "欧洲最大的汉麻种植国",
+     "en": "The largest hemp grower in Europe.",
+     "ja": "欧州最大のヘンプ栽培国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "朝鲜、罗马尼亚、荷兰等",
+     "en": "North Korea, Romania, the Netherlands and others",
+     "ja": "北朝鮮・ルーマニア・オランダなど"
+    },
+    "note": {
+     "zh": "有一定纤维产量",
+     "en": "Some fiber production.",
+     "ja": "一定の繊維生産があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国、加拿大",
+     "en": "United States, Canada",
+     "ja": "アメリカ・カナダ"
+    },
+    "note": {
+     "zh": "种植以籽、CBD 为主，纺织纤维很少",
+     "en": "Grown mainly for seed and CBD, with little textile fiber.",
+     "ja": "主に種子やCBD用で、繊維用はわずかです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比亚麻更粗糙、更硬挺，干爽；洗几次后变软。",
+    "en": "Rougher and stiffer than linen and feels dry. It softens after a few washes.",
+    "ja": "リネンよりざらつきハリがあり、さらっとしています。何度か洗うと柔らかくなります。"
+   },
+   "look": {
+    "zh": "哑光，颜色偏灰褐，布面竹节明显、有粗硬毛羽；看起来和粗亚麻很像。",
+    "en": "Matte, grayish brown, with clear slubs and coarse hairs. It looks much like coarse linen.",
+    "ja": "マットで灰褐色がかり、スラブがはっきりして硬い毛羽があります。太いリネンによく似ています。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "燃烧和棉麻一样。和亚麻很难靠手分，要送检：显微镜下汉麻纤维有节、末端分叉；实验室还会用「干燥扭转」方向区分（亚麻、苎麻和汉麻转向相反）。",
+    "en": "It burns like cotton and linen. It is hard to tell from linen by hand, so send it to a lab. Under a microscope hemp fibers have nodes and forked ends, and labs also use the drying-twist test, because flax and ramie twist the opposite way from hemp.",
+    "ja": "燃え方は綿や麻と同じです。リネンとの区別は手では難しく、検査に出します。顕微鏡ではヘンプは節があり先端が分かれています。検査機関では乾燥時のねじれ方向でも区別します（亜麻・苧麻とヘンプは逆方向）。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 4,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 4,
+   "durable": 5,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "非常耐磨、结实，适合工装、包袋",
+    "en": "Very hard-wearing and strong, good for workwear and bags.",
+    "ja": "非常に丈夫で擦れに強く、ワークウェアやバッグに向きます。"
+   },
+   {
+    "zh": "透气、抗紫外线，天然抑菌的说法常见（宣传时要有检测）",
+    "en": "Breathable and UV resistant. Natural antibacterial claims are common, but you need test reports to use them.",
+    "ja": "通気性とUVカット性があります。天然の抗菌性がよく言われますが、うたうには試験成績が必要です。"
+   },
+   {
+    "zh": "种植用水、农药少，是可持续卖点",
+    "en": "Uses little water and few pesticides, a sustainability selling point.",
+    "ja": "栽培に水や農薬が少なく、サステナブルな訴求になります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "粗硬、易皱，纯汉麻贴身不舒服，常要混棉",
+    "en": "Coarse, stiff and wrinkles easily. Pure hemp is uncomfortable on skin, so it is usually blended with cotton.",
+    "ja": "硬くシワになりやすく、ヘンプ100%は肌当たりが悪いので綿と混ぜることが多いです。"
+   },
+   {
+    "zh": "颜色偏暗，染浅色、鲜艳色难",
+    "en": "The natural color is dull, so pale or bright shades are hard to dye.",
+    "ja": "地色がくすんでいるので、淡色や鮮やかな色に染めにくいです。"
+   },
+   {
+    "zh": "纤维供应和品质不如棉稳定，价格偏高",
+    "en": "Supply and quality are less stable than cotton, and the price is higher.",
+    "ja": "供給と品質が綿ほど安定せず、価格も高めです。"
+   }
+  ],
+  "care": {
+   "zh": "可机洗 30–40°C，前几次可能掉毛羽；晾干，中高温熨烫；深色单洗。",
+   "en": "Machine wash at 30 to 40°C. It may shed fibers in the first few washes. Line dry, iron at medium-high heat, and wash dark colors separately.",
+   "ja": "30〜40°Cで洗濯機洗いできます。最初の数回は毛羽が出ることがあります。陰干しして中高温でアイロンをかけ、濃色は分けて洗います。"
+  },
+  "uses": {
+   "zh": "T 恤、衬衫、工装裤、牛仔（汉麻混纺丹宁）、帽子、包袋、鞋面。",
+   "en": "T-shirts, shirts, work pants, hemp-blend denim, caps, bags and shoe uppers.",
+   "ja": "Tシャツ、シャツ、ワークパンツ、ヘンプ混デニム、帽子、バッグ、スニーカーのアッパー。"
+  },
+  "factory": {
+   "zh": "纤维硬、布面毛羽多，裁剪后切口容易散，要马上锁边；缝制用 14–16 号针。混纺比例要实测（拆纱或送检），标签上汉麻比例写错是日本客户常见的退货原因。缩率一般比棉小，但未水洗布仍要先测。宣传「抗菌」「防紫外线」要有检测报告（如 JIS L 1902、UPF 测试）。",
+   "en": "The fiber is stiff and hairy, and cut edges fray quickly, so overlock right after cutting. Use size 14 to 16 needles. Test the real blend ratio by yarn analysis or a lab, because a wrong hemp percentage on the label is a common reason for returns from Japanese buyers. Shrinkage is usually less than cotton, but test unwashed fabric anyway. Antibacterial or UV claims need test reports, such as JIS L 1902 or a UPF test.",
+   "ja": "繊維が硬く毛羽が多いので、裁断後すぐにロックをかけないとほつれます。針は14〜16番を使います。混率は実測（分解や検査）し、ヘンプの混率表示ミスは日本向けでよくある返品理由です。縮みは綿より小さいことが多いですが、未洗いの生地は必ず測ります。抗菌やUVカットをうたうには、JIS L 1902やUPFなどの試験成績が必要です。"
+  },
+  "hs": {
+   "code": "5311",
+   "note": {
+    "zh": "汉麻原料 5302，汉麻纱 5308，汉麻梭织布 5311；棉含量 ≥ 汉麻的混纺布常按棉归 52 章（按重量最大的纤维）；成衣归 61 / 62 章。",
+    "en": "Raw hemp is 5302, hemp yarn is 5308, and woven hemp fabric is 5311. Blends where cotton weighs more than hemp usually go to chapter 52 as cotton, because the heaviest fiber decides. Garments are chapter 61 or 62.",
+    "ja": "ヘンプ原料は5302、ヘンプ糸は5308、ヘンプ織物は5311です。綿の方が重い混紡生地は、重量が最大の繊維で分類するため通常52類（綿）になります。衣類は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国是汉麻纱、布的主要出口国；法国等欧洲国家出口纤维和短纤维（多用于非纺织领域）。",
+    "en": "China is the main exporter of hemp yarn and fabric. France and other European countries export fiber and tow, much of it for non-textile uses.",
+    "ja": "中国がヘンプ糸と生地の主な輸出国です。フランスなど欧州は繊維やトウを輸出しますが、多くは衣料以外の用途です。"
+   },
+   "importers": {
+    "zh": "欧洲、美国、日本的可持续品牌和户外、工装品牌是主要需求方。",
+    "en": "Sustainable, outdoor and workwear brands in Europe, the US and Japan drive demand.",
+    "ja": "欧州、米国、日本のサステナブル、アウトドア、ワークウェア系ブランドが主な需要先です。"
+   },
+   "how": {
+    "zh": "国内找云南、黑龙江、山西的汉麻纺织企业，或柯桥的汉麻混纺布商。纤维、纱、布进出口一般不受毒品管制，但种子、花叶受管制；要 OEKO-TEX，有机汉麻可做 GOTS / OCS。",
+    "en": "In China, look for hemp textile companies in Yunnan, Heilongjiang and Shanxi, or hemp-blend fabric sellers in Keqiao. Fiber, yarn and fabric are generally not drug-controlled, but seeds, flowers and leaves are. Get OEKO-TEX, and organic hemp can be GOTS or OCS certified.",
+    "ja": "中国では雲南、黒竜江、山西のヘンプ紡織企業や、柯橋のヘンプ混生地商を探します。繊維・糸・生地の輸出入は通常薬物規制の対象外ですが、種子や花・葉は規制されます。OEKO-TEXを取り、オーガニックヘンプならGOTSやOCSも可能です。"
+   },
+   "japan": {
+    "zh": "日本有「ヘンプ」专门品牌和户外、自然系客群，对棉麻混的 T 恤、衬衫接受度高。日本国内种植大麻草要许可、严格管理，但进口汉麻布、成衣是正常贸易。组成标签写「植物繊維（ヘンプ）」，不能只写「麻」（「麻」只给亚麻和苎麻用）。",
+    "en": "Japan has dedicated hemp brands and an outdoor, natural-living customer base that likes cotton-hemp T-shirts and shirts. Growing hemp in Japan needs a strict license, but importing hemp fabric and garments is normal trade. The composition label must say 植物繊維（ヘンプ）, not just 麻, which is reserved for linen and ramie.",
+    "ja": "日本にはヘンプ専門ブランドやアウトドア・ナチュラル系の客層があり、綿ヘンプのTシャツやシャツが受け入れられています。国内での大麻草の栽培は許可制で厳しく管理されていますが、ヘンプ生地や製品の輸入は通常の貿易です。組成表示は「植物繊維（ヘンプ）」とし、「麻」とだけは書けません（「麻」は亜麻と苧麻だけです）。"
+   }
+  },
+  "jp_label": "植物繊維（ヘンプ）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "确认标签写法",
+     "en": "Checking the label wording",
+     "ja": "表示方法の確認"
+    },
+    "who": "factory",
+    "en": "For the Japanese care label, should we write plant fiber hemp instead of just hemp?",
+    "ja": "日本向けの品質表示は、「麻」ではなく「植物繊維（ヘンプ）」と書けばいいですか。",
+    "zh": "日本的洗标是不是要写「植物纤维（汉麻）」，不能只写「麻」？"
+   },
+   {
+    "scene": {
+     "zh": "询价混纺比例",
+     "en": "Asking about blend ratio",
+     "ja": "混率の問い合わせ"
+    },
+    "who": "buyer",
+    "en": "Can you make a fifty-five percent hemp, forty-five percent cotton canvas in natural color?",
+    "ja": "ヘンプ55%、綿45%の生成りのキャンバスは作れますか。",
+    "zh": "能做汉麻 55%、棉 45% 的原色帆布吗？"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "linen",
+   "organic-cotton"
+  ],
+  "sources": [
+   {
+    "title": "USDA FAS — China: 2019 Hemp Annual Report",
+    "url": "https://www.fas.usda.gov/data/china-2019-hemp-annual-report"
+   },
+   {
+    "title": "Alliance for European Flax-Linen & Hemp — Economic Observatory 2024",
+    "url": "https://allianceflaxlinenhemp.eu/en/flax-linen-hemp-economic-observatory/2024-flax-hemp-market-figures"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.how",
+   "identify.other"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "jute",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "黄麻",
+   "en": "Jute",
+   "ja": "ジュート（黄麻）"
+  },
+  "read": {
+   "zh": "huáng má",
+   "en": "/dʒuːt/",
+   "ja": "ジュート / こうま"
+  },
+  "aka": {
+   "zh": "麻袋麻；和红麻（洋麻、kenaf）常一起统计",
+   "en": "Burlap or hessian fiber. Often counted together with kenaf.",
+   "ja": "麻袋の麻。ケナフ（洋麻）と一緒に統計されることが多いです。"
+  },
+  "one": {
+   "zh": "黄麻茎皮纤维，粗、硬、便宜，主要做麻袋、包袋、地毯底布，很少直接做衣服。",
+   "en": "Bast fiber from the jute stem. Coarse, stiff and cheap. Mainly used for sacks, bags and carpet backing, rarely for clothing.",
+   "ja": "黄麻の茎の繊維です。太く硬く安価で、主に麻袋、バッグ、カーペットの基布に使い、衣料にはほとんど使いません。"
+  },
+  "source": {
+   "zh": "黄麻长在高温多雨的恒河三角洲，收割后泡在水里沤几周，剥出金黄色的长纤维。纺纱前要加油（给麻）软化，所以有的黄麻制品有油味。",
+   "en": "Jute grows in the hot, rainy Ganges Delta. After harvest the stems are soaked in water for weeks, then the golden fiber is stripped off. Oil is added to soften it before spinning, so some jute goods smell of oil.",
+   "ja": "ジュートは高温多雨のガンジスデルタで育ちます。収穫後に数週間水に浸けて、金色の長い繊維をはぎ取ります。紡績前に油を加えて柔らかくするため、油のにおいがする製品もあります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "2016/17 年约占全球黄麻、红麻等 50%（FAO 黄麻政府间小组）；也是最大消费国",
+     "en": "About 50% of world jute, kenaf and allied fibers in 2016/17 (FAO Intergovernmental Group on Jute). Also the largest consumer.",
+     "ja": "2016/17年度にジュート・ケナフ類の約50%を占めます（FAOジュート政府間グループ）。最大の消費国でもあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉国",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "约 46%；品质好，是最大的黄麻原料和纱线出口国",
+     "en": "About 46%, with good quality. The largest exporter of raw jute and jute yarn.",
+     "ja": "約46%で品質が良く、ジュート原料と糸の最大の輸出国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国、缅甸、尼泊尔、泰国",
+     "en": "China, Myanmar, Nepal, Thailand",
+     "ja": "中国・ミャンマー・ネパール・タイ"
+    },
+    "note": {
+     "zh": "合计约 2%",
+     "en": "About 2% combined.",
+     "ja": "合計で約2%です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "粗、硬、扎手，掉纤维屑。",
+    "en": "Coarse, stiff, scratchy, and sheds bits of fiber.",
+    "ja": "太く硬くチクチクして、繊維くずが落ちます。"
+   },
+   "look": {
+    "zh": "金黄到棕色，有光泽，纱粗、组织稀松（麻袋布）。",
+    "en": "Golden to brown with some luster, thick yarn and an open weave like sacking.",
+    "ja": "金色から茶色で光沢があり、糸が太く、麻袋のような粗い織りです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "有的有油味；晒久了会发黄变脆；遇水容易发霉。显微镜下纤维短、有节，横截面多角形。",
+    "en": "Some pieces smell of oil. Long sun exposure makes it yellow and brittle, and it molds easily when wet. Under a microscope the fibers are short with nodes and a polygonal cross-section.",
+    "ja": "油のにおいがするものがあります。長く日に当たると黄ばんでもろくなり、濡れるとカビやすいです。顕微鏡では短く節があり、断面は多角形です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 3,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 2,
+   "durable": 2,
+   "shrink": 3,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "非常便宜，强度高，能生物降解",
+    "en": "Very cheap, strong, and biodegradable.",
+    "ja": "非常に安く、強度が高く、生分解します。"
+   },
+   {
+    "zh": "「天然、环保」的视觉感强，适合做环保袋、装饰",
+    "en": "Has a strong natural, eco look, good for tote bags and decoration.",
+    "ja": "ナチュラルでエコな見た目が強く、エコバッグや装飾に向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "粗硬扎皮肤，基本不能贴身穿",
+    "en": "Coarse and scratchy, basically unwearable next to skin.",
+    "ja": "硬くてチクチクし、肌に直接着るのは困難です。"
+   },
+   {
+    "zh": "怕潮发霉、晒久变脆，不耐洗",
+    "en": "Molds when damp, becomes brittle in sun, and does not stand up to washing.",
+    "ja": "湿気でカビ、日光でもろくなり、洗濯に弱いです。"
+   },
+   {
+    "zh": "掉毛屑，可能有油味",
+    "en": "Sheds lint and may smell of oil.",
+    "ja": "繊維くずが出て、油のにおいがすることがあります。"
+   }
+  ],
+  "care": {
+   "zh": "一般不水洗，局部擦拭；放干燥处，避免暴晒。",
+   "en": "Usually not washed. Spot clean, store dry and keep out of strong sun.",
+   "ja": "基本的に水洗いせず、部分的に拭き取ります。乾燥した場所に保管し、直射日光を避けます。"
+  },
+  "uses": {
+   "zh": "麻袋（咖啡豆、谷物）、环保袋、草编风包、帽子、凉鞋（エスパドリーユ）鞋底、地毯底布、装饰品。",
+   "en": "Sacks for coffee and grain, tote bags, beach-style bags, hats, espadrille soles, carpet backing and decorations.",
+   "ja": "コーヒー豆や穀物の麻袋、エコバッグ、カゴ風バッグ、帽子、エスパドリーユの靴底、カーペットの基布、装飾品。"
+  },
+  "factory": {
+   "zh": "掉屑多，车间要清洁、做好防尘，避免纤维屑沾到同车间其它浅色货。缝制用 16–18 号粗针、粗线，平缝机可能吃不动，要用厚料机。仓储要防潮（加干燥剂），海运长时间封柜容易发霉，出货前测含水率。做食品接触用的袋子（咖啡、米），客户会问给麻用的油是不是食品级。",
+   "en": "Jute sheds a lot of lint, so keep the workshop clean and protect light-colored goods nearby from fiber dust. Sew with heavy needles, size 16 to 18, and thick thread. A normal lockstitch machine may struggle, so use a heavy-duty machine. Keep storage dry with desiccants, because long sea freight in a closed container can cause mold, and check moisture content before shipping. For food-contact sacks such as coffee or rice, buyers will ask whether the batching oil is food grade.",
+   "ja": "繊維くずが多いので作業場を清潔にし、同じ現場の淡色品にくずが付かないようにします。縫製は16〜18番の太い針と太い糸を使い、普通の本縫いミシンでは縫いにくいので厚物用ミシンを使います。保管は除湿剤で湿気を防ぎ、長期の海上輸送はカビやすいので出荷前に水分率を測ります。コーヒーや米など食品に触れる袋は、紡績油が食品グレードか聞かれます。"
+  },
+  "hs": {
+   "code": "5310",
+   "note": {
+    "zh": "黄麻原料 5303，黄麻纱 5307，黄麻梭织布 5310，麻袋 6305；黄麻包袋一般归 42 章（4202，按外表面材料）。",
+    "en": "Raw jute is 5303, jute yarn is 5307, woven jute fabric is 5310, and jute sacks are 6305. Jute handbags and totes usually go to heading 4202 by the outer surface material.",
+    "ja": "ジュート原料は5303、ジュート糸は5307、ジュート織物は5310、麻袋は6305です。ジュートのバッグ類は通常、外面の素材により4202に分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "孟加拉（原料、纱线、麻袋）、印度（麻袋、黄麻制品）。",
+    "en": "Bangladesh exports raw jute, yarn and sacks. India exports sacks and jute products.",
+    "ja": "バングラデシュは原料・糸・麻袋を、インドは麻袋やジュート製品を輸出します。"
+   },
+   "importers": {
+    "zh": "中国、土耳其、伊朗等进口黄麻纱织地毯底布和袋子；欧美日买环保袋、杂货和咖啡麻袋。限塑令推动环保袋需求。",
+    "en": "China, Turkey, Iran and others import jute yarn for carpet backing and sacks. Europe, the US and Japan buy tote bags, home goods and coffee sacks. Plastic bag bans have boosted demand for jute bags.",
+    "ja": "中国、トルコ、イランなどがカーペット基布や袋用にジュート糸を輸入します。欧米と日本はエコバッグ、雑貨、コーヒー麻袋を買います。レジ袋規制がジュートバッグの需要を押し上げています。"
+   },
+   "how": {
+    "zh": "直接从孟加拉（达卡）、印度（加尔各答）的黄麻厂采购，或找国内做黄麻包的工厂（浙江、广东较多）。印度、孟加拉有黄麻出口促进机构可查厂家。出口要注意包装防霉。",
+    "en": "Buy directly from jute mills in Dhaka, Bangladesh, or Kolkata, India, or use Chinese jute bag factories, many in Zhejiang and Guangdong. India and Bangladesh have jute export promotion bodies with mill lists. Pack shipments against mold.",
+    "ja": "バングラデシュ（ダッカ）やインド（コルカタ）のジュート工場から直接仕入れるか、浙江や広東に多い中国のジュートバッグ工場を使います。インドとバングラデシュにはジュート輸出振興機関があり工場を探せます。輸出時はカビ対策の梱包が必要です。"
+   },
+   "japan": {
+    "zh": "日本主要用在杂货：ジュートバッグ、カゴバッグ風、コースター、ラグ，衣服上多是装饰（帽子、腰带、凉鞋）。组成标签写「植物繊維（ジュート）」，不能写「麻」。",
+    "en": "In Japan jute is mainly for goods such as jute bags, basket-style bags, coasters and rugs. In clothing it is mostly trims like hats, belts and sandals. The composition label must say 植物繊維（ジュート）, not 麻.",
+    "ja": "日本では主にジュートバッグ、カゴバッグ風、コースター、ラグなどの雑貨に使われ、衣料では帽子、ベルト、サンダルなど装飾的な使い方が中心です。組成表示は「植物繊維（ジュート）」で、「麻」とは書けません。"
+   }
+  },
+  "jp_label": "植物繊維（ジュート）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价环保袋",
+     "en": "Quoting jute tote bags",
+     "ja": "ジュートバッグの見積もり"
+    },
+    "who": "buyer",
+    "en": "We need five thousand jute tote bags with a laminated inside. What is your lead time?",
+    "ja": "内側ラミネート加工のジュートトートを5,000枚お願いしたいです。納期はどのくらいですか。",
+    "zh": "我们要 5000 个内层覆膜的黄麻手提袋，交期多久？"
+   },
+   {
+    "scene": {
+     "zh": "出货前防霉",
+     "en": "Preventing mold before shipping",
+     "ja": "出荷前のカビ対策"
+    },
+    "who": "factory",
+    "en": "We checked the moisture content and put desiccant in every carton to prevent mold during shipping.",
+    "ja": "水分率を確認し、輸送中のカビを防ぐため全カートンに乾燥剤を入れました。",
+    "zh": "我们测过含水率，每箱都放了干燥剂，防止运输途中发霉。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "hemp"
+  ],
+  "sources": [
+   {
+    "title": "FAO IGG on Jute — Jute in India (production shares 2016/17)",
+    "url": "https://fao.org/fileadmin/templates/est/COMM_MARKETS_MONITORING/Jute_Hard_Fibres/Documents/IGG_39/17-4-JuteIndia.pdf"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "trade.importers",
+   "trade.how",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "bamboo-fiber",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "竹纤维（市面上多为竹浆粘胶）",
+   "en": "Bamboo fiber (mostly bamboo viscose)",
+   "ja": "竹繊維（実際はほとんど竹レーヨン）"
+  },
+  "read": {
+   "zh": "zhú xiān wéi",
+   "en": "/bæmˈbuː ˈfaɪ.bər/",
+   "ja": "たけせんい / バンブーレーヨン"
+  },
+  "aka": {
+   "zh": "竹浆纤维、竹粘胶、竹莫代尔、竹天丝（用竹浆做的莱赛尔）；真正用机械方法从竹子剥出来的「竹原纤维」（竹麻）很少见",
+   "en": "Bamboo pulp fiber, bamboo viscose, bamboo modal, and bamboo lyocell. Real mechanically processed bamboo fiber, sometimes called bamboo linen, is rare.",
+   "ja": "竹パルプ繊維、竹ビスコース、竹モダール、竹リヨセルなど。竹から機械的に取り出した本当の竹繊維（竹麻）はごくわずかです。"
+  },
+  "one": {
+   "zh": "把竹子打成浆、再化学溶解纺丝的再生纤维素纤维，本质是粘胶（レーヨン）。",
+   "en": "A regenerated cellulose fiber made by pulping bamboo, dissolving it chemically and spinning it. It is essentially viscose rayon.",
+   "ja": "竹をパルプにし、化学的に溶かして紡糸した再生セルロース繊維で、中身はレーヨンです。"
+  },
+  "source": {
+   "zh": "竹子切片蒸煮成竹浆，再和普通粘胶一样用烧碱、二硫化碳溶解后从喷丝孔挤出凝固成丝。原料是竹，但做出来的纤维和木浆粘胶基本一样，竹子本身的特性（如所谓抗菌）不会留下来。用溶剂法（NMMO）做的是竹莱赛尔。",
+   "en": "Bamboo chips are cooked into pulp, then dissolved with caustic soda and carbon disulfide like ordinary viscose, extruded through spinnerets and set into filament. The raw material is bamboo, but the fiber is basically the same as wood-pulp viscose, and bamboo's own properties, such as claimed antibacterial effects, do not survive. The solvent (NMMO) route gives bamboo lyocell.",
+   "ja": "竹のチップを蒸解して竹パルプにし、普通のビスコースと同じく苛性ソーダと二硫化炭素で溶かして口金から押し出し、固めて糸にします。原料は竹ですが、できる繊維は木材パルプのレーヨンとほぼ同じで、竹自体の性質（いわゆる抗菌性など）は残りません。溶剤法（NMMO）で作るとリヨセルになります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "竹浆和竹浆粘胶的主要产地，四川、福建、河北、江西等有竹浆纤维厂",
+     "en": "The main source of bamboo pulp and bamboo viscose, with mills in Sichuan, Fujian, Hebei, Jiangxi and elsewhere.",
+     "ja": "竹パルプと竹ビスコースの主な産地で、四川、福建、河北、江西などに工場があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "有少量竹浆粘胶和竹纤维纺织",
+     "en": "Some bamboo viscose and bamboo textile production.",
+     "ja": "竹ビスコースや竹繊維の紡織が少量あります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南、印度尼西亚等",
+     "en": "Vietnam, Indonesia and others",
+     "ja": "ベトナム・インドネシアなど"
+    },
+    "note": {
+     "zh": "竹资源多，有零星生产",
+     "en": "Plenty of bamboo and some scattered production.",
+     "ja": "竹資源が多く、小規模な生産があります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常软、滑、有垂感，凉凉的，比棉更「水润」。",
+    "en": "Very soft, slippery and drapey, cool to the touch, and silkier than cotton.",
+    "ja": "とても柔らかく、とろみと落ち感があり、ひんやりして綿よりしっとりしています。"
+   },
+   "look": {
+    "zh": "有柔和光泽，布面平滑；针织布很垂、容易贴身显形。",
+    "en": "A soft sheen and a smooth surface. Knits drape a lot and cling to the body.",
+    "ja": "柔らかな光沢があり表面がなめらかです。ニットはよく落ちて体に沿います。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "实验室结果就是「粘胶纤维」：显微镜下纵向有条纹、截面锯齿形，和木浆粘胶分不出来。湿了强度明显下降，扯一下湿布感觉更容易断。所以「竹纤维」到底是粘胶、莱赛尔还是真竹原纤维，要看纱厂的规格书和检测报告。",
+    "en": "A lab will report viscose. Under a microscope it has lengthwise striations and a serrated cross-section, the same as wood viscose. Wet strength drops a lot, and wet fabric tears more easily. To know whether bamboo fiber is viscose, lyocell or true bamboo bast, check the spinner's spec sheet and test reports.",
+    "ja": "検査結果は「レーヨン」になります。顕微鏡では縦に筋があり、断面はギザギザで、木材パルプのレーヨンと区別できません。濡れると強度が大きく下がり、濡れた生地は破れやすいです。「竹繊維」がレーヨンかリヨセルか本当の竹繊維かは、紡績の仕様書と試験成績で確認します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 5,
+   "warmth": 2,
+   "stretch": 2,
+   "wrinkle": 2,
+   "pilling": 2,
+   "durable": 2,
+   "shrink": 1,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "手感柔软顺滑、凉感好，吸湿性比棉还高",
+    "en": "Soft and smooth with a cool touch, and absorbs more moisture than cotton.",
+    "ja": "柔らかくなめらかで接触冷感があり、吸湿性は綿より高いです。"
+   },
+   {
+    "zh": "垂感好、染色鲜艳",
+    "en": "Good drape and bright colors.",
+    "ja": "落ち感がよく、発色が鮮やかです。"
+   },
+   {
+    "zh": "价格和普通粘胶差不多，「竹」的故事好卖",
+    "en": "Priced close to ordinary viscose, and the bamboo story sells.",
+    "ja": "価格は普通のレーヨンとほぼ同じで、「竹」というストーリーが売りやすいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "湿强度低，洗涤易变形、缩水大",
+    "en": "Low wet strength, so it loses shape and shrinks a lot in the wash.",
+    "ja": "湿潤時の強度が低く、洗濯で型崩れしやすく縮みも大きいです。"
+   },
+   {
+    "zh": "容易起球、勾丝",
+    "en": "Pills and snags easily.",
+    "ja": "毛玉や引っかけが起きやすいです。"
+   },
+   {
+    "zh": "标签和宣传风险大：日美欧都不允许把它写成「竹」纤维",
+    "en": "High labeling and marketing risk. Japan, the US and the EU do not allow it to be labeled as a bamboo fiber.",
+    "ja": "表示と広告のリスクが大きく、日本・米国・EUとも「竹」繊維とは表示できません。"
+   }
+  ],
+  "care": {
+   "zh": "30°C 以下轻柔洗或手洗，用网袋，不要拧；平铺或挂着阴干，不要烘干；低温熨烫。",
+   "en": "Hand wash or gentle cycle at 30°C or below in a net, and do not wring. Dry flat or hang in the shade, do not tumble dry, and iron on low.",
+   "ja": "30°C以下で手洗いかやさしいコースでネットに入れて洗い、絞らないでください。平干しか陰干しにし、乾燥機は使わず、低温でアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "内衣、睡衣、袜子、婴童装、T 恤、打底衫、毛巾。",
+   "en": "Underwear, pajamas, socks, baby wear, T-shirts, base layers and towels.",
+   "ja": "肌着、パジャマ、靴下、ベビー服、Tシャツ、インナー、タオル。"
+  },
+  "factory": {
+   "zh": "缩率大，针织布不做树脂或预缩可能缩 5% 以上，开裁前必须测，纸样放量。布很滑，拉布要放松、加纸、裁床压重，防止层间滑移和变形。容易起球，日本客户常要求起球 3–4 级以上（JIS L 1076），要测。标签不能写「竹」「バンブー」作为纤维名，日本写「レーヨン」，美国要写「rayon made from bamboo」或 viscose；宣传「抗菌」等功能必须有成品检测，否则是虚假宣传。",
+   "en": "Shrinkage is high. Knits without resin or pre-shrinking can shrink 5% or more, so test before cutting and add allowance to the pattern. The fabric is slippery, so spread it without tension, use paper between layers and weigh down the lay to stop shifting and distortion. It pills easily, and Japanese buyers often want grade 3 to 4 or better to JIS L 1076, so test it. The label cannot name bamboo as the fiber. In Japan write レーヨン, and in the US write rayon made from bamboo or viscose. Claims like antibacterial need tests on the finished product, or they are false advertising.",
+   "ja": "縮率が大きく、樹脂加工や防縮をしていないニットは5%以上縮むことがあるので、裁断前に必ず測りパターンに見込みを入れます。生地が滑るので、テンションをかけずに延反し、紙をはさみ重しを置いて層ずれや歪みを防ぎます。毛玉ができやすく、日本向けはJIS L 1076で3〜4級以上を求められることが多いので試験します。組成表示で「竹」「バンブー」を繊維名にできず、日本では「レーヨン」、米国では「rayon made from bamboo」かviscoseと書きます。抗菌などの機能をうたうには製品での試験が必要で、ないと不当表示になります。"
+  },
+  "hs": {
+   "code": "5516",
+   "note": {
+    "zh": "按粘胶归类，不是植物纤维：粘胶短纤 5504，短纤纱 5510，短纤梭织布 5516；长丝 5403 / 5408；针织布 60 章；成衣 61 / 62 章。若是真竹原纤维则归 53 章。",
+    "en": "It is classified as viscose, not as a plant fiber. Viscose staple is 5504, staple yarn 5510, and woven staple fabric 5516. Filament is 5403 or 5408, knit fabric chapter 60, and garments chapter 61 or 62. True mechanically processed bamboo fiber would go to chapter 53.",
+    "ja": "植物繊維ではなくレーヨンとして分類します。レーヨン短繊維は5504、紡績糸は5510、短繊維織物は5516、長繊維は5403か5408、編み地は60類、衣類は61類か62類です。機械的に取り出した本当の竹繊維なら53類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国是竹浆粘胶纤维、纱和布的主要出口国。",
+    "en": "China is the main exporter of bamboo viscose fiber, yarn and fabric.",
+    "ja": "中国が竹レーヨンの繊維・糸・生地の主な輸出国です。"
+   },
+   "importers": {
+    "zh": "美国、欧洲、澳洲、日本的内衣、睡衣、袜子、婴童品牌；电商「竹纤维」商品需求大。",
+    "en": "Underwear, pajama, sock and baby brands in the US, Europe, Australia and Japan, plus big e-commerce demand for bamboo products.",
+    "ja": "米国、欧州、豪州、日本の肌着・パジャマ・靴下・ベビー用品ブランドと、ECの竹素材商品の需要が大きいです。"
+   },
+   "how": {
+    "zh": "找竹浆纤维厂或柯桥、绍兴的竹纤维针织布商，要求写明是粘胶、莫代尔还是莱赛尔。可持续认证看 FSC（竹林来源）、OEKO-TEX，欧洲客户可能要求 EU Ecolabel 或闭环工艺证明。美国 FTC 曾多次处罚把竹粘胶标成「竹」的商家。",
+    "en": "Find bamboo pulp fiber mills or bamboo knit sellers in Keqiao and Shaoxing, and get it in writing whether it is viscose, modal or lyocell. For sustainability, ask for FSC on the bamboo source and OEKO-TEX, and European buyers may want EU Ecolabel or proof of closed-loop production. The US FTC has fined sellers several times for labeling bamboo viscose as bamboo.",
+    "ja": "竹パルプ繊維メーカーや柯橋・紹興の竹ニット生地商を探し、レーヨン、モダール、リヨセルのどれかを書面で確認します。サステナブル認証は竹の調達のFSCやOEKO-TEX、欧州向けはEUエコラベルやクローズドループ製法の証明を求められることがあります。米FTCは竹レーヨンを「竹」と表示した業者を何度も処分しています。"
+   },
+   "japan": {
+    "zh": "日本组成标签只能写「レーヨン」（规程别表的指定用語）。规程第六条不允许在指定用語后面加商标以外的词，所以「竹」「バンブー」「レーヨン（竹）」都不行，只能在吊牌上写「竹由来のレーヨンを使用」这类说明，而且不能暗示竹本身的抗菌效果。日本客户对标签很严，标错会全数返工。",
+    "en": "In Japan the composition label can only say レーヨン, the designated term. Article 6 of the labeling rules does not allow adding anything but a trademark after the designated term, so 竹, バンブー or レーヨン（竹） are all not allowed. You can only write on the hang tag something like rayon made from bamboo, without implying bamboo's antibacterial effect. Japanese buyers are strict about labels, and a wrong label means reworking the whole order.",
+    "ja": "日本の組成表示は指定用語の「レーヨン」としか書けません。規程第六条で指定用語に商標以外の語を付けられないため、「竹」「バンブー」「レーヨン（竹）」はいずれも不可です。下げ札に「竹由来のレーヨンを使用」のように説明するだけで、竹の抗菌効果を連想させてはいけません。日本の取引先は表示に厳しく、間違えると全数やり直しになります。"
+   }
+  },
+  "jp_label": "レーヨン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "确认纤维种类",
+     "en": "Confirming the fiber type",
+     "ja": "繊維の種類の確認"
+    },
+    "who": "buyer",
+    "en": "Is this bamboo jersey viscose or lyocell? We need the test report for the label.",
+    "ja": "この竹の天竺はレーヨンですか、リヨセルですか。表示のため試験成績書が必要です。",
+    "zh": "这块竹纤维汗布是粘胶还是莱赛尔？做标签要检测报告。"
+   },
+   {
+    "scene": {
+     "zh": "工厂提醒标签",
+     "en": "Factory warning about the label",
+     "ja": "工場が表示を注意"
+    },
+    "who": "factory",
+    "en": "For Japan we cannot write bamboo on the composition label. It has to say rayon one hundred percent.",
+    "ja": "日本向けは組成表示に「竹」と書けないので、「レーヨン100%」になります。",
+    "zh": "日本的成分标签不能写「竹」，要写「粘胶（レーヨン）100%」。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉起球",
+     "en": "Pilling complaint",
+     "ja": "毛玉のクレーム"
+    },
+    "who": "buyer",
+    "en": "The bamboo T-shirts pilled after three washes. Please send the pilling test results.",
+    "ja": "竹のTシャツが3回の洗濯で毛玉になりました。ピリング試験の結果を送ってください。",
+    "zh": "竹纤维 T 恤洗三次就起球了，请把起球测试结果发过来。"
+   }
+  ],
+  "pair": [
+   "viscose-rayon",
+   "modal",
+   "lyocell-tencel",
+   "cotton",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Bamboo textile",
+    "url": "https://en.wikipedia.org/wiki/Bamboo_textile"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers",
+   "trade.how"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "kapok",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "木棉（卡波克）",
+   "en": "Kapok",
+   "ja": "カポック（パンヤ）"
+  },
+  "read": {
+   "zh": "mù mián / kǎ bō kè",
+   "en": "/ˈkeɪ.pɒk/",
+   "ja": "カポック / パンヤ"
+  },
+  "aka": {
+   "zh": "爪哇木棉、吉贝；日本旧称「パンヤ」。注意：中国南方街边开红花的「木棉树」（攀枝花）是另一种树，纤维也能用但不是贸易主流",
+   "en": "Java cotton, ceiba. Called panya in older Japanese. Note that the red-flowered kapok tree common in South China is a different species, and its fiber is not the main traded kapok.",
+   "ja": "ジャワコットン、セイバ。日本では昔「パンヤ」と呼びました。中国南部の赤い花の「木棉」は別の種で、その繊維は取引の主流ではありません。"
+  },
+  "one": {
+   "zh": "木棉树果荚里的絮状纤维，中空、超轻、防水，主要当填充物，也能少量混纺。",
+   "en": "Fluffy fiber from kapok tree seed pods. Hollow, ultra-light and water-repellent. Used mainly as filling, and in small amounts in blended yarn.",
+   "ja": "カポックの木の実の中の綿毛状の繊維です。中空で超軽量、水をはじき、主に中わたに使い、少量を混紡にも使います。"
+  },
+  "source": {
+   "zh": "木棉树（Ceiba pentandra）结的果荚成熟裂开后，里面是带种子的白色絮。人工采摘、去籽就得到纤维，不需要种植灌溉和农药。纤维短而滑、表面有蜡，几乎不能单独纺纱，一般做填充，或和棉、莱赛尔混纺（木棉比例通常不高）。",
+   "en": "The kapok tree, Ceiba pentandra, grows pods that split when ripe to show white floss around the seeds. The floss is hand-picked and de-seeded, with no irrigation or pesticides needed. The fiber is short, slippery and waxy, so it can hardly be spun alone. It is used as filling or blended with cotton or lyocell, usually at a low kapok share.",
+   "ja": "カポックの木（セイバ・ペンタンドラ）の実が熟して割れると、種のまわりに白い綿毛があります。手で摘んで種を取ると繊維になり、灌漑や農薬は不要です。繊維が短く滑りやすく表面に蝋があるので単独ではほとんど紡績できず、中わたにするか、綿やリヨセルと混紡します（カポックの比率は通常低めです）。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "印度尼西亚（爪哇）",
+     "en": "Indonesia (Java)",
+     "ja": "インドネシア（ジャワ）"
+    },
+    "note": {
+     "zh": "传统上最大的木棉产地和出口国",
+     "en": "Traditionally the largest kapok producer and exporter.",
+     "ja": "伝統的に最大のカポック産地・輸出国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "泰国",
+     "en": "Thailand",
+     "ja": "タイ"
+    },
+    "note": {
+     "zh": "重要产地，用于床品填充",
+     "en": "An important source, used for bedding filling.",
+     "ja": "重要な産地で、寝具の中わたに使われます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、菲律宾",
+     "en": "India, Philippines",
+     "ja": "インド・フィリピン"
+    },
+    "note": {
+     "zh": "有一定产量",
+     "en": "Some production.",
+     "ja": "一定の生産があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中美洲、西非",
+     "en": "Central America, West Africa",
+     "ja": "中米・西アフリカ"
+    },
+    "note": {
+     "zh": "木棉树原产地之一，零星采收",
+     "en": "Among the native ranges of the tree, with scattered harvesting.",
+     "ja": "木の原産地の一部で、小規模に採取されます。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "极轻、极软、滑，像蒲公英绒；捏紧松开回弹一般，久压会塌。",
+    "en": "Extremely light, soft and silky, like dandelion fluff. It springs back only moderately and flattens under long pressure.",
+    "ja": "非常に軽く柔らかく、タンポポの綿毛のようにすべすべです。握って離したときの戻りはほどほどで、長く押されるとへたります。"
+   },
+   "look": {
+    "zh": "淡黄到白色、有丝光，纤维短（约 1–3 厘米），一扯就散，基本不成团。",
+    "en": "Pale yellow to white with a silky sheen. The fibers are short, about 1 to 3 centimeters, and fall apart when pulled instead of clumping.",
+    "ja": "淡い黄色から白で絹のような光沢があり、繊維は約1〜3センチと短く、引っ張るとばらけてまとまりません。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "非常蓬松，一点就着，火苗一下子窜开，烧得比棉还快；离火继续烧，有余烬",
+     "en": "It is so fluffy that it catches instantly and the flame spreads in a flash, faster than cotton. It keeps burning away from the flame and glows afterward.",
+     "ja": "とてもふわふわしているので一瞬で火がつき、綿より速く燃え広がります。火から離しても燃え続け、残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "放在水面上会长时间浮着不湿（表面有蜡、中空）；显微镜下是薄壁大空腔的圆管。",
+    "en": "It floats on water for a long time without getting wet, because it is waxy and hollow. Under a microscope it is a thin-walled tube with a large hollow center.",
+    "ja": "水に浮かべると長時間濡れずに浮いています（蝋質で中空のため）。顕微鏡では壁の薄い大きな中空の管です。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 2,
+   "warmth": 5,
+   "stretch": 2,
+   "wrinkle": 3,
+   "pilling": 2,
+   "durable": 2,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "非常轻、保暖，可以做羽绒的植物替代",
+    "en": "Very light and warm, a plant-based alternative to down.",
+    "ja": "非常に軽く暖かく、ダウンの植物系代替になります。"
+   },
+   {
+    "zh": "不用种植、不用农药，可持续故事好",
+    "en": "Needs no planting or pesticides, a good sustainability story.",
+    "ja": "植林や農薬が不要で、サステナブルなストーリーがあります。"
+   },
+   {
+    "zh": "防水、防虫、不易发霉（传统用来做救生衣、枕头）",
+    "en": "Water-repellent, insect-resistant and slow to mold, traditionally used in life jackets and pillows.",
+    "ja": "撥水性があり、虫やカビに強く、昔は救命胴衣や枕に使われました。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "纤维短滑，单独几乎不能纺纱，容易钻绒",
+    "en": "Short, slippery fiber that can hardly be spun alone and leaks through fabric.",
+    "ja": "短く滑る繊維で単独では紡績しにくく、生地から吹き出しやすいです。"
+   },
+   {
+    "zh": "久压会塌、蓬松度下降，回弹不如羽绒",
+    "en": "Flattens under long pressure and loses loft, with less recovery than down.",
+    "ja": "長く押されるとへたってかさが減り、ダウンほど回復しません。"
+   },
+   {
+    "zh": "非常易燃",
+    "en": "Highly flammable.",
+    "ja": "非常に燃えやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "填充类成品多数建议手洗或按产品说明，避免高温烘干和重压；拍松晾干。混纺布按主要纤维洗。",
+   "en": "For filled products, follow the label, usually hand wash, and avoid hot tumble drying and heavy pressing. Pat to fluff and air dry. Blended fabric is washed according to the main fiber.",
+   "ja": "中わた製品は表示に従い多くは手洗いで、高温乾燥や強い圧縮を避けます。たたいてふくらませて干します。混紡生地は主な繊維に合わせて洗います。"
+  },
+  "uses": {
+   "zh": "羽绒服 / 夹克的填充、枕头、被子、靠垫；木棉混纺的 T 恤、毛衣、毛巾。",
+   "en": "Filling for puffer and quilted jackets, pillows, futons and cushions, and kapok-blend T-shirts, sweaters and towels.",
+   "ja": "ダウン風ジャケットやキルティングの中わた、枕、布団、クッション、カポック混のTシャツ、ニット、タオル。"
+  },
+  "factory": {
+   "zh": "做填充时容易钻绒（吹き出し），外料和里料要用高密度防绒布，绗缝间距要小，缝线针孔越少越好。木棉很轻、静电飘，充绒车间要密闭、有吸尘，按片称重分格充，防止厚薄不匀。远离明火、禁烟，仓库注意防火。混纺纱织造时容易掉毛，要和纱厂确认实际木棉比例。",
+   "en": "As filling it tends to leak through, so use high-density downproof fabric for shell and lining, keep quilting lines close, and keep needle holes to a minimum. Kapok is light and flies around with static, so the filling room should be enclosed with dust extraction, and each panel should be weighed and filled by compartment to avoid uneven thickness. Keep it away from flames, ban smoking, and take fire precautions in the warehouse. Blended yarn sheds during weaving, so confirm the actual kapok ratio with the spinner.",
+   "ja": "中わたにすると吹き出しやすいので、表地と裏地には高密度のダウンプルーフ生地を使い、キルトの間隔を狭くし、針穴をできるだけ少なくします。カポックは軽く静電気で舞うので、充填室は密閉して集塵し、パーツごとに計量して区画ごとに詰め、厚みのムラを防ぎます。火気厳禁・禁煙とし、倉庫も防火に注意します。混紡糸は製織中に毛羽落ちしやすいので、実際のカポック比率を紡績に確認します。"
+  },
+  "hs": {
+   "code": "1404",
+   "note": {
+    "zh": "木棉原料不在纺织章，归 1404.90（其它植物产品，HS 注释里写明包括木棉）；混纺纱、布按重量最大的纤维归类；填充成衣按外料归 61 / 62 章，枕头被子归 9404。",
+    "en": "Raw kapok is not in the textile chapters. It is 1404.90, other vegetable products, which the HS notes say includes kapok. Blended yarn and fabric follow the heaviest fiber. Filled garments go to chapter 61 or 62 by the shell, and pillows and quilts to 9404.",
+    "ja": "カポックの原料は繊維の章ではなく1404.90（その他の植物性生産品で、HSの注にカポックが明記）です。混紡糸や生地は重量が最大の繊維で分類します。中わた入り衣類は表地で61類か62類、枕や布団は9404です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "印度尼西亚、泰国是主要的木棉原料出口国。",
+    "en": "Indonesia and Thailand are the main exporters of raw kapok.",
+    "ja": "インドネシアとタイがカポック原料の主な輸出国です。"
+   },
+   "importers": {
+    "zh": "日本、欧洲（荷兰等有木棉纱新品牌）、中国、韩国；可持续户外品牌和寝具厂需求增长。",
+    "en": "Japan, Europe, where the Netherlands and others have new kapok yarn brands, China and Korea. Demand is growing from sustainable outdoor brands and bedding makers.",
+    "ja": "日本、欧州（オランダなどにカポック糸の新興ブランドがあります）、中国、韓国です。サステナブルなアウトドアブランドや寝具メーカーの需要が伸びています。"
+   },
+   "how": {
+    "zh": "直接从印尼（中爪哇）、泰国的木棉加工厂进原料，或找已经做成填充片 / 混纺纱的供应商（更好加工）。要植物检疫证书（未加工的植物产品）、熏蒸证明；成品要 OEKO-TEX。",
+    "en": "Buy raw kapok from processors in Central Java, Indonesia, or Thailand, or buy ready-made batting or blended yarn, which is easier to process. You need a phytosanitary certificate and fumigation proof for unprocessed plant products. Finished goods should have OEKO-TEX.",
+    "ja": "インドネシア（中部ジャワ）やタイの加工業者から原料を輸入するか、中わたシートや混紡糸に加工済みのサプライヤーから買います（加工しやすい）。未加工の植物性産品には植物検疫証明書と燻蒸証明が必要で、製品にはOEKO-TEXを付けます。"
+   },
+   "japan": {
+    "zh": "日本传统上用「パンヤ」做枕头、坐垫；近年有专门用木棉填充外套的日本品牌（如 KAPOK KNOT），木棉混纺 T 恤、毛巾也有。组成标签写「植物繊維（カポック）」，填充物要单独标「中わた」的组成。",
+    "en": "Japan has long used panya in pillows and floor cushions. In recent years Japanese brands such as KAPOK KNOT make outerwear filled with kapok, and there are kapok-blend T-shirts and towels. Label it 植物繊維（カポック）, and show the filling composition separately as 中わた.",
+    "ja": "日本では昔から「パンヤ」を枕や座布団に使ってきました。近年はKAPOK KNOTのようにカポックを中わたにしたアウターのブランドがあり、カポック混のTシャツやタオルもあります。組成表示は「植物繊維（カポック）」で、中わたは別に組成を表示します。"
+   }
+  },
+  "jp_label": "植物繊維（カポック）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样后钻绒",
+     "en": "Fiber leaking after sampling",
+     "ja": "サンプルで吹き出し"
+    },
+    "who": "buyer",
+    "en": "The kapok is coming through the shell fabric. Can you switch to a downproof fabric?",
+    "ja": "カポックが表地から吹き出しています。ダウンプルーフの生地に変えられますか。",
+    "zh": "木棉从面料里钻出来了，能换成防绒布吗？"
+   },
+   {
+    "scene": {
+     "zh": "确认填充量",
+     "en": "Confirming fill weight",
+     "ja": "充填量の確認"
+    },
+    "who": "factory",
+    "en": "We fill eighty grams of kapok per jacket and weigh every panel before quilting.",
+    "ja": "1着あたりカポックを80グラム入れ、キルティング前にパーツごとに計量しています。",
+    "zh": "每件填 80 克木棉，绗缝前每片都称重。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "lyocell-tencel",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Ceiba pentandra (kapok)",
+    "url": "https://en.wikipedia.org/wiki/Ceiba_pentandra"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers",
+   "trade.how",
+   "trade.japan",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "pineapple-pinatex",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "菠萝叶纤维（Piñatex 菠萝皮革）",
+   "en": "Pineapple leaf fiber (Piñatex)",
+   "ja": "パイナップル繊維（ピニャテックス）"
+  },
+  "read": {
+   "zh": "bō luó yè xiān wéi",
+   "en": "/ˈpaɪn.æp.əl/ · /piːnˈjɑː.teks/",
+   "ja": "パイナップルせんい / ピニャテックス"
+  },
+  "aka": {
+   "zh": "PALF（pineapple leaf fibre）；Piñatex® 是英国 Ananas Anam 公司的商标，是一种「植物皮革」；菲律宾传统的「Piña」布是用菠萝叶纤维手工织的薄纱，两者不是一回事",
+   "en": "PALF, pineapple leaf fibre. Piñatex® is a trademark of Ananas Anam in the UK, a plant-based leather alternative. Traditional Philippine piña cloth is a sheer handwoven fabric of the same fiber. They are different products.",
+   "ja": "PALF（パイナップル葉繊維）。Piñatex®は英国アナナス・アナム社の商標で、植物由来のレザー代替素材です。フィリピン伝統の「ピーニャ」布は同じ繊維で手織りした薄布で、別物です。"
+  },
+  "one": {
+   "zh": "从收完果的菠萝叶里抽出的纤维；做成无纺底布再涂层，就是 Piñatex 这类「菠萝皮革」。",
+   "en": "Fiber pulled from pineapple leaves left after harvest. Made into a nonwoven base and coated, it becomes a pineapple leather like Piñatex.",
+   "ja": "収穫後のパイナップルの葉から取り出した繊維です。不織布にしてコーティングすると、ピニャテックスのような「パイナップルレザー」になります。"
+  },
+  "source": {
+   "zh": "菠萝收果后剩下的叶子本来是废料，刮出纤维晒干、脱胶。Piñatex 的做法：纤维在菲律宾和 PLA（聚乳酸）混合做成无纺网（大约 8 成菠萝纤维、2 成 PLA），再运到西班牙做染色和树脂涂层。涂层目前是石油基树脂，所以成品不能算完全可降解。",
+   "en": "Leaves left after the fruit harvest used to be waste. The fiber is scraped out, dried and degummed. For Piñatex, the fiber is mixed with PLA in the Philippines to make a nonwoven mesh, roughly 80% pineapple fiber and 20% PLA, then shipped to Spain for dyeing and resin coating. The coating is currently petroleum-based, so the finished material is not fully biodegradable.",
+   "ja": "果実の収穫後に残る葉はもともと廃棄物でした。繊維をかき出して乾燥・脱ガムします。ピニャテックスの場合、フィリピンで繊維をPLA（ポリ乳酸）と混ぜて不織布にし（パイナップル繊維約8割・PLA約2割）、スペインで染色と樹脂コーティングをします。コーティングは現在石油系樹脂なので、製品は完全には生分解しません。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "菲律宾",
+     "en": "Philippines",
+     "ja": "フィリピン"
+    },
+    "note": {
+     "zh": "Piñatex 的纤维来源和无纺加工地（马尼拉）；也是传统 Piña 布产地（阿克兰省）",
+     "en": "The fiber source and nonwoven processing site for Piñatex, in Manila. Also the home of traditional piña cloth in Aklan.",
+     "ja": "ピニャテックスの繊維の産地で、不織布はマニラで加工されます。伝統的なピーニャ布の産地（アクラン州）でもあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "西班牙",
+     "en": "Spain",
+     "ja": "スペイン"
+    },
+    "note": {
+     "zh": "Piñatex 的染色、涂层后整理",
+     "en": "Dyeing and coating of Piñatex.",
+     "ja": "ピニャテックスの染色とコーティング加工を行います。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、泰国、印度尼西亚、台湾等",
+     "en": "India, Thailand, Indonesia, Taiwan and others",
+     "ja": "インド・タイ・インドネシア・台湾など"
+    },
+    "note": {
+     "zh": "有菠萝叶纤维的研发和小批量纱线、布",
+     "en": "Research and small batches of pineapple fiber yarn and fabric.",
+     "ja": "パイナップル繊維の研究開発や小ロットの糸・生地があります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "Piñatex：像薄皮革或厚纸，有点硬，弯折有纸感；Piña 布：轻薄、挺、透明感强。",
+    "en": "Piñatex feels like thin leather or heavy paper, a bit stiff, and papery when bent. Piña cloth is light, crisp and sheer.",
+    "ja": "ピニャテックスは薄い革か厚紙のようで少し硬く、曲げると紙のような感触です。ピーニャ布は軽く、ハリがあり、透け感が強いです。"
+   },
+   "look": {
+    "zh": "Piñatex 表面有不规则的纤维纹理（像揉过的纸），常有金属色涂层款；背面能看到无纺纤维。",
+    "en": "Piñatex has an irregular fiber texture like crumpled paper, often with metallic finishes. The back shows the nonwoven fibers.",
+    "ja": "ピニャテックスは表面にもんだ紙のような不規則な繊維の表情があり、メタリック仕上げも多いです。裏側には不織布の繊維が見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "Piñatex 的涂层遇火会先收缩、发软；纯菠萝纤维不缩不熔",
+     "en": "On Piñatex the coating shrinks and softens near the flame. Pure pineapple fiber does not shrink or melt.",
+     "ja": "ピニャテックスはコーティングが炎で縮んで柔らかくなります。パイナップル繊維だけなら縮まず溶けません。"
+    },
+    "flame": {
+     "zh": "纯纤维像棉麻一样烧得快；涂层材料燃烧时冒黑烟、有滴落",
+     "en": "Pure fiber burns fast like cotton and linen. The coated material gives black smoke and may drip.",
+     "ja": "繊維だけなら綿や麻のように速く燃えます。コーティング材は黒い煙を出し、垂れることがあります。"
+    },
+    "smell": {
+     "zh": "纯纤维是烧纸味；涂层的带刺鼻的塑料味",
+     "en": "Pure fiber smells like burning paper. The coated material has a sharp plastic smell.",
+     "ja": "繊維だけなら紙の燃えるにおい、コーティング材は刺激のあるプラスチック臭です。"
+    },
+    "ash": {
+     "zh": "纯纤维是软灰；涂层的留下黑色硬渣",
+     "en": "Pure fiber leaves soft ash. The coated material leaves hard black residue.",
+     "ja": "繊維だけなら柔らかい灰、コーティング材は黒く硬い残りかすになります。"
+    }
+   },
+   "other": {
+    "zh": "看背面是不是无纺结构、有没有织物底布；看品牌吊牌和 Ananas Anam 的授权。成分比例要问供应商要规格书，涂层成分（PU 等）会影响标签和回收说法。",
+    "en": "Check whether the back is a nonwoven or has a woven base, and look for the brand tag and Ananas Anam authorization. Ask for the spec sheet for composition, because the coating, such as PU, affects labeling and recycling claims.",
+    "ja": "裏が不織布か、織物の基布があるかを見ます。ブランドタグやアナナス・アナム社の許諾を確認します。組成は仕様書を取り寄せます。PUなどのコーティング成分は表示やリサイクルの説明に影響します。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 2,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 4,
+   "pilling": 4,
+   "durable": 3,
+   "shrink": 4,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "用农业废料做的植物皮革，纯素（ヴィーガン）、可持续故事强",
+    "en": "A plant leather made from farm waste. Vegan with a strong sustainability story.",
+    "ja": "農業廃棄物から作る植物系レザーで、ヴィーガンでサステナブルなストーリーが強いです。"
+   },
+   {
+    "zh": "比真皮轻、不用鞣制，裁剪不脱散",
+    "en": "Lighter than leather, needs no tanning, and does not fray when cut.",
+    "ja": "本革より軽く、なめしが不要で、裁断してもほつれません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "涂层是石油基，不能说「100% 天然 / 可降解」",
+    "en": "The coating is petroleum-based, so you cannot say 100% natural or biodegradable.",
+    "ja": "コーティングは石油系なので「100%天然」「生分解」とは言えません。"
+   },
+   {
+    "zh": "耐磨、耐折、抗撕裂不如真皮，多用于小件、鞋包",
+    "en": "Abrasion, flex and tear resistance are lower than leather, so it is mostly used for small items, shoes and bags.",
+    "ja": "摩耗・屈曲・引き裂きの強さは本革に劣り、小物、靴、バッグが中心です。"
+   },
+   {
+    "zh": "价格高、起订量和颜色有限",
+    "en": "Expensive, with minimum orders and limited colors.",
+    "ja": "価格が高く、最低ロットや色に制限があります。"
+   }
+  ],
+  "care": {
+   "zh": "不能水洗、不能干洗溶剂泡；用湿布轻擦，避免长时间暴晒和高温；可用皮革用的防水喷雾（先小面积试）。",
+   "en": "Do not machine wash or soak in dry-cleaning solvent. Wipe gently with a damp cloth, avoid long sun and high heat, and you may use a leather waterproof spray after testing a small area.",
+   "ja": "水洗いやドライクリーニング溶剤への浸漬はできません。濡れた布でやさしく拭き、長時間の直射日光や高温を避けます。目立たない所で試してから革用の防水スプレーを使えます。"
+  },
+  "uses": {
+   "zh": "鞋面、包袋、钱包、表带、帽子装饰、夹克的拼接；Piña 布做菲律宾正装 Barong Tagalog、礼服。",
+   "en": "Shoe uppers, bags, wallets, watch straps, hat trims and jacket panels. Piña cloth is used for the Philippine formal shirt Barong Tagalog and gowns.",
+   "ja": "靴のアッパー、バッグ、財布、時計ベルト、帽子の装飾、ジャケットの切り替え。ピーニャ布はフィリピンの正装バロン・タガログやドレスに使われます。"
+  },
+  "factory": {
+   "zh": "按皮革的方法做：用皮革针（刀口针）或 PU 皮用针、特氟龙压脚或滚轮压脚，针距放大（如每 3 厘米 8–10 针），针孔是永久的，缝错不能拆了重缝。不能高温熨烫，粘合用低温胶。裁剪前看清纹理方向和疵点，按皮料的方式排版，损耗比布大。",
+   "en": "Handle it like leather. Use leather or PU needles with a Teflon or roller foot and a longer stitch, about 8 to 10 stitches per 3 centimeters. Needle holes are permanent, so a wrong seam cannot be unpicked and resewn. Do not iron at high heat, and use low-temperature adhesive for bonding. Before cutting, check the texture direction and flaws and lay out the pattern like leather. Waste is higher than with fabric.",
+   "ja": "革と同じ扱いにします。革針かPU用の針とテフロン押さえかローラー押さえを使い、運針は3センチ8〜10針ほどに粗くします。針穴は消えないので、縫い間違えるとほどいて縫い直せません。高温のアイロンは不可で、接着は低温の接着剤を使います。裁断前に表情の方向とキズを確認し、革と同じように型入れします。ロスは布より多くなります。"
+  },
+  "hs": {
+   "code": "5603",
+   "note": {
+    "zh": "菠萝叶纤维原料归 5305；Piñatex 这类涂层无纺布一般看 5603（无纺布，不论是否涂层），若塑料层占主体可能进 39 章——以海关预裁定为准。鞋归 64 章，包归 4202。",
+    "en": "Raw pineapple leaf fiber is 5305. Coated nonwovens like Piñatex are generally looked at under 5603, nonwovens whether or not coated, but if the plastic layer dominates it may fall into chapter 39, so get an advance ruling from customs. Shoes are chapter 64 and bags 4202.",
+    "ja": "パイナップル葉繊維の原料は5305です。ピニャテックスのようなコーティング不織布は一般に5603（コーティングの有無を問わない不織布）を検討しますが、プラスチック層が主体なら39類になる可能性があり、税関の事前教示で確認します。靴は64類、バッグは4202です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "成品卷料由 Ananas Anam（英国）经西班牙整理后供货；菲律宾出口纤维和无纺半成品。",
+    "en": "Finished rolls are supplied by Ananas Anam of the UK after finishing in Spain. The Philippines exports the fiber and nonwoven semi-finished material.",
+    "ja": "完成品のロールはスペインで仕上げた後、英国アナナス・アナム社が供給します。フィリピンは繊維と不織布の半製品を輸出します。"
+   },
+   "importers": {
+    "zh": "欧洲、美国的可持续时尚和纯素品牌（鞋、包）为主；日本和亚洲有小批量需求。",
+    "en": "Mainly sustainable and vegan fashion brands for shoes and bags in Europe and the US, with small-lot demand in Japan and Asia.",
+    "ja": "主に欧米のサステナブル・ヴィーガン系ファッションブランド（靴・バッグ）で、日本やアジアにも小ロットの需要があります。"
+   },
+   "how": {
+    "zh": "通过 Ananas Anam 官方或其授权经销商订货，有最低起订量；要拿成分规格书、测试报告（耐磨、剥离强度）和使用商标的许可。也可以找其它菠萝叶纤维供应商，但不能用 Piñatex 商标。",
+    "en": "Order from Ananas Anam or its authorized distributors, which have minimum order quantities. Get the composition spec sheet, test reports for abrasion and peel strength, and permission to use the trademark. Other pineapple fiber suppliers exist, but you cannot use the Piñatex name.",
+    "ja": "アナナス・アナム社か正規代理店から発注し、最低発注量があります。組成の仕様書、摩耗や剥離強度の試験成績、商標使用の許可を取ります。他のパイナップル繊維メーカーもありますが、ピニャテックスの名前は使えません。"
+   },
+   "japan": {
+    "zh": "日本主要是「ヴィーガンレザー」「植物由来レザー」的可持续需求，小件和鞋包为主。宣传不能写成「天然皮革」或「100% 植物」；标签怎么写（纤维部分、涂层部分）要按具体产品和规程确认。",
+    "en": "In Japan the demand is for vegan or plant-based leather, mainly small items, shoes and bags. Do not market it as genuine leather or 100% plant. How to label the fiber and coating depends on the product and the rules, so confirm case by case.",
+    "ja": "日本では「ヴィーガンレザー」「植物由来レザー」としてのサステナブル需要で、小物や靴・バッグが中心です。「天然皮革」や「100%植物」とは表示できません。繊維部分とコーティング部分の表示方法は製品と規程に合わせて個別に確認します。"
+   }
+  },
+  "jp_label": "植物繊維（パイナップル）※繊維部分。Piñatex 等コーティング品の表示は製品ごとに要確認",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价植物皮革",
+     "en": "Asking about plant leather",
+     "ja": "植物系レザーの問い合わせ"
+    },
+    "who": "buyer",
+    "en": "What is the minimum order for Piñatex in black, and can you send the abrasion test report?",
+    "ja": "ピニャテックスの黒の最低発注量はどのくらいですか。摩耗試験の成績書も送ってもらえますか。",
+    "zh": "Piñatex 黑色的起订量是多少？能把耐磨测试报告发过来吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明缝制",
+     "en": "Factory explaining sewing",
+     "ja": "工場が縫製を説明"
+    },
+    "who": "factory",
+    "en": "Needle holes stay in this material, so we sew a test piece first before the bulk.",
+    "ja": "この素材は針穴が残るので、量産前にまず試し縫いをします。",
+    "zh": "这种料针孔去不掉，所以大货前我们先缝一块试片。"
+   }
+  ],
+  "pair": [
+   "banana-fiber",
+   "pu-coated",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Piñatex",
+    "url": "https://en.wikipedia.org/wiki/Pi%C3%B1atex"
+   },
+   {
+    "title": "Ananas Anam — official site",
+    "url": "https://www.ananas-anam.com/"
+   },
+   {
+    "title": "Wikipedia — Piña",
+    "url": "https://en.wikipedia.org/wiki/Pi%C3%B1a"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.importers",
+   "trade.japan",
+   "hs",
+   "jp_label",
+   "score"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "banana-fiber",
+  "kind": "fiber",
+  "group": "plant",
+  "name": {
+   "zh": "香蕉纤维（含蕉麻、芭蕉布）",
+   "en": "Banana fiber (incl. abaca)",
+   "ja": "バナナ繊維（芭蕉布・マニラ麻）"
+  },
+  "read": {
+   "zh": "xiāng jiāo xiān wéi",
+   "en": "/bəˈnɑː.nə ˈfaɪ.bər/",
+   "ja": "バナナせんい / ばしょうふ"
+  },
+  "aka": {
+   "zh": "蕉麻 = 马尼拉麻（abaca，Musa textilis，菲律宾特产）；日本冲绳的「芭蕉布」用的是丝芭蕉；印度、尼泊尔叫 banana silk。注意马尼拉麻虽然叫「麻」，标签不能写「麻」",
+   "en": "Abaca, also called Manila hemp, Musa textilis, is a Philippine specialty. Okinawan bashofu uses the thread banana plant. India and Nepal call it banana silk. Despite the name, Manila hemp cannot be labeled 麻.",
+   "ja": "アバカ（マニラ麻、Musa textilis）はフィリピンの特産です。沖縄の芭蕉布は糸芭蕉を使います。インドやネパールではバナナシルクと呼びます。マニラ麻は「麻」と付いても、表示に「麻」とは書けません。"
+  },
+  "one": {
+   "zh": "香蕉类植物假茎里的纤维，硬挺、透气、有光泽，多做手工布、包、绳。",
+   "en": "Fiber from the pseudostem of banana plants. Crisp, breathable and lustrous, used for handwoven cloth, bags and rope.",
+   "ja": "バナナ類の偽茎から取れる繊維です。ハリがあり通気性と光沢があり、手織り布、バッグ、ロープに使います。"
+  },
+  "source": {
+   "zh": "香蕉树的「树干」其实是叶鞘层层包成的假茎。收果后砍下假茎，剥开叶鞘、刮去果肉得到纤维，晒干后分级。食用香蕉的纤维较粗，多做包袋、绳、纸；蕉麻纤维长而强，做绳索、茶包纸、钞票纸和高级手工布。",
+   "en": "The banana trunk is really a pseudostem of tightly wrapped leaf sheaths. After harvest the pseudostem is cut, the sheaths are peeled and scraped to get the fiber, which is dried and graded. Fiber from edible bananas is coarser and goes into bags, rope and paper. Abaca fiber is long and strong, used for rope, tea bag paper, banknote paper and fine handwoven cloth.",
+   "ja": "バナナの幹は葉鞘が重なった偽茎です。収穫後に偽茎を切り、葉鞘をはいでかき取って繊維にし、乾かして格付けします。食用バナナの繊維は太めでバッグ、ロープ、紙に、アバカの繊維は長く強いのでロープ、ティーバッグ用紙、紙幣用紙、高級手織り布に使います。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "菲律宾",
+     "en": "Philippines",
+     "ja": "フィリピン"
+    },
+    "note": {
+     "zh": "蕉麻（马尼拉麻）的最大产地和出口国，占全球大部分",
+     "en": "The largest producer and exporter of abaca, with most of the world's supply.",
+     "ja": "アバカ（マニラ麻）の最大の産地・輸出国で、世界の大半を占めます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "厄瓜多尔",
+     "en": "Ecuador",
+     "ja": "エクアドル"
+    },
+    "note": {
+     "zh": "蕉麻第二大产地，主要出口做特种纸",
+     "en": "The second largest abaca producer, mostly exported for specialty paper.",
+     "ja": "アバカの第二の産地で、主に特殊紙用に輸出されます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、尼泊尔",
+     "en": "India, Nepal",
+     "ja": "インド・ネパール"
+    },
+    "note": {
+     "zh": "用食用香蕉假茎做纤维、手工纱线和地毯（banana silk）",
+     "en": "Make fiber, handspun yarn and rugs from edible banana pseudostems, sold as banana silk.",
+     "ja": "食用バナナの偽茎から繊維や手紡ぎ糸、ラグ（バナナシルク）を作ります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本（冲绳）",
+     "en": "Japan (Okinawa)",
+     "ja": "日本（沖縄）"
+    },
+    "note": {
+     "zh": "大宜味村喜如嘉的芭蕉布是国家重要无形文化财，量极小、价格极高",
+     "en": "Bashofu from Kijoka in Ogimi Village is an Important Intangible Cultural Property. Tiny volume and very high prices.",
+     "ja": "大宜味村喜如嘉の芭蕉布は国の重要無形文化財で、量はごくわずか、価格は非常に高いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "硬挺、干爽、轻，有纸一样的脆感；手工纱粗细不匀。",
+    "en": "Crisp, dry and light with a papery feel. Handspun yarn is uneven.",
+    "ja": "ハリがありさらっとして軽く、紙のようなシャリ感があります。手紡ぎ糸は太さにムラがあります。"
+   },
+   "look": {
+    "zh": "自然丝光，颜色米黄到浅褐；布面有明显的粗细节和结头。",
+    "en": "A natural silky luster, cream to light brown, with clear thick and thin spots and knots.",
+    "ja": "自然な絹のような光沢があり、色はクリームから薄茶で、太細や結び目がはっきり見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火不卷缩、不熔，直接就着",
+     "en": "It does not shrink or melt near the flame. It catches fire right away.",
+     "ja": "炎に近づけても縮れたり溶けたりせず、すぐに燃え移ります。"
+    },
+    "flame": {
+     "zh": "烧得快，黄色火焰，离火后还会继续烧，吹灭后有余烬（红火星）",
+     "en": "It burns fast with a yellow flame, keeps burning away from the flame, and glows after you blow it out.",
+     "ja": "黄色い炎で速く燃え、火から離しても燃え続けます。吹き消しても赤い残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸的味道",
+     "en": "It smells like burning paper.",
+     "ja": "紙を燃やしたようなにおいがします。"
+    },
+    "ash": {
+     "zh": "灰很少，浅灰色、很轻很软，一碰就散，没有硬块",
+     "en": "Very little ash. It is light gray, soft and falls apart when touched. No hard bead.",
+     "ja": "灰は少なく、薄い灰色で柔らかく、触るとすぐ崩れます。硬い塊は残りません。"
+    }
+   },
+   "other": {
+    "zh": "纤维长、粗、有接结（手工打结续接）；吸水快；湿了强度不降。和亚麻、苎麻靠手感分不准，要送检。",
+    "en": "The fibers are long and coarse with hand-tied knots joining them. It absorbs water quickly and keeps its strength when wet. Touch cannot reliably tell it from linen or ramie, so use a lab.",
+    "ja": "繊維は長く太く、手で結んでつないだ結び目があります。水をすぐ吸い、濡れても強度が落ちません。リネンやラミーとは手触りでは区別しにくいので、検査に出します。"
+   }
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 4,
+   "warmth": 1,
+   "stretch": 1,
+   "wrinkle": 1,
+   "pilling": 4,
+   "durable": 3,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "用收果后的废弃假茎，可持续故事好",
+    "en": "Made from pseudostems left after harvest, a good sustainability story.",
+    "ja": "収穫後に捨てられる偽茎を使い、サステナブルなストーリーがあります。"
+   },
+   {
+    "zh": "透气凉爽、有天然光泽，手工感强",
+    "en": "Breathable and cool with a natural sheen and a strong handmade feel.",
+    "ja": "通気性があり涼しく、自然な光沢と手仕事感があります。"
+   },
+   {
+    "zh": "蕉麻强度很高、耐盐水",
+    "en": "Abaca is very strong and resists salt water.",
+    "ja": "アバカは強度が高く、海水に強いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "硬、扎、易皱，贴身穿不舒服",
+    "en": "Stiff, scratchy and wrinkles easily, uncomfortable next to skin.",
+    "ja": "硬くチクチクしてシワになりやすく、肌に直接着ると不快です。"
+   },
+   {
+    "zh": "多为手工生产，量小、品质不稳定、交期长",
+    "en": "Mostly handmade, so volume is small, quality varies and lead times are long.",
+    "ja": "手作業中心で量が少なく、品質が不安定で納期も長いです。"
+   }
+  ],
+  "care": {
+   "zh": "手工布建议手洗或干洗，不要用力搓；阴干，中温熨烫。包袋类擦拭即可。",
+   "en": "Hand wash or dry clean handwoven cloth and do not scrub hard. Dry in the shade and iron at medium heat. Just wipe bags clean.",
+   "ja": "手織り布は手洗いかドライクリーニングにし、強くこすらないでください。陰干しして中温でアイロンをかけます。バッグ類は拭くだけで十分です。"
+  },
+  "uses": {
+   "zh": "包袋、帽子、凉鞋、围巾、和服（芭蕉布）、菲律宾正装、地毯、绳索；也有和棉混纺做 T 恤、衬衫的小批量产品。",
+   "en": "Bags, hats, sandals, scarves, kimono from bashofu, Philippine formal wear, rugs and rope. Some small-lot T-shirts and shirts blend it with cotton.",
+   "ja": "バッグ、帽子、サンダル、ストール、着物（芭蕉布）、フィリピンの正装、ラグ、ロープ。綿と混紡した小ロットのTシャツやシャツもあります。"
+  },
+  "factory": {
+   "zh": "纱线粗细不匀、有结头，织造和缝制时容易断纱、跳针，用 14–16 号针、放慢车速。布硬，折边要先压烫定型。手工布每批颜色和质感差异大，要先封样、写明「手工制品有色差和不匀」可接受范围。混纺纱要测实际香蕉纤维比例，标签不能写「麻」。",
+   "en": "The yarn is uneven with knots, so it breaks and skips stitches during weaving and sewing. Use size 14 to 16 needles and slow the machine down. The fabric is stiff, so press hems into shape first. Handwoven lots vary a lot in color and texture, so approve a sealed sample and write down the acceptable range for handmade shade and unevenness. For blends, test the real banana fiber ratio, and do not label it as 麻.",
+   "ja": "糸の太さにムラと結び目があるので、製織や縫製で糸切れや目飛びが起きやすく、14〜16番の針を使い速度を落とします。生地が硬いので、折り返しは先にプレスして形を付けます。手織り布はロットごとに色や風合いの差が大きいので、先に承認見本を決め、「手工品の色差やムラ」の許容範囲を明記します。混紡糸はバナナ繊維の実際の比率を測り、「麻」とは表示しません。"
+  },
+  "hs": {
+   "code": "5305",
+   "note": {
+    "zh": "蕉麻和香蕉纤维原料归 5305（其它植物纺织纤维），纱 5308，梭织布 5311；包袋 4202、帽子 65 章，成衣 61 / 62 章。",
+    "en": "Raw abaca and banana fiber are 5305, other vegetable textile fibers. Yarn is 5308 and woven fabric is 5311. Bags are 4202, hats chapter 65, and garments chapter 61 or 62.",
+    "ja": "アバカやバナナ繊維の原料は5305（その他の植物性紡織用繊維）、糸は5308、織物は5311です。バッグは4202、帽子は65類、衣類は61類か62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "菲律宾、厄瓜多尔（蕉麻原料、浆粕）；印度、尼泊尔（香蕉纱、手工制品）。",
+    "en": "The Philippines and Ecuador export abaca fiber and pulp. India and Nepal export banana yarn and handmade goods.",
+    "ja": "フィリピンとエクアドルがアバカ繊維とパルプを、インドとネパールがバナナ糸や手工芸品を輸出します。"
+   },
+   "importers": {
+    "zh": "日本、英国、美国、欧洲（蕉麻做特种纸、绳索）；时尚方面是可持续、手工风格品牌。",
+    "en": "Japan, the UK, the US and Europe import abaca for specialty paper and rope. In fashion, buyers are sustainable and craft-style brands.",
+    "ja": "日本、英国、米国、欧州がアバカを特殊紙やロープ用に輸入します。ファッションではサステナブル系や手仕事系のブランドが買い手です。"
+   },
+   "how": {
+    "zh": "蕉麻找菲律宾纤维产业发展局（PhilFIDA）登记的出口商，要按等级采购；香蕉纱找印度（泰米尔纳德、喀拉拉）、尼泊尔的合作社或手工企业。未加工纤维要植物检疫证明。",
+    "en": "For abaca, use exporters registered with the Philippine Fiber Industry Development Authority, PhilFIDA, and buy by grade. For banana yarn, work with cooperatives or craft businesses in Tamil Nadu and Kerala in India, or in Nepal. Unprocessed fiber needs a phytosanitary certificate.",
+    "ja": "アバカはフィリピン繊維産業開発庁（PhilFIDA）に登録された輸出業者から等級別に買います。バナナ糸はインド（タミル・ナードゥ、ケーララ）やネパールの協同組合や工芸企業と取引します。未加工の繊維には植物検疫証明書が必要です。"
+   },
+   "japan": {
+    "zh": "日本对「芭蕉布」有文化认同，也是蕉麻的重要进口国（做特种纸）。服装上主要是帽子、包、和装小物，以及可持续概念的小批量合作款。组成标签写「植物繊維（バナナ）」，马尼拉麻写「植物繊維（マニラ麻）」，都不能只写「麻」。",
+    "en": "Japan has a cultural attachment to bashofu and is an important importer of abaca for specialty paper. In fashion it is mainly hats, bags, kimono accessories and small sustainable collaboration lines. Label it 植物繊維（バナナ）, and Manila hemp as 植物繊維（マニラ麻）. Neither can be labeled simply 麻.",
+    "ja": "日本は芭蕉布に文化的な親しみがあり、特殊紙用のアバカの重要な輸入国でもあります。衣料では帽子、バッグ、和装小物や、サステナブルな小ロットのコラボ商品が中心です。組成表示は「植物繊維（バナナ）」、マニラ麻は「植物繊維（マニラ麻）」で、どちらも「麻」とだけは書けません。"
+   }
+  },
+  "jp_label": "植物繊維（バナナ）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价手工布",
+     "en": "Asking about handwoven cloth",
+     "ja": "手織り布の問い合わせ"
+    },
+    "who": "buyer",
+    "en": "Each lot of banana cloth looks different. Can we agree on a sealed sample and a shade range?",
+    "ja": "バナナ布はロットごとに表情が違います。承認見本と色ブレの範囲を決めておけますか。",
+    "zh": "香蕉布每批看起来都不一样，我们能先定封样和色差范围吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明断纱",
+     "en": "Factory explaining yarn breaks",
+     "ja": "工場が糸切れを説明"
+    },
+    "who": "factory",
+    "en": "The yarn has knots, so we slowed the machine down to stop skipped stitches.",
+    "ja": "糸に結び目があるので、目飛びを防ぐためミシンの速度を落としました。",
+    "zh": "纱有结头，为了不跳针我们把车速调慢了。"
+   }
+  ],
+  "pair": [
+   "pineapple-pinatex",
+   "ramie",
+   "linen",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia — Abacá",
+    "url": "https://en.wikipedia.org/wiki/Abac%C3%A1"
+   },
+   {
+    "title": "FAO — Resources of natural fibre plants",
+    "url": "https://www.fao.org/4/w7734e/w7734e04.htm"
+   },
+   {
+    "title": "消費者庁 — 繊維製品品質表示規程（別表第六 指定用語）",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade.exporters",
+   "trade.importers",
+   "trade.how"
+  ],
+  "checked": "2026-12-22"
+ }
+]

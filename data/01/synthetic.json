@@ -1,0 +1,4101 @@
+[
+ {
+  "id": "polyester",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "涤纶（聚酯纤维）",
+   "en": "Polyester",
+   "ja": "ポリエステル"
+  },
+  "read": {
+   "zh": "dí lún",
+   "en": "/ˌpɒl.iˈes.tər/",
+   "ja": "ぽりえすてる"
+  },
+  "aka": {
+   "zh": "聚酯、PET、的确良（老叫法，指涤纶或涤棉布）；常见丝的规格写法如 75D/72F、150D/144F",
+   "en": "PET, poly; filament yarn is specified like 75D/72F or 150D/144F",
+   "ja": "PET、テトロン（帝人・東レの商標）、通称ポリ。糸は75D/72Fのように表記します"
+  },
+  "one": {
+   "zh": "用石油做成的合成纤维，全世界产量最大的纤维，结实、不皱、便宜。",
+   "en": "A petroleum-based synthetic fiber and the most produced fiber in the world.",
+   "ja": "石油を原料にした合成繊維で、世界で一番多く作られている繊維です。"
+  },
+  "source": {
+   "zh": "原料是石油炼出来的 PTA（精对苯二甲酸）和 MEG（乙二醇），聚合成 PET 切片。切片熔化后从喷丝板挤出来，拉伸成长丝；长丝切短就是短纤，可以和棉、毛、人棉混纺。DTY（加弹丝）做针织，FDY（全拉伸丝）做梭织里布、雪纺。",
+   "en": "It is made from PTA and MEG, which come from crude oil. They are polymerized into PET chips, melted, and spun through spinnerets into filament. Cut filament becomes staple fiber for blending with cotton, wool or rayon.",
+   "ja": "原油由来のPTAとエチレングリコールを重合してPETチップを作ります。チップを溶かして口金から押し出し、延伸して長繊維にします。短くカットしたものが短繊維で、綿やレーヨンと混紡します。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "绝对第一，产能主要在浙江（萧山、绍兴、桐乡）和江苏（盛泽、吴江），恒逸、荣盛、新凤鸣、桐昆等大厂。",
+     "en": "By far the largest producer, concentrated in Zhejiang and Jiangsu, with giants such as Hengyi, Rongsheng, Xin Fengming and Tongkun.",
+     "ja": "圧倒的な最大生産国で、浙江省と江蘇省に集中しています。恒逸、栄盛、新鳳鳴、桐昆などの大手があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "第二梯队，信实（Reliance）是代表。",
+     "en": "A major second-tier producer led by Reliance.",
+     "ja": "第二グループの主要生産国で、リライアンスが代表です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南、印尼、泰国等东南亚",
+     "en": "Southeast Asia: Vietnam, Indonesia, Thailand",
+     "ja": "ベトナム・インドネシア・タイなど東南アジア"
+    },
+    "note": {
+     "zh": "就近供应当地成衣厂，印尼的 Indorama 是全球大厂。",
+     "en": "They supply local garment factories; Indorama is a global player.",
+     "ja": "現地の縫製工場向けが中心で、インドラマは世界的な大手です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国、台湾、日本",
+     "en": "Korea, Taiwan and Japan",
+     "ja": "韓国・台湾・日本"
+    },
+    "note": {
+     "zh": "量不大，主打高端功能丝和差别化纤维（东丽、帝人、晓星、远东新世纪）。",
+     "en": "Smaller volume, focused on high-end functional and differentiated yarns, such as Toray, Teijin, Hyosung and Far Eastern New Century.",
+     "ja": "量は多くありませんが、東レ・帝人・暁星・遠東新世紀など高機能・差別化糸が強みです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "滑、凉、有点「塑料感」；加弹丝针织布软而蓬，平纹长丝布手感偏硬挺。攥一把松开，几乎不留皱。",
+    "en": "Smooth and cool with a slightly plastic feel. Squeeze it and let go, and it springs back with almost no creases.",
+    "ja": "つるっとして少しひんやり、ややプラスチックっぽい手触りです。握って離してもほとんどシワが残りません。"
+   },
+   "look": {
+    "zh": "长丝布有亮光，常见消光（半消光、全消光）处理；短纤布像棉但更匀、毛羽少。颜色鲜艳，热转印、数码印花效果好。",
+    "en": "Filament fabrics look shiny unless delustered. Colors are bright and sublimation prints look sharp.",
+    "ja": "長繊維の生地は光沢があり、ダル加工でツヤを抑えることが多いです。発色が良く、昇華転写がきれいに出ます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火先卷缩、熔化。",
+     "en": "It shrinks and melts away from the flame.",
+     "ja": "炎に近づけると縮れて溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，滴熔珠，冒黑烟，离火后慢慢自熄。",
+     "en": "It burns slowly while melting and dripping, with black smoke, and usually self-extinguishes.",
+     "ja": "溶けながら燃え、溶けた滴が落ちて黒い煙が出ます。火から離すと消えやすいです。"
+    },
+    "smell": {
+     "zh": "带点甜味的芳香味。",
+     "en": "A slightly sweet, aromatic smell.",
+     "ja": "少し甘い芳香臭がします。"
+    },
+    "ash": {
+     "zh": "黑褐色硬珠，捏不碎。",
+     "en": "A hard black or brown bead that cannot be crushed.",
+     "ja": "黒褐色の硬い玉になり、指でつぶせません。"
+    }
+   },
+   "other": {
+    "zh": "滴一滴水：不吸，水珠停在布面（除非做过吸湿排汗整理）。耐酸、溶于热的间甲酚或邻氯苯酚。最快的办法是看成分标签和供应商的检测报告。",
+    "en": "A water drop sits on the surface unless the fabric has a wicking finish. The quickest check is the composition label and the mill's test report.",
+    "ja": "水滴を落としても吸わず、玉のまま残ります（吸水加工品は除く）。一番確実なのは組成表示と試験成績書の確認です。"
+   }
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 1,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 5,
+   "pilling": 2,
+   "durable": 5,
+   "shrink": 5,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "便宜、货源最全，从 20 天到 7 天都能出大货。",
+    "en": "It is cheap and available everywhere, with short lead times.",
+    "ja": "安くて調達しやすく、納期も短いです。"
+   },
+   {
+    "zh": "不皱、不缩、免烫，洗后尺寸稳定。",
+    "en": "It resists wrinkles and shrinkage, so sizing stays stable after washing.",
+    "ja": "シワになりにくく縮みにくいので、洗濯後も寸法が安定しています。"
+   },
+   {
+    "zh": "强度高、耐磨，色牢度一般很好。",
+    "en": "It is strong, abrasion resistant, and usually has good colorfastness.",
+    "ja": "強度と耐摩耗性が高く、染色堅牢度も一般に良好です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "不吸汗，闷热，容易有汗味。",
+    "en": "It does not absorb sweat, so it can feel stuffy and hold odor.",
+    "ja": "汗を吸わないので蒸れやすく、においが残りやすいです。"
+   },
+   {
+    "zh": "静电大、吸灰；短纤布起球后球掉不下来。",
+    "en": "It builds static, and pills on spun polyester tend to stay on the fabric.",
+    "ja": "静電気が起きやすく、紡績糸の生地は毛玉が取れにくいです。"
+   },
+   {
+    "zh": "怕高温：熨斗太热会发亮、熔洞。",
+    "en": "High heat leaves shiny marks or melts holes.",
+    "ja": "高温に弱く、アイロンが熱すぎるとテカリや穴あきが起きます。"
+   }
+  ],
+  "care": {
+   "zh": "可机洗，30–40℃；低温熨烫（150℃ 以下，垫布）；别和油性污渍放一起，聚酯容易吸油污。",
+   "en": "Machine wash at 30 to 40 degrees. Iron at low to medium heat with a press cloth.",
+   "ja": "30〜40度で洗濯機洗いができます。アイロンは中温以下で当て布をしてください。"
+  },
+  "uses": {
+   "zh": "运动服、羽绒服面里布、风衣、雪纺衬衫、里布、摇粒绒、校服、工作服、几乎所有快时尚。",
+   "en": "Sportswear, down jacket shells and linings, chiffon blouses, fleece, uniforms and most fast fashion.",
+   "ja": "スポーツウェア、ダウンの表地と裏地、シフォンブラウス、フリース、ユニフォーム、ファストファッション全般です。"
+  },
+  "factory": {
+   "zh": "① 分散染料会升华：印花、白色拼接、烫标处要做升华色牢度，整烫温度别超过 150℃，不然会串色。② 长丝布滑、易缩针、皱缩（缝纫起皱），用细针（9–11 号）、降线张力、加压脚润滑。③ 热定型后缩水率一般在 1% 以内，但高温熨烫会二次收缩。④ 裁床铺布容易滑移，要用夹子和纸隔层。",
+   "en": "Disperse dyes can sublimate, so test sublimation fastness and keep pressing below 150 degrees to avoid color migration. Use fine needles and lower thread tension to prevent seam puckering. Shrinkage is usually under one percent after heat setting.",
+   "ja": "分散染料は昇華するので、プリントや白の切替部分は昇華堅牢度を確認し、プレスは150度以下にしてください。縫いパッカリングを防ぐため細い針を使い、糸調子を弱めます。ヒートセット後の収縮率は通常1％以内です。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "涤纶长丝梭织布归 5407；短纤梭织布 5512–5515；针织布 6001–6006；纤维本身 5503（短纤）、长丝纱 5402。成衣按针织 61 章、梭织 62 章。",
+    "en": "Woven fabric of polyester filament is 5407. Staple fiber is 5503, filament yarn 5402, knitted fabric 60. Garments go to chapter 61 if knitted and 62 if woven.",
+    "ja": "ポリエステル長繊維の織物は5407です。短繊維は5503、長繊維糸は5402、ニット生地は60類です。衣料品はニットが61類、布帛が62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（纱、布、成衣都第一）、越南、印度、韩国、台湾、土耳其。",
+    "en": "China leads in yarn, fabric and garments, followed by Vietnam, India, Korea, Taiwan and Turkey.",
+    "ja": "糸・生地・製品すべてで中国が首位で、ベトナム、インド、韓国、台湾、トルコが続きます。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉、柬埔寨等成衣加工国大量进口涤纶布做出口订单；欧美日是成衣终端市场。",
+    "en": "Garment-making countries like Vietnam, Bangladesh and Cambodia import polyester fabric to make export orders. The US, EU and Japan buy the finished garments.",
+    "ja": "ベトナム、バングラデシュ、カンボジアなどの縫製国が生地を大量に輸入し、欧米と日本が製品の最終市場です。"
+   },
+   "how": {
+    "zh": "面料常要 OEKO-TEX Standard 100；功能布要附检测报告。去柯桥中国轻纺城、盛泽、广州中大找现货；展会看 Intertextile 上海面辅料展、PV（巴黎）。合纤本身没有 UFLPA 棉花那样的限制，但混了棉就要查棉的来源。",
+    "en": "Buyers often ask for OEKO-TEX Standard 100. Source from Keqiao, Shengze or Guangzhou Zhongda markets, or at Intertextile Shanghai and Premiere Vision.",
+    "ja": "OEKO-TEXスタンダード100を求められることが多いです。柯橋、盛沢、広州中大の生地市場や、インターテキスタイル上海、プルミエール・ヴィジョンで探せます。"
+   },
+   "japan": {
+    "zh": "日本客户把涤纶当基础料，但很挑「手感」和「光泽」：喜欢消光、仿棉、仿麻、桃皮绒这类差别化涤纶。会查升华色牢度、摩擦色牢度、起球（JIS L 1076）、静电。东丽、帝人做的日本产涤纶在高端品牌上常被指定。",
+    "en": "Japanese buyers treat polyester as a basic material but care about hand feel and luster. They like matte, cotton-like and linen-like polyester, and check sublimation, rubbing fastness and pilling to JIS L 1076.",
+    "ja": "日本の取引先にとってポリエステルは基本素材ですが、風合いと光沢にこだわります。ダル調、綿調、麻調などの差別化ポリエステルが好まれ、昇華・摩擦堅牢度やJIS L 1076のピリングを確認します。"
+   }
+  },
+  "jp_label": "ポリエステル",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样前确认规格",
+     "en": "Confirming specs before sampling",
+     "ja": "サンプル前の仕様確認"
+    },
+    "who": "buyer",
+    "en": "Is this 75D/72F full dull polyester, and what is the weight?",
+    "ja": "これは75D/72Fのフルダルポリエステルですか。目付はいくつですか。",
+    "zh": "这个是 75D/72F 全消光涤纶吗？克重多少？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉白色部分被染色",
+     "en": "Customer complaint about staining",
+     "ja": "白い部分の色移りクレーム"
+    },
+    "who": "buyer",
+    "en": "The navy body stained the white piping after pressing. Please check the sublimation fastness.",
+    "ja": "プレス後に紺の身頃から白いパイピングへ色移りしました。昇華堅牢度を確認してください。",
+    "zh": "整烫后藏青大身把白色包边染了，请查一下升华色牢度。"
+   },
+   {
+    "scene": {
+     "zh": "工厂回复整改",
+     "en": "Factory replying with a fix",
+     "ja": "工場からの改善回答"
+    },
+    "who": "factory",
+    "en": "We lowered the pressing temperature to 140 degrees and the fabric mill will add a reduction clearing step.",
+    "ja": "プレス温度を140度に下げ、生地工場で還元洗浄を追加します。",
+    "zh": "我们把整烫温度降到 140℃，面料厂会加一道还原清洗。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "tc-poly-cotton",
+   "cvc",
+   "nylon",
+   "viscose-rayon",
+   "recycled-polyester"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "recycled-polyester",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "再生涤纶（rPET）",
+   "en": "Recycled Polyester (rPET)",
+   "ja": "再生ポリエステル（リサイクルポリエステル）"
+  },
+  "read": {
+   "zh": "zài shēng dí lún",
+   "en": "/riːˈsaɪ.kəld ˌpɒl.iˈes.tər/",
+   "ja": "さいせいぽりえすてる"
+  },
+  "aka": {
+   "zh": "rPET、回收涤纶、可乐瓶纤维；日本品牌常见：帝人 ECO CIRCLE、东丽 &+（アンドプラス）；认证看 GRS / RCS",
+   "en": "rPET, bottle-grade recycled polyester; Japanese brands include Teijin ECO CIRCLE and Toray &+",
+   "ja": "rPET、リサイクルポリエステル。帝人のエコサークル、東レの&+（アンドプラス）などの商品名があります"
+  },
+  "one": {
+   "zh": "用回收的塑料瓶或旧涤纶做成的涤纶，性能和原生涤纶几乎一样。",
+   "en": "Polyester made from recycled PET bottles or old polyester, performing almost like virgin polyester.",
+   "ja": "回収したペットボトルや古いポリエステルから作るポリエステルで、性能はほぼバージン品と同じです。"
+  },
+  "source": {
+   "zh": "绝大部分来自回收的 PET 饮料瓶：清洗、粉碎成瓶片，再熔融纺丝（物理法）。少量用化学法把旧衣服解聚回单体再聚合，成本高但能做到和原生一样白。Textile Exchange 统计 2024 年约 98% 的再生涤纶来自塑料瓶。",
+   "en": "Most of it comes from PET bottles that are washed, flaked and melt-spun. A small share is chemically recycled from old textiles. Textile Exchange reports that about 98 percent of recycled polyester in 2024 came from bottles.",
+   "ja": "大半は回収したペットボトルを洗浄・粉砕したフレークから溶融紡糸します。一部は古着を化学的に分解して再重合します。テキスタイル・エクスチェンジによると、2024年の再生ポリエステルの約98％がボトル由来です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，浙江、江苏、福建有大量瓶片纺短纤和长丝的工厂。",
+     "en": "The largest producer, with many bottle-flake spinning mills in Zhejiang, Jiangsu and Fujian.",
+     "ja": "最大の生産国で、浙江・江蘇・福建にボトルフレークの紡糸工場が集まっています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "全球合计",
+     "en": "Global total",
+     "ja": "世界合計"
+    },
+    "note": {
+     "zh": "Textile Exchange《Materials Market Report 2025》：2024 年再生涤纶约 930 万吨，占涤纶总量的 12.0%（2023 年为 12.5%），比例下降是因为原生涤纶涨得更快。",
+     "en": "Textile Exchange reports about 9.3 million tonnes in 2024, or 12.0 percent of all polyester, down from 12.5 percent because virgin output grew faster.",
+     "ja": "テキスタイル・エクスチェンジによると、2024年は約930万トンで、ポリエステル全体の12.0％です。バージン品の伸びが大きく、比率は12.5％から下がりました。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "远东新世纪、新光合纤等做运动品牌用的高品质 rPET，耐克、阿迪大量采购。",
+     "en": "Far Eastern New Century and others make high-grade rPET for major sportswear brands.",
+     "ja": "遠東新世紀などが、大手スポーツブランド向けの高品質rPETを作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、泰国、日本",
+     "en": "India, Thailand and Japan",
+     "ja": "インド・タイ・日本"
+    },
+    "note": {
+     "zh": "印度、泰国有大型瓶片厂；日本以帝人、东丽的品牌化再生丝为主，量小价高。",
+     "en": "India and Thailand have large bottle-flake plants. Japan's Teijin and Toray sell branded recycled yarn in small, premium volumes.",
+     "ja": "インドとタイには大型のボトルリサイクル工場があります。日本は帝人や東レのブランド再生糸が中心で、少量・高価格です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "和原生涤纶基本一样，瓶片短纤做的布有时略硬、白度略黄。",
+    "en": "Almost the same as virgin polyester; bottle-based spun yarn can feel slightly stiffer.",
+    "ja": "バージンのポリエステルとほぼ同じです。ボトル由来の紡績糸はやや硬めのことがあります。"
+   },
+   "look": {
+    "zh": "外观分不出来。物理法 rPET 的白度可能偏灰黄，做漂白、浅色时要先看色样。",
+    "en": "You cannot tell by eye. Mechanically recycled rPET can be slightly grayish, so check lab dips for whites and pastels.",
+    "ja": "見た目では区別できません。マテリアルリサイクル品は白度がやや低いことがあり、白や淡色はビーカー染めで確認します。"
+   },
+   "burn": {
+    "near": {
+     "zh": "同涤纶：卷缩、熔化。",
+     "en": "Same as polyester: it shrinks and melts.",
+     "ja": "ポリエステルと同じく、縮れて溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧、滴熔珠、黑烟。",
+     "en": "It burns while melting and dripping, with black smoke.",
+     "ja": "溶けながら燃え、滴が落ちて黒い煙が出ます。"
+    },
+    "smell": {
+     "zh": "略甜的芳香味。",
+     "en": "A slightly sweet, aromatic smell.",
+     "ja": "少し甘い芳香臭です。"
+    },
+    "ash": {
+     "zh": "黑褐色硬珠。燃烧法分不出是不是再生的。",
+     "en": "A hard dark bead. Burning cannot tell recycled from virgin.",
+     "ja": "黒褐色の硬い玉です。燃焼では再生品かどうか判別できません。"
+    }
+   },
+   "other": {
+    "zh": "实验室也很难判断是否再生，只能靠文件：GRS / RCS 证书 + 每批货的交易证书（TC）。高端供应商会加示踪剂（tracer）做验证。",
+    "en": "Labs can hardly prove recycled content, so you rely on GRS or RCS certificates plus a transaction certificate for each shipment. Some suppliers add tracers.",
+    "ja": "試験でも再生かどうかの判定は難しく、GRSやRCSの認証と、出荷ごとのトランザクション証明書で確認します。トレーサーを入れるサプライヤーもあります。"
+   }
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 1,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 5,
+   "pilling": 2,
+   "durable": 5,
+   "shrink": 5,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "品牌可以写环保卖点，欧洲和日本大品牌有采购目标。",
+    "en": "Brands can make a sustainability claim, and many large brands have recycled-content targets.",
+    "ja": "環境配慮を訴求でき、多くの大手ブランドが再生素材の調達目標を持っています。"
+   },
+   {
+    "zh": "性能、做法和原生涤纶一样，工艺不用改。",
+    "en": "It performs like virgin polyester, so production methods stay the same.",
+    "ja": "性能も加工方法もバージン品と同じなので、工程を変える必要がありません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比原生涤纶贵，一般贵一成到几成，看行情。",
+    "en": "It costs more than virgin polyester, depending on the market.",
+    "ja": "相場によりますが、バージン品より割高です。"
+   },
+   {
+    "zh": "证书链条断一环就不能宣称再生，文件管理麻烦。",
+    "en": "If one link in the certificate chain is missing, you cannot make the recycled claim.",
+    "ja": "認証のチェーンが一つでも切れると、再生素材とうたえません。"
+   },
+   {
+    "zh": "物理法白度、批次稳定性略差。",
+    "en": "Mechanically recycled yarn can vary more in whiteness and batch consistency.",
+    "ja": "マテリアルリサイクル品は白度やロット間のばらつきがやや大きいです。"
+   }
+  ],
+  "care": {
+   "zh": "同涤纶：30–40℃ 机洗，低温熨烫。",
+   "en": "Same as polyester: machine wash at 30 to 40 degrees and iron on low heat.",
+   "ja": "ポリエステルと同じく、30〜40度で洗濯し、低温でアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "运动服、户外、羽绒服面料和填充棉、摇粒绒、包、环保系列 T 恤。",
+   "en": "Sportswear, outdoor wear, padding and shells, fleece, bags and eco T-shirt lines.",
+   "ja": "スポーツウェア、アウトドア、中綿や表地、フリース、バッグ、エコ企画のTシャツなどです。"
+  },
+  "factory": {
+   "zh": "① 车间做法同涤纶，但要做「物料隔离」：再生布和普通布分区放、分开记账，GRS 审核会查。② 裁片剩料、出货数量要和 TC 对得上。③ 吊牌上的「再生」字样要客户确认，比例低于证书范围不能写。④ 白色、浅色先打色样，防止偏黄。",
+   "en": "Sewing is the same as polyester, but keep recycled fabric physically separated and recorded separately for the GRS audit. Quantities shipped must match the transaction certificate.",
+   "ja": "縫製はポリエステルと同じですが、GRS監査のために再生生地を区分保管し、記録も分けてください。出荷数量はトランザクション証明書と一致させます。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "海关不分原生还是再生：长丝梭织布 5407、短纤 5503、长丝纱 5402；回收瓶片作为塑料废料归 3915。成衣按针织 61 章、梭织 62 章。",
+    "en": "Customs does not separate recycled from virgin. Filament woven fabric is 5407, staple 5503, yarn 5402, and bottle flakes are plastic scrap under 3915.",
+    "ja": "税関上は再生とバージンを区別しません。長繊維織物は5407、短繊維は5503、糸は5402、ボトルフレークはプラスチックくずの3915です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、台湾、印度、泰国、越南。",
+    "en": "China, Taiwan, India, Thailand and Vietnam.",
+    "ja": "中国、台湾、インド、タイ、ベトナムです。"
+   },
+   "importers": {
+    "zh": "欧盟（有环保法规和品牌承诺）、美国、日本；成衣加工国越南、孟加拉进口再生布做品牌订单。",
+    "en": "The EU, the US and Japan drive demand because of regulations and brand commitments; Vietnam and Bangladesh import the fabric to make garments.",
+    "ja": "規制とブランドの目標がある欧州、米国、日本が需要の中心で、ベトナムやバングラデシュが生地を輸入して縫製します。"
+   },
+   "how": {
+    "zh": "核心是 GRS（Global Recycled Standard）或 RCS，从纺丝厂到成衣厂每一环都要有证，每票货开 TC。做 GRS 认证找 Control Union、SGS、Intertek 等认证机构。买布去柯桥、盛泽问「GRS 再生涤纶」，要求对方给证书编号，在 Textile Exchange 数据库里查真伪。",
+    "en": "The key is GRS or RCS certification at every step from spinner to garment maker, with a transaction certificate for each shipment. Always ask for the certificate number and check it in the Textile Exchange database.",
+    "ja": "紡糸から縫製まで全工程でGRSまたはRCSの認証が必要で、出荷ごとにトランザクション証明書を発行します。証明書番号を必ずもらい、テキスタイル・エクスチェンジのデータベースで確認します。"
+   },
+   "japan": {
+    "zh": "日本客户（优衣库、无印良品、户外品牌）常指定再生涤纶，喜欢指定日本品牌原料（帝人、东丽）或要求 GRS。标签上仍然只写「ポリエステル」，再生可以另附说明。",
+    "en": "Japanese brands such as Uniqlo, Muji and outdoor labels often specify recycled polyester. The composition label still says polyester; the recycled claim goes on a separate tag.",
+    "ja": "ユニクロ、無印良品、アウトドアブランドなどが再生ポリエステルを指定することが多いです。組成表示はポリエステルのままで、再生である旨は別タグで付記します。"
+   }
+  },
+  "jp_label": "ポリエステル",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价时确认证书",
+     "en": "Checking certification when quoting",
+     "ja": "見積もり時の認証確認"
+    },
+    "who": "buyer",
+    "en": "Is this fabric GRS certified, and can you issue a transaction certificate for each shipment?",
+    "ja": "この生地はGRS認証品ですか。出荷ごとにトランザクション証明書を発行できますか。",
+    "zh": "这块布有 GRS 认证吗？每票货能开 TC 吗？"
+   },
+   {
+    "scene": {
+     "zh": "供应商报价",
+     "en": "Supplier quoting",
+     "ja": "サプライヤーの見積もり"
+    },
+    "who": "supplier",
+    "en": "The recycled version is about fifteen percent more than virgin, and the minimum is one thousand meters per color.",
+    "ja": "再生品はバージン品より15％ほど高く、最小ロットは1色1000メートルです。",
+    "zh": "再生款比原生贵 15% 左右，起订量每色 1000 米。"
+   },
+   {
+    "scene": {
+     "zh": "白色偏黄",
+     "en": "Off-white issue",
+     "ja": "白度の問題"
+    },
+    "who": "buyer",
+    "en": "The white looks a little yellow compared with the approved standard. Can you improve the whiteness?",
+    "ja": "承認した基準と比べて白が少し黄ばんで見えます。白度を上げられますか。",
+    "zh": "这个白色和确认样比有点偏黄，白度能提高吗？"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "recycled-nylon",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "Apparel Resources - Global fibre output grows 6.5% in 2024 (Textile Exchange)",
+    "url": "https://apparelresources.com/business-news/manufacturing/global-fibre-output-grows-6-5-2024-synthetics-widening-lead-textile-exchange/"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "cons"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "nylon",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "锦纶（尼龙）",
+   "en": "Nylon (Polyamide)",
+   "ja": "ナイロン"
+  },
+  "read": {
+   "zh": "jǐn lún / ní lóng",
+   "en": "/ˈnaɪ.lɒn/",
+   "ja": "ないろん"
+  },
+  "aka": {
+   "zh": "聚酰胺、PA；分 锦纶 6（PA6）和 锦纶 66（PA66），66 更耐热更挺；CORDURA 是英威达的耐磨面料商标",
+   "en": "Polyamide, PA6 and PA66; CORDURA is a brand for durable nylon fabric",
+   "ja": "ポリアミド。ナイロン6とナイロン66があり、66の方が耐熱性が高いです。コーデュラは耐久ナイロン生地の商標です"
+  },
+  "one": {
+   "zh": "最早的合成纤维，强度和耐磨在常用纤维里最好，手感比涤纶软滑。",
+   "en": "The first major synthetic fiber, the toughest and most abrasion-resistant common fiber.",
+   "ja": "最初の本格的な合成繊維で、一般的な繊維の中で最も強く、摩耗に強いです。"
+  },
+  "source": {
+   "zh": "锦纶 6 用己内酰胺聚合；锦纶 66 用己二胺和己二酸缩聚，原料都来自石油。熔融纺丝成长丝，常见规格 20D、40D、70D 做丝袜、内衣、羽绒服面料。",
+   "en": "Nylon 6 is polymerized from caprolactam, and nylon 66 from hexamethylenediamine and adipic acid, all from oil. It is melt-spun into fine filaments such as 20, 40 and 70 denier.",
+   "ja": "ナイロン6はカプロラクタム、ナイロン66はヘキサメチレンジアミンとアジピン酸から作り、原料は石油です。溶融紡糸して20D、40D、70Dなどの長繊維にします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，锦纶 6 为主；福建长乐、浙江是集中地（恒申、永荣、台华）。",
+     "en": "The largest producer, mainly nylon 6, concentrated in Fujian and Zhejiang.",
+     "ja": "最大の生産国で、ナイロン6が中心です。福建省と浙江省に集中しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "高端户外、运动用锦纶布强，品牌供应链常用。",
+     "en": "Strong in high-end nylon fabrics for outdoor and sportswear brands.",
+     "ja": "アウトドアやスポーツブランド向けの高品質ナイロン生地に強いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国、欧洲",
+     "en": "US and Europe",
+     "ja": "米国・欧州"
+    },
+    "note": {
+     "zh": "锦纶 66 的原料和品牌（英威达、奥升德）；Aquafil（意大利）做再生锦纶。",
+     "en": "Key for nylon 66 and brands such as INVISTA and Ascend; Aquafil in Italy makes recycled nylon.",
+     "ja": "ナイロン66の原料とブランド（インビスタ、アセンド）が強く、イタリアのアクアフィルが再生ナイロンを作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本、韩国",
+     "en": "Japan and Korea",
+     "ja": "日本・韓国"
+    },
+    "note": {
+     "zh": "东丽、晓星、Kolon 做超细、高密锦纶，日本户外品牌常指定东丽面料。",
+     "en": "Toray, Hyosung and Kolon make ultra-fine and high-density nylon; Japanese outdoor brands often specify Toray.",
+     "ja": "東レ、暁星、コーロンが極細・高密度ナイロンを作り、日本のアウトドアブランドは東レ素材を指定することが多いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比涤纶软、滑、更「糯」，有点凉；薄的锦纶塔丝隆、尼丝纺沙沙响。",
+    "en": "Softer and slipperier than polyester, slightly cool, and thin taffeta rustles.",
+    "ja": "ポリエステルより柔らかく滑らかで、少しひんやりします。薄いタフタはシャカシャカ音がします。"
+   },
+   "look": {
+    "zh": "光泽比涤纶柔和带蜡感；染色鲜艳但容易色花。",
+    "en": "The luster is softer and waxier than polyester; colors are bright but can be uneven.",
+    "ja": "光沢はポリエステルより柔らかくロウっぽいです。発色は良いですが染めムラが出やすいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火卷缩、熔化。",
+     "en": "It shrinks and melts from the flame.",
+     "ja": "炎に近づけると縮れて溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边慢慢烧，滴熔珠，烟少偏白，离火自熄。",
+     "en": "It burns slowly while melting and dripping, with little whitish smoke, and self-extinguishes.",
+     "ja": "溶けながらゆっくり燃え、滴が落ちます。煙は少なく白っぽく、火から離すと消えます。"
+    },
+    "smell": {
+     "zh": "像芹菜的氨基味。",
+     "en": "A celery-like smell.",
+     "ja": "セロリのようなにおいです。"
+    },
+    "ash": {
+     "zh": "浅褐色或灰色的硬圆珠，捏不碎。",
+     "en": "A hard, round tan or gray bead that cannot be crushed.",
+     "ja": "薄茶色か灰色の硬い丸い玉で、つぶせません。"
+    }
+   },
+   "other": {
+    "zh": "溶于甲酸、盐酸（涤纶不溶），这是区分锦纶和涤纶最简单的化学方法。吸湿比涤纶高一点（回潮率约 4%）。",
+    "en": "Nylon dissolves in formic acid while polyester does not; this is the simplest chemical test to tell them apart.",
+    "ja": "ナイロンはギ酸に溶けますがポリエステルは溶けないので、見分ける簡単な方法です。"
+   }
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 2,
+   "warmth": 2,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 5,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "耐磨、强度高，薄也不容易破。",
+    "en": "It is extremely strong and abrasion resistant, even when thin.",
+    "ja": "薄くても強く、摩耗に非常に強いです。"
+   },
+   {
+    "zh": "轻、软、有弹性，配氨纶做内衣、泳衣、瑜伽服手感好。",
+    "en": "Light, soft and resilient; with spandex it feels great for lingerie, swimwear and yoga wear.",
+    "ja": "軽くて柔らかく、ポリウレタンと組み合わせるとインナー、水着、ヨガウェアに最適です。"
+   },
+   {
+    "zh": "高密织物天然防风，适合羽绒服、冲锋衣。",
+    "en": "High-density weaves block wind well, ideal for down and shell jackets.",
+    "ja": "高密度織物は風を通しにくく、ダウンやシェルジャケットに向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "怕晒，长期日晒会发黄变脆。",
+    "en": "Long sun exposure makes it yellow and weak.",
+    "ja": "長時間日光に当たると黄変し、強度が落ちます。"
+   },
+   {
+    "zh": "白色、浅色容易「酚黄变」（包装塑料里的 BHT 引起）。",
+    "en": "Whites and pastels can suffer phenolic yellowing from packaging.",
+    "ja": "白や淡色は包装材が原因のフェノール黄変が起きやすいです。"
+   },
+   {
+    "zh": "比涤纶贵，染色容易色差、色花。",
+    "en": "It costs more than polyester and is prone to shade variation.",
+    "ja": "ポリエステルより高く、色ブレや染めムラが出やすいです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下洗，避免暴晒和烘干机高温；低温熨烫（110℃ 左右）。",
+   "en": "Wash below 30 degrees, avoid strong sun and hot tumble drying, and iron on low.",
+   "ja": "30度以下で洗い、直射日光と高温の乾燥機は避け、アイロンは低温にしてください。"
+  },
+  "uses": {
+   "zh": "丝袜、内衣、泳衣、瑜伽服、羽绒服面料、冲锋衣、风衣、包。",
+   "en": "Hosiery, lingerie, swimwear, yogawear, down jackets, shell jackets and bags.",
+   "ja": "ストッキング、インナー、水着、ヨガウェア、ダウン、マウンテンパーカ、バッグなどです。"
+  },
+  "factory": {
+   "zh": "① 浅色锦纶要防酚黄变：用无 BHT 的胶袋和纸箱，出货前可做 ISO 105-X18 测试。② 高密锦纶针眼不会回缩，车错拆线会留洞，羽绒服面料还会钻绒，要用细针（9–11 号）、针距合适。③ 染色批次色差大，裁片要按缸号分开，不能混缸。④ 整烫温度低，太热会发硬、发亮。",
+   "en": "Prevent phenolic yellowing on light colors by using BHT-free poly bags and cartons. Needle holes do not close on dense nylon, so avoid unpicking and use fine needles. Keep cut panels separated by dye lot.",
+   "ja": "淡色はBHTフリーのポリ袋と段ボールでフェノール黄変を防ぎます。高密度ナイロンは針穴が戻らないので縫い直しを避け、細い針を使います。裁断パーツは染めロットごとに分けてください。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "锦纶长丝梭织布 5407；锦纶长丝纱 5402（高强 5402.11/19，加弹丝 5402.31/32）；短纤 5503；针织布 60 章。成衣按针织 61 章、梭织 62 章。",
+    "en": "Woven nylon filament fabric is 5407 and nylon filament yarn is 5402. Garments go to chapter 61 if knitted and 62 if woven.",
+    "ja": "ナイロン長繊維の織物は5407、糸は5402です。衣料品はニットが61類、布帛が62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、台湾、韩国、越南；锦纶 66 原料以美国、欧洲为主。",
+    "en": "China, Taiwan, Korea and Vietnam; nylon 66 raw materials mostly from the US and Europe.",
+    "ja": "中国、台湾、韓国、ベトナムで、ナイロン66の原料は米国と欧州が中心です。"
+   },
+   "importers": {
+    "zh": "越南、印尼、柬埔寨（内衣、户外成衣加工）；美国、欧盟、日本是运动户外终端市场。",
+    "en": "Vietnam, Indonesia and Cambodia import for lingerie and outdoor production; the US, EU and Japan are the main end markets.",
+    "ja": "ベトナム、インドネシア、カンボジアがインナーやアウトドアの縫製用に輸入し、米国、欧州、日本が最終市場です。"
+   },
+   "how": {
+    "zh": "常要 OEKO-TEX、bluesign（户外品牌）；防水防风面料要附 PFAS-free（无氟）证明，欧美日都在限制含氟防水剂。产业带：福建长乐、苏州吴江、台湾。展会：ISPO、Performance Days（慕尼黑）。",
+    "en": "Expect OEKO-TEX and bluesign requests, and PFAS-free water repellent finishes. Look at Fujian, Wujiang and Taiwan, and at trade fairs like ISPO and Performance Days.",
+    "ja": "OEKO-TEXやbluesignを求められ、撥水加工はPFASフリーが求められます。福建、呉江、台湾の産地や、ISPO、パフォーマンス・デイズなどの展示会で探せます。"
+   },
+   "japan": {
+    "zh": "日本户外和运动品牌用量大，喜欢东丽等日本原料。很在意酚黄变、日晒色牢度、撕破强度、钻绒。浅色锦纶出口日本一定要控制包装材料。",
+    "en": "Japanese outdoor and sports brands use a lot of nylon and favor Toray. They care about phenolic yellowing, light fastness, tear strength and down leakage.",
+    "ja": "日本のアウトドアやスポーツブランドでの使用量が多く、東レ素材が好まれます。フェノール黄変、耐光堅牢度、引裂強さ、ダウン抜けを特に気にします。"
+   }
+  },
+  "jp_label": "ナイロン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户投诉白色发黄",
+     "en": "Complaint about yellowing",
+     "ja": "黄変クレーム"
+    },
+    "who": "buyer",
+    "en": "Several white nylon pieces turned yellow in the warehouse. We suspect phenolic yellowing.",
+    "ja": "倉庫で白のナイロン製品が数点黄変しました。フェノール黄変だと思います。",
+    "zh": "仓库里好几件白色锦纶发黄了，怀疑是酚黄变。"
+   },
+   {
+    "scene": {
+     "zh": "工厂解释对策",
+     "en": "Factory explaining the fix",
+     "ja": "工場の対策説明"
+    },
+    "who": "factory",
+    "en": "We will switch to BHT-free poly bags and send the ISO 105-X18 report before shipment.",
+    "ja": "BHTフリーのポリ袋に切り替え、出荷前にISO 105-X18の試験報告書を送ります。",
+    "zh": "我们会换无 BHT 的胶袋，出货前把 ISO 105-X18 报告发给您。"
+   },
+   {
+    "scene": {
+     "zh": "询价面料",
+     "en": "Asking for fabric",
+     "ja": "生地の問い合わせ"
+    },
+    "who": "buyer",
+    "en": "We need a 20 denier nylon ripstop with a down-proof finish. Can you quote it?",
+    "ja": "20デニールのナイロンリップストップで、ダウンプルーフ加工のものが必要です。見積もりをお願いできますか。",
+    "zh": "我们要 20D 锦纶格子布，要做防钻绒处理，能报个价吗？"
+   }
+  ],
+  "pair": [
+   "spandex",
+   "polyester",
+   "recycled-nylon",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "recycled-nylon",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "再生锦纶（再生尼龙）",
+   "en": "Recycled Nylon",
+   "ja": "再生ナイロン（リサイクルナイロン）"
+  },
+  "read": {
+   "zh": "zài shēng jǐn lún",
+   "en": "/riːˈsaɪ.kəld ˈnaɪ.lɒn/",
+   "ja": "さいせいないろん"
+  },
+  "aka": {
+   "zh": "rPA、再生尼龙 6；ECONYL® 是意大利 Aquafil 的再生锦纶 6 商标（原料有废渔网、地毯）；东丽也有再生锦纶系列",
+   "en": "rPA, recycled nylon 6; ECONYL is Aquafil's brand made from waste such as fishing nets and carpet",
+   "ja": "rPA、再生ナイロン6。ECONYL（エコニール）はアクアフィル社の商標で、漁網やカーペットなどから作られます"
+  },
+  "one": {
+   "zh": "用废渔网、地毯、纺丝废料等回收做成的锦纶，性能接近原生锦纶。",
+   "en": "Nylon made from waste such as fishing nets, carpets and production scrap, close to virgin nylon in performance.",
+   "ja": "漁網やカーペット、製造くずなどから作るナイロンで、性能はバージン品に近いです。"
+  },
+  "source": {
+   "zh": "两条路：① 工业废料（纺丝、织造的废丝）熔融再造粒，最常见、最便宜；② 化学法把废渔网、旧地毯里的锦纶 6 解聚回己内酰胺，再聚合纺丝，ECONYL 就是这种，品质和原生一样。锦纶 66 回收难度更大，量很少。",
+   "en": "Most recycled nylon is remelted pre-consumer scrap. Brands like ECONYL depolymerize nylon 6 from fishing nets and carpets back to caprolactam and repolymerize it, giving virgin-like quality.",
+   "ja": "多くは製造工程のくずを溶かし直したものです。エコニールのように、漁網やカーペットのナイロン6をカプロラクタムに戻して再重合する方法もあり、品質はバージン品と同等です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "意大利（斯洛文尼亚设厂）",
+     "en": "Italy (plant in Slovenia)",
+     "ja": "イタリア（スロベニアに工場）"
+    },
+    "note": {
+     "zh": "Aquafil 的 ECONYL，化学法再生锦纶 6 的代表品牌。",
+     "en": "Aquafil's ECONYL, the best-known chemically recycled nylon 6.",
+     "ja": "アクアフィルのエコニールが、ケミカルリサイクルナイロン6の代表ブランドです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "物理法再生锦纶产量大，福建、浙江多家厂有 GRS 证。",
+     "en": "Large output of mechanically recycled nylon, with many GRS-certified mills in Fujian and Zhejiang.",
+     "ja": "マテリアルリサイクルのナイロンが多く、福建や浙江にGRS認証工場が多数あります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "户外运动品牌供应链用的再生锦纶布多来自台湾布厂。",
+     "en": "Many recycled nylon fabrics for outdoor brands come from Taiwanese mills.",
+     "ja": "アウトドアブランド向けの再生ナイロン生地は台湾の生地メーカー製が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "东丽等做品牌化再生锦纶，量小价高。",
+     "en": "Toray and others offer branded recycled nylon in small premium volumes.",
+     "ja": "東レなどがブランド化した再生ナイロンを少量・高価格で展開しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "和原生锦纶一样软滑。",
+    "en": "As soft and smooth as virgin nylon.",
+    "ja": "バージンのナイロンと同じく柔らかく滑らかです。"
+   },
+   "look": {
+    "zh": "外观分不出；物理法的可能色泽略暗，做亮白要先打样。",
+    "en": "You cannot tell by eye; mechanically recycled yarn may be slightly duller.",
+    "ja": "見た目では区別できません。マテリアルリサイクル品はやや沈んだ色になることがあります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "同锦纶：卷缩、熔化。",
+     "en": "Same as nylon: it shrinks and melts.",
+     "ja": "ナイロンと同じく縮れて溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边慢烧，滴熔珠，离火自熄。",
+     "en": "It burns slowly while melting and dripping, then self-extinguishes.",
+     "ja": "溶けながらゆっくり燃え、火から離すと消えます。"
+    },
+    "smell": {
+     "zh": "芹菜味。",
+     "en": "A celery-like smell.",
+     "ja": "セロリのようなにおいです。"
+    },
+    "ash": {
+     "zh": "浅褐色硬珠。燃烧分不出是否再生。",
+     "en": "A hard tan bead. Burning cannot show recycled content.",
+     "ja": "薄茶色の硬い玉です。燃焼では再生かどうか判別できません。"
+    }
+   },
+   "other": {
+    "zh": "只能靠 GRS / RCS 证书和每票货的 TC；ECONYL 有品牌授权吊牌，要向供应商要授权证明。",
+    "en": "Rely on GRS or RCS certificates with transaction certificates; ECONYL hangtags require brand authorization.",
+    "ja": "GRSやRCSの認証とトランザクション証明書で確認します。エコニールの下げ札はブランドの使用許諾が必要です。"
+   }
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 2,
+   "warmth": 2,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 5,
+   "shrink": 4,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "泳衣、瑜伽服、户外品牌的环保卖点，ECONYL 名气大。",
+    "en": "A strong eco story for swimwear, yoga and outdoor brands, and ECONYL is well known.",
+    "ja": "水着、ヨガ、アウトドアブランドの環境訴求に強く、エコニールは知名度があります。"
+   },
+   {
+    "zh": "化学法再生的品质和原生一样，工艺不用改。",
+    "en": "Chemically recycled nylon matches virgin quality, so processes stay the same.",
+    "ja": "ケミカルリサイクル品はバージンと同品質で、工程を変える必要がありません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比原生锦纶贵，品牌纱更贵，起订量高。",
+    "en": "It costs more than virgin nylon, and branded yarns have high minimums.",
+    "ja": "バージンより高く、ブランド糸は最小ロットも大きいです。"
+   },
+   {
+    "zh": "规格选择比原生少，交期长。",
+    "en": "Fewer specs are available and lead times are longer.",
+    "ja": "選べる規格が少なく、納期も長めです。"
+   }
+  ],
+  "care": {
+   "zh": "同锦纶：30℃ 以下洗，避免暴晒和高温烘干。",
+   "en": "Same as nylon: wash below 30 degrees and avoid strong sun and hot drying.",
+   "ja": "ナイロンと同じく、30度以下で洗い、直射日光と高温乾燥を避けます。"
+  },
+  "uses": {
+   "zh": "泳衣、瑜伽服、运动内衣、户外外套、包。",
+   "en": "Swimwear, yogawear, sports bras, outdoor jackets and bags.",
+   "ja": "水着、ヨガウェア、スポーツブラ、アウトドアジャケット、バッグなどです。"
+  },
+  "factory": {
+   "zh": "① 车缝、整烫同锦纶，浅色同样防酚黄变。② GRS 订单要物料隔离、单独记账，裁剪损耗和出货数要能和 TC 对上。③ 用 ECONYL 吊牌必须有品牌方许可，不能自己印。",
+   "en": "Sew and press like nylon, and protect light colors from phenolic yellowing. Keep GRS fabric separated and recorded, and never print the ECONYL logo without permission.",
+   "ja": "縫製とプレスはナイロンと同じで、淡色はフェノール黄変に注意します。GRS生地は区分管理し、エコニールのロゴは許可なく使えません。"
+  },
+  "hs": {
+   "code": "5402",
+   "note": {
+    "zh": "海关不分再生：锦纶长丝纱 5402，梭织布 5407，针织布 60 章；废渔网等锦纶废料归 5505。成衣按针织 61 章、梭织 62 章。",
+    "en": "Customs does not separate recycled nylon: filament yarn 5402, woven fabric 5407, knit fabric chapter 60, and nylon waste 5505.",
+    "ja": "税関上は再生品を区別しません。糸は5402、織物は5407、ニット生地は60類、ナイロンくずは5505です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "意大利/斯洛文尼亚（纱）、中国、台湾、韩国。",
+    "en": "Italy and Slovenia for yarn, plus China, Taiwan and Korea.",
+    "ja": "糸はイタリアとスロベニア、ほかに中国、台湾、韓国です。"
+   },
+   "importers": {
+    "zh": "欧盟、美国、日本的泳装、运动、户外品牌；生产国越南、斯里兰卡（泳装内衣）进口纱布。",
+    "en": "Swimwear, sports and outdoor brands in the EU, US and Japan; Vietnam and Sri Lanka import it to make swimwear and lingerie.",
+    "ja": "欧州、米国、日本の水着・スポーツ・アウトドアブランドが需要先で、ベトナムやスリランカが縫製用に輸入します。"
+   },
+   "how": {
+    "zh": "要 GRS 或 RCS 证书链 + TC；ECONYL 走官方授权渠道下单。展会：Performance Days、ISPO、Intertextile。",
+    "en": "You need a GRS or RCS chain with transaction certificates; order ECONYL through authorized mills. Look at Performance Days, ISPO and Intertextile.",
+    "ja": "GRSまたはRCSの認証チェーンとトランザクション証明書が必要です。エコニールは正規の生地メーカー経由で発注します。"
+   },
+   "japan": {
+    "zh": "日本户外、泳装品牌有需求，但对价格敏感，常拿东丽再生锦纶对比。标签上仍写「ナイロン」，再生另附说明。",
+    "en": "Japanese outdoor and swim brands use it but are price sensitive and often compare it with Toray's recycled nylon. The label still says nylon.",
+    "ja": "日本のアウトドアや水着ブランドで使われますが価格には敏感で、東レの再生ナイロンと比較されます。組成表示はナイロンのままです。"
+   }
+  },
+  "jp_label": "ナイロン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询问原料来源",
+     "en": "Asking about the source",
+     "ja": "原料の確認"
+    },
+    "who": "buyer",
+    "en": "Is this recycled nylon pre-consumer or post-consumer, and do you have the GRS certificate?",
+    "ja": "この再生ナイロンはプレコンシューマーですか、ポストコンシューマーですか。GRS認証はありますか。",
+    "zh": "这个再生锦纶是工业废料还是消费后回收的？有 GRS 证书吗？"
+   },
+   {
+    "scene": {
+     "zh": "供应商说明交期",
+     "en": "Supplier explaining lead time",
+     "ja": "サプライヤーの納期説明"
+    },
+    "who": "supplier",
+    "en": "ECONYL yarn takes about six weeks, so the fabric will be ready in around nine weeks.",
+    "ja": "エコニールの糸は約6週間かかるので、生地は9週間ほどで仕上がります。",
+    "zh": "ECONYL 纱要 6 周左右，布大概 9 周出来。"
+   }
+  ],
+  "pair": [
+   "nylon",
+   "spandex",
+   "recycled-polyester"
+  ],
+  "sources": [
+   {
+    "title": "ECONYL - Aquafil",
+    "url": "https://www.econyl.com/"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "acrylic",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "腈纶",
+   "en": "Acrylic",
+   "ja": "アクリル"
+  },
+  "read": {
+   "zh": "jīng lún",
+   "en": "/əˈkrɪl.ɪk/",
+   "ja": "あくりる"
+  },
+  "aka": {
+   "zh": "人造羊毛、聚丙烯腈纤维、PAN；丙烯腈不到 85% 的叫改性腈纶（モダクリル），常做仿皮草、阻燃假发；日本商标有 カシミロン（旭化成，已退出）、ボンネル 等",
+   "en": "Polyacrylonitrile, PAN, often called artificial wool; below 85 percent acrylonitrile it is modacrylic",
+   "ja": "ポリアクリロニトリル系繊維。アクリロニトリル85％未満のものはモダクリルで、フェイクファーなどに使われます"
+  },
+  "one": {
+   "zh": "最像羊毛的合成纤维，蓬松、保暖、便宜，但容易起球。",
+   "en": "The most wool-like synthetic fiber: bulky, warm and cheap, but prone to pilling.",
+   "ja": "最もウールに近い合成繊維で、ふんわり暖かく安価ですが、毛玉ができやすいです。"
+  },
+  "source": {
+   "zh": "原料丙烯腈来自石油（丙烯）。聚合后溶在溶剂里湿法或干法纺丝，多做成短纤，再纺成蓬松的高膨纱（把高收缩和低收缩纤维混纺，蒸一下就蓬起来）。",
+   "en": "Acrylonitrile from propylene is polymerized and solution-spun, mostly into staple fiber. High-bulk yarn is made by blending high- and low-shrink fibers and steaming.",
+   "ja": "プロピレン由来のアクリロニトリルを重合し、溶剤に溶かして湿式または乾式で紡糸します。多くは短繊維で、高収縮と低収縮の繊維を混ぜて蒸すとハイバルキー糸になります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "主要产地之一，吉林化纤、上海石化等；浙江桐乡、江苏张家港是腈纶纱和毛衫产业带。",
+     "en": "A main producer, with acrylic yarn and knitwear clusters in Tongxiang and Zhangjiagang.",
+     "ja": "主要生産国の一つで、桐郷や張家港がアクリル糸とニットの産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "Aksa 是全球大型腈纶厂。",
+     "en": "Aksa is one of the world's largest acrylic producers.",
+     "ja": "アクサは世界有数のアクリルメーカーです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、泰国",
+     "en": "India and Thailand",
+     "ja": "インド・タイ"
+    },
+    "note": {
+     "zh": "供应南亚、东南亚毛衫和毯子工厂。",
+     "en": "They supply knitwear and blanket makers in South and Southeast Asia.",
+     "ja": "南アジアや東南アジアのニット・毛布工場に供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "三菱化学、东丽等保留功能腈纶（如吸湿发热用），整体产能在收缩。",
+     "en": "Mitsubishi Chemical and Toray keep functional acrylic, such as for heat-generating innerwear, while overall capacity shrinks.",
+     "ja": "三菱ケミカルや東レが吸湿発熱用などの機能アクリルを残していますが、全体の生産は縮小しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "蓬、软、暖，比羊毛轻，但没有羊毛的回弹和「肉感」，摸久了有点干涩、发「塑」。",
+    "en": "Bulky, soft and warm, lighter than wool, but lacking wool's springiness and feeling a bit dry.",
+    "ja": "ふんわり柔らかく暖かく、ウールより軽いですが、ウールの弾力やぬめり感はなく、少しかさつきます。"
+   },
+   "look": {
+    "zh": "颜色特别鲜艳，荧光色也能染；毛衫表面毛羽多，穿几次就起球。",
+    "en": "Colors are very bright, even neons; knit surfaces are fuzzy and pill after a few wears.",
+    "ja": "発色が非常に鮮やかで、蛍光色も染められます。ニットは毛羽が多く、数回の着用で毛玉が出ます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火收缩、熔化。",
+     "en": "It shrinks and melts near the flame.",
+     "ja": "炎に近づけると縮んで溶けます。"
+    },
+    "flame": {
+     "zh": "烧得快，边熔边烧，有噼啪声和黑烟，离火继续烧。",
+     "en": "It burns quickly while melting, sputters with black smoke, and keeps burning off the flame.",
+     "ja": "溶けながら勢いよく燃え、パチパチと黒煙を出し、火から離しても燃え続けます。"
+    },
+    "smell": {
+     "zh": "辛辣刺鼻的化学味。",
+     "en": "An acrid, pungent smell.",
+     "ja": "ツンとする刺激臭です。"
+    },
+    "ash": {
+     "zh": "黑色不规则硬块，较脆。",
+     "en": "A hard, black, irregular bead that is somewhat brittle.",
+     "ja": "黒い不規則な硬い塊で、ややもろいです。"
+    }
+   },
+   "other": {
+    "zh": "溶于二甲基甲酰胺（DMF），不溶于甲酸，可和锦纶区分。静电很大，脱衣服噼啪响。",
+    "en": "It dissolves in DMF but not formic acid, which separates it from nylon. It builds a lot of static.",
+    "ja": "DMFに溶けてギ酸に溶けないので、ナイロンと区別できます。静電気が非常に起きやすいです。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 2,
+   "warmth": 4,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 1,
+   "durable": 2,
+   "shrink": 3,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "便宜，仿羊毛效果好，颜色鲜艳。",
+    "en": "Cheap, wool-like and very colorful.",
+    "ja": "安くてウールのような見た目、発色も鮮やかです。"
+   },
+   {
+    "zh": "轻、暖、可机洗，不怕虫蛀。",
+    "en": "Light, warm, machine washable and moth-proof.",
+    "ja": "軽くて暖かく、洗濯機で洗えて虫食いもありません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "非常容易起球，是日本客户投诉最多的问题之一。",
+    "en": "It pills very easily, one of the most common complaints from Japanese customers.",
+    "ja": "非常に毛玉ができやすく、日本の取引先から最も多いクレームの一つです。"
+   },
+   {
+    "zh": "静电大、吸灰；遇高温（熨斗、烘干）会变形、失去蓬松。",
+    "en": "Heavy static, and high heat from irons or dryers makes it lose shape and bulk.",
+    "ja": "静電気が強く、アイロンや乾燥機の熱で型崩れし、ふくらみがなくなります。"
+   },
+   {
+    "zh": "环保形象差，欧洲品牌在减用。",
+    "en": "It has a poor eco image, and European brands are reducing it.",
+    "ja": "環境面のイメージが悪く、欧州ブランドは使用を減らしています。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下手洗或洗衣袋机洗，平铺晾干，不要烘干；熨斗低温悬空蒸，不压。",
+   "en": "Wash below 30 degrees in a laundry net, dry flat, never tumble dry, and steam without pressing.",
+   "ja": "30度以下で洗濯ネットに入れて洗い、平干しにします。乾燥機は使わず、アイロンは浮かせてスチームを当てます。"
+  },
+  "uses": {
+   "zh": "毛衫、针织帽、围巾、袜子、毛毯、仿皮草、摇粒绒；和羊毛、人棉混纺做吸湿发热内衣。",
+   "en": "Sweaters, beanies, scarves, socks, blankets, faux fur and heat-generating innerwear blends.",
+   "ja": "セーター、ニット帽、マフラー、靴下、毛布、フェイクファー、吸湿発熱インナーの混紡などです。"
+  },
+  "factory": {
+   "zh": "① 毛衫要做抗起球测试（日本常按 JIS L 1076，目标 3–4 级），可选抗起球腈纶或加防起球整理。② 后整理蒸汽定型温度要控制，蒸过头手感变板、尺寸缩。③ 套口、缝合时针织片容易脱散，要锁边。④ 静电大，车间湿度低时布片吸毛屑，包装前要除毛。",
+   "en": "Test pilling to JIS L 1076, usually aiming for grade 3 to 4, and consider anti-pill yarn. Control steam setting carefully, as too much heat makes it flat and shrinks it. Remove lint before packing because static attracts fluff.",
+   "ja": "JIS L 1076でピリング試験を行い、3〜4級を目標にします。抗ピル糸の使用も検討してください。スチームセットをかけすぎると風合いが硬くなり縮むので注意し、静電気で付いた毛羽は梱包前に取ります。"
+  },
+  "hs": {
+   "code": "5509",
+   "note": {
+    "zh": "腈纶短纤 5503.30；腈纶短纤纱 5509（5509.31/32）；长丝极少。毛衫成衣归 6110，梭织成衣 62 章。",
+    "en": "Acrylic staple is 5503.30 and acrylic spun yarn is 5509. Sweaters go to 6110 and woven garments to chapter 62.",
+    "ja": "アクリル短繊維は5503.30、紡績糸は5509です。セーターは6110、布帛衣料は62類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "纤维：土耳其、中国、日本、泰国；毛衫：中国、孟加拉、柬埔寨。",
+    "en": "Fiber from Turkey, China, Japan and Thailand; sweaters from China, Bangladesh and Cambodia.",
+    "ja": "繊維はトルコ、中国、日本、タイ、セーターは中国、バングラデシュ、カンボジアです。"
+   },
+   "importers": {
+    "zh": "毛衫和毛毯的终端市场在欧美日、中东；冬季产品，订单集中在 3–8 月下。",
+    "en": "End markets are the US, EU, Japan and the Middle East; as winter goods, orders peak from March to August.",
+    "ja": "最終市場は欧米、日本、中東です。冬物なので発注は3月から8月に集中します。"
+   },
+   "how": {
+    "zh": "一般要 OEKO-TEX；没有特殊检疫。纱线找桐乡濮院、张家港；毛衫找濮院、大朗（东莞）。",
+    "en": "OEKO-TEX is usually enough with no special quarantine. Source yarn in Tongxiang and Zhangjiagang, and sweaters in Puyuan and Dalang.",
+    "ja": "通常はOEKO-TEXで足り、特別な検疫はありません。糸は桐郷や張家港、ニット製品は濮院や東莞の大朗で探します。"
+   },
+   "japan": {
+    "zh": "日本量贩店（しまむら、优衣库 HEATTECH 里也有腈纶）用量大，但对起球、静电、缩水很严，样品阶段就会做起球测试。标签写「アクリル」，不到 85% 丙烯腈写「モダクリル」。",
+    "en": "Japanese mass retailers use a lot of acrylic, including in heat-generating innerwear, but are strict about pilling, static and shrinkage. Label it as acrylic, or modacrylic if below 85 percent acrylonitrile.",
+    "ja": "日本の量販店やHEATTECHのような吸湿発熱インナーで多く使われますが、毛玉、静電気、縮みには厳しいです。表示はアクリル、85％未満ならモダクリルです。"
+   }
+  },
+  "jp_label": "アクリル",
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货时发现起球",
+     "en": "Pilling found at inspection",
+     "ja": "検品で毛玉を発見"
+    },
+    "who": "buyer",
+    "en": "The pilling test came out at grade two. We need at least grade three and a half.",
+    "ja": "ピリング試験の結果が2級でした。最低でも3.5級が必要です。",
+    "zh": "起球测试只有 2 级，我们至少要 3.5 级。"
+   },
+   {
+    "scene": {
+     "zh": "工厂提方案",
+     "en": "Factory proposing a fix",
+     "ja": "工場の提案"
+    },
+    "who": "factory",
+    "en": "We can switch to anti-pilling acrylic yarn. It adds about five percent to the cost.",
+    "ja": "抗ピル性のアクリル糸に変更できます。コストは5％ほど上がります。",
+    "zh": "我们可以换抗起球腈纶纱，成本大概加 5%。"
+   },
+   {
+    "scene": {
+     "zh": "整烫注意",
+     "en": "Pressing caution",
+     "ja": "仕上げの注意"
+    },
+    "who": "factory",
+    "en": "Please do not press the sweaters flat. Just steam them lightly to keep the bulk.",
+    "ja": "セーターは押さえずに、軽くスチームだけ当ててふくらみを残してください。",
+    "zh": "毛衫别压烫，轻轻蒸一下就行，保持蓬松。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "viscose-rayon",
+   "polyester",
+   "polyester-functional"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   },
+   {
+    "title": "CIRFS - European Man-made Fibres Association",
+    "url": "https://www.cirfs.org/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "aka"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "spandex",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "氨纶",
+   "en": "Spandex (Elastane)",
+   "ja": "ポリウレタン（スパンデックス）"
+  },
+  "read": {
+   "zh": "ān lún",
+   "en": "/ˈspæn.deks/",
+   "ja": "ぽりうれたん / すぱんでっくす"
+  },
+  "aka": {
+   "zh": "弹性纤维；欧洲叫 elastane；LYCRA® 是 The LYCRA Company 的商标，不能随便写成成分；其它品牌：晓星 creora®、旭化成 ROICA™",
+   "en": "Elastane in Europe; LYCRA is a trademark of The LYCRA Company, not a fiber name; other brands are creora and ROICA",
+   "ja": "欧州ではエラスタン。ライクラはザ・ライクラ・カンパニーの商標で、繊維名ではありません。ほかにクレオラ、ロイカなどがあります"
+  },
+  "one": {
+   "zh": "能拉长 5–7 倍再回缩的弹力纤维，布里加 2%–20% 就有弹性。",
+   "en": "An elastic fiber that stretches five to seven times and recovers; just a few percent makes fabric stretch.",
+   "ja": "5〜7倍に伸びて戻る弾性繊維で、数％混ぜるだけで生地にストレッチ性が出ます。"
+  },
+  "source": {
+   "zh": "聚氨酯嵌段共聚物，原料来自石油（PTMEG、MDI 等），主要用干法纺丝做成长丝。一般不单独用，而是包在锦纶或涤纶外面（包覆纱、包芯纱），或者直接和别的纱一起编织（裸氨纶）。",
+   "en": "It is a segmented polyurethane made from oil-based chemicals and dry-spun into filament. It is used with other fibers as covered or core-spun yarn, or knitted in bare.",
+   "ja": "石油由来の原料から作るセグメント化ポリウレタンで、主に乾式紡糸の長繊維です。単独では使わず、カバリング糸やコアスパン糸にしたり、ベアで編み込んだりします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，华峰、新乡化纤（白鹭）等大厂，浙江、河南、江苏为主。",
+     "en": "The largest producer, with Huafon and Xinxiang Chemical Fiber among the big makers.",
+     "ja": "最大の生産国で、華峰や新郷化繊などの大手があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国（晓星）",
+     "en": "Korea (Hyosung)",
+     "ja": "韓国（暁星）"
+    },
+    "note": {
+     "zh": "晓星的 creora 是全球最大的氨纶品牌之一，工厂分布在中国、越南、土耳其、巴西。",
+     "en": "Hyosung's creora is one of the largest spandex brands, with plants in China, Vietnam, Turkey and Brazil.",
+     "ja": "暁星のクレオラは世界最大級のスパンデックスブランドで、中国、ベトナム、トルコ、ブラジルに工場があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国（The LYCRA Company）",
+     "en": "US (The LYCRA Company)",
+     "ja": "米国（ザ・ライクラ・カンパニー）"
+    },
+    "note": {
+     "zh": "LYCRA 品牌，品牌溢价高，工厂在全球多地。",
+     "en": "Owner of the LYCRA brand, which carries a premium, with plants worldwide.",
+     "ja": "ライクラブランドの保有会社で、ブランド価値が高く、世界各地に工場があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "旭化成 ROICA、东丽 OPELONTEX（东丽オペロンテックス），偏高端。",
+     "en": "Asahi Kasei's ROICA and Toray Opelontex focus on the high end.",
+     "ja": "旭化成のロイカや東レ・オペロンテックスが高付加価値品を展開しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "布能明显拉开并马上回弹；单根氨纶丝像细橡皮筋。",
+    "en": "The fabric stretches noticeably and snaps back; a single spandex strand feels like a fine rubber band.",
+    "ja": "生地がしっかり伸びてすぐ戻ります。スパンデックス単体は細い輪ゴムのようです。"
+   },
+   "look": {
+    "zh": "看不到，被包在别的纤维里面；拆开纱线头能看到透明发亮的细丝。",
+    "en": "It is hidden inside other fibers; untwist a yarn end and you see a clear, shiny core.",
+    "ja": "他の繊維に包まれて見えません。糸をほぐすと透明で光る芯が見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火熔化收缩。",
+     "en": "It melts and shrinks near the flame.",
+     "ja": "炎に近づけると溶けて縮みます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，火焰较小。",
+     "en": "It burns while melting with a small flame.",
+     "ja": "溶けながら小さな炎で燃えます。"
+    },
+    "smell": {
+     "zh": "刺鼻的化学味。",
+     "en": "An unpleasant chemical smell.",
+     "ja": "不快な化学臭がします。"
+    },
+    "ash": {
+     "zh": "黑色软而黏的胶状灰。混纺布里氨纶太少，燃烧法基本看不出来。",
+     "en": "A soft, sticky black residue; in blends the amount is too small to show in a burn test.",
+     "ja": "黒く柔らかい粘着性の残りかすです。混紡では量が少なく、燃焼ではほぼ判別できません。"
+    }
+   },
+   "other": {
+    "zh": "最实用：拉伸测试（看弹性伸长和回复率）、拆纱看芯。含量要靠实验室溶解法（DMF）测，标签误差日本很严。氯漂会让氨纶断掉。",
+    "en": "In practice, test stretch and recovery and look for the core. Content is measured by dissolution in a lab. Chlorine bleach breaks spandex.",
+    "ja": "実務では伸長率と回復率を測り、糸の芯を確認します。混率はラボの溶解法で測ります。塩素系漂白剤でスパンデックスは切れます。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 1,
+   "warmth": 2,
+   "stretch": 5,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "少量就有弹性，穿着贴身不束缚。",
+    "en": "A small amount gives comfortable stretch and fit.",
+    "ja": "少量でストレッチ性が出て、体にフィットして動きやすくなります。"
+   },
+   {
+    "zh": "回弹好，膝盖、手肘不容易鼓包。",
+    "en": "Good recovery keeps knees and elbows from bagging.",
+    "ja": "回復性が良く、ひざやひじが出にくいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "怕氯、怕高温、怕汗和防晒霜里的油，两三年会老化失去弹性。",
+    "en": "Chlorine, heat, sweat and sunscreen oils break it down, so it loses stretch over a few years.",
+    "ja": "塩素、熱、汗、日焼け止めの油に弱く、数年で劣化して伸びなくなります。"
+   },
+   {
+    "zh": "布的缩水和尺寸控制难，热定型没做好就会缩。",
+    "en": "Shrinkage is harder to control, and poor heat setting causes shrinking.",
+    "ja": "寸法管理が難しく、ヒートセットが不十分だと縮みます。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下洗，不用氯漂，不要高温烘干和熨烫，泳衣穿后用清水冲。",
+   "en": "Wash below 30 degrees, avoid chlorine bleach, hot drying and ironing, and rinse swimwear after use.",
+   "ja": "30度以下で洗い、塩素系漂白剤、高温乾燥、アイロンは避けます。水着は着用後に水で流します。"
+  },
+  "uses": {
+   "zh": "弹力牛仔、打底裤、瑜伽服、泳衣、内衣、袜口、弹力衬衫和西裤。",
+   "en": "Stretch denim, leggings, yoga wear, swimwear, lingerie, sock cuffs and stretch shirts and trousers.",
+   "ja": "ストレッチデニム、レギンス、ヨガウェア、水着、インナー、靴下の口ゴム、ストレッチシャツやパンツです。"
+  },
+  "factory": {
+   "zh": "① 开布后要「松布」静置 24 小时再裁，否则裁片回缩、尺寸偏小。② 用圆头针（球头针），针太尖会打断氨纶，洗后出现「针洞」和抽丝。③ 缝线要有弹性（用涤纶弹力线或绷缝），不然一拉就断线。④ 整烫温度高会烫断氨纶、布面发亮，弹力布缩水率要逐缸测。",
+   "en": "Relax the fabric for 24 hours before cutting, or panels will shrink. Use ballpoint needles so you do not cut the spandex, and use stretchy seams so threads do not pop. Too much pressing heat damages spandex.",
+   "ja": "裁断前に生地を24時間放反しないとパーツが縮みます。ボールポイント針を使ってスパンデックスを切らないようにし、縫い目も伸びる仕様にします。高温プレスはスパンデックスを傷めます。"
+  },
+  "hs": {
+   "code": "5402",
+   "note": {
+    "zh": "氨纶长丝（弹性纱）归 5402.44；含氨纶 5% 以上的针织布归 6004，梭织布按主要纤维归类（如棉弹力布归 52 章）。成衣按针织 61 章、梭织 62 章。",
+    "en": "Elastomeric filament yarn is 5402.44. Knit fabric with five percent or more elastomeric yarn is 6004; woven stretch fabric follows its main fiber.",
+    "ja": "弾性糸は5402.44です。弾性糸5％以上のニット生地は6004、布帛のストレッチ生地は主な繊維で分類します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（量最大）、韩国、越南、土耳其、日本。",
+    "en": "China leads, followed by Korea, Vietnam, Turkey and Japan.",
+    "ja": "中国が最大で、韓国、ベトナム、トルコ、日本が続きます。"
+   },
+   "importers": {
+    "zh": "孟加拉、越南、土耳其、巴基斯坦的弹力牛仔和针织厂；终端是欧美日的运动、休闲品牌。",
+    "en": "Denim and knitting mills in Bangladesh, Vietnam, Turkey and Pakistan; end buyers are sports and casual brands in the US, EU and Japan.",
+    "ja": "バングラデシュ、ベトナム、トルコ、パキスタンのデニム・ニット工場が輸入し、最終需要は欧米日のスポーツ・カジュアルブランドです。"
+   },
+   "how": {
+    "zh": "一般要 OEKO-TEX；用 LYCRA 吊牌和名称必须走 LYCRA 认证面料厂并取得授权。氨纶丝找浙江、江苏的化纤厂或品牌代理。",
+    "en": "OEKO-TEX is typical. Using the LYCRA name or hangtag requires fabric from LYCRA-certified mills and permission.",
+    "ja": "通常はOEKO-TEXが必要です。ライクラの名称や下げ札を使うには、認定生地メーカーの生地と使用許諾が必要です。"
+   },
+   "japan": {
+    "zh": "日本标签上氨纶写「ポリウレタン」，不能写成「ライクラ」或「スパンデックス」；含量哪怕 2% 也要标。日本客户很看重伸长回复率和洗后尺寸，常指定旭化成 ROICA 或 LYCRA。",
+    "en": "In Japan spandex is labeled as polyurethane, never as LYCRA or spandex, even at two percent. Japanese buyers focus on stretch recovery and size after washing.",
+    "ja": "日本の表示ではポリウレタンと書き、ライクラやスパンデックスとは書きません。2％でも表示が必要です。日本の取引先は伸長回復率と洗濯後の寸法を重視します。"
+   }
+  },
+  "jp_label": "ポリウレタン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认标签写法",
+     "en": "Checking the care label",
+     "ja": "表示の確認"
+    },
+    "who": "buyer",
+    "en": "On the Japanese label, please write polyurethane three percent, not LYCRA.",
+    "ja": "日本の表示では、ライクラではなくポリウレタン3％と書いてください。",
+    "zh": "日本标签上请写「ポリウレタン 3%」，不要写 LYCRA。"
+   },
+   {
+    "scene": {
+     "zh": "验货发现针洞",
+     "en": "Needle holes at inspection",
+     "ja": "検品で針穴を発見"
+    },
+    "who": "buyer",
+    "en": "There are small holes along the seams after washing. Did you use ballpoint needles?",
+    "ja": "洗濯後に縫い目に沿って小さな穴があります。ボールポイント針を使いましたか。",
+    "zh": "洗后缝线边上有小洞，你们用的是圆头针吗？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明裁剪",
+     "en": "Factory explaining cutting",
+     "ja": "工場の裁断説明"
+    },
+    "who": "factory",
+    "en": "We relax the stretch fabric for twenty-four hours before cutting to keep the measurements stable.",
+    "ja": "寸法を安定させるため、ストレッチ生地は裁断前に24時間放反しています。",
+    "zh": "弹力布我们裁之前松布 24 小时，保证尺寸稳定。"
+   }
+  ],
+  "pair": [
+   "nylon",
+   "cotton-spandex",
+   "polyester",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "The LYCRA Company",
+    "url": "https://www.lycra.com/"
+   },
+   {
+    "title": "Hyosung TNC (creora)",
+    "url": "https://www.hyosungtnc.com/en/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "polypropylene",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "丙纶（聚丙烯纤维）",
+   "en": "Polypropylene",
+   "ja": "ポリプロピレン"
+  },
+  "read": {
+   "zh": "bǐng lún",
+   "en": "/ˌpɒl.iˈprəʊ.pə.liːn/",
+   "ja": "ぽりぷろぴれん"
+  },
+  "aka": {
+   "zh": "PP、聚丙烯；做无纺布叫 PP 无纺、纺粘布（SPP）、熔喷布",
+   "en": "PP, olefin; nonwovens are spunbond and meltblown",
+   "ja": "PP、オレフィン。不織布ではスパンボンドやメルトブローと呼ばれます"
+  },
+  "one": {
+   "zh": "最轻的常用纤维（比水轻，能浮在水上），完全不吸水，便宜，多做无纺布和贴身速干层。",
+   "en": "The lightest common fiber, lighter than water, absorbing no moisture; used for nonwovens and base layers.",
+   "ja": "水に浮くほど軽い繊維で、水分をまったく吸いません。不織布やベースレイヤーに使われます。"
+  },
+  "source": {
+   "zh": "石油裂解得到丙烯，聚合成聚丙烯，熔融纺丝。很难染色，所以一般在纺丝前加色母粒做「原液着色」。大量用来直接做纺粘、熔喷无纺布。",
+   "en": "Propylene from oil is polymerized and melt-spun. It is very hard to dye, so color is usually added to the melt before spinning. Much of it goes directly into spunbond and meltblown nonwovens.",
+   "ja": "石油由来のプロピレンを重合して溶融紡糸します。染色が難しいため、紡糸前に原着で色を付けます。多くはスパンボンドやメルトブローの不織布になります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，无纺布产能集中在山东、浙江、湖北仙桃（防护用品基地）。",
+     "en": "The largest producer, with nonwoven capacity in Shandong, Zhejiang and Xiantao in Hubei.",
+     "ja": "最大の生産国で、不織布は山東、浙江、湖北省仙桃に集中しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国、欧洲",
+     "en": "US and Europe",
+     "ja": "米国・欧州"
+    },
+    "note": {
+     "zh": "高端无纺布和地毯纤维（Berry Global 等）。",
+     "en": "High-end nonwovens and carpet fibers, from companies like Berry Global.",
+     "ja": "高品質な不織布やカーペット用繊維（ベリー・グローバルなど）です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其、印度",
+     "en": "Turkey and India",
+     "ja": "トルコ・インド"
+    },
+    "note": {
+     "zh": "地毯、包装、产业用丙纶产量大。",
+     "en": "Large output for carpets, packaging and industrial uses.",
+     "ja": "カーペット、包装、産業用の生産が多いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "很轻，蜡一样的滑感，有点「塑料袋」的感觉。",
+    "en": "Very light with a waxy, plastic-bag-like slipperiness.",
+    "ja": "とても軽く、ロウのような、ビニール袋に似たすべすべ感があります。"
+   },
+   "look": {
+    "zh": "颜色多为原液着色的纯色，光泽偏暗蜡感；无纺布是一层压过的纤维网，没有经纬纱。",
+    "en": "Usually solid dope-dyed colors with a waxy dull luster; nonwovens show a bonded web without yarns.",
+    "ja": "原着の無地が多く、ロウっぽい鈍い光沢です。不織布は糸がなく、繊維のウェブを接着したものです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "靠近火收缩、熔化。",
+     "en": "It shrinks and melts near the flame.",
+     "ja": "炎に近づけると縮んで溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧，滴熔滴，火焰下蓝上黄，烟少。",
+     "en": "It burns while melting and dripping, with a blue base and yellow tip and little smoke.",
+     "ja": "溶けて滴りながら燃え、炎は下が青く上が黄色で、煙は少ないです。"
+    },
+    "smell": {
+     "zh": "像蜡烛、石蜡燃烧的味道。",
+     "en": "It smells like burning candle wax.",
+     "ja": "ろうそくが燃えるようなにおいです。"
+    },
+    "ash": {
+     "zh": "浅褐色硬珠。",
+     "en": "A hard tan bead.",
+     "ja": "薄茶色の硬い玉です。"
+    }
+   },
+   "other": {
+    "zh": "放进水里会浮起来（密度约 0.91，比水轻），这是最快的鉴别法。熔点低，约 165℃。",
+    "en": "It floats in water, which is the quickest test. Its melting point is low, around 165 degrees.",
+    "ja": "水に入れると浮くのが一番簡単な見分け方です。融点は約165度と低いです。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 1,
+   "warmth": 4,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 4,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "最轻、不吸水，汗会被导到外层，贴身层干得快。",
+    "en": "Very light and non-absorbent, so sweat moves away and base layers dry fast.",
+    "ja": "とても軽く吸水しないので、汗が外へ移り、肌着がすぐ乾きます。"
+   },
+   {
+    "zh": "便宜、耐化学品、做无纺布成本低。",
+    "en": "Cheap, chemical resistant and economical for nonwovens.",
+    "ja": "安価で薬品に強く、不織布にすると低コストです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "几乎不能常规染色，颜色选择少，起订量大。",
+    "en": "It can hardly be dyed conventionally, so colors are limited and minimums are high.",
+    "ja": "通常の染色がほぼできず、色の選択肢が少なく最小ロットが大きいです。"
+   },
+   {
+    "zh": "熔点低、怕熨斗和烘干机；容易吸油污留味。",
+    "en": "Low melting point, so irons and dryers are risky, and it holds oily odors.",
+    "ja": "融点が低くアイロンや乾燥機に弱く、油汚れのにおいが残りやすいです。"
+   },
+   {
+    "zh": "怕紫外线，没加稳定剂的会老化脆化。",
+    "en": "Without UV stabilizers it degrades in sunlight.",
+    "ja": "紫外線安定剤がないと日光で劣化します。"
+   }
+  ],
+  "care": {
+   "zh": "冷水或 30℃ 以下洗，不要烘干，不要熨烫。",
+   "en": "Wash cold or below 30 degrees, do not tumble dry, and do not iron.",
+   "ja": "水か30度以下で洗い、乾燥機とアイロンは使わないでください。"
+  },
+  "uses": {
+   "zh": "防护服、隔离衣、一次性内衣、口罩；户外速干内衣、袜子；服装里的无纺衬、吊牌绳、包装袋。",
+   "en": "Protective gowns, disposable wear, masks, quick-dry base layers, socks, nonwoven interlinings and bags.",
+   "ja": "防護服、使い捨て衣料、マスク、速乾インナー、靴下、不織布芯地、バッグなどです。"
+  },
+  "factory": {
+   "zh": "① 熔点低，整烫和粘衬温度要特别低（通常不能热压粘合衬），车缝高速时针热会熔断纱线，要降速或用针冷却。② 无纺布防护服接缝常用超声波或热封，不能用普通针车（针孔漏液）。③ 原液着色，补货要同一批色母，不然色差。",
+   "en": "The low melting point means very low pressing temperatures and no hot fusing; at high sewing speeds needle heat can melt yarns. Protective gowns are sealed ultrasonically rather than stitched.",
+   "ja": "融点が低いので、プレスや芯貼りは非常に低温にし、高速縫製では針の熱で糸が溶けることがあります。防護服はミシンではなく超音波やヒートシールで接合します。"
+  },
+  "hs": {
+   "code": "5603",
+   "note": {
+    "zh": "服装里最常见的是丙纶无纺布 5603；丙纶长丝纱 5402，短纤 5503，扁条和扁丝织物 5407。无纺布做的防护服归 6210，普通针织成衣 61 章、梭织 62 章。",
+    "en": "The most common is polypropylene nonwoven under 5603. Filament yarn is 5402 and staple 5503. Garments made of nonwoven go to 6210.",
+    "ja": "衣料関連で一番多いのはポリプロピレン不織布の5603です。糸は5402、短繊維は5503、不織布製の衣料は6210です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（无纺布、防护用品）、土耳其、美国、韩国。",
+    "en": "China for nonwovens and protective products, plus Turkey, the US and Korea.",
+    "ja": "不織布と防護用品は中国、ほかにトルコ、米国、韓国です。"
+   },
+   "importers": {
+    "zh": "美国、欧盟、日本的医疗和卫生用品市场；东南亚成衣厂进口无纺衬。",
+    "en": "Medical and hygiene markets in the US, EU and Japan; Southeast Asian garment makers import interlinings.",
+    "ja": "米国、欧州、日本の医療・衛生用品市場が中心で、東南アジアの縫製工場は不織布芯地を輸入します。"
+   },
+   "how": {
+    "zh": "医用防护服要对方国家的医疗器械注册（美国 FDA、欧盟 CE、日本 PMDA 相关），普通服装用丙纶只要 OEKO-TEX。货源找湖北仙桃、山东。",
+    "en": "Medical gowns require medical device registration in the destination country; regular apparel uses need only OEKO-TEX. Source from Xiantao in Hubei and Shandong.",
+    "ja": "医療用ガウンは輸出先の医療機器規制への対応が必要ですが、一般衣料ならOEKO-TEXで足ります。湖北省仙桃や山東省で調達します。"
+   },
+   "japan": {
+    "zh": "日本主要用在作业服、医疗护理、登山速干内衣（如 finetrack 等）。标签写「ポリプロピレン」。日本客户会问熔点和能不能用熨斗。",
+    "en": "In Japan it is used in workwear, medical care and mountaineering base layers. Label it as polypropylene; buyers will ask about ironing.",
+    "ja": "日本では作業服、医療・介護、登山用の速乾インナーで使われます。表示はポリプロピレンで、アイロン可否をよく聞かれます。"
+   }
+  },
+  "jp_label": "ポリプロピレン",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户问整烫",
+     "en": "Buyer asking about ironing",
+     "ja": "アイロンの確認"
+    },
+    "who": "buyer",
+    "en": "Can this polypropylene base layer be ironed, or should the care label say no ironing?",
+    "ja": "このポリプロピレンのインナーはアイロンできますか。それとも表示はアイロン不可にしますか。",
+    "zh": "这件丙纶内衣能熨吗？还是洗标写不可熨烫？"
+   },
+   {
+    "scene": {
+     "zh": "供应商说明颜色",
+     "en": "Supplier explaining colors",
+     "ja": "サプライヤーの色の説明"
+    },
+    "who": "supplier",
+    "en": "Polypropylene is dope dyed, so each new color needs at least two tons.",
+    "ja": "ポリプロピレンは原着なので、新色は最低2トンからになります。",
+    "zh": "丙纶是原液着色，新开颜色至少 2 吨起。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "polyester-functional"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "pu-coated",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "PU 涂层 / PU 合成革",
+   "en": "PU Coated Fabric / PU Synthetic Leather",
+   "ja": "PUコーティング・合成皮革"
+  },
+  "read": {
+   "zh": "PU tú céng / hé chéng gé",
+   "en": "/ˌpiː ˈjuː ˈkəʊ.tɪd ˈfæb.rɪk/",
+   "ja": "ぴーゆーこーてぃんぐ / ごうせいひかく"
+  },
+  "aka": {
+   "zh": "PU 皮、仿皮、人造革、素食皮革（vegan leather）；PVC 革是另一种更便宜更硬的；超纤革 = 超细纤维基布 + PU",
+   "en": "PU leather, faux leather, vegan leather; PVC leather is cheaper and stiffer; microfiber leather uses a microfiber base",
+   "ja": "PUレザー、フェイクレザー、ヴィーガンレザー。PVCレザーはより安価で硬く、マイクロファイバー基布のものもあります"
+  },
+  "one": {
+   "zh": "在布的表面涂或贴一层聚氨酯，做成防水布或仿皮。",
+   "en": "A fabric coated or laminated with polyurethane to make waterproof cloth or faux leather.",
+   "ja": "布の表面にポリウレタンを塗ったり貼ったりして、防水布やフェイクレザーにしたものです。"
+  },
+  "source": {
+   "zh": "基布（涤纶、锦纶的梭织或针织，或超纤无纺）上用湿法或干法（离型纸转移）做一层 PU 树脂，压纹做出皮纹。薄涂层是风衣、羽绒服的防水涂层；厚的就是合成革。",
+   "en": "Polyurethane resin is applied to a polyester or nylon base, by wet or dry transfer-paper processes, then embossed with a leather grain. Thin coatings waterproof jackets; thick ones make synthetic leather.",
+   "ja": "ポリエステルやナイロンの基布に、湿式または離型紙を使った乾式でポリウレタン樹脂を付け、型押しで革シボを付けます。薄いものは防水コーティング、厚いものが合成皮革です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，浙江温州、丽水、福建晋江、江苏昆山是合成革产业带。",
+     "en": "The largest producer, with clusters in Wenzhou, Lishui, Jinjiang and Kunshan.",
+     "ja": "最大の生産国で、温州、麗水、晋江、昆山が合成皮革の産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "三芳、南亚等做中高端合成革和鞋材。",
+     "en": "Companies like San Fang and Nan Ya make mid- to high-end synthetic leather and shoe materials.",
+     "ja": "三芳や南亜などが中高級の合成皮革や靴材を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国、越南",
+     "en": "Korea and Vietnam",
+     "ja": "韓国・ベトナム"
+    },
+    "note": {
+     "zh": "鞋材和服装用合成革，越南就近供应鞋厂。",
+     "en": "Synthetic leather for shoes and apparel; Vietnam supplies nearby shoe factories.",
+     "ja": "靴や衣料用の合成皮革で、ベトナムは近隣の靴工場に供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "可乐丽 Clarino、东丽 Ultrasuede 等高端超纤人工皮革。",
+     "en": "High-end microfiber artificial leathers such as Kuraray Clarino and Toray Ultrasuede.",
+     "ja": "クラレのクラリーノや東レのウルトラスエードなど、高級な人工皮革があります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "表面光滑均匀，有塑料感，没有真皮的「油润」和厚薄变化；冬天发硬。",
+    "en": "Smooth and uniform with a plastic feel, lacking real leather's oily softness; it stiffens in the cold.",
+    "ja": "表面が均一でなめらかですが樹脂っぽく、本革のしっとり感がありません。寒いと硬くなります。"
+   },
+   "look": {
+    "zh": "皮纹规律重复；翻到背面能看到布的织纹或针织面，真皮背面是毛绒状纤维。",
+    "en": "The grain repeats regularly, and the back shows woven or knitted fabric, not suede-like fibers.",
+    "ja": "シボが規則的に繰り返し、裏を見ると織物や編物の基布が見えます。本革の裏は毛羽立った繊維です。"
+   },
+   "burn": {
+    "near": {
+     "zh": "涂层很快收缩、起泡。",
+     "en": "The coating shrinks and bubbles quickly.",
+     "ja": "コーティングがすぐに縮み、泡立ちます。"
+    },
+    "flame": {
+     "zh": "涂层熔化燃烧冒黑烟，基布按纤维表现（涤纶基布边熔边滴）。",
+     "en": "The coating melts and burns with black smoke, and the base behaves like its fiber.",
+     "ja": "樹脂が溶けて黒煙を出して燃え、基布はその繊維と同じように燃えます。"
+    },
+    "smell": {
+     "zh": "刺鼻塑料味，真皮是烧头发味。",
+     "en": "A sharp plastic smell, unlike real leather, which smells like burning hair.",
+     "ja": "ツンとしたプラスチック臭で、本革なら髪の毛が焼けるにおいです。"
+    },
+    "ash": {
+     "zh": "黑色黏块加硬珠，真皮是易碎的焦炭。",
+     "en": "Sticky black lumps with hard beads, while real leather leaves brittle char.",
+     "ja": "黒い粘着性の塊と硬い玉が残ります。本革はもろい炭になります。"
+    }
+   },
+   "other": {
+    "zh": "看背面最快。要测「耐水解」（日本常说ジャングルテスト，高温高湿下放几周看会不会掉皮），这是 PU 最大的质量风险。",
+    "en": "Check the back first. The key test is hydrolysis resistance, known in Japan as the jungle test, since peeling is PU's biggest risk.",
+    "ja": "裏を見るのが一番早いです。重要なのは耐加水分解性で、日本ではジャングルテストと呼ばれ、剥離がPU最大のリスクです。"
+   }
+  },
+  "score": {
+   "breath": 1,
+   "moisture": 1,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 3,
+   "pilling": 5,
+   "durable": 2,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "比真皮便宜很多，门幅整齐、没有疤痕，排料省。",
+    "en": "Much cheaper than leather, with consistent width and no defects, so marker efficiency is high.",
+    "ja": "本革よりずっと安く、幅が一定で傷がないので用尺効率が良いです。"
+   },
+   {
+    "zh": "防风防水，可以做「素食皮革」卖点。",
+    "en": "Wind- and water-resistant, and can be sold as vegan leather.",
+    "ja": "防風・防水性があり、ヴィーガンレザーとして訴求できます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "会水解，一般两三年后表面开裂、掉皮。",
+    "en": "It hydrolyzes and usually cracks and peels after a few years.",
+    "ja": "加水分解し、数年で表面がひび割れて剥がれます。"
+   },
+   {
+    "zh": "不透气、闷热；针眼和压痕会永久留下。",
+    "en": "It does not breathe, and needle holes and press marks are permanent.",
+    "ja": "通気性がなく蒸れやすく、針穴や押し跡は消えません。"
+   }
+  ],
+  "care": {
+   "zh": "不能水洗或只能轻手洗，湿布擦；不能干洗（溶剂伤涂层）；不能熨，避免潮湿高温存放。",
+   "en": "Wipe clean or hand wash gently, avoid dry cleaning and ironing, and store away from heat and humidity.",
+   "ja": "拭き取りか軽い手洗いにし、ドライクリーニングとアイロンは避け、高温多湿を避けて保管します。"
+  },
+  "uses": {
+   "zh": "仿皮夹克、半裙、裤子、包、鞋；薄 PU 涂层做风衣、雨衣、羽绒服防钻绒。",
+   "en": "Faux leather jackets, skirts, trousers, bags and shoes; thin coatings for raincoats and down jackets.",
+   "ja": "フェイクレザーのジャケット、スカート、パンツ、バッグ、靴、薄いコーティングはレインコートやダウンに使います。"
+  },
+  "factory": {
+   "zh": "① 不能用珠针、划粉，针眼永久，车错不能拆；用特氟龙压脚或滚轮压脚，防粘不走布。② 针距放大（3–4 mm），针距太密会把革切断（邮票孔撕裂）。③ 不能高温整烫，粘衬用低温衬；叠放要垫纸防粘连。④ 出货前要求供应商出耐水解报告，日本客户必查。",
+   "en": "Avoid pins and chalk because holes are permanent; use a Teflon or roller foot. Use a longer stitch, around 3 to 4 mm, so the seam does not perforate. No hot pressing, and always ask for a hydrolysis test report.",
+   "ja": "針穴が残るので待ち針やチャコは避け、テフロン押さえやローラー押さえを使います。運針は3〜4ミリと長めにしてミシン目で切れないようにし、高温プレスは不可です。耐加水分解の試験報告書を必ず取ってください。"
+  },
+  "hs": {
+   "code": "5903",
+   "note": {
+    "zh": "聚氨酯涂层、浸渍、层压的纺织物归 5903（5903.20）；用 5903 面料做的成衣归 6210，不按普通 61/62 章。真皮、再生皮革的服装才归 4203。",
+    "en": "Textile fabric coated or laminated with polyurethane is 5903.20. Garments made from it go to 6210, not ordinary chapter 61 or 62; leather garments are 4203.",
+    "ja": "ポリウレタンを塗布・積層した織物類は5903.20です。それで作った衣料は通常の61・62類ではなく6210になり、革製衣料は4203です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（最大）、台湾、韩国、越南。",
+    "en": "China leads, followed by Taiwan, Korea and Vietnam.",
+    "ja": "中国が最大で、台湾、韓国、ベトナムが続きます。"
+   },
+   "importers": {
+    "zh": "越南、印尼、柬埔寨的鞋厂和服装厂；终端是欧美日的快时尚和鞋包品牌。",
+    "en": "Shoe and garment factories in Vietnam, Indonesia and Cambodia; end markets are fast fashion and footwear brands in the US, EU and Japan.",
+    "ja": "ベトナム、インドネシア、カンボジアの靴・縫製工場が輸入し、最終市場は欧米日のファストファッションや靴ブランドです。"
+   },
+   "how": {
+    "zh": "要查 DMF（二甲基甲酰胺，欧盟 REACH 限制）、增塑剂、偶氮染料；做「素食皮革」宣传最好有 PETA 或检测报告。货源找温州、晋江、昆山；展会看 APLF（香港）、上海皮革展。",
+    "en": "Check DMF residues under EU REACH, plasticizers and azo dyes. Source from Wenzhou, Jinjiang and Kunshan, or at APLF Hong Kong.",
+    "ja": "EUのREACHで規制されるDMF残留、可塑剤、アゾ染料を確認します。温州、晋江、昆山の産地や、香港のAPLFで探せます。"
+   },
+   "japan": {
+    "zh": "日本客户对水解很敏感，退货大多是「ボロボロ剥がれる」。会要求耐水解测试、标注「合成皮革」并在洗标注明不能干洗。高端用 Clarino、Ultrasuede 等日本人工皮革。",
+    "en": "Japanese customers are very sensitive to hydrolysis peeling. They require hydrolysis tests, the synthetic leather notation and a no-dry-cleaning care label.",
+    "ja": "日本の取引先は加水分解による剥がれに非常に敏感です。耐加水分解試験、合成皮革の表示、ドライクリーニング不可の表示を求められます。"
+   }
+  },
+  "jp_label": "合成皮革（表面：ポリウレタン樹脂　基布：ポリエステル 100％）",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户要求检测",
+     "en": "Buyer asking for a test",
+     "ja": "試験の依頼"
+    },
+    "who": "buyer",
+    "en": "Please send a hydrolysis test report for this PU leather before we approve bulk.",
+    "ja": "量産承認の前に、このPUレザーの耐加水分解試験報告書を送ってください。",
+    "zh": "大货确认前请发这块 PU 皮的耐水解测试报告。"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明车缝",
+     "en": "Factory explaining sewing",
+     "ja": "工場の縫製説明"
+    },
+    "who": "factory",
+    "en": "We use a roller foot and four stitches per inch, so the seams will not tear.",
+    "ja": "ローラー押さえを使い、1インチ4針で縫うので縫い目が裂けません。",
+    "zh": "我们用滚轮压脚，一英寸 4 针，缝线不会撕裂。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉掉皮",
+     "en": "Customer complaint about peeling",
+     "ja": "剥離クレーム"
+    },
+    "who": "buyer",
+    "en": "Customers say the coating is peeling after one year. Was a different base resin used?",
+    "ja": "1年で表面が剥がれたというお客様の声があります。樹脂の種類を変えましたか。",
+    "zh": "消费者反映穿一年就掉皮了，是不是换了树脂？"
+   }
+  ],
+  "pair": [
+   "microfiber",
+   "polyester",
+   "nylon"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   },
+   {
+    "title": "Kuraray Clarino",
+    "url": "https://www.kuraray.co.jp/products/clarino"
+   },
+   {
+    "title": "Toray Ultrasuede",
+    "url": "https://www.ultrasuede.com/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "jp_label",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "aramid",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "芳纶",
+   "en": "Aramid",
+   "ja": "アラミド"
+  },
+  "read": {
+   "zh": "fāng lún",
+   "en": "/ˈær.ə.mɪd/",
+   "ja": "あらみど"
+  },
+  "aka": {
+   "zh": "对位芳纶（芳纶 1414，高强防切割）：杜邦 Kevlar®、帝人 Twaron®；间位芳纶（芳纶 1313，阻燃）：杜邦 Nomex®、帝人 Conex®、泰和新材 泰美达",
+   "en": "Para-aramid for strength, such as Kevlar and Twaron; meta-aramid for flame resistance, such as Nomex and Conex",
+   "ja": "強度用のパラ系（ケブラー、トワロン）と、難燃用のメタ系（ノーメックス、コーネックス）があります"
+  },
+  "one": {
+   "zh": "不熔不燃、强度极高的特种纤维，做消防服、防切割手套、防弹衣。",
+   "en": "A high-performance fiber that does not melt and is extremely strong, used in firefighter suits and cut-resistant gloves.",
+   "ja": "溶けずに燃えにくく、非常に強い特殊繊維で、消防服や耐切創手袋に使われます。"
+  },
+  "source": {
+   "zh": "芳香族聚酰胺，用石油化工原料（对苯二胺、对苯二甲酰氯等）聚合，溶在浓硫酸或溶剂里纺丝。对位的分子排得很直，强度是同重量钢丝的数倍；间位的耐热阻燃好，手感接近普通纤维。",
+   "en": "It is an aromatic polyamide polymerized from petrochemicals and solution-spun. Para-aramid's straight chains give very high strength; meta-aramid is valued for heat and flame resistance.",
+   "ja": "石油化学原料から作る芳香族ポリアミドで、溶液紡糸します。パラ系は分子が直線的で非常に強く、メタ系は耐熱性・難燃性に優れます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "美国（杜邦）",
+     "en": "US (DuPont)",
+     "ja": "米国（デュポン）"
+    },
+    "note": {
+     "zh": "Kevlar、Nomex 的品牌方，全球知名度最高。",
+     "en": "Owner of Kevlar and Nomex, the best-known brands.",
+     "ja": "ケブラーとノーメックスのブランド保有者で、知名度が最も高いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本 / 荷兰（帝人）",
+     "en": "Japan and Netherlands (Teijin)",
+     "ja": "日本・オランダ（帝人）"
+    },
+    "note": {
+     "zh": "帝人 Twaron 在荷兰生产，Conex、Technora 在日本。",
+     "en": "Teijin makes Twaron in the Netherlands and Conex and Technora in Japan.",
+     "ja": "帝人はトワロンをオランダで、コーネックスとテクノーラを日本で生産しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "泰和新材（烟台）间位、对位芳纶产能快速增长。",
+     "en": "Tayho Advanced Materials in Yantai is growing fast in both types.",
+     "ja": "煙台の泰和新材がメタ系・パラ系とも急速に増産しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "Kolon（Heracron）、晓星（ALKEX）做对位芳纶。",
+     "en": "Kolon and Hyosung produce para-aramid.",
+     "ja": "コーロンと暁星がパラ系アラミドを生産しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "间位芳纶布摸起来像厚实的棉或涤纶工装布；对位芳纶是金黄色、硬挺、很难剪断。",
+    "en": "Meta-aramid fabric feels like sturdy cotton workwear; para-aramid is golden yellow, stiff and very hard to cut.",
+    "ja": "メタ系の生地は丈夫な綿の作業服のような手触りで、パラ系は黄金色で硬く、切るのが非常に難しいです。"
+   },
+   "look": {
+    "zh": "对位芳纶本色金黄，常见防切割手套那种黄色；间位芳纶常做藏青、橙色的消防服、防护服。",
+    "en": "Para-aramid is naturally golden yellow; meta-aramid often appears in navy or orange protective suits.",
+    "ja": "パラ系は原糸が黄金色で、メタ系は紺やオレンジの防護服によく使われます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "不收缩、不熔化。",
+     "en": "It does not shrink or melt.",
+     "ja": "縮まず、溶けません。"
+    },
+    "flame": {
+     "zh": "很难点着，只在火里碳化发红，离火马上熄灭，不滴熔滴。",
+     "en": "It is hard to ignite, only chars and glows in the flame, and goes out immediately without dripping.",
+     "ja": "着火しにくく、炎の中で炭化するだけで、火から離すとすぐ消え、溶け落ちません。"
+    },
+    "smell": {
+     "zh": "气味很淡，略有焦味。",
+     "en": "Only a faint charred smell.",
+     "ja": "においはほとんどなく、わずかに焦げ臭いです。"
+    },
+    "ash": {
+     "zh": "黑色碳化，保持原来的布形。",
+     "en": "Black char that keeps the fabric's shape.",
+     "ja": "黒く炭化し、生地の形を保ちます。"
+    }
+   },
+   "other": {
+    "zh": "剪刀剪对位芳纶会打滑、剪不断，要专用剪刀或陶瓷刀；耐浓硫酸以外的大多数溶剂。看吊牌上的 Kevlar、Nomex 授权标。",
+    "en": "Ordinary scissors slide on para-aramid; you need special shears. Look for authorized Kevlar or Nomex tags.",
+    "ja": "パラ系は普通のはさみでは滑って切れず、専用のはさみが必要です。ケブラーやノーメックスの正規タグも確認します。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 2,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 4,
+   "pilling": 4,
+   "durable": 5,
+   "shrink": 5,
+   "price": 5
+  },
+  "pros": [
+   {
+    "zh": "阻燃、不熔滴，烧到也不会粘在皮肤上。",
+    "en": "Flame resistant and does not melt onto skin.",
+    "ja": "難燃性があり、溶けて肌に貼り付きません。"
+   },
+   {
+    "zh": "强度极高，防切割、防刺、耐磨。",
+    "en": "Extremely strong, resisting cuts, punctures and abrasion.",
+    "ja": "非常に強く、切創、突き刺し、摩耗に強いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "非常贵，起订量和交期都要提前谈。",
+    "en": "It is very expensive, so minimums and lead times must be agreed early.",
+    "ja": "非常に高価で、最小ロットや納期を早めに調整する必要があります。"
+   },
+   {
+    "zh": "怕紫外线，对位芳纶难染色，颜色少。",
+    "en": "Sensitive to UV light, and para-aramid is hard to dye.",
+    "ja": "紫外線に弱く、パラ系は染色が難しく色が限られます。"
+   },
+   {
+    "zh": "难裁难缝，刀具、针损耗大。",
+    "en": "Hard to cut and sew, wearing out blades and needles.",
+    "ja": "裁断も縫製も難しく、刃や針の消耗が激しいです。"
+   }
+  ],
+  "care": {
+   "zh": "按防护服说明洗，一般 40–60℃ 中性洗涤剂，不要氯漂；避免长时间日晒。",
+   "en": "Follow the protective garment instructions, usually a neutral detergent at 40 to 60 degrees, no chlorine bleach and limited sun.",
+   "ja": "防護服の取扱説明に従い、通常は40〜60度で中性洗剤を使い、塩素系漂白剤と長時間の日光を避けます。"
+  },
+  "uses": {
+   "zh": "消防服、电焊服、石化和电力的防电弧服、防切割手套、赛车服、防弹衣、摩托车骑行服内衬。",
+   "en": "Firefighter suits, welding wear, arc-flash protection, cut-resistant gloves, racing suits, body armor and motorcycle linings.",
+   "ja": "消防服、溶接服、アーク防護服、耐切創手袋、レーシングスーツ、防弾チョッキ、バイクウェアの裏地などです。"
+  },
+  "factory": {
+   "zh": "① 裁对位芳纶要专用剪刀 / 陶瓷刀或激光裁，普通电剪刀片很快就钝。② 缝线也要用芳纶线（阻燃服用普通涤纶线会熔断，整件就不合格）；拉链、魔术贴、反光条都要阻燃。③ 成衣要按标准测（如 EN ISO 11612、NFPA 2112），工厂要有完整的物料追溯。",
+   "en": "Cut para-aramid with special shears or lasers. Sew flame-resistant garments with aramid thread, and use flame-resistant zippers, hook-and-loop and reflective tape. Finished garments must pass standards such as EN ISO 11612.",
+   "ja": "パラ系は専用のはさみやレーザーで裁断します。難燃服はアラミド糸で縫い、ファスナー、面ファスナー、反射テープも難燃品を使います。製品はEN ISO 11612などの規格に合格する必要があります。"
+  },
+  "hs": {
+   "code": "5402",
+   "note": {
+    "zh": "芳纶高强长丝纱 5402.11；芳纶短纤 5503.11；芳纶梭织布按 5407 / 5512 等。阻燃防护服通常归 6211 或 6210（涂层面料），防切割手套 6116。",
+    "en": "Aramid high-tenacity yarn is 5402.11 and staple is 5503.11. Protective garments are often 6211 or 6210, and cut-resistant gloves 6116.",
+    "ja": "アラミド高強力糸は5402.11、短繊維は5503.11です。防護服は6211や6210、耐切創手袋は6116が多いです。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "美国、荷兰、日本、中国、韩国。",
+    "en": "The US, the Netherlands, Japan, China and Korea.",
+    "ja": "米国、オランダ、日本、中国、韓国です。"
+   },
+   "importers": {
+    "zh": "全球消防、石化、电力、军警采购；欧美标准最严、预算最多。",
+    "en": "Fire services, oil and gas, utilities, military and police worldwide, with the strictest standards in the US and Europe.",
+    "ja": "世界中の消防、石油化学、電力、軍・警察が需要先で、欧米の規格が最も厳しいです。"
+   },
+   "how": {
+    "zh": "成衣要过对应国家标准和第三方认证（欧盟 PPE 法规 CE、美国 NFPA/UL）；部分防弹、军用芳纶产品属于出口管制，要查两用物项清单。原料向杜邦、帝人、泰和新材的代理询价。",
+    "en": "Garments need certification to local standards such as EU PPE regulation or NFPA. Some ballistic or military items fall under export controls, so check dual-use lists.",
+    "ja": "製品はEUのPPE規則やNFPAなど各国の規格認証が必要です。防弾・軍用品の一部は輸出管理の対象なので、デュアルユースのリストを確認します。"
+   },
+   "japan": {
+    "zh": "日本主要用于消防服、工作服、防护手套，常指定帝人 Conex / Technora。看重 JIS T 8118 等防护标准和小批量多品种。标签写「アラミド」。",
+    "en": "In Japan it is used in firefighter suits, workwear and gloves, often with Teijin fibers, and buyers expect compliance with JIS protective standards.",
+    "ja": "日本では消防服、作業服、手袋に使われ、帝人の素材が指定されることが多く、JISの防護規格への適合が求められます。"
+   }
+  },
+  "jp_label": "アラミド",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认缝线",
+     "en": "Buyer checking thread",
+     "ja": "縫い糸の確認"
+    },
+    "who": "buyer",
+    "en": "All seams must use aramid thread. Polyester thread will melt in the flame test.",
+    "ja": "縫い目はすべてアラミド糸にしてください。ポリエステル糸だと燃焼試験で溶けます。",
+    "zh": "所有缝线都要用芳纶线，涤纶线燃烧测试会熔掉。"
+   },
+   {
+    "scene": {
+     "zh": "工厂报告裁剪问题",
+     "en": "Factory reporting a cutting issue",
+     "ja": "工場の裁断報告"
+    },
+    "who": "factory",
+    "en": "Our standard cutter blades go dull on this para-aramid, so we need to add laser cutting.",
+    "ja": "このパラ系アラミドでは通常の裁断刃がすぐ切れなくなるので、レーザー裁断を追加します。",
+    "zh": "这块对位芳纶普通刀片很快就钝，我们得加激光裁。"
+   }
+  ],
+  "pair": [
+   "nylon",
+   "polyester",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "DuPont Kevlar",
+    "url": "https://www.dupont.com/brands/kevlar.html"
+   },
+   {
+    "title": "Teijin Aramid",
+    "url": "https://www.teijinaramid.com/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "microfiber",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "超细纤维",
+   "en": "Microfiber",
+   "ja": "極細繊維（マイクロファイバー）"
+  },
+  "read": {
+   "zh": "chāo xì xiān wéi",
+   "en": "/ˈmaɪ.krəʊ.faɪ.bər/",
+   "ja": "ごくさいせんい / まいくろふぁいばー"
+  },
+  "aka": {
+   "zh": "细旦丝、海岛丝、桃皮绒、麂皮绒、超纤；单丝细度低于 1 旦（1 dtex）一般就叫超细；Ultrasuede（东丽）、Clarino（可乐丽）是超纤人工皮革",
+   "en": "Fine denier, islands-in-the-sea fiber, peach skin, suede-like fabric; usually below one denier per filament",
+   "ja": "細デニール、海島繊維、ピーチスキン、スエード調。単糸1デニール未満が目安です"
+  },
+  "one": {
+   "zh": "单根丝比蚕丝还细的涤纶或锦纶，做出来的布特别软、滑、垂。",
+   "en": "Polyester or nylon filaments finer than silk, giving very soft, smooth, drapey fabric.",
+   "ja": "シルクより細いポリエステルやナイロンの繊維で、とても柔らかくなめらかで、落ち感のある生地になります。"
+  },
+  "source": {
+   "zh": "不是新的纤维种类，而是把涤纶、锦纶做得极细。常见做法：海岛法（两种聚合物一起纺，溶掉「海」留下极细的「岛」）、裂片法（涤锦复合丝开纤劈开）。开纤后再磨毛就是桃皮绒、麂皮绒。",
+   "en": "It is not a new fiber type but very fine polyester or nylon. Common methods are islands-in-the-sea spinning, where the sea polymer is dissolved, and splittable polyester-nylon yarn. Sanding gives peach skin or suede effects.",
+   "ja": "新しい繊維の種類ではなく、ポリエステルやナイロンを極細にしたものです。海成分を溶かす海島法や、ポリエステルとナイロンの分割糸が代表的で、起毛するとピーチスキンやスエード調になります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，江苏吴江盛泽、浙江的超细纤维布和毛巾布产量大。",
+     "en": "The largest producer, with big volumes of microfiber fabric and towels from Shengze and Zhejiang.",
+     "ja": "最大の生産国で、盛沢や浙江のマイクロファイバー生地やタオルが大量に作られています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "超细纤维技术的发源地之一，东丽、可乐丽、帝人做高端超纤和人工皮革。",
+     "en": "A pioneer of microfiber, with Toray, Kuraray and Teijin making premium fibers and artificial leather.",
+     "ja": "極細繊維の先駆けで、東レ、クラレ、帝人が高級な極細繊維や人工皮革を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国、台湾",
+     "en": "Korea and Taiwan",
+     "ja": "韓国・台湾"
+    },
+    "note": {
+     "zh": "海岛丝、清洁布和运动面料出口多。",
+     "en": "Major exporters of islands-in-the-sea yarn, cleaning cloths and sports fabrics.",
+     "ja": "海島糸、クリーニングクロス、スポーツ生地の輸出が多いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常软、细腻、像桃子皮或麂皮，手指划过会留下深浅痕（倒毛）；吸水快。",
+    "en": "Very soft and fine like peach skin or suede; a finger stroke leaves a light-dark trail. It absorbs water quickly.",
+    "ja": "桃の皮やスエードのように非常に柔らかく、指でなでると色の濃淡が残ります。吸水が速いです。"
+   },
+   "look": {
+    "zh": "光泽柔和，布面细密；同样颜色看起来比普通涤纶浅（超细纤维要更多染料才显深）。",
+    "en": "Soft luster and a dense surface; the same dye looks lighter than on regular polyester.",
+    "ja": "光沢が柔らかく、表面が緻密です。同じ染料でも通常のポリエステルより淡く見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "同涤纶 / 锦纶：卷缩、熔化，因为细，熔得更快。",
+     "en": "Like polyester or nylon, it shrinks and melts, faster because the fibers are fine.",
+     "ja": "ポリエステルやナイロンと同じく縮れて溶け、細いのでより速く溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧、滴熔珠、冒黑烟。",
+     "en": "It burns while melting and dripping, with black smoke.",
+     "ja": "溶けながら燃え、滴が落ちて黒煙が出ます。"
+    },
+    "smell": {
+     "zh": "涤纶为主是甜味，含锦纶有芹菜味。",
+     "en": "Sweet if mainly polyester, celery-like if it contains nylon.",
+     "ja": "ポリエステル主体なら甘いにおい、ナイロンを含むとセロリのにおいです。"
+    },
+    "ash": {
+     "zh": "黑褐色硬珠。",
+     "en": "A hard dark bead.",
+     "ja": "黒褐色の硬い玉です。"
+    }
+   },
+   "other": {
+    "zh": "看规格单：单丝细度（dpf）小于 1 才算超细；在放大镜下纱线极细密。涤锦复合超细布做成分分析时，标签要按实测比例写两种纤维。",
+    "en": "Check the spec sheet for denier per filament below one. Split polyester-nylon microfiber must be labeled with both fibers.",
+    "ja": "仕様書で単糸繊度が1デニール未満か確認します。ポリエステルとナイロンの分割糸は両方の繊維を表示します。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 4,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "手感软、垂，仿真丝、仿麂皮效果好，价格低。",
+    "en": "Soft and drapey, convincingly silk- or suede-like at a low price.",
+    "ja": "柔らかく落ち感があり、シルク調やスエード調をお手頃に表現できます。"
+   },
+   {
+    "zh": "毛细作用强，吸水擦拭效果好，高密织物天然防风防水。",
+    "en": "Strong capillary action wipes and absorbs well, and dense weaves resist wind and light rain.",
+    "ja": "毛細管現象で吸水性や拭き取り性が高く、高密度織物は防風・撥水性があります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易勾丝、起球、沾毛；洗衣时会掉微塑料纤维。",
+    "en": "It snags, pills and attracts lint, and sheds microplastic fibers in the wash.",
+    "ja": "引っかけや毛玉、ほこりの付着が起きやすく、洗濯でマイクロプラスチックが出ます。"
+   },
+   {
+    "zh": "染料用量大，深色难染、色牢度偏差。",
+    "en": "It needs more dye, so dark shades are harder and colorfastness is lower.",
+    "ja": "染料を多く使うため濃色が難しく、堅牢度が下がりがちです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下洗，放洗衣袋，不和毛巾等掉毛衣物一起洗，不用柔顺剂（会堵住纤维），低温熨烫。",
+   "en": "Wash below 30 degrees in a net, away from linty items, without fabric softener, and iron on low.",
+   "ja": "30度以下でネットに入れ、タオルなど毛羽の出る物とは分けて洗い、柔軟剤は使わず、低温でアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "桃皮绒衬衫、仿麂皮外套、运动服、内衣、羽绒服面料、眼镜布、毛巾。",
+   "en": "Peach skin shirts, suede-like jackets, sportswear, innerwear, down jacket shells and cleaning cloths.",
+   "ja": "ピーチスキンのシャツ、スエード調ジャケット、スポーツウェア、インナー、ダウンの表地、メガネ拭きなどです。"
+  },
+  "factory": {
+   "zh": "① 布面软滑，铺布易移位，裁剪要压重和夹子。② 缝纫容易起皱（缝缩），用细针细线、降线张力、送布同步；麂皮绒有倒顺毛，裁片方向必须一致，否则成衣色差。③ 深色要测摩擦和水洗色牢度，超细纤维湿摩擦常不达标。",
+   "en": "Weigh down and clamp the fabric when spreading. Use fine needles and low tension to avoid puckering, and cut suede-like fabric in one nap direction to avoid shading. Test wet rubbing fastness on dark colors.",
+   "ja": "延反時は重しとクリップで押さえます。細い針と弱い糸調子でパッカリングを防ぎ、スエード調は毛並みの方向をそろえて裁断し、色差を防ぎます。濃色は湿摩擦堅牢度を確認します。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "海关不单列「超细」：涤纶 / 锦纶长丝梭织布 5407，针织布 60 章（6001 起绒、6006 其他）；超纤人工皮革多归 5603（无纺）或 5903 / 5911 看结构。成衣按针织 61 章、梭织 62 章。",
+    "en": "Customs has no microfiber heading: woven filament fabric is 5407 and knit fabric chapter 60. Microfiber artificial leather usually goes to 5603 or 5903 depending on construction.",
+    "ja": "税関上「極細」の区分はなく、長繊維織物は5407、ニット生地は60類です。人工皮革は構造により5603や5903になります。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、韩国、台湾、日本（高端）。",
+    "en": "China, Korea and Taiwan, with Japan at the high end.",
+    "ja": "中国、韓国、台湾、高級品は日本です。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉、柬埔寨成衣厂；欧美日运动、户外、女装品牌。",
+    "en": "Garment makers in Vietnam, Bangladesh and Cambodia; sports, outdoor and womenswear brands in the US, EU and Japan.",
+    "ja": "ベトナム、バングラデシュ、カンボジアの縫製工場、欧米日のスポーツ、アウトドア、婦人服ブランドです。"
+   },
+   "how": {
+    "zh": "一般要 OEKO-TEX；欧盟（如法国）开始要求洗衣机加微塑料过滤，品牌可能问「掉纤维量」测试。货源：盛泽、柯桥。",
+    "en": "OEKO-TEX is typical, and some brands now ask for microfiber shedding tests. Source from Shengze and Keqiao.",
+    "ja": "通常はOEKO-TEXで、繊維の脱落量試験を求めるブランドも出てきています。盛沢や柯橋で調達します。"
+   },
+   "japan": {
+    "zh": "日本客户熟悉超细（日本是发源地之一），对手感要求高，会拿东丽等日本料对比。标签按实际纤维写，例如「ポリエステル 70％ ナイロン 30％」。注意湿摩擦色牢度和起球。",
+    "en": "Japanese buyers know microfiber well and compare it with Japanese mills. Label by actual fibers, and watch wet rubbing fastness and pilling.",
+    "ja": "日本の取引先は極細繊維をよく知っており、日本の生地と比べます。表示は実際の繊維で書き、湿摩擦堅牢度と毛玉に注意します。"
+   }
+  },
+  "jp_label": "ポリエステル 70％ ナイロン 30％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户投诉色差",
+     "en": "Complaint about shading",
+     "ja": "色差クレーム"
+    },
+    "who": "buyer",
+    "en": "The suede panels look like two different colors. Were they cut in the same nap direction?",
+    "ja": "スエード調のパーツが2色に見えます。毛並みの向きをそろえて裁断しましたか。",
+    "zh": "麂皮绒的裁片看起来像两个颜色，是不是倒顺毛没统一？"
+   },
+   {
+    "scene": {
+     "zh": "询价超细面料",
+     "en": "Asking for microfiber",
+     "ja": "極細生地の問い合わせ"
+    },
+    "who": "buyer",
+    "en": "We are looking for a peach skin microfiber for blouses, around one hundred grams per square meter.",
+    "ja": "ブラウス用に、目付100グラム前後のピーチスキンのマイクロファイバーを探しています。",
+    "zh": "我们找做衬衫用的桃皮绒超细布，克重 100 克左右。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "nylon",
+   "pu-coated"
+  ],
+  "sources": [
+   {
+    "title": "Toray Ultrasuede",
+    "url": "https://www.ultrasuede.com/"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "polyester-functional",
+  "kind": "fiber",
+  "group": "synthetic",
+  "name": {
+   "zh": "功能涤纶（吸湿速干 / 接触冷感 / 吸湿发热）",
+   "en": "Functional Polyester (Wicking, Cool Touch, Heat Generating)",
+   "ja": "機能性ポリエステル（吸水速乾・接触冷感・吸湿発熱）"
+  },
+  "read": {
+   "zh": "gōng néng dí lún",
+   "en": "/ˈfʌŋk.ʃən.əl ˌpɒl.iˈes.tər/",
+   "ja": "きのうせいぽりえすてる"
+  },
+  "aka": {
+   "zh": "吸湿排汗涤纶、COOLMAX®（The LYCRA Company）、异形截面涤纶（十字、Y 形、W 形）、凉感纱、发热纤维；优衣库 AIRism、HEATTECH 是成衣品牌名",
+   "en": "Moisture-wicking polyester, COOLMAX, shaped cross-section yarn, cool-touch yarn; AIRism and HEATTECH are Uniqlo product lines",
+   "ja": "吸汗速乾ポリエステル、クールマックス、異形断面糸、冷感糸。エアリズムやヒートテックはユニクロの商品名です"
+  },
+  "one": {
+   "zh": "在涤纶上做文章：改截面、加粉体、做整理，让它吸汗快干、摸着凉或者穿着暖。",
+   "en": "Polyester modified by cross-section, additives or finishes to wick, feel cool or generate warmth.",
+   "ja": "断面形状、添加剤、加工でポリエステルを改良し、吸汗速乾、接触冷感、発熱などの機能を持たせたものです。"
+  },
+  "source": {
+   "zh": "三种做法：① 吸湿速干：把截面做成十字、Y 形等沟槽，靠毛细作用把汗导到外面，或加亲水整理；② 接触冷感：纺丝时加入矿物粉（如云母、玉石粉）或用高导热的细旦丝、高密组织；③ 吸湿发热：通常是涤纶配人棉、腈纶等吸湿纤维，吸汗时放热，涤纶本身不发热。",
+   "en": "Wicking uses channeled cross-sections or hydrophilic finishes. Cool touch adds mineral particles or uses dense fine yarns. Heat-generating fabric blends polyester with absorbent fibers like rayon or acrylic, which release heat when absorbing moisture.",
+   "ja": "吸水速乾は異形断面の溝や親水加工、接触冷感は鉱物粉の練り込みや高密度の細い糸で作ります。吸湿発熱はポリエステルにレーヨンやアクリルなど吸湿性繊維を組み合わせ、吸湿時に熱を出します。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，福建（长乐、晋江）、浙江的运动面料厂集中。",
+     "en": "The largest producer, with sports fabric mills concentrated in Fujian and Zhejiang.",
+     "ja": "最大の生産国で、福建や浙江にスポーツ生地メーカーが集まっています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "功能面料强项，国际运动品牌大量采购。",
+     "en": "Strong in functional fabrics, supplying many global sports brands.",
+     "ja": "機能性生地に強く、世界的なスポーツブランドが多く採用しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "东丽、帝人、东洋纺研发强，东丽为优衣库 AIRism、HEATTECH 供料。",
+     "en": "Toray, Teijin and Toyobo lead in development; Toray supplies Uniqlo's AIRism and HEATTECH.",
+     "ja": "東レ、帝人、東洋紡が開発に強く、東レはユニクロのエアリズムとヒートテックの素材を供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国、越南",
+     "en": "Korea and Vietnam",
+     "ja": "韓国・ベトナム"
+    },
+    "note": {
+     "zh": "韩国晓星等做功能纱；越南就近织染供成衣。",
+     "en": "Korea's Hyosung makes functional yarns; Vietnam knits and dyes locally for garments.",
+     "ja": "韓国の暁星などが機能糸を作り、ベトナムは現地で編立・染色して縫製に供給します。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "速干布摸着干爽；凉感布一摸就凉（尤其第一下）；发热布偏软糯，类似普通打底衫。",
+    "en": "Wicking fabric feels dry, cool-touch fabric feels cold at first contact, and heat-generating fabric feels soft like regular innerwear.",
+    "ja": "吸水速乾は乾いた感触、接触冷感は触った瞬間にひんやり、吸湿発熱は普通のインナーのように柔らかいです。"
+   },
+   "look": {
+    "zh": "看不出功能。速干布多是网眼、鸟眼、珠地组织；放大镜下能看到异形截面纱的闪光。",
+    "en": "You cannot see the function; wicking fabrics often use mesh or bird's-eye knits.",
+    "ja": "見た目で機能は分かりません。吸水速乾は鹿の子やメッシュ、鳥目などの組織が多いです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "同涤纶：卷缩、熔化。",
+     "en": "Like polyester, it shrinks and melts.",
+     "ja": "ポリエステルと同じく縮れて溶けます。"
+    },
+    "flame": {
+     "zh": "边熔边烧、滴熔珠、黑烟；混了人棉的会边熔边有余烬。",
+     "en": "It melts and drips with black smoke; blends with rayon also leave glowing embers.",
+     "ja": "溶けて滴り黒煙が出ます。レーヨン混なら残り火も出ます。"
+    },
+    "smell": {
+     "zh": "甜味为主，混人棉带烧纸味。",
+     "en": "Mostly sweet; rayon blends add a burning paper smell.",
+     "ja": "主に甘いにおいで、レーヨン混だと紙が燃えるにおいが混じります。"
+    },
+    "ash": {
+     "zh": "硬珠；混纺时还有灰色软灰。燃烧法测不出功能。",
+     "en": "Hard beads, plus soft gray ash in blends. Burning cannot prove the function.",
+     "ja": "硬い玉と、混紡なら灰色の柔らかい灰が残ります。機能は燃焼では分かりません。"
+    }
+   },
+   "other": {
+    "zh": "功能只能靠检测：吸水速干看滴水扩散时间和干燥速度（JIS L 1907 等）；接触冷感看 Q-max 值，日本业内常以 0.2 W/cm² 以上作为凉感参考；吸湿发热看吸湿发热温升测试。还要测洗 10 次、20 次后功能还在不在。",
+    "en": "Functions must be tested: wicking time and drying rate, for example JIS L 1907; cool touch by Q-max, where around 0.2 is a common reference in Japan; and heat release by moisture absorption tests, also after repeated washing.",
+    "ja": "機能は試験で確認します。吸水速乾はJIS L 1907などの吸水時間と乾燥速度、接触冷感はQ-max値で、日本では0.2前後が目安とされます。吸湿発熱は温度上昇の試験で、洗濯後の性能も確認します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 3,
+   "wrinkle": 5,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "有明确卖点（速干、凉感、发热），吊牌好写，日本夏冬季必备品类。",
+    "en": "Clear selling points that make good hangtags, and essential seasonal items in Japan.",
+    "ja": "分かりやすい訴求点があり、日本では夏と冬の定番商品です。"
+   },
+   {
+    "zh": "保留涤纶的结实、不皱、不缩、便宜。",
+    "en": "It keeps polyester's strength, wrinkle resistance, stability and low cost.",
+    "ja": "ポリエステルの丈夫さ、シワになりにくさ、寸法安定性、安さはそのままです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "后整理型功能洗多次会衰减，要看耐洗报告。",
+    "en": "Finish-based functions fade after many washes, so check durability reports.",
+    "ja": "加工による機能は洗濯を重ねると落ちるので、耐洗濯性の報告書を確認します。"
+   },
+   {
+    "zh": "功能宣传容易出事：日本对「冷感」「发热」的表示要有数据支持，不能夸大。",
+    "en": "Claims are risky: in Japan, cool or warm claims need test data and cannot be exaggerated.",
+    "ja": "表示にリスクがあり、日本では冷感や発熱の表示にはデータの裏付けが必要で、誇大表示はできません。"
+   },
+   {
+    "zh": "容易有汗味，需要抗菌防臭整理。",
+    "en": "It can hold sweat odor and often needs antibacterial finishing.",
+    "ja": "汗臭が残りやすく、抗菌防臭加工が必要なことが多いです。"
+   }
+  ],
+  "care": {
+   "zh": "30–40℃ 机洗，不用柔顺剂（会堵住吸水通道），低温烘或晾干。",
+   "en": "Machine wash at 30 to 40 degrees, skip fabric softener because it blocks wicking, and line dry or tumble dry low.",
+   "ja": "30〜40度で洗い、柔軟剤は吸水性を落とすので使わず、陰干しか低温乾燥にします。"
+  },
+  "uses": {
+   "zh": "运动 T 恤、Polo、跑步服、夏季凉感内衣、口罩、冬季发热打底衫、工作服。",
+   "en": "Sports tees, polos, running wear, cool-touch summer innerwear, heat-generating winter base layers and workwear.",
+   "ja": "スポーツTシャツ、ポロシャツ、ランニングウェア、夏の冷感インナー、冬の吸湿発熱インナー、作業服です。"
+  },
+  "factory": {
+   "zh": "① 功能整理怕高温：整烫、印花烘干温度过高会让亲水整理失效，大货前要做洗后功能测试。② 珠地、网眼布易卷边，裁片要尽快缝。③ 吊牌宣传的数值（Q-max、速干时间）必须和大货检测报告一致，打样布和大货布要同缸同工艺。④ 涤纶升华串色问题同样存在。",
+   "en": "High heat in pressing or print curing can kill hydrophilic finishes, so test function after washing before bulk. Claims on hangtags must match bulk test reports, and color migration from disperse dyes still applies.",
+   "ja": "プレスやプリント乾燥の高温で親水加工が落ちるので、量産前に洗濯後の機能を確認します。下げ札の数値は量産品の試験結果と一致させ、分散染料の昇華移染にも注意します。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "功能面料大多是针织：合纤针织布 6006.31–34；含氨纶 5% 以上 6004；梭织的按 5407 / 5512。功能不改变税号。成衣针织 61 章（T 恤 6109），梭织 62 章。",
+    "en": "Most functional fabrics are knitted: synthetic knit fabric 6006.31 to 34, or 6004 with five percent or more spandex. The function does not change the code; T-shirts are 6109.",
+    "ja": "機能性生地の多くはニットで、合成繊維のニット生地は6006.31〜34、弾性糸5％以上なら6004です。機能があっても分類は変わらず、Tシャツは6109です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、台湾、越南、韩国、日本（高端纱和技术）。",
+    "en": "China, Taiwan, Vietnam and Korea, with Japan for premium yarns and technology.",
+    "ja": "中国、台湾、ベトナム、韓国、高級糸と技術は日本です。"
+   },
+   "importers": {
+    "zh": "日本（夏季凉感、冬季发热是大品类）、美国、欧盟运动品牌；东南亚成衣厂进口面料。",
+    "en": "Japan, where cool-touch and heat-generating items are major categories, plus sports brands in the US and EU.",
+    "ja": "夏の冷感と冬の発熱が大きなカテゴリーである日本、欧米のスポーツブランドが需要先です。"
+   },
+   "how": {
+    "zh": "除 OEKO-TEX 外，抗菌整理要注意欧盟 BPR（杀菌剂法规）、美国 EPA；日本抗菌防臭可申请 SEK 标志（繊維評価技術協議会）。货源：福建长乐、晋江，浙江绍兴。",
+    "en": "Besides OEKO-TEX, antibacterial finishes must meet EU biocide rules and US EPA rules; in Japan you can apply for the SEK mark. Source from Fujian and Shaoxing.",
+    "ja": "OEKO-TEXに加え、抗菌加工はEUの殺生物性製品規則や米国EPAに注意します。日本では繊維評価技術協議会のSEKマークを取得できます。"
+   },
+   "japan": {
+    "zh": "日本最大的功能面料市场之一：4–8 月接触冷感，9–2 月吸湿发热。客户会要检测报告（Q-max、吸湿发热温升、吸水速乾），宣传数据要经得起消费者厅检查。SEK 标志很受认可。",
+    "en": "Japan is a huge market: cool touch from April to August and heat generating from September to February. Buyers require test reports, and claims must withstand Consumer Affairs Agency scrutiny.",
+    "ja": "日本は大きな市場で、4〜8月は接触冷感、9〜2月は吸湿発熱が売れます。試験報告書が求められ、表示は消費者庁の確認に耐えられるものでなければなりません。"
+   }
+  },
+  "jp_label": "ポリエステル",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户要检测数据",
+     "en": "Buyer asking for test data",
+     "ja": "試験データの依頼"
+    },
+    "who": "buyer",
+    "en": "Please send the Q-max value after ten washes. We need it for the cool touch hangtag.",
+    "ja": "洗濯10回後のQ-max値を送ってください。接触冷感の下げ札に必要です。",
+    "zh": "请发洗 10 次后的 Q-max 值，我们要做凉感吊牌。"
+   },
+   {
+    "scene": {
+     "zh": "工厂确认整烫",
+     "en": "Factory confirming pressing",
+     "ja": "工場のプレス確認"
+    },
+    "who": "factory",
+    "en": "We will keep the heat press for the logo below one hundred fifty degrees so the wicking finish stays.",
+    "ja": "吸水加工が落ちないよう、ロゴの熱圧着は150度以下にします。",
+    "zh": "我们烫标温度控制在 150℃ 以下，保住吸湿速干整理。"
+   },
+   {
+    "scene": {
+     "zh": "供应商推荐面料",
+     "en": "Supplier recommending fabric",
+     "ja": "サプライヤーの提案"
+    },
+    "who": "supplier",
+    "en": "This bird's eye mesh dries about twice as fast as regular jersey, and we have the test report.",
+    "ja": "この鳥目メッシュは普通の天竺より約2倍速く乾き、試験報告書もあります。",
+    "zh": "这款鸟眼网眼布比普通汗布干得快一倍左右，有检测报告。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "viscose-rayon",
+   "acrylic",
+   "spandex"
+  ],
+  "sources": [
+   {
+    "title": "繊維評価技術協議会（SEKマーク）",
+    "url": "https://www.sengikyo.or.jp/"
+   },
+   {
+    "title": "COOLMAX - The LYCRA Company",
+    "url": "https://www.coolmax.com/"
+   },
+   {
+    "title": "日本化学繊維協会",
+    "url": "https://www.jcfa.gr.jp/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "identify",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "tc-poly-cotton",
+  "kind": "fiber",
+  "group": "blend",
+  "name": {
+   "zh": "涤棉（T/C）",
+   "en": "Poly-Cotton (T/C)",
+   "ja": "ポリエステル綿混（T/C）"
+  },
+  "read": {
+   "zh": "dí mián",
+   "en": "/ˌpɒl.i ˈkɒt.ən/",
+   "ja": "ぽりえすてるめんこん / てぃーしー"
+  },
+  "aka": {
+   "zh": "T/C 布、的确良（老叫法）；常见比例 65/35（T65/C35）、80/20；T 指 Terylene（涤纶），C 指 Cotton",
+   "en": "TC fabric, poly-cotton; common ratios 65/35 and 80/20, with T for polyester and C for cotton",
+   "ja": "TC、ポリ綿。65/35や80/20が一般的で、Tはポリエステル、Cは綿です"
+  },
+  "one": {
+   "zh": "涤纶多、棉少的混纺，比全棉挺、不皱、便宜，常做工作服和衬衫。",
+   "en": "A blend with more polyester than cotton: crisper, less wrinkly and cheaper than cotton.",
+   "ja": "ポリエステルが多く綿が少ない混紡で、綿100％よりハリがありシワになりにくく安価です。"
+  },
+  "source": {
+   "zh": "涤纶短纤和棉在纺纱前按比例混合，纺成混纺纱再织布。染色要两种染料：分散染料染涤纶、活性染料染棉（两浴法或一浴法），否则会「露白」。",
+   "en": "Polyester staple and cotton are blended before spinning. Dyeing needs disperse dyes for polyester and reactive dyes for cotton, or the fabric looks frosty.",
+   "ja": "紡績前にポリエステル短繊維と綿を混ぜて混紡糸にします。染色はポリエステル用の分散染料と綿用の反応染料の両方が必要で、片方だけだと霜降りのようになります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，河北、山东、江苏的工装布、衬衫布、口袋布厂多。",
+     "en": "The largest producer, with many workwear, shirting and pocketing mills in Hebei, Shandong and Jiangsu.",
+     "ja": "最大の生産国で、河北、山東、江蘇に作業服地、シャツ地、袋地の工場が多くあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦、印度",
+     "en": "Pakistan and India",
+     "ja": "パキスタン・インド"
+    },
+    "note": {
+     "zh": "涤棉纱和坯布出口大国，价格有竞争力。",
+     "en": "Big exporters of poly-cotton yarn and greige fabric at competitive prices.",
+     "ja": "TC糸と生機の輸出大国で、価格競争力があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印尼、越南、孟加拉",
+     "en": "Indonesia, Vietnam and Bangladesh",
+     "ja": "インドネシア・ベトナム・バングラデシュ"
+    },
+    "note": {
+     "zh": "就地纺织供应制服和衬衫加工。",
+     "en": "Local mills supply uniform and shirt factories.",
+     "ja": "現地の紡織工場がユニフォームやシャツの縫製工場に供給しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比全棉滑、挺、凉，攥一下皱得少；比纯涤纶多一点棉的柔和。",
+    "en": "Smoother, crisper and cooler than cotton, with fewer creases, but softer than pure polyester.",
+    "ja": "綿より滑らかでハリがありシワが少なく、ポリエステル100％より柔らかいです。"
+   },
+   "look": {
+    "zh": "布面匀净、毛羽少；染色不好时有「霜白」（棉或涤一边没染透），洗后容易起小球。",
+    "en": "Even and clean; poorly dyed fabric looks frosty, and it pills after washing.",
+    "ja": "表面が均一で毛羽が少ないです。染めが不十分だと白っぽく見え、洗濯で毛玉ができやすいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "涤纶部分卷缩熔化，布边发硬。",
+     "en": "The polyester part shrinks and melts, hardening the edge.",
+     "ja": "ポリエステル部分が縮れて溶け、端が硬くなります。"
+    },
+    "flame": {
+     "zh": "边熔边燃，比全棉烧得慢，有少量黑烟和熔滴，离火后棉的部分还会有余烬。",
+     "en": "It burns while melting, slower than cotton, with some black smoke and drips; the cotton part keeps glowing.",
+     "ja": "溶けながら燃え、綿より遅く、少し黒煙と滴が出ます。綿部分は火から離しても残り火が残ります。"
+    },
+    "smell": {
+     "zh": "烧纸味夹带涤纶的甜味。",
+     "en": "Burning paper mixed with polyester's sweet smell.",
+     "ja": "紙が燃えるにおいにポリエステルの甘いにおいが混じります。"
+    },
+    "ash": {
+     "zh": "黑色硬块和灰色软灰混在一起，硬块捏不碎。",
+     "en": "Hard black lumps mixed with soft gray ash; the lumps cannot be crushed.",
+     "ja": "黒い硬い塊と灰色の柔らかい灰が混ざり、塊はつぶせません。"
+    }
+   },
+   "other": {
+    "zh": "比例要靠实验室（用 75% 硫酸溶掉棉，称剩下的涤纶）；日本标签允许误差小，65/35 写错比例会被退货。",
+    "en": "Ratios are measured in a lab by dissolving cotton in sulfuric acid. Japan's labeling tolerance is tight.",
+    "ja": "混率はラボで硫酸により綿を溶かして測ります。日本の表示は許容差が小さいです。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 4,
+   "shrink": 4,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "便宜、耐穿、免烫，洗后尺寸稳定，适合工业洗涤。",
+    "en": "Cheap, durable, easy-care and stable after washing, even industrial laundry.",
+    "ja": "安くて丈夫で、アイロン不要に近く、業務用洗濯でも寸法が安定します。"
+   },
+   {
+    "zh": "布面挺括，印花、刺绣效果好。",
+    "en": "Crisp surface that prints and embroiders well.",
+    "ja": "ハリがあり、プリントや刺繍がきれいに出ます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "不如全棉透气吸汗，夏天穿闷。",
+    "en": "Less breathable and absorbent than cotton, so it feels stuffy in summer.",
+    "ja": "綿ほど通気性や吸汗性がなく、夏は蒸れやすいです。"
+   },
+   {
+    "zh": "容易起球，球掉不下来；静电比全棉大。",
+    "en": "Pills that stay on the fabric, and more static than cotton.",
+    "ja": "毛玉が取れにくく、綿より静電気が起きやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "40℃ 以下机洗，可烘干（低温），中温熨烫。",
+   "en": "Machine wash below 40 degrees, tumble dry low, and iron on medium.",
+   "ja": "40度以下で洗濯機洗い、低温乾燥可、アイロンは中温です。"
+  },
+  "uses": {
+   "zh": "工作服、制服、校服、厨师服、医护服、衬衫、口袋布、里布。",
+   "en": "Workwear, uniforms, school uniforms, chef and medical wear, shirts and pocketing.",
+   "ja": "作業服、ユニフォーム、学生服、コック服、白衣、シャツ、袋地などです。"
+  },
+  "factory": {
+   "zh": "① 双组分染色要防「色花、露白」和两部分色差，对色时在 D65 和 TL84 灯下都要看。② 缩水率通常 1%–2%，但棉比例越高越要先测；粘衬时注意涤纶面料粘合牢度。③ 混纺纱的棉要查来源，出美国的订单棉花部分受 UFLPA 约束，要能提供棉花溯源。",
+   "en": "Two-dye systems can cause frosting and shade differences, so check color under both D65 and TL84. Shrinkage is usually one to two percent. For US orders, the cotton portion falls under UFLPA, so be ready to trace it.",
+   "ja": "2種類の染料を使うため、霜降りや色差が出やすく、D65とTL84の両方の光源で色を確認します。収縮率は通常1〜2％です。米国向けは綿部分がUFLPAの対象なので、綿のトレーサビリティを用意します。"
+  },
+  "hs": {
+   "code": "5513",
+   "note": {
+    "zh": "涤纶短纤占多数、主要与棉混纺的梭织布：每平米 ≤170 g 归 5513，>170 g 归 5514；棉占多数则归 52 章（5210 / 5211）。针织涤棉按涤纶归 6006.3x。成衣按针织 61 章、梭织 62 章。",
+    "en": "Woven fabric mainly of polyester staple mixed with cotton is 5513 up to 170 grams per square meter and 5514 above. If cotton predominates it goes to chapter 52.",
+    "ja": "ポリエステル短繊維が主で綿と混紡した織物は、1平方メートル170グラム以下が5513、超えると5514です。綿が主なら52類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、巴基斯坦、印度、印尼。",
+    "en": "China, Pakistan, India and Indonesia.",
+    "ja": "中国、パキスタン、インド、インドネシアです。"
+   },
+   "importers": {
+    "zh": "孟加拉、越南、柬埔寨成衣厂；中东、非洲（制服和低价服装）；美欧日制服和工装市场。",
+    "en": "Garment makers in Bangladesh, Vietnam and Cambodia; the Middle East and Africa for uniforms and budget wear; uniform markets in the US, EU and Japan.",
+    "ja": "バングラデシュ、ベトナム、カンボジアの縫製工場、中東やアフリカの制服や低価格衣料、欧米日のユニフォーム市場です。"
+   },
+   "how": {
+    "zh": "要 OEKO-TEX；出美国要提供棉花溯源（UFLPA），出欧盟逐步要强制尽职调查。货源：河北、山东、江苏南通；展会 Intertextile 上海。",
+    "en": "OEKO-TEX is standard; US shipments require cotton traceability under UFLPA. Source from Hebei, Shandong and Nantong.",
+    "ja": "OEKO-TEXが基本で、米国向けはUFLPAに基づく綿のトレーサビリティが必要です。河北、山東、南通で調達します。"
+   },
+   "japan": {
+    "zh": "日本制服、工作服（ユニフォーム業界）大量使用涤棉，要求工业洗涤耐久、色牢度、缩水率，经常要求 JIS 测试和 5 年以上同色补单。标签从多到少写。",
+    "en": "Japan's uniform industry uses a lot of poly-cotton and requires durability in industrial laundry, color fastness, low shrinkage and repeat orders in the same shade for years.",
+    "ja": "日本のユニフォーム業界ではTCを多用し、工業洗濯耐久性、堅牢度、収縮率、長期間同じ色での追加生産が求められます。"
+   }
+  },
+  "jp_label": "ポリエステル 65％ 綿 35％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认比例",
+     "en": "Buyer confirming the ratio",
+     "ja": "混率の確認"
+    },
+    "who": "buyer",
+    "en": "Is the fabric sixty-five percent polyester and thirty-five percent cotton? Please send the composition test.",
+    "ja": "生地はポリエステル65％、綿35％ですか。組成試験の結果を送ってください。",
+    "zh": "这布是涤 65 棉 35 吗？请发成分测试报告。"
+   },
+   {
+    "scene": {
+     "zh": "验货发现色差",
+     "en": "Shade issue at inspection",
+     "ja": "検品で色差"
+    },
+    "who": "buyer",
+    "en": "The color looks fine under daylight but turns reddish under store lighting.",
+    "ja": "昼光では問題ありませんが、店舗の照明では赤っぽく見えます。",
+    "zh": "日光下颜色没问题，在店里灯光下偏红。"
+   },
+   {
+    "scene": {
+     "zh": "工厂回复补单",
+     "en": "Factory on repeat orders",
+     "ja": "工場の追加生産回答"
+    },
+    "who": "factory",
+    "en": "We keep the approved lab dip on file, so the repeat order will match the original shade.",
+    "ja": "承認済みのビーカー染めを保管しているので、追加生産も元の色に合わせられます。",
+    "zh": "确认过的色样我们都留档了，补单可以对得上原来的颜色。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "cotton",
+   "cvc"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "cvc",
+  "kind": "fiber",
+  "group": "blend",
+  "name": {
+   "zh": "CVC（棉多涤少混纺）",
+   "en": "CVC (Chief Value Cotton)",
+   "ja": "CVC（綿主体のポリエステル混）"
+  },
+  "read": {
+   "zh": "CVC / mián duō dí shǎo",
+   "en": "/ˌsiː ˌviː ˈsiː/",
+   "ja": "しーぶいしー"
+  },
+  "aka": {
+   "zh": "Chief Value Cotton，棉占主要；常见 60/40、55/45、80/20（棉/涤）；和 T/C 正好反过来",
+   "en": "Chief Value Cotton, cotton-dominant; common ratios 60/40, 55/45 and 80/20, the reverse of T/C",
+   "ja": "綿が主体の混紡で、60/40、55/45、80/20が一般的です。TCとは比率が逆です"
+  },
+  "one": {
+   "zh": "棉占一半以上、加涤纶的混纺，比全棉不易缩、不易皱，又保留棉的手感。",
+   "en": "A cotton-dominant blend with polyester: less shrinkage and wrinkling than cotton while keeping a cotton feel.",
+   "ja": "綿を半分以上使いポリエステルを混ぜた混紡で、綿100％より縮みやシワが少なく、綿の風合いを残しています。"
+  },
+  "source": {
+   "zh": "棉和涤纶短纤按比例混纺成纱，多用于针织（汗布、卫衣布、珠地）。染色同样要活性 + 分散两种染料。",
+   "en": "Cotton and polyester staple are blended into yarn, mostly for knits like jersey, fleece and pique. It needs both reactive and disperse dyes.",
+   "ja": "綿とポリエステル短繊維を混紡し、主に天竺、裏毛、鹿の子などのニットに使います。反応染料と分散染料の両方で染めます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，广东、浙江、江苏针织布厂多。",
+     "en": "The largest producer, with many knitting mills in Guangdong, Zhejiang and Jiangsu.",
+     "ja": "最大の生産国で、広東、浙江、江蘇にニット生地工場が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "针织 T 恤、卫衣出口大国，CVC 用量大。",
+     "en": "A major exporter of knit tees and sweatshirts using a lot of CVC.",
+     "ja": "ニットTシャツやスウェットの輸出大国で、CVCを多く使います。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦、印度",
+     "en": "Pakistan and India",
+     "ja": "パキスタン・インド"
+    },
+    "note": {
+     "zh": "CVC 纱线出口多。",
+     "en": "Large exporters of CVC yarn.",
+     "ja": "CVC糸の輸出が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南、柬埔寨",
+     "en": "Vietnam and Cambodia",
+     "ja": "ベトナム・カンボジア"
+    },
+    "note": {
+     "zh": "针织成衣加工，进口纱布做出口订单。",
+     "en": "Knit garment makers importing yarn and fabric for export orders.",
+     "ja": "ニット縫製の国で、糸や生地を輸入して輸出向けに縫製します。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "接近全棉，略滑略挺，洗后不容易缩、领口不容易变形。",
+    "en": "Close to cotton but slightly smoother and crisper, keeping its shape after washing.",
+    "ja": "綿に近いですが少し滑らかでハリがあり、洗濯後も形が崩れにくいです。"
+   },
+   "look": {
+    "zh": "和全棉很像；染深色时如果涤纶没染透，会有轻微「霜白」或麻灰感。",
+    "en": "Looks like cotton; if the polyester is under-dyed, dark shades look slightly frosty.",
+    "ja": "綿とよく似ていますが、ポリエステルの染めが足りないと濃色が少し白っぽく見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "略卷缩，布边稍发硬。",
+     "en": "It curls slightly and the edge hardens a bit.",
+     "ja": "少し縮れて、端がやや硬くなります。"
+    },
+    "flame": {
+     "zh": "像棉一样烧，但带一点熔滴，离火有余烬。",
+     "en": "It burns mostly like cotton with a few drips and afterglow.",
+     "ja": "ほぼ綿のように燃えますが、少し溶け落ちがあり、残り火が出ます。"
+    },
+    "smell": {
+     "zh": "烧纸味为主，略带甜味。",
+     "en": "Mostly burning paper with a slight sweet note.",
+     "ja": "主に紙が燃えるにおいで、少し甘いにおいが混じります。"
+    },
+    "ash": {
+     "zh": "大部分是灰色软灰，夹少量黑色小硬粒。",
+     "en": "Mostly soft gray ash with a few small hard black beads.",
+     "ja": "ほとんどが灰色の柔らかい灰で、小さな黒い硬い粒が少し混じります。"
+    }
+   },
+   "other": {
+    "zh": "比例靠实验室测；CVC 和 T/C 外观接近，下单要写清「棉/涤」顺序和比例。",
+    "en": "Measure ratios in a lab; CVC and T/C look similar, so always state the order and ratio on the PO.",
+    "ja": "混率はラボで測ります。CVCとTCは見た目が似ているので、発注書には順番と比率を明記します。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 3,
+   "pilling": 2,
+   "durable": 4,
+   "shrink": 3,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "棉的手感 + 涤纶的耐洗，缩水、扭曲比全棉小。",
+    "en": "Cotton feel with polyester's durability, with less shrinkage and twisting than cotton.",
+    "ja": "綿の風合いとポリエステルの耐久性を兼ね備え、綿より縮みや斜行が少ないです。"
+   },
+   {
+    "zh": "比全棉便宜一点，适合大批量 T 恤、卫衣、Polo。",
+    "en": "Slightly cheaper than cotton, ideal for volume tees, sweatshirts and polos.",
+    "ja": "綿より少し安く、大量生産のTシャツ、スウェット、ポロシャツに向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比全棉容易起球，尤其卫衣里毛。",
+    "en": "Pills more than cotton, especially on fleece backs.",
+    "ja": "綿より毛玉ができやすく、特に裏毛で目立ちます。"
+   },
+   {
+    "zh": "数码直喷印花（DTG）效果不如全棉，要先打样。",
+    "en": "Direct-to-garment printing is weaker than on cotton, so test first.",
+    "ja": "インクジェットのダイレクトプリントは綿より発色が劣るので、試し刷りが必要です。"
+   }
+  ],
+  "care": {
+   "zh": "30–40℃ 机洗，翻面洗，低温烘干，中温熨烫。",
+   "en": "Machine wash at 30 to 40 degrees inside out, tumble dry low and iron on medium.",
+   "ja": "30〜40度で裏返して洗い、低温乾燥、アイロンは中温です。"
+  },
+  "uses": {
+   "zh": "T 恤、Polo、卫衣、运动裤、团体服、广告衫。",
+   "en": "T-shirts, polos, sweatshirts, joggers, team wear and promotional shirts.",
+   "ja": "Tシャツ、ポロシャツ、スウェット、ジョガーパンツ、チームウェア、販促用シャツです。"
+  },
+  "factory": {
+   "zh": "① 针织布要预缩，大货前测洗后缩水率和扭度（侧缝扭曲），一般控制在 5% 以内。② 双组分染色，对色看 D65 和 TL84 两种灯；同一件衣服的罗纹领和大身最好同缸。③ 卫衣里毛起球，要测起球等级；棉部分出美国要查 UFLPA 棉花溯源。",
+   "en": "Pre-shrink knit fabric and test shrinkage and spirality before bulk, usually within five percent. Match color under D65 and TL84, dye ribs with the body when possible, and trace the cotton for US orders.",
+   "ja": "ニット生地は事前に収縮させ、量産前に収縮率と斜行を確認します。通常5％以内です。D65とTL84で色を合わせ、リブと身頃はできれば同じ染めロットにし、米国向けは綿の産地を確認します。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "CVC 多为针织：棉占多数的针织布归 6006.21–24（起绒的卫衣布归 6001）；梭织 CVC 归 5210（≤200 g/m²）或 5211。成衣针织 61 章（T 恤 6109、卫衣 6110），梭织 62 章，按主要成分棉归类。",
+    "en": "Most CVC is knitted: cotton-dominant knit fabric is 6006.21 to 24, or 6001 for fleece. Woven CVC is 5210 or 5211. Garments are classified as cotton in chapter 61 or 62.",
+    "ja": "CVCの多くはニットで、綿主体のニット生地は6006.21〜24、裏毛などのパイル系は6001です。織物は5210か5211で、製品は綿として61類または62類に分類されます。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、巴基斯坦、印度、越南。",
+    "en": "China, Bangladesh, Pakistan, India and Vietnam.",
+    "ja": "中国、バングラデシュ、パキスタン、インド、ベトナムです。"
+   },
+   "importers": {
+    "zh": "美国、欧盟、日本的基础款、团体服和印花 T 恤市场。",
+    "en": "Basics, team wear and printed T-shirt markets in the US, EU and Japan.",
+    "ja": "米国、欧州、日本のベーシック、チームウェア、プリントTシャツの市場です。"
+   },
+   "how": {
+    "zh": "要 OEKO-TEX，棉部分可加 BCI、有机棉（OCS）认证；出美国要 UFLPA 溯源文件。货源：广东佛山、浙江绍兴、江苏常熟；展会 Intertextile。",
+    "en": "OEKO-TEX is standard, and the cotton can carry organic or other cotton certifications; US orders need UFLPA traceability. Source from Foshan, Shaoxing and Changshu.",
+    "ja": "OEKO-TEXが基本で、綿部分に有機綿などの認証を付けることもできます。米国向けはUFLPAの書類が必要です。仏山、紹興、常熟で調達します。"
+   },
+   "japan": {
+    "zh": "日本的团体服、印花 T 恤（如 Printstar 那种基础 T）常用 CVC 或 T/C；客户会问缩水率和扭度。标签写「綿 60％ ポリエステル 40％」，从多到少。",
+    "en": "Japanese team wear and blank printable tees often use CVC; buyers ask about shrinkage and spirality. Label it from highest to lowest content.",
+    "ja": "日本のチームウェアや無地のプリント用Tシャツでよく使われ、収縮率と斜行を確認されます。表示は混率の高い順に書きます。"
+   }
+  },
+  "jp_label": "綿 60％ ポリエステル 40％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "下单确认比例",
+     "en": "Confirming the order",
+     "ja": "発注時の確認"
+    },
+    "who": "buyer",
+    "en": "Please confirm it is CVC, sixty percent cotton and forty percent polyester, not T/C.",
+    "ja": "TCではなく、綿60％ポリエステル40％のCVCであることを確認してください。",
+    "zh": "请确认是 CVC，棉 60 涤 40，不是 T/C。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉扭曲",
+     "en": "Complaint about twisting",
+     "ja": "斜行のクレーム"
+    },
+    "who": "buyer",
+    "en": "After washing, the side seams twisted to the front by about three centimeters.",
+    "ja": "洗濯後、脇線が前に3センチほどねじれました。",
+    "zh": "洗完后侧缝往前扭了 3 厘米左右。"
+   },
+   {
+    "scene": {
+     "zh": "工厂改善",
+     "en": "Factory fix",
+     "ja": "工場の改善"
+    },
+    "who": "factory",
+    "en": "We will compact the fabric and test spirality on every lot before cutting.",
+    "ja": "生地にコンパクト加工をかけ、裁断前にロットごとに斜行を試験します。",
+    "zh": "我们会给布做预缩，裁剪前每缸都测扭度。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "polyester",
+   "tc-poly-cotton",
+   "tri-blend"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   },
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "cotton-spandex",
+  "kind": "fiber",
+  "group": "blend",
+  "name": {
+   "zh": "棉氨弹力（棉 + 氨纶）",
+   "en": "Cotton Spandex (Stretch Cotton)",
+   "ja": "綿ポリウレタン（ストレッチコットン）"
+  },
+  "read": {
+   "zh": "mián ān tán lì",
+   "en": "/ˈkɒt.ən ˈspæn.deks/",
+   "ja": "めんぽりうれたん / すとれっちこっとん"
+  },
+  "aka": {
+   "zh": "弹力棉、棉弹；梭织常见 97/3、98/2，针织常见 95/5、92/8；弹力牛仔是最大用途",
+   "en": "Stretch cotton; woven 97/3 or 98/2, knit 95/5 or 92/8; stretch denim is the biggest use",
+   "ja": "ストレッチ綿。布帛は97/3や98/2、ニットは95/5や92/8が多く、最大の用途はストレッチデニムです"
+  },
+  "one": {
+   "zh": "棉里加 2%–8% 氨纶，既有棉的舒服又有弹性。",
+   "en": "Cotton with two to eight percent spandex for comfort plus stretch.",
+   "ja": "綿に2〜8％のポリウレタンを加え、綿の快適さと伸縮性を両立させたものです。"
+  },
+  "source": {
+   "zh": "梭织多用「包芯纱」：氨纶在中间，外面包棉；针织多用裸氨纶和棉纱交织（「添纱」）。染整时要热定型，把氨纶的回缩「定」住，否则布会一直缩。",
+   "en": "Wovens usually use core-spun yarn with spandex inside and cotton outside; knits plate bare spandex with cotton. Heat setting fixes the spandex so the fabric does not keep shrinking.",
+   "ja": "布帛は芯にポリウレタン、外側に綿のコアスパン糸を使い、ニットはベアのポリウレタンと綿糸を添え糸で編みます。ヒートセットでポリウレタンの収縮を固定しないと縮み続けます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，广东新塘、开平是牛仔产业带，浙江、江苏针织弹力布多。",
+     "en": "The largest producer, with denim clusters in Xintang and Kaiping and stretch knits in Zhejiang and Jiangsu.",
+     "ja": "最大の生産国で、新塘や開平がデニムの産地、浙江や江蘇にストレッチニットが多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "高端弹力牛仔布（Isko 等），就近供欧洲。",
+     "en": "Premium stretch denim mills such as Isko supply Europe.",
+     "ja": "イスコなど高級ストレッチデニムのメーカーが欧州に供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦、孟加拉",
+     "en": "Pakistan and Bangladesh",
+     "ja": "パキスタン・バングラデシュ"
+    },
+    "note": {
+     "zh": "牛仔布和牛仔裤出口大国。",
+     "en": "Major exporters of denim fabric and jeans.",
+     "ja": "デニム生地とジーンズの輸出大国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "冈山（儿岛、井原）、广岛福山的高端弹力牛仔，量小价高。",
+     "en": "Okayama and Fukuyama make high-end stretch denim in small volumes.",
+     "ja": "岡山（児島・井原）や広島県福山の高級ストレッチデニムで、少量・高価格です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "像棉，但一拉就有弹性，松手会回；弹力牛仔比硬牛仔软。",
+    "en": "Feels like cotton but stretches and recovers; stretch denim is softer than rigid denim.",
+    "ja": "綿のような手触りですが、引っ張ると伸びて戻ります。ストレッチデニムはリジッドより柔らかいです。"
+   },
+   "look": {
+    "zh": "和全棉布很像；布边、纱头拆开能看到透明的氨纶芯。",
+    "en": "Looks like cotton; unravel a yarn and you see a clear spandex core.",
+    "ja": "綿と見分けにくいですが、糸をほぐすと透明なポリウレタンの芯が見えます。"
+   },
+   "burn": {
+    "near": {
+     "zh": "像棉，不卷缩。",
+     "en": "Like cotton, it does not curl away.",
+     "ja": "綿と同じく縮れません。"
+    },
+    "flame": {
+     "zh": "燃烧快，黄色火焰，离火有余烬，氨纶太少基本看不出熔滴。",
+     "en": "It burns fast with a yellow flame and afterglow; there is too little spandex to see melting.",
+     "ja": "黄色い炎で速く燃え、残り火があります。ポリウレタンが少ないので溶け落ちはほぼ見えません。"
+    },
+    "smell": {
+     "zh": "烧纸味。",
+     "en": "Like burning paper.",
+     "ja": "紙が燃えるにおいです。"
+    },
+    "ash": {
+     "zh": "灰色软灰，偶尔有极少黏点。燃烧法基本测不出氨纶。",
+     "en": "Soft gray ash with maybe a tiny sticky spot; burning barely shows spandex.",
+     "ja": "灰色の柔らかい灰で、ごくまれに粘着性の点があります。燃焼でポリウレタンはほぼ分かりません。"
+    }
+   },
+   "other": {
+    "zh": "最可靠：拉伸测试和看纱芯；含量靠实验室溶解。注意布的弹性伸长率和回复率（日本客户会要具体数值）。",
+    "en": "Stretch tests and checking the yarn core are most reliable; content is measured in a lab. Japanese buyers ask for elongation and recovery figures.",
+    "ja": "伸長試験と糸の芯の確認が確実で、混率はラボで測ります。日本の取引先は伸長率と回復率の数値を求めます。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 4,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "穿着舒服、合身，活动方便，裤子膝盖不容易鼓包。",
+    "en": "Comfortable, well-fitting and easy to move in, with less knee bagging.",
+    "ja": "着心地が良くフィットし、動きやすく、ひざが出にくいです。"
+   },
+   {
+    "zh": "保留棉的吸汗、透气和天然外观。",
+    "en": "Keeps cotton's absorbency, breathability and natural look.",
+    "ja": "綿の吸汗性、通気性、自然な見た目を保っています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "缩水和尺寸最难控，缩率常比全棉大，而且每缸不一样。",
+    "en": "Shrinkage is the hardest to control and often varies by lot.",
+    "ja": "寸法管理が最も難しく、収縮率はロットごとに変わりやすいです。"
+   },
+   {
+    "zh": "氨纶会老化，高温洗烘、氯漂后弹性变差、起「弹力丝外露」。",
+    "en": "Spandex ages; hot washing, drying or bleach reduce stretch and cause grinning threads.",
+    "ja": "ポリウレタンは劣化し、高温の洗濯・乾燥や漂白で伸縮性が落ち、糸が飛び出すことがあります。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下翻面洗，不用氯漂，最好晾干，熨斗中低温。",
+   "en": "Wash inside out below 30 degrees, no chlorine bleach, line dry, and iron on low to medium.",
+   "ja": "30度以下で裏返して洗い、塩素系漂白剤は使わず、陰干しにし、アイロンは中温以下です。"
+  },
+  "uses": {
+   "zh": "弹力牛仔裤、斜纹休闲裤、弹力衬衫、女装连衣裙、打底 T、内衣、打底裤。",
+   "en": "Stretch jeans, chinos, stretch shirts, dresses, fitted tees, underwear and leggings.",
+   "ja": "ストレッチジーンズ、チノパン、ストレッチシャツ、ワンピース、フィットTシャツ、インナー、レギンスです。"
+  },
+  "factory": {
+   "zh": "① 每缸布都要先测缩水率（经向和纬向），按实测放缩率做纸样；弹力牛仔纬向缩率可能 5%–10% 以上。② 开布后松布 24 小时再裁。③ 用圆头针，避免打断氨纶；水洗（石磨、酵素）后容易「弹力丝外露」，要控制洗水时间和温度。④ 不同缸的缩率不同，裁片不能混缸。",
+   "en": "Test shrinkage on every lot and adjust patterns; weft shrinkage on stretch denim can reach five to ten percent or more. Relax fabric 24 hours before cutting, use ballpoint needles, control garment washing to avoid grinning spandex, and never mix lots.",
+   "ja": "ロットごとに収縮率を測ってパターンに反映します。ストレッチデニムの緯方向は5〜10％以上縮むこともあります。裁断前に24時間放反し、ボールポイント針を使い、製品洗いでポリウレタンが飛び出さないよう管理し、ロットは混ぜません。"
+  },
+  "hs": {
+   "code": "5209",
+   "note": {
+    "zh": "棉 ≥85% 的梭织弹力布按棉布归类：≤200 g/m² 为 5208，>200 g/m² 为 5209（弹力牛仔多在 5209.42）。针织：氨纶 ≥5% 归 6004，<5% 归 6006。成衣按棉归针织 61 章、梭织 62 章（牛仔裤 6203.42 / 6204.62）。",
+    "en": "Woven stretch fabric with at least 85 percent cotton is cotton fabric: 5208 up to 200 grams per square meter and 5209 above, with stretch denim often 5209.42. Knits are 6004 with five percent or more spandex, otherwise 6006.",
+    "ja": "綿85％以上の布帛ストレッチは綿織物として、200グラム以下が5208、超えると5209で、ストレッチデニムは5209.42が多いです。ニットはポリウレタン5％以上で6004、未満で6006です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、土耳其、巴基斯坦、孟加拉、印度。",
+    "en": "China, Turkey, Pakistan, Bangladesh and India.",
+    "ja": "中国、トルコ、パキスタン、バングラデシュ、インドです。"
+   },
+   "importers": {
+    "zh": "美国、欧盟（牛仔裤最大市场）、日本；生产国孟加拉、越南进口布料做裤子。",
+    "en": "The US and EU are the largest jeans markets, plus Japan; Bangladesh and Vietnam import fabric for trousers.",
+    "ja": "ジーンズ最大の市場である欧米と日本が需要先で、バングラデシュやベトナムが生地を輸入して縫製します。"
+   },
+   "how": {
+    "zh": "要 OEKO-TEX；棉部分出美国要 UFLPA 溯源，可选 BCI / 有机棉 / 再生棉认证。货源：广东新塘、开平，浙江；展会 Kingpins（牛仔专业展）、Denim Première Vision。",
+    "en": "OEKO-TEX plus UFLPA cotton tracing for the US. Source from Xintang and Kaiping, or at Kingpins and Denim Premiere Vision.",
+    "ja": "OEKO-TEXと、米国向けにはUFLPAの綿トレーサビリティが必要です。新塘や開平の産地、キングピンズやデニム・プルミエール・ヴィジョンで探せます。"
+   },
+   "japan": {
+    "zh": "日本客户对尺寸要求很细，会要每缸缩率报告、伸长回复率；标签必须写出氨纶「ポリウレタン」比例，哪怕 2%。高端牛仔偏好冈山料。",
+    "en": "Japanese buyers want shrinkage reports by lot and stretch recovery data, and the label must show polyurethane even at two percent.",
+    "ja": "日本の取引先は寸法に細かく、ロットごとの収縮率報告と伸長回復率を求めます。ポリウレタンは2％でも表示が必要です。"
+   }
+  },
+  "jp_label": "綿 98％ ポリウレタン 2％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样前要缩率",
+     "en": "Asking for shrinkage before sampling",
+     "ja": "サンプル前の収縮率確認"
+    },
+    "who": "factory",
+    "en": "Could you send the shrinkage data for this lot? We need to adjust the pattern before cutting.",
+    "ja": "このロットの収縮率データを送っていただけますか。裁断前にパターンを調整したいです。",
+    "zh": "能发这缸布的缩水率数据吗？我们裁之前要调纸样。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉尺寸",
+     "en": "Complaint about size",
+     "ja": "寸法のクレーム"
+    },
+    "who": "buyer",
+    "en": "The waist measured two centimeters smaller after washing. Please check the fabric lot.",
+    "ja": "洗濯後、ウエストが2センチ小さくなりました。生地のロットを確認してください。",
+    "zh": "洗完腰围小了 2 厘米，请查一下布的缸号。"
+   },
+   {
+    "scene": {
+     "zh": "供应商推荐",
+     "en": "Supplier recommendation",
+     "ja": "サプライヤーの提案"
+    },
+    "who": "supplier",
+    "en": "This ten-ounce stretch denim has about twenty percent stretch and good recovery.",
+    "ja": "この10オンスのストレッチデニムは伸長率が約20％で、回復性も良いです。",
+    "zh": "这款 10 盎司弹力牛仔，弹性 20% 左右，回弹也好。"
+   }
+  ],
+  "pair": [
+   "cotton",
+   "spandex",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "The LYCRA Company",
+    "url": "https://www.lycra.com/"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "wool-poly",
+  "kind": "fiber",
+  "group": "blend",
+  "name": {
+   "zh": "毛涤（羊毛 + 涤纶）",
+   "en": "Wool-Polyester Blend",
+   "ja": "ウール・ポリエステル混"
+  },
+  "read": {
+   "zh": "máo dí",
+   "en": "/wʊl ˌpɒl.iˈes.tər blend/",
+   "ja": "うーるぽりえすてるこん"
+  },
+  "aka": {
+   "zh": "T/W（涤多毛少，如 65/35、55/45）、W/T（毛多涤少，如 70/30）；西服、校服、制服里最常见；日本叫「ウール混」",
+   "en": "T/W when polyester-dominant, W/T when wool-dominant; the standard suiting blend",
+   "ja": "ポリエステル主体はTW、ウール主体はWTと呼ばれ、スーツの定番素材です"
+  },
+  "one": {
+   "zh": "羊毛和涤纶混纺，有毛料的外观和保暖，又比纯毛耐磨、抗皱、便宜。",
+   "en": "Wool blended with polyester: the look and warmth of wool, but tougher, less wrinkly and cheaper.",
+   "ja": "ウールとポリエステルの混紡で、ウールの見た目と暖かさを持ちながら、丈夫でシワになりにくく安価です。"
+  },
+  "source": {
+   "zh": "精梳毛条和涤纶毛型短纤（长度、细度按羊毛规格做）按比例混条，纺成精纺纱织布，再经煮呢、蒸呢等毛纺后整理。也有粗纺毛涤做大衣呢。",
+   "en": "Combed wool top is blended with polyester staple cut to wool lengths, spun into worsted yarn, woven and given wool finishing like crabbing and decatizing.",
+   "ja": "ウールトップとウール向けにカットしたポリエステル短繊維を混ぜ、梳毛糸にして織り、煮絨や蒸絨などウールの仕上げをします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，江苏江阴（阳光、海澜）、张家港，山东如意等毛纺集团。",
+     "en": "The largest producer, with wool mills in Jiangyin, Zhangjiagang and Shandong.",
+     "ja": "最大の生産国で、江陰、張家港、山東に毛織物の大手があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "比耶拉、普拉托的毛纺厂，高端西装面料，多以纯毛或毛混为主。",
+     "en": "Biella and Prato mills make high-end suiting, mostly pure wool or wool-rich blends.",
+     "ja": "ビエラやプラートの毛織物工場が高級スーツ地を作り、多くはウール100％かウール主体です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "尾州（爱知县一宫一带）是日本毛织物产地，做学生服、制服毛涤料。",
+     "en": "The Bishu region in Aichi is Japan's wool weaving center, making school and uniform fabrics.",
+     "ja": "愛知県一宮周辺の尾州が日本の毛織物産地で、学生服やユニフォーム地を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度、土耳其",
+     "en": "India and Turkey",
+     "ja": "インド・トルコ"
+    },
+    "note": {
+     "zh": "大量生产制服和西服用毛涤布。",
+     "en": "Large producers of poly-wool fabric for uniforms and suits.",
+     "ja": "ユニフォームやスーツ用の毛ポリ混を大量に生産しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "有毛料的弹性和「骨感」，但比纯毛滑、凉、稍硬；涤纶越多越滑越亮。",
+    "en": "Has wool's spring and body but feels smoother, cooler and firmer; more polyester means more slip and shine.",
+    "ja": "ウールの弾力とコシがありますが、より滑らかでひんやりして硬めです。ポリエステルが多いほど滑りと光沢が増します。"
+   },
+   "look": {
+    "zh": "精纺布面平整、纹路清晰；涤多的布光泽偏亮，熨烫后容易有「极光」（发亮）。",
+    "en": "Worsted surfaces are smooth with clear weave lines; polyester-rich fabric looks shinier and gets press shine.",
+    "ja": "梳毛の表面は平らで織り目がはっきりしています。ポリエステルが多いと光沢が強く、アイロンでテカリが出やすいです。"
+   },
+   "burn": {
+    "near": {
+     "zh": "羊毛卷缩、涤纶熔化，布边发硬。",
+     "en": "Wool curls and polyester melts, hardening the edge.",
+     "ja": "ウールは縮れ、ポリエステルは溶けて、端が硬くなります。"
+    },
+    "flame": {
+     "zh": "烧得慢，冒泡、有少量熔滴，离火自熄。",
+     "en": "It burns slowly, bubbling with a few drips, and self-extinguishes.",
+     "ja": "ゆっくり燃え、泡立って少し溶け落ち、火から離すと消えます。"
+    },
+    "smell": {
+     "zh": "烧头发味夹带一点甜味。",
+     "en": "Burning hair mixed with a slightly sweet smell.",
+     "ja": "髪の毛が焼けるにおいに、少し甘いにおいが混じります。"
+    },
+    "ash": {
+     "zh": "黑色松脆灰（羊毛，一捏就碎）和捏不碎的硬珠（涤纶）混在一起。",
+     "en": "Crushable black ash from wool mixed with hard polyester beads.",
+     "ja": "ウールのつぶれる黒い灰と、ポリエステルのつぶれない硬い玉が混ざります。"
+    }
+   },
+   "other": {
+    "zh": "比例靠实验室（碱溶法溶掉羊毛）；日本标签误差小，混率不能估。",
+    "en": "Measure the ratio in a lab by dissolving the wool in alkali; Japanese labels allow little tolerance.",
+    "ja": "混率はラボでアルカリによりウールを溶かして測ります。日本の表示は許容差が小さいです。"
+   }
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 4,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 4,
+   "shrink": 4,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "比纯毛便宜、耐磨、抗皱，裤线保持好，可机洗款也能做。",
+    "en": "Cheaper, tougher and less wrinkly than pure wool, holds trouser creases, and can be made washable.",
+    "ja": "ウール100％より安く丈夫でシワになりにくく、パンツの折り目が長持ちし、ウォッシャブル仕様にもできます。"
+   },
+   {
+    "zh": "有毛料的高级感和保暖。",
+    "en": "Keeps wool's premium look and warmth.",
+    "ja": "ウールの上品さと暖かさがあります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易起球（涤纶把毛球「拴」住不掉）。",
+    "en": "Pills easily because the polyester holds the wool pills.",
+    "ja": "ポリエステルがウールの毛玉をつなぎ止めるため、毛玉ができやすいです。"
+   },
+   {
+    "zh": "熨烫温度要兼顾，太热会出极光、熔损。",
+    "en": "Pressing heat must suit both fibers; too hot causes shine or melting.",
+    "ja": "アイロン温度を両方に合わせる必要があり、熱すぎるとテカリや溶けが起きます。"
+   }
+  ],
+  "care": {
+   "zh": "一般建议干洗；标明可机洗的用洗衣袋、30℃ 以下、羊毛洗剂；中温垫布熨。",
+   "en": "Dry cleaning is usually recommended; washable versions go in a net below 30 degrees with wool detergent. Iron on medium with a press cloth.",
+   "ja": "通常はドライクリーニングが推奨です。ウォッシャブル品はネットに入れて30度以下でウール用洗剤を使い、中温で当て布をしてアイロンをかけます。"
+  },
+  "uses": {
+   "zh": "西装、西裤、校服、制服（航空、银行、警察）、半裙、大衣。",
+   "en": "Suits, trousers, school uniforms, corporate and service uniforms, skirts and coats.",
+   "ja": "スーツ、スラックス、学生服、制服（航空会社、銀行、警察など）、スカート、コートです。"
+  },
+  "factory": {
+   "zh": "① 整烫要用垫布、控制温度（约 150℃），否则出极光；粘衬温度、压力要按面料试，防起泡、脱胶。② 毛料裁前要预缩（蒸呢），防止成衣缩水和粘衬后起皱。③ 西装要求对条对格，排料损耗大。④ 羊毛部分可能被要求 RWS 认证，出澳洲 / 新西兰原毛需检疫。",
+   "en": "Press with a cloth at around 150 degrees to avoid shine, and test fusing conditions to prevent bubbling. Pre-shrink by steaming before cutting. Suits require matching stripes and checks, and the wool may need RWS certification.",
+   "ja": "当て布をして約150度でプレスし、テカリを防ぎます。芯貼りの条件は試験して泡や剥がれを防ぎ、裁断前に蒸絨で収縮させます。スーツは柄合わせが必要で、ウールにはRWS認証を求められることがあります。"
+  },
+  "hs": {
+   "code": "5515",
+   "note": {
+    "zh": "涤纶短纤占多数、主要与羊毛混纺的梭织布归 5515.13；羊毛占多数则归 51 章（精纺 5112）。成衣西装 6203 / 6204，按主要成分归类。",
+    "en": "Woven fabric mainly of polyester staple mixed with wool is 5515.13; if wool predominates it goes to chapter 51, such as 5112. Suits are 6203 and 6204.",
+    "ja": "ポリエステル短繊維が主でウールと混紡した織物は5515.13、ウールが主なら51類の5112などです。スーツは6203と6204です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、意大利、印度、土耳其、日本（尾州）。",
+    "en": "China, Italy, India, Turkey and Japan.",
+    "ja": "中国、イタリア、インド、トルコ、日本（尾州）です。"
+   },
+   "importers": {
+    "zh": "西装和制服市场：美国、欧盟、日本、中东；制服订单集中在政府、学校、航空。",
+    "en": "Suiting and uniform markets in the US, EU, Japan and the Middle East, especially government, school and airline uniforms.",
+    "ja": "スーツとユニフォームの市場で、米国、欧州、日本、中東です。官公庁、学校、航空会社の制服が多いです。"
+   },
+   "how": {
+    "zh": "OEKO-TEX + 羊毛部分 RWS（动物福利）；欧美制服招标常要求阻燃或耐洗测试。货源：江阴、张家港、山东；展会 Intertextile、Milano Unica。",
+    "en": "OEKO-TEX plus RWS for the wool; uniform tenders often require wash durability tests. Source from Jiangyin, Zhangjiagang and Shandong, or at Intertextile and Milano Unica.",
+    "ja": "OEKO-TEXとウール部分のRWSが必要で、ユニフォームの入札では耐洗濯性の試験を求められることがあります。江陰、張家港、山東や、ミラノ・ウニカで探せます。"
+   },
+   "japan": {
+    "zh": "日本学生服、企业制服大量用毛涤（尾州产或中国产），重视起球、耐洗、尺寸稳定和多年同色补单。标签按比例从多到少写，例如「ポリエステル 55％ 毛 45％」。",
+    "en": "Japanese school and corporate uniforms use a lot of wool-poly and value pilling resistance, washability, stability and same-shade repeats for years.",
+    "ja": "日本の学生服や企業制服で多く使われ、毛玉、耐洗濯性、寸法安定性、長期の同色追加生産が重視されます。"
+   }
+  },
+  "jp_label": "ポリエステル 55％ 毛 45％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户确认整烫",
+     "en": "Buyer on pressing",
+     "ja": "プレスの確認"
+    },
+    "who": "buyer",
+    "en": "The trousers show shiny marks along the creases. Please use a press cloth and lower the temperature.",
+    "ja": "スラックスの折り目に沿ってテカリが出ています。当て布を使い、温度を下げてください。",
+    "zh": "西裤裤线上有极光，请用垫布、降低温度。"
+   },
+   {
+    "scene": {
+     "zh": "询价制服面料",
+     "en": "Asking for uniform fabric",
+     "ja": "制服地の問い合わせ"
+    },
+    "who": "buyer",
+    "en": "We need a fifty-five forty-five poly wool gabardine for school uniforms, in navy and charcoal.",
+    "ja": "学生服用に、ポリエステル55％ウール45％のギャバジンを紺とチャコールで探しています。",
+    "zh": "我们要做校服，找涤 55 毛 45 的华达呢，藏青和炭灰两个色。"
+   },
+   {
+    "scene": {
+     "zh": "供应商回复",
+     "en": "Supplier reply",
+     "ja": "サプライヤーの回答"
+    },
+    "who": "supplier",
+    "en": "We can supply it with RWS wool, and the pilling result is grade four after the standard test.",
+    "ja": "RWS認証ウールで対応でき、標準試験でのピリングは4級です。",
+    "zh": "可以用 RWS 认证羊毛做，标准测试起球 4 级。"
+   }
+  ],
+  "pair": [
+   "wool",
+   "polyester",
+   "viscose-rayon"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "消費者庁 - 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "tri-blend",
+  "kind": "fiber",
+  "group": "blend",
+  "name": {
+   "zh": "三合一混纺（涤 / 棉 / 人棉）",
+   "en": "Tri-Blend (Polyester / Cotton / Rayon)",
+   "ja": "トライブレンド（ポリエステル・綿・レーヨン）"
+  },
+  "read": {
+   "zh": "sān hé yī hùn fǎng",
+   "en": "/ˈtraɪ blend/",
+   "ja": "とらいぶれんど"
+  },
+  "aka": {
+   "zh": "Tri-blend、三合一 T 恤；最常见比例 涤 50 / 棉 25 / 人棉 25（美国 Next Level、Bella+Canvas 等空白 T 的经典配方）；人棉即粘胶",
+   "en": "Tri-blend tee; the classic ratio is 50 percent polyester, 25 percent cotton and 25 percent rayon",
+   "ja": "トライブレンドTシャツ。定番はポリエステル50％、綿25％、レーヨン25％です"
+  },
+  "one": {
+   "zh": "涤纶、棉、人棉三种纤维混纺，特别软、垂，有天然的麻灰「复古」效果。",
+   "en": "A blend of polyester, cotton and rayon that is very soft, drapey and naturally heathered for a vintage look.",
+   "ja": "ポリエステル、綿、レーヨンの3種混紡で、とても柔らかく落ち感があり、自然な杢感でヴィンテージ風に見えます。"
+  },
+  "source": {
+   "zh": "三种短纤按比例混纺成纱，多织成单面汗布。染色时涤纶、棉 / 人棉吸色不同，染出来自然有深浅不一的「杂色」效果，这正是卖点。",
+   "en": "The three staple fibers are blended into yarn and knitted, mostly as single jersey. Polyester and the cellulosic fibers take dye differently, creating the heathered look that is its selling point.",
+   "ja": "3種類の短繊維を混紡して糸にし、主に天竺に編みます。ポリエステルとセルロース系繊維で染まり方が違うため、自然な杢調になるのが魅力です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "纱线和针织布主要产地。",
+     "en": "A main source of yarn and knit fabric.",
+     "ja": "糸とニット生地の主な生産国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "中美洲（洪都拉斯、萨尔瓦多、尼加拉瓜）",
+     "en": "Central America: Honduras, El Salvador, Nicaragua",
+     "ja": "中米（ホンジュラス・エルサルバドル・ニカラグア）"
+    },
+    "note": {
+     "zh": "美国空白 T 品牌的主要缝制基地，近岸供应美国。",
+     "en": "Main sewing bases for US blank tee brands, close to the US market.",
+     "ja": "米国の無地Tシャツブランドの主な縫製拠点で、米国に近いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉、巴基斯坦、越南",
+     "en": "Bangladesh, Pakistan and Vietnam",
+     "ja": "バングラデシュ・パキスタン・ベトナム"
+    },
+    "note": {
+     "zh": "针织 T 恤加工，供欧美品牌。",
+     "en": "Knit T-shirt makers for Western brands.",
+     "ja": "欧米ブランド向けのニットTシャツを縫製しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常软、滑、垂，像穿旧了的 T 恤；比全棉轻薄、贴身。",
+    "en": "Very soft, smooth and drapey, like a well-worn tee, and lighter than cotton.",
+    "ja": "とても柔らかく滑らかで落ち感があり、着古したTシャツのようで、綿より軽く薄いです。"
+   },
+   "look": {
+    "zh": "布面有自然的麻灰杂色，颜色偏柔和；丝网印花会出现做旧的「斑驳」效果。",
+    "en": "A natural heathered surface with soft colors; screen prints look slightly vintage and faded.",
+    "ja": "自然な杢調で色が柔らかく、シルクスクリーンプリントはかすれたヴィンテージ風になります。"
+   },
+   "burn": {
+    "near": {
+     "zh": "略卷缩，涤纶部分开始熔化。",
+     "en": "It curls slightly as the polyester begins to melt.",
+     "ja": "ポリエステル部分が溶け始め、少し縮れます。"
+    },
+    "flame": {
+     "zh": "燃烧较快，有少量熔滴，离火后有余烬。",
+     "en": "It burns fairly fast with some drips and afterglow.",
+     "ja": "比較的速く燃え、少し溶け落ち、残り火があります。"
+    },
+    "smell": {
+     "zh": "烧纸味和涤纶的甜味混在一起。",
+     "en": "Burning paper mixed with polyester's sweet smell.",
+     "ja": "紙が燃えるにおいとポリエステルの甘いにおいが混じります。"
+    },
+    "ash": {
+     "zh": "灰色软灰中夹着黑色硬粒。",
+     "en": "Soft gray ash with hard black beads.",
+     "ja": "灰色の柔らかい灰に黒い硬い粒が混じります。"
+    }
+   },
+   "other": {
+    "zh": "三种成分的比例只能实验室测；棉和人棉燃烧几乎一样，肉眼区分不了。",
+    "en": "Only a lab can measure all three; cotton and rayon burn almost the same.",
+    "ja": "3成分の混率はラボでしか測れません。綿とレーヨンは燃え方がほぼ同じです。"
+   }
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 2,
+   "durable": 3,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "手感极软、垂感好，有复古质感，适合潮牌和印花 T。",
+    "en": "Extremely soft and drapey with a vintage feel, great for streetwear and printed tees.",
+    "ja": "非常に柔らかく落ち感があり、ヴィンテージ感があるので、ストリートブランドやプリントTシャツに向いています。"
+   },
+   {
+    "zh": "比全棉不易缩、不易皱。",
+    "en": "Shrinks and wrinkles less than cotton.",
+    "ja": "綿より縮みにくく、シワになりにくいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "布薄、易起球、易勾丝，耐穿度不如全棉。",
+    "en": "Thin, prone to pilling and snags, and less durable than cotton.",
+    "ja": "薄くて毛玉や引っかけができやすく、綿より耐久性が劣ります。"
+   },
+   {
+    "zh": "颜色做不到很鲜艳，每缸杂色效果有差异。",
+    "en": "Colors are never very bright, and the heather effect varies by lot.",
+    "ja": "鮮やかな色は出にくく、杢感がロットごとに変わります。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下翻面洗，低温烘干或晾干，中低温熨烫。",
+   "en": "Wash inside out below 30 degrees, tumble dry low or line dry, and iron on low to medium.",
+   "ja": "30度以下で裏返して洗い、低温乾燥か陰干しにし、アイロンは中温以下です。"
+  },
+  "uses": {
+   "zh": "空白 T 恤、印花 T、长袖 T、卫衣、睡衣、轻薄运动休闲服。",
+   "en": "Blank and printed tees, long sleeves, light hoodies, loungewear and athleisure.",
+   "ja": "無地Tシャツ、プリントTシャツ、ロングスリーブ、薄手のパーカー、ルームウェア、アスレジャーです。"
+  },
+  "factory": {
+   "zh": "① 布软、薄、滑，裁剪易变形，铺布别拉伸，裁好的片尽快缝。② 人棉湿强低，缩水比纯涤大，大货前测洗后缩率和扭度。③ 三种纤维吸色不同，大身、领口罗纹、袖子要同缸，否则拼色明显。④ 丝网印花用低温固化油墨，防涤纶升华串色（深色布印白色时尤其要注意）。",
+   "en": "The fabric is soft and slippery, so spread it without tension and sew panels quickly. Test shrinkage and spirality because rayon shrinks more. Keep body, collar and sleeves from one dye lot, and use low-cure inks to avoid dye migration.",
+   "ja": "生地が柔らかく滑りやすいので、延反時に引っ張らず、裁断後すぐ縫います。レーヨンは縮みやすいので収縮率と斜行を確認し、身頃・衿・袖は同じ染めロットにし、昇華移染を防ぐため低温硬化インクを使います。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "三合一多为针织：按 Section XI 注释，人造纤维（涤纶 + 人棉）合并计算占多数，针织布一般归 6006.3x（以合成纤维为主）；成衣 T 恤归 6109（按主要成分可能落在 6109.90）。梭织少见。",
+    "en": "Most tri-blend is knitted. Man-made fibers are counted together under Section XI rules, so the fabric usually falls under 6006.3x, and T-shirts under 6109, often 6109.90.",
+    "ja": "トライブレンドの多くはニットです。第11部の注により化合繊が合算されるため、生地は通常6006.3x、Tシャツは6109（多くは6109.90）になります。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（纱、布）、洪都拉斯、萨尔瓦多、尼加拉瓜（成衣）、孟加拉。",
+    "en": "China for yarn and fabric; Honduras, El Salvador, Nicaragua and Bangladesh for garments.",
+    "ja": "糸と生地は中国、製品はホンジュラス、エルサルバドル、ニカラグア、バングラデシュです。"
+   },
+   "importers": {
+    "zh": "美国是最大市场（空白 T 和印花行业），其次欧洲、日本的潮牌和周边商品。",
+    "en": "The US is the largest market through blank tee and print businesses, followed by streetwear and merchandise in Europe and Japan.",
+    "ja": "無地Tシャツとプリント業界がある米国が最大の市場で、欧州や日本のストリートブランドやグッズが続きます。"
+   },
+   "how": {
+    "zh": "要 OEKO-TEX；棉部分出美国要 UFLPA 溯源，人棉部分可要求 FSC 或 LENZING ECOVERO 等来源说明（防毁林）。中美洲成衣进美国可用 CAFTA-DR 关税优惠，但有「纱线前进」原产地规则。",
+    "en": "OEKO-TEX plus UFLPA tracing for cotton, and sourcing evidence for rayon against deforestation. Central American garments can enter the US duty-free under CAFTA-DR if they meet the yarn-forward rule.",
+    "ja": "OEKO-TEXに加え、綿はUFLPA、レーヨンは森林破壊に関わらない原料証明が求められます。中米製品はヤーンフォワードの原産地規則を満たせばCAFTA-DRで米国に無税で輸入できます。"
+   },
+   "japan": {
+    "zh": "日本市场里属于小众，多见于美式休闲品牌、乐队周边和印花 T。日本客户会特别检查起球、缩水和扭度。标签按比例从多到少写。",
+    "en": "A niche in Japan, mostly in American casual brands, band merchandise and printed tees. Buyers check pilling, shrinkage and spirality closely.",
+    "ja": "日本ではニッチで、アメカジブランドやバンドグッズ、プリントTシャツが中心です。毛玉、収縮率、斜行を厳しく確認されます。"
+   }
+  },
+  "jp_label": "ポリエステル 50％ 綿 25％ レーヨン 25％",
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价空白 T",
+     "en": "Asking for blank tees",
+     "ja": "無地Tシャツの問い合わせ"
+    },
+    "who": "buyer",
+    "en": "We want a tri-blend tee, fifty polyester, twenty-five cotton, twenty-five rayon, around one hundred forty grams.",
+    "ja": "ポリエステル50、綿25、レーヨン25のトライブレンドTシャツで、目付140グラム前後のものを探しています。",
+    "zh": "我们要一款三合一 T 恤，涤 50 棉 25 人棉 25，克重 140 左右。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉拼色",
+     "en": "Complaint about mismatched colors",
+     "ja": "色違いのクレーム"
+    },
+    "who": "buyer",
+    "en": "The sleeves look lighter than the body. Were they cut from a different dye lot?",
+    "ja": "袖が身頃より薄く見えます。別の染めロットから裁断しましたか。",
+    "zh": "袖子比大身浅，是不是用了不同缸的布？"
+   },
+   {
+    "scene": {
+     "zh": "工厂说明印花",
+     "en": "Factory on printing",
+     "ja": "工場のプリント説明"
+    },
+    "who": "factory",
+    "en": "We will use low-cure ink on the dark colors so the white print does not turn pink.",
+    "ja": "濃色には低温硬化インクを使い、白いプリントがピンクにならないようにします。",
+    "zh": "深色款我们用低温固化油墨，防止白色印花变粉。"
+   }
+  ],
+  "pair": [
+   "polyester",
+   "cotton",
+   "viscose-rayon",
+   "cvc"
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 - 繊維の名称を示す用語",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_term.html"
+   },
+   {
+    "title": "Textile Exchange - Materials Market Report 2025",
+    "url": "https://www.textileexchange.org/resources/materials-market-report-2025/"
+   },
+   {
+    "title": "USTR - CAFTA-DR",
+    "url": "https://ustr.gov/trade-agreements/free-trade-agreements/cafta-dr-dominican-republic-central-america-fta"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ }
+]

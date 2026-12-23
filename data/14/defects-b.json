@@ -1,0 +1,2027 @@
+[
+ {
+  "id": "measure-out-of-tolerance",
+  "cat": "measure",
+  "level": "major",
+  "level_note": {
+   "zh": "超公差一点点（如超 0.5cm 以内）有的客户按 minor 记；胸围、衣长、裤长这类关键尺寸超差，或同一尺码多件都超，一般按 major，严重时整批判不合格。",
+   "en": "A slight excess may be logged as minor by some buyers; key points (chest, body length, inseam) out of tolerance, or many pieces in one size, are usually major and can fail the lot.",
+   "ja": "わずかな超過は軽欠点扱いの客先もあるが、胸囲・着丈・股下など主要寸法の超過や同サイズで多数発生は一般に重欠点、ロット不合格もある。"
+  },
+  "name": {
+   "zh": "尺寸超公差",
+   "en": "Measurement out of tolerance",
+   "ja": "寸法不良（公差外）"
+  },
+  "read": {
+   "ja": "すんぽうふりょう（こうさがい）"
+  },
+  "look": {
+   "zh": "量出来的尺寸超出尺寸表的 ± 公差范围。",
+   "en": "Measured points fall outside the ± tolerance on the size spec.",
+   "ja": "実寸が寸法表の±公差を超えている。"
+  },
+  "check": {
+   "zh": "成衣平铺抚平，按尺寸表的量法逐个部位量（胸围、衣长、袖长、肩宽、腰围、裤长），每个尺码抽量几件，记录在尺寸检验表里，超差的用红笔圈。",
+   "en": "Lay the garment flat, smooth it, and measure each POM per the spec (chest, length, sleeve, shoulder, waist, inseam); measure several pieces per size and circle any out-of-tolerance reading on the measurement sheet.",
+   "ja": "製品を平置きして整え、寸法表の測り方どおりに各部位（胸囲・着丈・袖丈・肩幅・ウエスト・股下）を測る。サイズごとに数枚測り、公差外は寸法検査表に赤丸。"
+  },
+  "cause": {
+   "zh": "纸样放码错、裁剪偏刀、面料没预缩、车缝吃势不一致、整烫拉伸或压缩。",
+   "en": "Wrong grading, inaccurate cutting, fabric not pre-shrunk, inconsistent easing in sewing, stretching or compressing during pressing.",
+   "ja": "グレーディングミス、裁断ずれ、生地の放縮不足、縫製のいせ込みのばらつき、プレス時の伸ばし・縮め。"
+  },
+  "node": "cutting",
+  "fix": {
+   "zh": "差得少的可以靠整烫拉回或重新定型；差得多的拆改或换片；改不了的挑出来降为 B 品，并查纸样和裁片找根源，后续大货先改纸样再裁。",
+   "en": "Small deviations can be corrected by re-pressing; larger ones need re-sewing or panel replacement; otherwise sort out as B-grade and trace the pattern/cut panels before continuing bulk.",
+   "ja": "小さな差はプレスで修正、大きな差は解き直しかパーツ交換。直せない物はB品にし、型紙と裁断パーツを確認してから量産継続。"
+  },
+  "japan": {
+   "zh": "日本客户的尺寸表常用 cm，公差常给到 ±0.5cm–±1cm，量法写在仕様書里，要严格按它的量法量。",
+   "en": "Japanese specs are in cm with tolerances often around ±0.5–1 cm; follow the measuring method in the spec sheet exactly.",
+   "ja": "日本の客先は cm 表記で公差は±0.5〜1cm 程度が多く、仕様書の測り方に厳密に従う。"
+  },
+  "pic": "measure",
+  "keys": [
+   "尺寸超差",
+   "公差",
+   "out of tolerance",
+   "measurement",
+   "寸法不良",
+   "公差外"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "尾期验货，验货员对工厂跟单",
+     "en": "Final inspection, inspector to factory merchandiser",
+     "ja": "最終検品、検品員から工場の担当へ"
+    },
+    "who": "inspector",
+    "en": "Body length on size M is 1.5 cm over the tolerance on three of five pieces.",
+    "ja": "Mサイズの着丈が5枚中3枚で公差を1.5cm超えています。",
+    "zh": "M 码的衣长，5 件里有 3 件超公差 1.5 公分。"
+   },
+   {
+    "scene": {
+     "zh": "工厂回复客户",
+     "en": "Factory replies to the buyer",
+     "ja": "工場から客先へ回答"
+    },
+    "who": "factory",
+    "en": "We will re-press and re-measure all size M pieces before packing.",
+    "ja": "梱包前にMサイズ全数をプレスし直して再測定します。",
+    "zh": "装箱前我们把 M 码全部重新整烫再量一遍。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (dimensions and tolerances)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   },
+   {
+    "title": "Global Sources – How to classify defects for garment inspection (sizing out of tolerance often major)",
+    "url": "https://www.globalsources.com/knowledge/how-to-classify-defects-for-garment-inspection/"
+   }
+  ],
+  "unverified": [
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "measure-asymmetry",
+  "cat": "measure",
+  "level": "major",
+  "level_note": {
+   "zh": "左右差在 0.5cm 以内且不明显，常按 minor；袖长、裤长左右差明显、一眼看得出，按 major。",
+   "en": "Up to about 0.5 cm and not visible is often minor; a visible left/right difference in sleeve or leg length is major.",
+   "ja": "0.5cm程度で目立たなければ軽欠点、袖丈・股下の左右差が目で分かれば重欠点。"
+  },
+  "name": {
+   "zh": "左右不对称（尺寸）",
+   "en": "Left/right asymmetry",
+   "ja": "左右差（寸法）"
+  },
+  "read": {
+   "ja": "さゆうさ（すんぽう）"
+  },
+  "look": {
+   "zh": "左右袖长、裤长、口袋位置或领尖长短不一样。",
+   "en": "Left and right sleeves, legs, pocket positions or collar points differ.",
+   "ja": "袖丈・股下・ポケット位置・衿先が左右で違う。"
+  },
+  "check": {
+   "zh": "对折成衣看两边是否重合；左右袖、左右裤腿分别量，口袋位置从肩点或侧缝量到袋口，两边差值记下。",
+   "en": "Fold the garment in half to see if both sides match; measure left and right sleeves/legs separately and measure pocket positions from shoulder point or side seam.",
+   "ja": "二つ折りにして左右が重なるか見る。左右の袖・脚を別々に測り、ポケット位置は肩先か脇から測って差を記録。"
+  },
+  "cause": {
+   "zh": "裁片左右不对、车缝时一边拉长、画位样板放偏、对位记号没对上。",
+   "en": "Mismatched panels, one side stretched in sewing, misplaced marking template, notches not matched.",
+   "ja": "裁断パーツの左右違い、縫製時の片側伸び、印付け型紙のずれ、合印の不一致。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆开重缝对齐，袖口/裤口可以重新折边调整；口袋位置错的拆下重钉；改不了降级。",
+   "en": "Unpick and re-sew aligned; hems can be re-turned; reposition pockets; otherwise downgrade.",
+   "ja": "解いて縫い直し、袖口・裾は折り直し、ポケットは付け直し。直せなければ格下げ。"
+  },
+  "pic": "measure",
+  "keys": [
+   "左右不对称",
+   "长短袖",
+   "asymmetry",
+   "uneven length",
+   "左右差",
+   "左右不揃い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户看产前样后对工厂",
+     "en": "Buyer to factory after reviewing PP sample",
+     "ja": "客先がPPサンプル確認後に工場へ"
+    },
+    "who": "buyer",
+    "en": "The left sleeve is 1 cm longer than the right. Please check the pattern and the sewing.",
+    "ja": "左袖が右より1cm長いです。型紙と縫製を確認してください。",
+    "zh": "左袖比右袖长 1 公分，请查一下纸样和车缝。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (size fitting and symmetry checks)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "measure-size-mismatch",
+  "cat": "measure",
+  "level": "major",
+  "level_note": {
+   "zh": "码标和实际尺寸完全对不上（L 码缝 M 标、或成衣是 M 尺寸却装 L 箱）会被很多客户按 critical 判，整批要返工全检。",
+   "en": "When the size label shows a completely different size (e.g. M garment with L label), many buyers treat it as critical and require 100% re-check.",
+   "ja": "サイズ表示と実寸が全く違う（M寸法にLネーム等）場合、致命欠点として全数再検品を求める客先が多い。"
+  },
+  "name": {
+   "zh": "码标与实际尺寸不符",
+   "en": "Size label doesn't match actual size",
+   "ja": "サイズ違い（表示と実寸の不一致）"
+  },
+  "read": {
+   "ja": "さいずちがい"
+  },
+  "look": {
+   "zh": "码标写 L，量出来却是 M 的尺寸。",
+   "en": "Label says L but the garment measures as M.",
+   "ja": "ネームはLなのに実寸がM。"
+  },
+  "check": {
+   "zh": "抽件先看码标、吊牌、胶袋尺码贴三处是否一致，再量胸围和衣长，对照尺寸表看属于哪个码。",
+   "en": "Check that the size label, hangtag and polybag size sticker agree, then measure chest and length and compare with the size chart.",
+   "ja": "サイズネーム・下げ札・袋のサイズシールの3か所が一致しているか確認し、胸囲と着丈を測って寸法表と照合。"
+  },
+  "cause": {
+   "zh": "裁床捆扎编号混了、车缝时码标拿错、后道装袋装错码。",
+   "en": "Mixed bundle tickets at cutting, wrong size labels picked up at sewing, wrong size bagged at packing.",
+   "ja": "裁断の束番号の混同、縫製時のサイズネーム取り違え、袋詰め時のサイズ間違い。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "该批对应尺码全部翻箱，逐件对码标和尺寸，拆掉错标重钉正确码标，重新装袋装箱。",
+   "en": "Open all affected cartons, check every piece, replace wrong labels and repack.",
+   "ja": "該当サイズを全箱開梱し、1枚ずつ照合、誤ったネームを付け替えて再梱包。"
+  },
+  "pic": "label",
+  "keys": [
+   "码标错",
+   "尺码不符",
+   "wrong size label",
+   "size mix-up",
+   "サイズ違い",
+   "サイズネーム違い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员发现后对工厂",
+     "en": "Inspector to factory on finding it",
+     "ja": "検品員が発見して工場へ"
+    },
+    "who": "inspector",
+    "en": "This piece has an L label but measures as size M. Please open all cartons of this colour and check.",
+    "ja": "この1枚はLネームですが実寸はMです。この色の箱を全部開けて確認してください。",
+    "zh": "这件缝的是 L 码标，量出来是 M 码。这个颜色的箱子请全部打开查。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "HQTS – Explaining the 3 Types of Quality Defects (incorrect sizing listed as critical garment example)",
+    "url": "https://www.hqts.com/aql-quality-defects/"
+   },
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (labels must contain all required information)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   }
+  ],
+  "unverified": [
+   "level"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "measure-wash-shrinkage",
+  "cat": "measure",
+  "level": "major",
+  "level_note": {
+   "zh": "缩率超客户标准是测试不合格，不是单件疵点：一般整批暂停出货，重新测试或处理后再验。",
+   "en": "Exceeding the buyer's shrinkage limit is a test failure for the lot, not a single-piece defect; shipment is usually held until retest.",
+   "ja": "収縮率の基準超えは単品欠点ではなく試験不合格。一般に出荷保留、処理後に再試験。"
+  },
+  "name": {
+   "zh": "洗后缩水超标",
+   "en": "Excessive shrinkage after washing",
+   "ja": "洗濯収縮（寸法変化）不良"
+  },
+  "read": {
+   "ja": "せんたくしゅうしゅく"
+  },
+  "look": {
+   "zh": "洗一次后衣长、胸围明显变短变小，超过客户允许的缩率。",
+   "en": "After one wash, length and chest shrink beyond the buyer's allowed %.",
+   "ja": "1回洗うと着丈・胸囲が客先の許容率以上に縮む。"
+  },
+  "check": {
+   "zh": "洗前在成衣上标记量点并记录，按洗标的温度洗、按要求烘或平摊晾干，再量同一点，算百分比：(洗前−洗后)/洗前×100。",
+   "en": "Mark and record points before washing, wash per the care label, dry as specified, re-measure the same points and calculate % change.",
+   "ja": "洗濯前に測定点に印を付けて記録、洗濯表示どおりに洗い・乾燥し、同じ点を測って変化率（%）を計算。"
+  },
+  "cause": {
+   "zh": "面料没预缩或预缩不够、针织布定型不足、缝线比面料缩得多。",
+   "en": "Fabric not or insufficiently pre-shrunk, knit fabric poorly heat-set, thread shrinking more than fabric.",
+   "ja": "生地の放縮・防縮加工不足、ニット生地のセット不足、縫い糸の収縮が生地より大きい。"
+  },
+  "node": "preshrink",
+  "fix": {
+   "zh": "成衣一般改不了，只能和客户协商：降级、改洗标、或用重新预缩的面料重做；以后大货开裁前先做面料缩率测试。",
+   "en": "Usually not repairable in garment form; negotiate (downgrade, revise care label, or remake with re-shrunk fabric); test fabric shrinkage before bulk cutting next time.",
+   "ja": "製品では修正困難。客先と協議（格下げ・表示変更・再放縮生地で再生産）。次回は裁断前に生地の収縮試験。"
+  },
+  "japan": {
+   "zh": "日本客户很多要求出货前提交第三方检测机构的洗涤尺寸变化率报告。",
+   "en": "Many Japanese buyers ask for a third-party lab report on dimensional change before shipment.",
+   "ja": "多くの日本の客先が出荷前に検査機関の寸法変化率の試験報告書を求める。"
+  },
+  "pic": "measure",
+  "keys": [
+   "缩水",
+   "缩率",
+   "shrinkage",
+   "dimensional change",
+   "寸法変化",
+   "縮み"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户收到测试报告后",
+     "en": "Buyer after receiving the test report",
+     "ja": "客先が試験報告書を受けて"
+    },
+    "who": "buyer",
+    "en": "The lab report shows minus 6% in length after washing. Our limit is minus 3%. Please hold the shipment.",
+    "ja": "試験報告書で洗濯後の着丈がマイナス6%です。当社基準はマイナス3%なので出荷を保留してください。",
+    "zh": "检测报告显示洗后长度缩了 6%，我们的标准是 3%，请先暂停出货。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ISO 5077:2007 Textiles — Determination of dimensional change in washing and drying",
+    "url": "https://www.iso.org/standard/41877.html"
+   },
+   {
+    "title": "RISE – Domestic washing and drying according to SS-EN ISO 6330",
+    "url": "https://www.ri.se/en/expertise-areas/services/domestic-washing-and-drying-according-to-ss-en-iso-6330"
+   }
+  ],
+  "unverified": [
+   "level",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-scorch-shine",
+  "cat": "finish",
+  "level": "major",
+  "level_note": {
+   "zh": "烫焦变色、变硬一律 major 且一般不能修；轻微极光在里侧或不显眼处可按 minor。",
+   "en": "Scorch with discolouration or hardening is major and usually unrepairable; slight shine on the inside or hidden area may be minor.",
+   "ja": "焦げ・変色・硬化は重欠点で通常修正不可。裏側や目立たない所の軽いテカリは軽欠点も。"
+  },
+  "name": {
+   "zh": "烫焦 / 极光",
+   "en": "Scorch / pressing shine",
+   "ja": "焦げ・テカリ"
+  },
+  "read": {
+   "ja": "こげ・てかり"
+  },
+  "look": {
+   "zh": "表面发亮反光，或发黄、发硬、熔化。",
+   "en": "Shiny glazed patch on the surface, or yellowed, stiff or melted spots.",
+   "ja": "表面が光る、または黄変・硬化・溶けている。"
+  },
+  "check": {
+   "zh": "在灯下斜着看口袋、缝份、领子、裤中线等烫得多的地方，用手摸是否发硬。",
+   "en": "View at an angle under light around pockets, seam allowances, collars and creases; feel for hardness.",
+   "ja": "ポケット・縫い代・衿・センタークリースなどを光にかざして斜めから見て、手で硬さを確認。"
+  },
+  "cause": {
+   "zh": "熨斗温度太高、没垫烫布、在缝份厚处压太久、化纤面料用了棉的温度。",
+   "en": "Iron too hot, no press cloth, pressing too long on thick seams, cotton setting on synthetics.",
+   "ja": "アイロン温度が高すぎ、当て布なし、厚い縫い代に長時間プレス、化繊に綿の温度。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "轻微极光可用蒸汽喷一下再用毛刷刷起（毛料常见做法）；烫焦变色的不能修，换片或报废。熨斗温度按面料调，化纤垫烫布。",
+   "en": "Light shine can sometimes be lifted with steam and brushing (common for wool); scorched pieces cannot be fixed — replace panel or scrap. Set iron by fabric, use press cloth on synthetics.",
+   "ja": "軽いテカリはスチームを当てブラッシング（ウールでよく行う）。焦げは修正不可でパーツ交換か廃棄。生地に合わせた温度設定、化繊は当て布。"
+  },
+  "pic": "press",
+  "keys": [
+   "极光",
+   "烫焦",
+   "scorch",
+   "shine",
+   "テカリ",
+   "焦げ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "车间巡检，QC 对整烫工",
+     "en": "Line patrol, QC to presser",
+     "ja": "巡回、QCからプレス担当へ"
+    },
+    "who": "inspector",
+    "en": "There is shine on the pocket flap. Lower the iron temperature and use a press cloth.",
+    "ja": "フラップにテカリが出ています。アイロン温度を下げて当て布を使ってください。",
+    "zh": "袋盖上烫出极光了，温度调低，垫烫布。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-crease-mark",
+  "cat": "finish",
+  "level": "minor",
+  "level_note": {
+   "zh": "能烫平的折痕一般 minor；烫不掉的死褶（面料定型了）在正面显眼处算 major。",
+   "en": "Creases that press out are usually minor; permanent creases on the visible front are major.",
+   "ja": "プレスで取れる折れジワは軽欠点、取れない折れ（生地に定着）が表の目立つ所なら重欠点。"
+  },
+  "name": {
+   "zh": "死褶 / 折痕",
+   "en": "Crease mark / permanent fold",
+   "ja": "折れジワ・アタリ"
+  },
+  "read": {
+   "ja": "おれじわ・あたり"
+  },
+  "look": {
+   "zh": "衣身上有烫不平的折线，或被缝份压出的印子。",
+   "en": "Fold lines that won't press out, or seam-allowance imprints showing on the face.",
+   "ja": "取れない折れ線や、縫い代が表に響いた跡。"
+  },
+  "check": {
+   "zh": "成衣挂起或平铺在灯下看前片、后片、袖子，特别是折叠线和缝份背面。",
+   "en": "Hang or lay under light and check front, back, sleeves, especially fold lines and behind seam allowances.",
+   "ja": "吊るすか平置きで光の下、前身・後身・袖、特にたたみ線と縫い代の裏側を見る。"
+  },
+  "cause": {
+   "zh": "面料卷装或染整时压出折痕、整烫时没垫纸压出缝份印、折叠后受潮受压太久。",
+   "en": "Creases from fabric rolling/dyeing, seam imprints from pressing without paper strips, folded goods stored damp or under weight.",
+   "ja": "生地の巻き・染色時の折れ、当て紙なしのプレスで縫い代のアタリ、湿気や荷重がかかったままの保管。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "重新蒸汽整烫；缝份印子在缝份下垫纸条再烫；面料本身的死褶烫不掉的换片或降级。",
+   "en": "Re-steam press; for seam imprints, slip paper under the allowance and press; fabric-set creases need panel replacement or downgrade.",
+   "ja": "スチームで再プレス。縫い代のアタリは紙を挟んでプレス。生地自体の折れが取れなければパーツ交換か格下げ。"
+  },
+  "pic": "press",
+  "keys": [
+   "折痕",
+   "死褶",
+   "crease",
+   "fold mark",
+   "折れジワ",
+   "アタリ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "检品所对工厂",
+     "en": "Japanese inspection centre to factory",
+     "ja": "検品所から工場へ"
+    },
+    "who": "inspector",
+    "en": "Seam allowances are showing through on the front. Please press with paper strips under the seams.",
+    "ja": "前身頃に縫い代のアタリが出ています。縫い代の下に紙を入れてプレスしてください。",
+    "zh": "前片能看到缝份压出来的印子，烫的时候缝份下面垫纸条。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "V-Trust – Most common defects in garments (crease marks)",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-water-mark",
+  "cat": "finish",
+  "level": "major",
+  "level_note": {
+   "zh": "正面显眼处、浅色面料上的水渍一般 major；里布或不显眼处、轻微的可按 minor。",
+   "en": "On the visible face or light colours usually major; on lining or hidden areas, slight marks may be minor.",
+   "ja": "表の目立つ所や淡色は重欠点、裏地や目立たない所の軽いものは軽欠点。"
+  },
+  "name": {
+   "zh": "水渍",
+   "en": "Water mark / water spot",
+   "ja": "水ジミ"
+  },
+  "read": {
+   "ja": "みずじみ"
+  },
+  "look": {
+   "zh": "面料上有一圈圈的水印边，颜色比周围深或浅。",
+   "en": "Ring-shaped marks with a darker or lighter edge than the surrounding fabric.",
+   "ja": "輪じみ状の跡があり、周りより濃い・薄い。"
+  },
+  "check": {
+   "zh": "灯下正反面看，重点看蒸汽熨斗出水的位置（领、门襟、口袋）和箱子靠外的成衣。",
+   "en": "Check face and back under light, especially where steam irons drip (collar, placket, pockets) and garments near carton walls.",
+   "ja": "光の下で表裏を確認。スチームの水が落ちやすい衿・前立て・ポケットと、箱の外側に近い製品を重点的に。"
+  },
+  "cause": {
+   "zh": "蒸汽熨斗滴水、烫台潮湿、整烫后没晾干就装袋、仓库漏水受潮。",
+   "en": "Steam iron dripping, wet pressing table, bagging before garments are dry, leaks or damp storage.",
+   "ja": "スチームアイロンの水垂れ、プレス台の湿り、乾く前の袋詰め、倉庫の雨漏り・湿気。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "整片均匀喷湿或蒸汽后重新烫干，让水印边消失；去不掉的局部洗或降级。熨斗先在废布上试喷不滴水再用。",
+   "en": "Evenly dampen or steam the whole panel and press dry so the ring disappears; if not, spot-wash or downgrade. Test the iron on scrap fabric first.",
+   "ja": "パーツ全体を均一に湿らせるかスチームを当て、乾かしながらプレスして輪を消す。取れなければ部分洗いか格下げ。アイロンは捨て布で水垂れを確認してから使う。"
+  },
+  "pic": "stain",
+  "keys": [
+   "水渍",
+   "水印",
+   "water mark",
+   "water spot",
+   "水ジミ",
+   "輪ジミ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂 QC 对整烫组长",
+     "en": "Factory QC to pressing leader",
+     "ja": "工場QCからプレス班長へ"
+    },
+    "who": "factory",
+    "en": "We found water spots on the collars. Check the steam irons for dripping and re-press these 20 pieces.",
+    "ja": "衿に水ジミが出ています。アイロンの水垂れを点検して、この20枚をプレスし直してください。",
+    "zh": "领子上有水渍，检查一下熨斗是不是滴水，这 20 件重新烫。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "V-Trust – Most common defects in garments (dirt/stains)",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-poor-pressing",
+  "cat": "finish",
+  "level": "minor",
+  "level_note": {
+   "zh": "整体皱、不挺括一般 minor；裤中线烫歪、双线（两条烫迹线）明显的常按 major。",
+   "en": "General wrinkling is usually minor; crooked or double creases on trousers are often major.",
+   "ja": "全体のシワは軽欠点、パンツのセンタークリースの曲がり・二重線は重欠点が多い。"
+  },
+  "name": {
+   "zh": "整烫不良",
+   "en": "Poor pressing",
+   "ja": "プレス不良"
+  },
+  "read": {
+   "ja": "ぷれすふりょう"
+  },
+  "look": {
+   "zh": "成衣皱巴巴、缝份没烫开、裤中线歪或有两条线。",
+   "en": "Wrinkled garment, seams not pressed open, trouser crease crooked or doubled.",
+   "ja": "シワが残る、縫い代が割れていない、センタークリースが曲がる・二重。"
+  },
+  "check": {
+   "zh": "挂起来看整体平整度，看缝份是否倒向一致或烫开，裤子对折看中线是否在正中且只有一条。",
+   "en": "Hang and look at overall smoothness, seam allowance direction, and whether the trouser crease is centred and single.",
+   "ja": "吊るして全体の平らさ、縫い代の倒し方向・割りを確認。パンツは二つ折りでクリースが中央に1本か確認。"
+  },
+  "cause": {
+   "zh": "整烫工赶产量、蒸汽或抽湿不够、没有烫台模具、操作不熟。",
+   "en": "Rushing output, weak steam or vacuum, no proper pressing bucks, inexperienced operators.",
+   "ja": "生産量を急ぐ、スチーム・バキューム不足、プレス台の型がない、作業者の未熟。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "退回重新整烫；裤中线烫错的先喷湿烫平再重压中线。整烫后挂放冷却定型再折叠。",
+   "en": "Return for re-pressing; for wrong trouser creases, dampen, flatten and re-set. Let garments cool on hangers before folding.",
+   "ja": "プレスし直し。クリースの誤りは湿らせて平らにしてから付け直す。プレス後は吊って冷ましてからたたむ。"
+  },
+  "pic": "press",
+  "keys": [
+   "整烫不良",
+   "烫不平",
+   "poor pressing",
+   "wrinkle",
+   "プレス不良",
+   "シワ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员对工厂",
+     "en": "Inspector to factory",
+     "ja": "検品員から工場へ"
+    },
+    "who": "inspector",
+    "en": "Several trousers have double creases. Please re-press them before packing.",
+    "ja": "パンツ数本でクリースが二重になっています。梱包前にプレスし直してください。",
+    "zh": "好几条裤子烫出两条中线了，装箱前重烫。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Inflibnet e-PG Pathshala – Apparel quality analysis: common defects in pressing and finishing",
+    "url": "https://ebooks.inflibnet.ac.in/hsp08/chapter/apparel-quality-analysis-common-defects-in-spreading-cutting-bundling-sewing-pressing-and-finishing-quality-control-in-apparel-production/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-odor",
+  "cat": "finish",
+  "level": "major",
+  "level_note": {
+   "zh": "有霉味、化学刺激味的很多客户直接判不合格；轻微的整理剂味一般先晾放再复查。",
+   "en": "Musty or chemical smells often fail the lot outright; faint finishing odour is usually aired and re-checked.",
+   "ja": "カビ臭・刺激臭は不合格とする客先が多い。軽い加工剤臭は風通しして再確認。"
+  },
+  "name": {
+   "zh": "异味",
+   "en": "Odour",
+   "ja": "異臭"
+  },
+  "read": {
+   "ja": "いしゅう"
+  },
+  "look": {
+   "zh": "打开胶袋闻到霉味、酸味、汽油味或刺鼻的化学味。",
+   "en": "Musty, sour, solvent or sharp chemical smell when opening the polybag.",
+   "ja": "袋を開けるとカビ臭・酸っぱい臭い・溶剤臭・刺激臭がする。"
+  },
+  "check": {
+   "zh": "开箱后马上闻纸箱内部，再拆单件胶袋闻成衣，每箱抽几件。",
+   "en": "Smell the inside of the carton right after opening, then open individual bags and smell garments; sample several per carton.",
+   "ja": "開梱直後に箱の中の臭いを確認し、個袋を開けて製品の臭いを確認。1箱数枚ずつ。"
+  },
+  "cause": {
+   "zh": "面料整理剂残留、去污用溶剂没挥发、成衣潮湿发霉、纸箱或胶袋本身有味。",
+   "en": "Finishing chemical residue, spot-cleaning solvent not evaporated, damp garments going mouldy, smelly cartons or bags.",
+   "ja": "加工剤の残留、シミ抜き溶剤の残り、湿気によるカビ、段ボールや袋自体の臭い。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "拆袋通风晾放；霉味的要洗涤处理后重验；查清来源（面料、溶剂、仓储），换掉有味的包材。",
+   "en": "Unbag and air out; musty goods need washing and re-inspection; trace the source (fabric, solvent, storage) and replace smelly packaging.",
+   "ja": "袋から出して風通し。カビ臭は洗い処理後に再検品。原因（生地・溶剤・保管）を突き止め、臭う資材は交換。"
+  },
+  "pic": "odor",
+  "keys": [
+   "异味",
+   "霉味",
+   "odour",
+   "smell",
+   "異臭",
+   "臭い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户仓库收货后",
+     "en": "Buyer's warehouse after receiving",
+     "ja": "客先倉庫で入荷後"
+    },
+    "who": "buyer",
+    "en": "Some cartons have a strong chemical smell. Please tell us what solvent you used for spot cleaning.",
+    "ja": "一部の箱から強い薬品臭がします。シミ抜きに何の溶剤を使ったか教えてください。",
+    "zh": "有几箱化学味很重，请告诉我们去污用的是什么溶剂。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Technical Update: How to Avoid Mold in Your Garments",
+    "url": "https://qima.com/whitepaper/preventing-mold"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "cause"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "finish-damp-mould",
+  "cat": "finish",
+  "level": "critical",
+  "level_note": {
+   "zh": "已经长霉一般判 critical 或整批拒收；只是潮湿未长霉的常按 major，要求烘干后重验。",
+   "en": "Visible mould is usually critical or lot rejection; damp without mould is often major and requires drying and re-inspection.",
+   "ja": "カビ発生は致命欠点またはロット不合格、湿っているだけなら重欠点で乾燥後再検品が多い。"
+  },
+  "name": {
+   "zh": "潮湿霉变",
+   "en": "Dampness / mould",
+   "ja": "湿気・カビ"
+  },
+  "read": {
+   "ja": "しっけ・かび"
+  },
+  "look": {
+   "zh": "成衣或纸箱摸起来潮，有白色、绿色、黑色霉点。",
+   "en": "Garments or cartons feel damp; white, green or black mould spots.",
+   "ja": "製品や段ボールが湿っている、白・緑・黒のカビ点。"
+  },
+  "check": {
+   "zh": "开箱看纸箱内壁和成衣折叠处，用含水率测试仪测成衣和纸箱，看是否超客户标准；闻有无霉味。",
+   "en": "Check inner carton walls and garment folds; use a moisture meter on garments and cartons against the buyer's limit; smell for mustiness.",
+   "ja": "段ボール内側と製品のたたみ目を確認、水分計で製品と箱を測り客先基準と比較、カビ臭を確認。"
+  },
+  "cause": {
+   "zh": "整烫后没散热冷却就装袋、仓库潮湿、雨季纸箱吸潮、集装箱运输途中结露。",
+   "en": "Bagging before cooling after pressing, humid warehouse, cartons absorbing moisture in rainy season, container condensation.",
+   "ja": "プレス後に冷まさず袋詰め、倉庫の湿気、梅雨時の段ボール吸湿、コンテナ内の結露。"
+  },
+  "node": "packing",
+  "fix": {
+   "zh": "潮的拆袋烘干或晾干后重测含水率；长霉的要洗涤去霉、重新整烫包装后全检，洗不掉的报废。仓库垫高离地离墙，必要时放干燥剂。",
+   "en": "Unbag and dry damp goods, re-test moisture; mouldy goods need washing, re-pressing, repacking and 100% inspection, scrap if not removable. Store off floor/walls, use desiccant if needed.",
+   "ja": "湿った物は袋から出して乾燥し水分を再測定。カビは洗い・再プレス・再梱包・全数検品、落ちなければ廃棄。倉庫は床・壁から離し、必要なら乾燥剤。"
+  },
+  "japan": {
+   "zh": "对日出货常经过梅雨季和高温海运，很多日本客户会特别要求防潮措施。",
+   "en": "Shipments to Japan often travel through the rainy season and hot sea freight; many Japanese buyers specifically require anti-moisture measures.",
+   "ja": "梅雨や高温の海上輸送を経ることが多く、防湿対策を特に求める日本の客先が多い。"
+  },
+  "pic": "odor",
+  "keys": [
+   "发霉",
+   "潮湿",
+   "mould",
+   "moisture",
+   "カビ",
+   "湿気"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员开箱后",
+     "en": "Inspector after opening cartons",
+     "ja": "検品員が開梱後"
+    },
+    "who": "inspector",
+    "en": "The moisture reading on these garments is over your limit, and two pieces show mould spots.",
+    "ja": "この製品の水分値が基準を超えていて、2枚にカビ点があります。",
+    "zh": "这批成衣含水率超标了，还有两件有霉点。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Technical Update: How to Avoid Mold in Your Garments",
+    "url": "https://qima.com/whitepaper/preventing-mold"
+   },
+   {
+    "title": "Eurofins – Preventing mould in garment production with inspection in supply chain (moisture meter on garments and cartons)",
+    "url": "https://www.eurofins.com/assurance/resources/white-papers/preventing-mould-in-garment-production-with-inspection-in-supply-chain/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-button-broken-missing",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "缺扣、破扣影响使用一般 major；童装缺扣还要查是不是脱落掉进别处（小部件风险）。",
+   "en": "Missing or broken buttons affect function and are usually major; for kids' wear, also check whether it detached (small-part risk).",
+   "ja": "ボタン欠落・割れは機能に影響し一般に重欠点。子供服では脱落ではないか確認（小部品リスク）。"
+  },
+  "name": {
+   "zh": "纽扣破损 / 缺失",
+   "en": "Broken or missing button",
+   "ja": "ボタン割れ・欠落"
+  },
+  "read": {
+   "ja": "ぼたんわれ・けつらく"
+  },
+  "look": {
+   "zh": "纽扣裂开、缺角、掉漆，或扣位上没有纽扣。",
+   "en": "Cracked, chipped or paint-peeled button, or no button at the position.",
+   "ja": "ボタンのひび・欠け・塗装はがれ、または付いていない。"
+  },
+  "check": {
+   "zh": "逐粒看纽扣正反面、边缘，数扣数是否和扣眼数一致，备用扣有没有。",
+   "en": "Check each button face, back and edge; count buttons against buttonholes; check spare button.",
+   "ja": "ボタンの表裏・縁を1個ずつ確認、穴数とボタン数が合うか、予備ボタンの有無。"
+  },
+  "cause": {
+   "zh": "纽扣来料不良、钉扣机压力太大压裂、整烫时熨斗压碎、漏钉。",
+   "en": "Defective incoming buttons, button-sewing machine cracking them, iron crushing them, skipped attachment.",
+   "ja": "ボタン入荷不良、ボタン付けミシンでの割れ、プレスでの割れ、付け忘れ。"
+  },
+  "node": "buttonhole",
+  "fix": {
+   "zh": "拆掉坏扣按原方式重钉（同品番同色），补钉漏钉的；整烫时纽扣处垫软垫或避开。",
+   "en": "Remove and re-sew the same button (same part no. and colour); add missing ones; pad or avoid buttons when pressing.",
+   "ja": "割れたボタンを外して同品番・同色で付け直し、欠落は追加。プレス時はボタン部分にパッドを当てるか避ける。"
+  },
+  "pic": "button",
+  "keys": [
+   "掉扣",
+   "纽扣破",
+   "missing button",
+   "broken button",
+   "ボタン欠落",
+   "ボタン割れ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂 QC 对后道",
+     "en": "Factory QC to finishing line",
+     "ja": "工場QCから仕上げへ"
+    },
+    "who": "factory",
+    "en": "Three buttons are cracked after pressing. Please cover the buttons with a pad when you press.",
+    "ja": "プレス後にボタンが3個割れています。プレスの時はボタンにパッドを当ててください。",
+    "zh": "整烫后有 3 粒扣压裂了，烫的时候纽扣上垫个垫子。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (accessories such as buttons, zips)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "level"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-button-pull-fail",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "成人装一般 major；婴童装纽扣拉脱属于小部件窒息风险，按 critical。",
+   "en": "Major on adult wear; on baby/kids' wear a button that pulls off is a choking hazard and critical.",
+   "ja": "大人服は重欠点、乳幼児服でボタンが取れるのは誤飲リスクで致命欠点。"
+  },
+  "name": {
+   "zh": "纽扣不牢（拉力不合格）",
+   "en": "Loose button / pull test failure",
+   "ja": "ボタン付け不良（引張強度不足）"
+  },
+  "read": {
+   "ja": "ぼたんつけふりょう"
+  },
+  "look": {
+   "zh": "纽扣一拉就晃、线松，拉力测试时脱落。",
+   "en": "Button wobbles, threads loose, comes off in the pull test.",
+   "ja": "ボタンがぐらつく、糸がゆるい、引張試験で取れる。"
+  },
+  "check": {
+   "zh": "用手先拧拉一遍，再用拉力计夹住纽扣按客户规定的力值和保持时间拉；童装每个尺码都要抽。",
+   "en": "Twist and pull by hand first, then use a pull gauge at the buyer's force and hold time; sample every size for kids' wear.",
+   "ja": "手でひねり・引っ張り確認、次にテンションゲージで客先指定の荷重・保持時間で引く。子供服は全サイズ抜き取り。"
+  },
+  "cause": {
+   "zh": "钉扣针数不够、线结没打牢、线太细、钉扣机调得不好、面料太薄没加垫布。",
+   "en": "Too few stitches, unsecured thread end, thread too fine, machine poorly set, thin fabric without backing.",
+   "ja": "針数不足、糸止め不良、糸が細い、ミシン調整不良、薄地に力布なし。"
+  },
+  "node": "buttonhole",
+  "fix": {
+   "zh": "该批全部按要求加钉（加针数或加垫扣），调好钉扣机后重新做拉力测试并留记录。",
+   "en": "Re-sew all affected pieces (more stitches or a backing button), reset the machine, re-test and keep records.",
+   "ja": "該当品をすべて付け直し（針数増・力ボタン追加）、ミシン調整後に再試験し記録を残す。"
+  },
+  "pic": "button",
+  "keys": [
+   "纽扣拉力",
+   "钉扣不牢",
+   "button pull test",
+   "loose button",
+   "ボタン付け不良",
+   "引張試験"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "童装客户对工厂",
+     "en": "Kids' wear buyer to factory",
+     "ja": "子供服の客先から工場へ"
+    },
+    "who": "buyer",
+    "en": "Please send us the button pull test record for every size before shipment.",
+    "ja": "出荷前に全サイズのボタン引張試験記録を送ってください。",
+    "zh": "出货前请把每个尺码的纽扣拉力测试记录发给我们。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – EU/UK Security of Attachments for Children's Clothing Safety Published (EN 17394 removal force 70 N / 50 N)",
+    "url": "https://www.intertek.com/products-retail/insight-bulletins/2021/eu-uk-security-of-attachments-for-childrens-clothing-safety-published/"
+   },
+   {
+    "title": "QIMA – Pre-Shipment Inspection Procedure (textile on-site pull tests)",
+    "url": "https://www.qima.com/blog/quality-control/pre-shipment-inspection-procedure"
+   }
+  ],
+  "unverified": [
+   "level"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-zipper-defect",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "拉不动、拉头脱落、牙齿缺损影响使用一律 major；拉链布带轻微起波可按 minor。",
+   "en": "Stuck slider, detached puller or missing teeth are major; slightly wavy zipper tape may be minor.",
+   "ja": "引っかかる・引手が外れる・務歯欠けは重欠点、テープの軽い波打ちは軽欠点。"
+  },
+  "name": {
+   "zh": "拉链不顺 / 损坏",
+   "en": "Zipper malfunction",
+   "ja": "ファスナー不良"
+  },
+  "read": {
+   "ja": "ふぁすなーふりょう"
+  },
+  "look": {
+   "zh": "拉链卡住、拉开后合不上、拉头掉、牙齿缺、装拉链处起波浪。",
+   "en": "Zipper sticks, splits open, slider falls off, teeth missing, wavy zipper area.",
+   "ja": "引っかかる、閉めても開く、スライダー外れ、務歯欠け、ファスナー付け部分の波打ち。"
+  },
+  "check": {
+   "zh": "每件来回拉 3–5 次，看是否顺滑、能否锁住；看上下止是否钉牢；平铺看拉链两边是否平服。",
+   "en": "Run each zipper up and down 3–5 times for smoothness and locking; check top/bottom stops; lay flat to see if both sides are smooth.",
+   "ja": "1枚ごとに3〜5回開閉して滑らかさとロックを確認、上止・下止の固定、平置きで両側の波打ちを確認。"
+  },
+  "cause": {
+   "zh": "拉链来料不良、车缝时缝线压到牙齿、拉链和面料吃势不一致、整烫高温烫变形（树脂拉链）。",
+   "en": "Defective zippers, stitching too close to teeth, uneven easing between tape and fabric, heat deformation in pressing (plastic zippers).",
+   "ja": "ファスナー入荷不良、務歯に縫い目がかかる、テープと生地のいせ量違い、プレスの熱変形（樹脂ファスナー）。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆下换新拉链重装；起波的拆开重新对位车缝。来料先抽检拉链开合次数。",
+   "en": "Remove and replace with a new zipper; re-sew wavy areas with proper alignment. Spot-check incoming zippers.",
+   "ja": "外して新しいファスナーに付け替え、波打ちは合わせ直して縫い直す。入荷時に抜き取りで開閉確認。"
+  },
+  "japan": {
+   "zh": "日本客户常指定 YKK 等品牌和型号，拉头、布带颜色要和指定一致。",
+   "en": "Japanese buyers often specify brand and type (e.g. YKK); slider and tape colours must match the specification.",
+   "ja": "日本の客先は YKK など品番指定が多く、スライダー・テープの色も指定どおりに。"
+  },
+  "pic": "zipper",
+  "keys": [
+   "拉链坏",
+   "拉链不顺",
+   "zipper defect",
+   "stuck zipper",
+   "ファスナー不良",
+   "チャック不良"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员对工厂",
+     "en": "Inspector to factory",
+     "ja": "検品員から工場へ"
+    },
+    "who": "inspector",
+    "en": "The zipper sticks at the bottom on four jackets. The stitching is too close to the teeth.",
+    "ja": "ジャケット4枚でファスナーが下の方で引っかかります。縫い目が務歯に近すぎます。",
+    "zh": "有 4 件夹克拉链在下面卡住，车线离牙齿太近了。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "HQTS – Explaining the 3 Types of Quality Defects (broken zippers as major garment example)",
+    "url": "https://www.hqts.com/aql-quality-defects/"
+   },
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (fasteners fatigue and zip quality test)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-snap-rivet-defect",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "四合扣扣不上、松脱一般 major；婴童装四合扣能被拉脱属小部件风险，按 critical。撞钉背面毛刺刮手也算安全问题。",
+   "en": "Snaps that won't close or come loose are usually major; on baby/kids' wear detachable snaps are critical. Sharp burrs on rivet backs are a safety issue.",
+   "ja": "スナップがはまらない・外れるは重欠点、乳幼児服で取れるものは致命欠点。リベット裏のバリも安全問題。"
+  },
+  "name": {
+   "zh": "四合扣 / 撞钉不良",
+   "en": "Snap / rivet defect",
+   "ja": "スナップ・リベット不良"
+  },
+  "read": {
+   "ja": "すなっぷ・りべっとふりょう"
+  },
+  "look": {
+   "zh": "四合扣扣不上或太松、扣面歪、压裂；撞钉松动、背面变形有毛刺。",
+   "en": "Snap won't close or is too loose, cap tilted or cracked; rivet loose, back deformed with burrs.",
+   "ja": "スナップがはまらない・ゆるい・傾き・割れ、リベットのぐらつき・裏の変形やバリ。"
+  },
+  "check": {
+   "zh": "每个扣开合几次感受手感，扭转看是否转动松脱；用手指摸背面有无毛刺；按要求做拉力测试。",
+   "en": "Open/close several times, twist to check looseness, feel the back for burrs; pull test per requirement.",
+   "ja": "数回開閉して感触を確認、ひねってぐらつきを確認、裏を指で触ってバリ確認、指定どおり引張試験。"
+  },
+  "cause": {
+   "zh": "打扣机模具不对或压力不当、扣件和面料厚度不匹配、薄料没加衬。",
+   "en": "Wrong die or pressure on the setting machine, fastener not matched to fabric thickness, no interlining on thin fabric.",
+   "ja": "打ち機の駒違い・圧力不適、生地厚と部品の不適合、薄地に芯なし。"
+  },
+  "node": "buttonhole",
+  "fix": {
+   "zh": "拆掉不良扣（注意不要破坏面料），补衬后重新打；拆下的金属件回收登记，不能掉进成衣。",
+   "en": "Remove defective fasteners without damaging fabric, add interlining and reset; collect and log removed metal parts so none end up in garments.",
+   "ja": "不良部品を生地を傷めず外し、芯を補強して打ち直し。外した金属部品は回収・記録し製品に混入させない。"
+  },
+  "pic": "button",
+  "keys": [
+   "四合扣",
+   "撞钉",
+   "snap",
+   "rivet",
+   "スナップ",
+   "リベット"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂对打扣工位",
+     "en": "Factory to snap-setting station",
+     "ja": "工場からスナップ打ち担当へ"
+    },
+    "who": "factory",
+    "en": "These snaps are too loose. Change the die and do a pull test on the first five pieces.",
+    "ja": "このスナップはゆるすぎます。駒を替えて最初の5枚で引張試験をしてください。",
+    "zh": "这些四合扣太松了，换模具，前 5 件先做拉力测试。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – EU/UK Security of Attachments for Children's Clothing (EN 17394-3 metal press fasteners)",
+    "url": "https://www.intertek.com/products-retail/insight-bulletins/2021/eu-uk-security-of-attachments-for-childrens-clothing-safety-published/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "cause"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-wrong-colour",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "和确认样明显不同色一般 major；整批用错品番按不合格处理。同色系轻微差异有的客户接受。",
+   "en": "Clearly different from the approved sample is usually major; wrong part number for the whole lot fails it. Slight shade differences may be accepted by some buyers.",
+   "ja": "承認サンプルと明らかに違う色は重欠点、ロット全体で品番違いは不合格。わずかな差を許容する客先もある。"
+  },
+  "name": {
+   "zh": "辅料错色 / 用错",
+   "en": "Wrong trim colour or type",
+   "ja": "付属違い（色違い・品番違い）"
+  },
+  "read": {
+   "ja": "ふぞくちがい"
+  },
+  "look": {
+   "zh": "纽扣、拉链、缝线、织带颜色或款式和确认样、辅料卡不一样。",
+   "en": "Buttons, zipper, thread or tape differ in colour or style from the approved sample and trim card.",
+   "ja": "ボタン・ファスナー・糸・テープの色や型が承認サンプル・付属表と違う。"
+  },
+  "check": {
+   "zh": "把成衣和确认样、辅料卡放一起，在标准光源下逐项对比颜色、品番、尺寸。",
+   "en": "Compare garment with approved sample and trim card under standard light: colour, part no., size.",
+   "ja": "製品と承認サンプル・付属表を並べ、標準光源下で色・品番・サイズを照合。"
+  },
+  "cause": {
+   "zh": "辅料仓发错料、不同颜色批次混放、供应商染色批差、跟单没核对。",
+   "en": "Wrong issue from trim store, colours mixed in storage, supplier dye lot variation, not checked by merchandiser.",
+   "ja": "付属倉庫の出庫ミス、色の混在保管、仕入先の染めロット差、担当者の照合漏れ。"
+  },
+  "node": "material-sourcing",
+  "fix": {
+   "zh": "拆换正确辅料；车缝线错色的要拆线重缝。开机前对辅料卡、首件签样能防住大部分。",
+   "en": "Replace with correct trims; wrong thread colour means unpicking and re-sewing. Checking the trim card and first piece before bulk prevents most cases.",
+   "ja": "正しい付属に付け替え、糸色違いは解いて縫い直し。量産前の付属表照合と初品確認でほぼ防げる。"
+  },
+  "pic": "button",
+  "keys": [
+   "辅料错色",
+   "用错辅料",
+   "wrong trim",
+   "trim colour",
+   "付属違い",
+   "色違い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户看出货样",
+     "en": "Buyer reviewing shipment sample",
+     "ja": "客先が出荷サンプル確認"
+    },
+    "who": "buyer",
+    "en": "The buttons on the navy colour are black, not navy as on the approved sample.",
+    "ja": "ネイビーのボタンが黒になっています。承認サンプルはネイビーです。",
+    "zh": "藏青色那款纽扣用成黑色了，确认样是藏青色。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (specifications for accessories such as buttons, zips)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "trim-metal-rust",
+  "cat": "trim",
+  "level": "major",
+  "level_note": {
+   "zh": "锈迹已经染到面料上的一般 major 且难修；只在金属件本身有轻微氧化、未沾面料的有时按 minor。",
+   "en": "Rust stains transferred to fabric are major and hard to fix; slight oxidation on the part only may be minor.",
+   "ja": "サビが生地に移っていれば重欠点で修正困難、部品の軽い酸化だけなら軽欠点の場合も。"
+  },
+  "name": {
+   "zh": "金属辅料生锈",
+   "en": "Rusty metal trim",
+   "ja": "金属付属のサビ"
+  },
+  "read": {
+   "ja": "きんぞくふぞくのさび"
+  },
+  "look": {
+   "zh": "金属扣、拉链、鸡眼上有红褐色锈点，周围面料有锈黄印。",
+   "en": "Reddish-brown rust on metal buttons, zippers or eyelets, with brown stains on surrounding fabric.",
+   "ja": "金属ボタン・ファスナー・ハトメに赤茶色のサビ、周りの生地にサビ色のシミ。"
+  },
+  "check": {
+   "zh": "看所有金属件正反面和周围面料；潮湿的箱子重点查；必要时用磁铁试是否铁质。",
+   "en": "Inspect all metal parts front/back and surrounding fabric, especially in damp cartons; use a magnet to see if ferrous.",
+   "ja": "金属部品の表裏と周囲の生地を確認、湿った箱は重点的に。必要に応じ磁石で鉄系か確認。"
+  },
+  "cause": {
+   "zh": "用了电镀不良的铁质辅料、成衣潮湿或水洗后没干透、仓储海运受潮。",
+   "en": "Poorly plated ferrous trims, garments damp or not fully dried after washing, humidity in storage/shipping.",
+   "ja": "メッキ不良の鉄系付属、洗い後の乾燥不足、保管・輸送中の湿気。"
+  },
+  "node": "material-sourcing",
+  "fix": {
+   "zh": "换掉生锈金属件；面料锈印一般很难去除，去不掉的降级或报废。改用不锈钢、铜等非铁辅料（也方便过检针机）。",
+   "en": "Replace rusty parts; rust stains on fabric are usually hard to remove — downgrade or scrap. Switch to non-ferrous trims (brass, stainless), which also suits needle detection.",
+   "ja": "サビた部品を交換。生地のサビジミは取れにくく、取れなければ格下げか廃棄。非鉄（真鍮・ステンレス等）に切替え、検針にも対応。"
+  },
+  "pic": "metal",
+  "keys": [
+   "生锈",
+   "锈迹",
+   "rust",
+   "rust stain",
+   "サビ",
+   "錆"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户对工厂",
+     "en": "Buyer to factory",
+     "ja": "客先から工場へ"
+    },
+    "who": "buyer",
+    "en": "The eyelets are rusting after washing. Please change to non-ferrous eyelets that pass the needle detector.",
+    "ja": "洗い後にハトメがサビています。検針対応の非鉄ハトメに変更してください。",
+    "zh": "洗完鸡眼生锈了，请换成能过检针机的非铁鸡眼。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Garment Quality Control: Textile and Apparel Inspections (metal contamination prevention)",
+    "url": "https://www.qima.com/blog/quality-control/garment-quality-control-textile-apparel-inspections"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "cause",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-care-wrong-missing",
+  "cat": "label",
+  "level": "critical",
+  "level_note": {
+   "zh": "对日出货，洗标上的组成、洗涤符号、表示者信息是家庭用品品质表示法要求的内容，错/缺很多客户按 critical；只是位置偏、缝歪按 minor。",
+   "en": "For Japan, fibre content, care symbols and labeller details are required under the Household Goods Quality Labeling Act; errors or omissions are critical for many buyers. Mere misplacement is minor.",
+   "ja": "対日では組成・取扱表示・表示者は家庭用品品質表示法の表示事項で、誤り・欠落は致命欠点とする客先が多い。位置ずれ・曲がりは軽欠点。"
+  },
+  "name": {
+   "zh": "洗标错 / 缺（成分、洗涤符号）",
+   "en": "Wrong or missing care / content label",
+   "ja": "品質表示ミス（組成・洗濯表示）"
+  },
+  "read": {
+   "ja": "ひんしつひょうじみす"
+  },
+  "look": {
+   "zh": "没缝洗标，或成分比例、洗涤符号、表示者名称和电话与指示不符。",
+   "en": "No care label, or fibre %, care symbols, labeller name/phone don't match instructions.",
+   "ja": "品質表示がない、または組成・取扱記号・表示者名・連絡先が指示と違う。"
+  },
+  "check": {
+   "zh": "拿客户确认的洗标稿逐字逐符号对：成分和百分比、5 类洗涤符号、表示者名称及地址或电话；看缝的位置。",
+   "en": "Compare word by word with the buyer-approved artwork: fibre names and %, care symbols, labeller name and address/phone; check position.",
+   "ja": "客先承認の表示原稿と1文字ずつ照合：組成名と混用率、取扱記号、表示者名と住所または電話番号、付け位置。"
+  },
+  "cause": {
+   "zh": "洗标供应商印错、拿了别款的洗标、换面料后没改成分、车缝漏缝。",
+   "en": "Printing error by label supplier, label of another style used, fibre content not updated after fabric change, skipped at sewing.",
+   "ja": "ネーム業者の印刷ミス、他品番のネーム使用、生地変更後の組成未修正、縫い付け忘れ。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "全部拆下换正确洗标；缺标的补缝。重印洗标前先让客户确认稿件。",
+   "en": "Replace with correct labels on all pieces; sew on missing ones. Get artwork re-approved before reprinting.",
+   "ja": "全数正しい表示に付け替え、欠落は付け足し。再印刷前に原稿を客先確認。"
+  },
+  "japan": {
+   "zh": "日本洗涤符号按 JIS L 0001（和 ISO 一致的新符号）；表示者要写名称和住所或电话。日本客户常叫「品質表示」「洗濯ネーム」。",
+   "en": "Japan uses JIS L 0001 care symbols (aligned with ISO); the labeller's name plus address or phone is required. Commonly called 'hinshitsu hyoji' or 'sentaku name'.",
+   "ja": "取扱表示は JIS L 0001 の記号、表示者名と住所又は電話番号が必要。現場では「品質表示」「洗濯ネーム」とよく言う。"
+  },
+  "pic": "label",
+  "keys": [
+   "洗标错",
+   "成分标",
+   "care label",
+   "content label",
+   "品質表示",
+   "洗濯ネーム"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "检品所对工厂",
+     "en": "Inspection centre to factory",
+     "ja": "検品所から工場へ"
+    },
+    "who": "inspector",
+    "en": "The care label says cotton 100%, but the approved artwork is cotton 95% polyurethane 5%.",
+    "ja": "品質表示が綿100%になっていますが、承認原稿は綿95%ポリウレタン5%です。",
+    "zh": "洗标写的是棉 100%，确认稿是棉 95% 氨纶 5%。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "消費者庁 – 繊維製品の表示について",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_show.html"
+   },
+   {
+    "title": "消費者庁 – 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-size-wrong",
+  "cat": "label",
+  "level": "major",
+  "level_note": {
+   "zh": "码标印错、缺失一般 major；如果导致消费者买错码、和外箱/吊牌都对不上，很多客户升为 critical 并全检。",
+   "en": "Wrong or missing size label is usually major; if it mismatches hangtag and carton, many buyers escalate to critical with 100% check.",
+   "ja": "サイズネームの誤り・欠落は重欠点、下げ札や外箱とも合わない場合は致命欠点として全数検品にする客先が多い。"
+  },
+  "name": {
+   "zh": "码标错 / 缺",
+   "en": "Wrong or missing size label",
+   "ja": "サイズネーム違い・付け忘れ"
+  },
+  "read": {
+   "ja": "さいずねーむちがい"
+  },
+  "look": {
+   "zh": "没有码标，或码标印的尺码和吊牌、胶袋贴纸不一致。",
+   "en": "No size label, or the size differs from hangtag and bag sticker.",
+   "ja": "サイズネームがない、または下げ札・袋シールとサイズが違う。"
+  },
+  "check": {
+   "zh": "每件看码标、吊牌、胶袋尺码贴纸三者一致；对日款还要看身高/胸围等 JIS 尺寸表示是否和指示一致。",
+   "en": "Check size label, hangtag and bag sticker agree on every piece; for Japan, check body-dimension size notation matches instructions.",
+   "ja": "サイズネーム・下げ札・袋シールの一致を1枚ずつ確認。対日品はJISサイズ表示（身長・胸囲など）も指示どおりか。"
+  },
+  "cause": {
+   "zh": "码标混放、车缝工拿错、换码时没清线。",
+   "en": "Mixed size labels, operator picking the wrong one, no line clearance between sizes.",
+   "ja": "サイズネームの混在、作業者の取り違え、サイズ切替時の片付け不足。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆换正确码标；按尺码分开存放码标，换码时清点剩余码标。",
+   "en": "Replace with correct labels; store size labels separately and count leftovers at size change.",
+   "ja": "正しいネームに付け替え。サイズ別に保管し、切替時に残数を確認。"
+  },
+  "pic": "label",
+  "keys": [
+   "码标",
+   "尺码标错",
+   "size label",
+   "wrong size",
+   "サイズネーム",
+   "サイズ表示"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂 QC 对车缝组长",
+     "en": "Factory QC to sewing leader",
+     "ja": "工場QCから縫製班長へ"
+    },
+    "who": "factory",
+    "en": "We found M labels in the L bundle. Please clear all size labels from the line when you change sizes.",
+    "ja": "Lの束にMのネームが入っていました。サイズを変える時はラインのネームを全部片付けてください。",
+    "zh": "L 码那捆里混进了 M 码标，换码的时候把线上的码标全部清掉。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (labels must contain all required information, proper placement)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-hangtag-wrong-missing",
+  "cat": "label",
+  "level": "major",
+  "level_note": {
+   "zh": "吊牌缺失、品番/价格/条码错一般 major；条码扫不出、价格错导致店铺无法销售的，有的客户按 critical。",
+   "en": "Missing hangtag or wrong style no./price/barcode is usually major; unscannable barcode or wrong price that blocks retail sale is critical for some buyers.",
+   "ja": "下げ札欠落・品番/価格/JANの誤りは重欠点、JANが読めない・価格違いで店頭販売できない場合は致命欠点の客先も。"
+  },
+  "name": {
+   "zh": "吊牌错 / 缺",
+   "en": "Wrong or missing hangtag",
+   "ja": "下げ札違い・付け忘れ"
+  },
+  "read": {
+   "ja": "さげふだちがい"
+  },
+  "look": {
+   "zh": "没挂吊牌，或吊牌上的品番、颜色、尺码、价格、条码和该件不符。",
+   "en": "No hangtag, or style no., colour, size, price or barcode doesn't match the item.",
+   "ja": "下げ札がない、または品番・色・サイズ・価格・JANが製品と合わない。"
+  },
+  "check": {
+   "zh": "对照订单和吊牌稿逐项核对；用扫码枪扫条码，看读出的品番、色、码是否正确；看挂的位置和方式（枪针、绳）。",
+   "en": "Check each field against the PO and artwork; scan the barcode to confirm style/colour/size; check position and attachment method.",
+   "ja": "発注書と下げ札原稿で項目ごとに照合、スキャナーでJANを読んで品番・色・サイズを確認、付け位置と付け方（タグピン・紐）を確認。"
+  },
+  "cause": {
+   "zh": "吊牌混色混码、印刷厂条码数据错、后道挂牌时拿错。",
+   "en": "Tags mixed by colour/size, wrong barcode data at the printer, wrong tag picked at finishing.",
+   "ja": "色・サイズの混在、印刷所のJANデータ誤り、仕上げで取り違え。"
+  },
+  "node": "packing",
+  "fix": {
+   "zh": "全部翻查换正确吊牌；条码错的重印并逐件扫描确认。枪针只打在洗标或指定位置，避免打穿面料。",
+   "en": "Re-check all and replace tags; reprint wrong barcodes and scan every piece. Shoot tag pins only through the care label or specified spot.",
+   "ja": "全数確認して付け替え、JAN誤りは再印刷して全数スキャン。タグピンは洗濯ネーム等の指定位置だけに打つ。"
+  },
+  "japan": {
+   "zh": "日本零售常用 JAN 码（13 位），吊牌稿一般由客户提供，工厂只按稿挂。",
+   "en": "Japanese retail typically uses 13-digit JAN barcodes; tag artwork is usually supplied by the buyer.",
+   "ja": "日本の小売はJANコード（13桁）が一般的で、下げ札原稿は通常客先支給。"
+  },
+  "pic": "label",
+  "keys": [
+   "吊牌",
+   "条码错",
+   "hangtag",
+   "barcode",
+   "下げ札",
+   "JAN"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员扫码后",
+     "en": "Inspector after scanning",
+     "ja": "検品員がスキャン後"
+    },
+    "who": "inspector",
+    "en": "The JAN code on the hangtag reads size S, but the garment is size M.",
+    "ja": "下げ札のJANを読むとSサイズですが、製品はMサイズです。",
+    "zh": "吊牌条码扫出来是 S 码，衣服是 M 码。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (hangtags with SKU, price, barcodes verified)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-case-mark-wrong",
+  "cat": "label",
+  "level": "major",
+  "level_note": {
+   "zh": "唛头上的品番、色、码、数量、箱号错，会导致收货仓分错货，很多客户按 major 甚至 critical。",
+   "en": "Wrong style, colour, size, quantity or carton no. on the shipping mark causes mis-sorting at the warehouse; many buyers treat it as major or even critical.",
+   "ja": "ケースマークの品番・色・サイズ・入数・箱番号の誤りは倉庫での仕分けミスにつながり、重欠点や致命欠点扱いの客先が多い。"
+  },
+  "name": {
+   "zh": "唛头错",
+   "en": "Wrong shipping mark / case mark",
+   "ja": "ケースマーク違い"
+  },
+  "read": {
+   "ja": "けーすまーくちがい"
+  },
+  "look": {
+   "zh": "外箱唛头上的订单号、品番、色、码、数量、箱号和箱内实物或装箱单不符。",
+   "en": "PO no., style, colour, size, quantity or carton no. on the carton doesn't match contents or packing list.",
+   "ja": "外箱のケースマーク（発注番号・品番・色・サイズ・入数・箱番号）が中身やパッキングリストと違う。"
+  },
+  "check": {
+   "zh": "先对装箱单数总箱数和箱号是否连续；抽箱开箱，数里面件数、对色码，和唛头、装箱单三方一致。",
+   "en": "Reconcile carton count and continuous carton numbers with the packing list; open sample cartons, count and check colour/size against mark and list.",
+   "ja": "パッキングリストと総箱数・箱番号の連番を照合、抜き取りで開梱し入数・色・サイズをマーク・リストと照合。"
+  },
+  "cause": {
+   "zh": "唛头模板没更新、手写唛头写错、装箱时混箱、贴错箱贴。",
+   "en": "Outdated mark template, handwriting error, mixed packing, wrong carton sticker.",
+   "ja": "マークのテンプレート未更新、手書きミス、混載、箱シールの貼り間違い。"
+  },
+  "node": "carton-marking",
+  "fix": {
+   "zh": "贴纸唛头的撕掉重贴；纸箱印刷错的要换箱。出货前重做装箱单并全数对箱。",
+   "en": "Replace sticker marks; cartons with wrong printing must be replaced. Redo the packing list and check all cartons before shipping.",
+   "ja": "シール式は貼り直し、印刷誤りは箱ごと交換。出荷前にパッキングリストを作り直し全箱照合。"
+  },
+  "japan": {
+   "zh": "日本客户常给固定格式的唛头（ケースマーク）和箱贴，有的还要求条码箱贴，要严格按格式。",
+   "en": "Japanese buyers often supply a fixed case-mark format and carton labels, sometimes with barcodes; follow the format exactly.",
+   "ja": "日本の客先は決まったケースマーク書式や箱ラベル（バーコード付きも）を支給することが多く、書式どおりに。"
+  },
+  "pic": "pack",
+  "keys": [
+   "唛头",
+   "箱唛",
+   "shipping mark",
+   "case mark",
+   "ケースマーク",
+   "外箱表示"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员对工厂",
+     "en": "Inspector to factory",
+     "ja": "検品員から工場へ"
+    },
+    "who": "inspector",
+    "en": "Carton 25 says 30 pieces of size L, but there are 30 pieces of size M inside.",
+    "ja": "25番の箱はL30枚と書いてありますが、中はM30枚です。",
+    "zh": "第 25 箱唛头写的是 L 码 30 件，里面装的是 M 码 30 件。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "QIMA – Pre-Shipment Inspection Procedure (export carton markings, carton count)",
+    "url": "https://www.qima.com/blog/quality-control/pre-shipment-inspection-procedure"
+   },
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (packing list vs carton count, numbers, shipping labels)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-assortment-wrong",
+  "cat": "label",
+  "level": "major",
+  "level_note": {
+   "zh": "配比错会让店铺收到的尺码/颜色不对，一般 major；整批配比都按错的走，客户可能拒收或要求重装。",
+   "en": "Wrong ratio sends stores the wrong size/colour mix, usually major; if the whole lot is wrong, the buyer may reject or demand repacking.",
+   "ja": "アソート違いは店舗に届く色・サイズ構成が狂うため一般に重欠点。全体が違えば返品・詰め直し要求もある。"
+  },
+  "name": {
+   "zh": "配比错（混码混色装箱）",
+   "en": "Wrong assortment / ratio",
+   "ja": "アソート違い"
+  },
+  "read": {
+   "ja": "あそーとちがい"
+  },
+  "look": {
+   "zh": "箱里的颜色、尺码件数和订单配比（如 S1:M2:L2:XL1）不一致。",
+   "en": "Colour/size counts in the carton differ from the ordered ratio (e.g. S1:M2:L2:XL1).",
+   "ja": "箱の中の色・サイズ別枚数が発注のアソート（例 S1:M2:L2:XL1）と違う。"
+  },
+  "check": {
+   "zh": "抽箱拆开，按色、码分开数件数，和装箱单、唛头上写的配比核对。",
+   "en": "Open sample cartons, count by colour and size, and compare with the packing list and carton mark.",
+   "ja": "抜き取りで開梱し、色・サイズ別に数えてパッキングリストとケースマークのアソートと照合。"
+  },
+  "cause": {
+   "zh": "装箱工没看配比单、尺码短缺时临时用别的码凑数、装箱单做错。",
+   "en": "Packers ignore the ratio sheet, substitute other sizes when short, wrong packing list.",
+   "ja": "梱包者がアソート表を見ていない、不足サイズを別サイズで補充、パッキングリストの誤り。"
+  },
+  "node": "packing",
+  "fix": {
+   "zh": "全部开箱按正确配比重装，重做装箱单和唛头；尺码短缺要先报客户确认，不能私自换码。",
+   "en": "Open all cartons and repack to the correct ratio, redo packing list and marks; report any shortage to the buyer instead of substituting sizes.",
+   "ja": "全箱開けて正しいアソートで詰め直し、パッキングリストとマークを作り直す。不足は勝手に替えず客先に報告。"
+  },
+  "pic": "pack",
+  "keys": [
+   "配比",
+   "混码装箱",
+   "assortment",
+   "ratio pack",
+   "アソート",
+   "アソート違い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户对工厂",
+     "en": "Buyer to factory",
+     "ja": "客先から工場へ"
+    },
+    "who": "buyer",
+    "en": "The ratio should be S1, M2, L2, XL1 per carton. Some cartons have three Ls and no XL.",
+    "ja": "アソートは1箱 S1・M2・L2・XL1 のはずですが、L3枚でXLなしの箱があります。",
+    "zh": "每箱配比应该是 S1 M2 L2 XL1，有几箱是 3 件 L 没有 XL。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (carton packed as specified, style/shade counts vs packing slip)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "label-polybag-no-warning",
+  "cat": "label",
+  "level": "critical",
+  "level_note": {
+   "zh": "出美国等要求窒息警示语的市场，缺警示语按 critical；对日出货一般看客户指示（警示语、プラマーク、开孔）。",
+   "en": "For markets requiring suffocation warnings (e.g. US retailers), missing warnings are critical; for Japan follow buyer instructions (warning text, Pla mark, vent holes).",
+   "ja": "窒息警告が必要な市場（米国小売など）では欠落は致命欠点。対日は客先指示（注意文・プラマーク・空気穴）に従う。"
+  },
+  "name": {
+   "zh": "胶袋无警示语 / 标识",
+   "en": "Polybag missing suffocation warning",
+   "ja": "個装袋の注意表示なし"
+  },
+  "read": {
+   "ja": "こそうぶくろのちゅういひょうじなし"
+  },
+  "look": {
+   "zh": "单件胶袋上没印窒息警示语，或缺客户要求的回收标识、开孔。",
+   "en": "Individual polybag lacks the suffocation warning, or the required recycling mark or vent holes.",
+   "ja": "個装袋に窒息注意文がない、または指定の識別マーク・空気穴がない。"
+  },
+  "check": {
+   "zh": "开箱抽胶袋，对照客户包装指示看警示语文字、语言、字号、位置，看有没有プラマーク和开孔。",
+   "en": "Pull bags from opened cartons and compare with packing instructions: warning text, language, font size, position, Pla mark, vent holes.",
+   "ja": "開梱して袋を取り出し、包装指示書と注意文の文言・言語・文字サイズ・位置、プラマーク、空気穴を照合。"
+  },
+  "cause": {
+   "zh": "胶袋供应商用了旧版、采购没把包装指示给到供应商、多个客户的胶袋混用。",
+   "en": "Supplier used an old version, packing spec not passed to the bag supplier, bags of different buyers mixed.",
+   "ja": "袋業者が旧版を使用、包装仕様が業者に伝わっていない、他客先の袋と混用。"
+  },
+  "node": "packing",
+  "fix": {
+   "zh": "全部换成正确胶袋重新装袋；来不及重印的，经客户同意可贴警示语贴纸。",
+   "en": "Rebag all pieces in correct bags; if reprinting is too slow, apply warning stickers with buyer approval.",
+   "ja": "正しい袋で全数詰め直し。再印刷が間に合わなければ客先の了承を得て注意シールを貼る。"
+  },
+  "japan": {
+   "zh": "日本的塑料容器包装按资源有效利用促进法要标识别标志（プラマーク）；袋子算不算容器包装要按用途确认。",
+   "en": "In Japan, plastic containers/packaging must bear the Pla identification mark under the Act on Promotion of Effective Utilization of Resources; whether a bag counts as packaging depends on use.",
+   "ja": "日本では資源有効利用促進法によりプラスチック製容器包装に識別表示（プラマーク）が必要。袋が容器包装に該当するかは用途で確認。"
+  },
+  "pic": "pack",
+  "keys": [
+   "胶袋警示语",
+   "窒息警告",
+   "suffocation warning",
+   "polybag",
+   "注意表示",
+   "プラマーク"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员对工厂",
+     "en": "Inspector to factory",
+     "ja": "検品員から工場へ"
+    },
+    "who": "inspector",
+    "en": "These polybags have no suffocation warning. That is a critical defect for this customer.",
+    "ja": "この袋には窒息の注意表示がありません。この客先では致命欠点です。",
+    "zh": "这些胶袋没有窒息警示语，这个客户算致命疵点。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (missing suffocation warning labels as critical example)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   },
+   {
+    "title": "経済産業省 – 容器包装の識別表示 Q&A",
+    "url": "https://www.meti.go.jp/policy/recycle/main/admin_info/law/02/faq/faq1.html"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "safety-broken-needle",
+  "cat": "safety",
+  "level": "critical",
+  "level_note": {
+   "zh": "成衣里有断针或针尖碎片一律 critical，零容忍，没有降级。",
+   "en": "Any broken needle or fragment in a garment is critical with zero tolerance; never downgraded.",
+   "ja": "製品内の折れ針・針先は常に致命欠点、許容ゼロで格下げなし。"
+  },
+  "name": {
+   "zh": "断针 / 金属残留",
+   "en": "Broken needle / metal contamination",
+   "ja": "折れ針混入・金属異物"
+  },
+  "read": {
+   "ja": "おればりこんにゅう"
+  },
+  "look": {
+   "zh": "过检针机报警，或手摸、目视能发现针尖、针段、大头针等金属。",
+   "en": "Needle detector alarms, or a needle tip, needle piece or pin can be felt or seen.",
+   "ja": "検針機が反応、または針先・針の破片・待ち針などを触って・見て発見。"
+  },
+  "check": {
+   "zh": "成衣逐件过检针机（输送带式），报警件隔离，用手持式检针器找出位置取出金属，再过机确认；查断针记录看当天断针是否都找齐。",
+   "en": "Run every garment through a conveyor detector, isolate alarmed pieces, locate and remove metal with a handheld detector, re-scan; check the broken-needle log for fully recovered needles.",
+   "ja": "全数をコンベア式検針機に通し、反応品は隔離、ハンディ検針器で位置を探して除去し再検針。折れ針記録で当日の折れ針が全部回収されているか確認。"
+  },
+  "cause": {
+   "zh": "车缝断针碎片没找齐、手缝针或大头针留在衣服里、断针管理制度没执行。",
+   "en": "Broken needle fragments not fully recovered, hand needles or pins left in garments, needle control procedure not followed.",
+   "ja": "折れ針の破片の回収漏れ、手縫い針・待ち針の置き忘れ、針管理の不徹底。"
+  },
+  "node": "needle-detection",
+  "fix": {
+   "zh": "找到并取出金属后重新过检针机；找不到碎片的那件按规定隔离或销毁。断针要换针登记、把碎片拼齐贴在记录表上，找不齐要把该工位相关半成品全部过机。",
+   "en": "Remove the metal and re-scan; if fragments can't be found, isolate or destroy the piece per procedure. Log each needle change with the fragments taped to the record; if incomplete, scan all related WIP from that station.",
+   "ja": "金属を除去して再検針。破片が見つからない製品は規定に従い隔離・廃棄。針交換は記録し破片を台紙に貼る。揃わない場合はその工程の仕掛品を全部検針。"
+  },
+  "japan": {
+   "zh": "日本有《製造物責任法》（PL 法），产品缺陷造成人身伤害时，制造者及进口商要承担赔偿责任，所以日本客户对检针特别严，常要求「検針済」标识和检针记录。",
+   "en": "Under Japan's Product Liability Act, manufacturers and importers are liable for injury from defective products, so Japanese buyers are strict about needle detection and often require 'needle-checked' marks and records.",
+   "ja": "製造物責任法（PL法）で製造業者・輸入業者等は欠陥による損害の賠償責任を負うため、日本の客先は検針に厳しく「検針済」表示や検針記録を求めることが多い。"
+  },
+  "pic": "metal",
+  "keys": [
+   "断针",
+   "检针",
+   "broken needle",
+   "metal detection",
+   "折れ針",
+   "検針"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "检针工位报警后，组长对员工",
+     "en": "After an alarm at needle detection, leader to operator",
+     "ja": "検針で反応後、班長から作業者へ"
+    },
+    "who": "factory",
+    "en": "Put this piece in the red box. Find the metal with the hand detector before anything else is packed.",
+    "ja": "この1枚は赤い箱へ。他を梱包する前にハンディ検針器で金属を探してください。",
+    "zh": "这件先放红箱，用手持检针器把金属找出来再继续装箱。"
+   },
+   {
+    "scene": {
+     "zh": "日本客户对工厂",
+     "en": "Japanese buyer to factory",
+     "ja": "日本の客先から工場へ"
+    },
+    "who": "buyer",
+    "en": "Please send the needle detection record and broken needle log with the shipment documents.",
+    "ja": "検針記録と折れ針記録を出荷書類と一緒に送ってください。",
+    "zh": "请把检针记录和断针记录跟出货文件一起发过来。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "e-Gov法令検索 – 製造物責任法（平成六年法律第八十五号）",
+    "url": "https://laws.e-gov.go.jp/law/406AC0000000085"
+   },
+   {
+    "title": "消費者庁 – 製造物責任法の概要 Q&A",
+    "url": "https://www.caa.go.jp/policies/policy/consumer_safety/other/pl_qa.html"
+   },
+   {
+    "title": "JETRO – 輸入品の品質欠陥に起因する人的・財的損害が発生した際の製造物責任者",
+    "url": "https://www.jetro.go.jp/world/qa/04A-000917.html"
+   },
+   {
+    "title": "Intertek – Textiles & Apparel Inspection (stray needles left in garment as critical)",
+    "url": "https://www.intertek.com/textiles-apparel/inspection/"
+   },
+   {
+    "title": "Eurofins – Managing sharp objects safety in ready-made garment factories effectively",
+    "url": "https://www.eurofins.com/en/assurance-inspection-services/articles-news/managing-sharp-objects-safety-in-ready-made-garment-factories-effectively/"
+   }
+  ],
+  "unverified": [
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "safety-sharp-object",
+  "cat": "safety",
+  "level": "critical",
+  "level_note": {
+   "zh": "能划伤、扎伤人的尖锐物（大头针、订书钉、刀片、金属件毛刺）一律 critical。",
+   "en": "Anything that can cut or puncture (pins, staples, blades, burrs on metal parts) is critical.",
+   "ja": "切り傷・刺し傷のおそれがある物（待ち針・ホチキス針・刃物・金属部品のバリ）は致命欠点。"
+  },
+  "name": {
+   "zh": "尖锐物 / 尖锐边缘",
+   "en": "Sharp object / sharp edge",
+   "ja": "鋭利物混入・鋭利な縁"
+  },
+  "read": {
+   "ja": "えいりぶつこんにゅう"
+  },
+  "look": {
+   "zh": "衣服或包装里有大头针、订书钉、刀片，或拉链头、撞钉、鸡眼边缘锋利刮手。",
+   "en": "Pins, staples or blades in the garment or packaging, or sharp edges on pullers, rivets, eyelets.",
+   "ja": "製品や包装に待ち針・ホチキス針・刃物、または引手・リベット・ハトメの縁が鋭い。"
+  },
+  "check": {
+   "zh": "用手顺着金属件边缘摸；看胶袋、吊牌、纸板有无订书钉；过检针机。",
+   "en": "Run fingers along metal edges; check bags, tags and boards for staples; pass through the detector.",
+   "ja": "金属部品の縁を指でなぞる、袋・下げ札・台紙のホチキス確認、検針機に通す。"
+  },
+  "cause": {
+   "zh": "包装用订书钉、试衣/整烫用大头针没收回、金属辅料冲压毛刺。",
+   "en": "Staples used in packing, pins from fitting or pressing not collected, stamping burrs on metal trims.",
+   "ja": "梱包でのホチキス使用、仮止めの待ち針の回収漏れ、金属付属のプレスバリ。"
+  },
+  "node": "packing",
+  "fix": {
+   "zh": "取出尖锐物、更换有毛刺的金属件后重新检针；包装区禁止订书钉，大头针、剪刀、刀片定点存放登记。",
+   "en": "Remove sharps, replace burred parts and re-scan; ban staples in packing, keep pins/scissors/blades on registered fixed spots.",
+   "ja": "鋭利物を除去、バリのある部品を交換して再検針。梱包場でのホチキス禁止、待ち針・はさみ・刃物は定位置管理と記録。"
+  },
+  "pic": "metal",
+  "keys": [
+   "尖锐物",
+   "订书钉",
+   "sharp object",
+   "staple",
+   "鋭利物",
+   "ホチキス"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂主管对包装组",
+     "en": "Factory supervisor to packing team",
+     "ja": "工場の管理者から梱包班へ"
+    },
+    "who": "factory",
+    "en": "No staplers in the packing area. Use tape or tag pins only.",
+    "ja": "梱包場ではホチキス禁止です。テープかタグピンだけ使ってください。",
+    "zh": "包装区不准用订书机，只用胶带或枪针。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Global Sources – How to classify defects for garment inspection (sharp object as critical example)",
+    "url": "https://www.globalsources.com/knowledge/how-to-classify-defects-for-garment-inspection/"
+   },
+   {
+    "title": "Eurofins – Managing sharp objects safety in ready-made garment factories effectively",
+    "url": "https://www.eurofins.com/en/assurance-inspection-services/articles-news/managing-sharp-objects-safety-in-ready-made-garment-factories-effectively/"
+   },
+   {
+    "title": "QIMA – Pre-Shipment Inspection Procedure (mechanical tests: sharp edges)",
+    "url": "https://www.qima.com/blog/quality-control/pre-shipment-inspection-procedure"
+   }
+  ],
+  "unverified": [
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "safety-child-drawstring",
+  "cat": "safety",
+  "level": "critical",
+  "level_note": {
+   "zh": "童装领口/帽子带抽绳，或腰/下摆抽绳超长、带绳结/装饰头，按 critical；美国 CPSC 把不符合 ASTM F1816-97 的童装上衣抽绳列为「重大产品危害」（16 CFR 1120）。",
+   "en": "Hood/neck drawstrings on kids' wear, or overlong waist/hem cords with toggles or knots, are critical; in the US, CPSC lists children's upper outerwear drawstrings not conforming to ASTM F1816-97 as a substantial product hazard (16 CFR 1120).",
+   "ja": "子供服のフード・首回りのひも、長すぎる・先端に飾りのある腰・裾ひもは致命欠点。米国CPSCはASTM F1816-97に適合しない子供用上着のひもを重大な製品危害（16 CFR 1120）に指定。"
+  },
+  "name": {
+   "zh": "童装帽绳 / 抽绳不合规",
+   "en": "Non-compliant drawstrings on children's wear",
+   "ja": "子供服のひも（ドローコード）不適合"
+  },
+  "read": {
+   "ja": "こどもふくのひも（どろーこーど）ふてきごう"
+  },
+  "look": {
+   "zh": "童装帽子、领口有能抽拉的绳子；腰部或下摆绳子伸出过长、末端有绳扣或结。",
+   "en": "Kids' hood or neck has a pull cord; waist/hem cord protrudes too long or has toggles/knots at the ends.",
+   "ja": "子供服のフード・首回りに引きひもがある、腰・裾のひもが長く出ている、先端にストッパーや結び目。"
+  },
+  "check": {
+   "zh": "看尺码段是否属于童装；帽子和领口不应有抽绳；腰/下摆绳把衣服撑到最宽量伸出长度，看末端有无绳扣，看绳子中间是否回针固定（防止整根抽出）。",
+   "en": "Confirm the size is in children's range; no cords at hood/neck; for waist/hem, expand the garment fully and measure protrusion, check ends for toggles, and check the cord is bartacked so it can't be pulled out.",
+   "ja": "子供服サイズか確認。フード・首回りにひもがないこと。腰・裾は最大幅に広げて出ている長さを測り、先端の飾り有無、中央の閂止めで抜けないか確認。"
+  },
+  "cause": {
+   "zh": "按成人款设计直接缩码做童装、客户/设计不了解法规、抽绳没回针固定。",
+   "en": "Adult designs scaled down to kids' sizes, unawareness of regulations, cord not bartacked.",
+   "ja": "大人用デザインをそのまま子供サイズに展開、規格への理解不足、ひもの閂止めなし。"
+  },
+  "node": "sampling",
+  "fix": {
+   "zh": "帽子/领口抽绳拆除，改用松紧、四合扣、魔术贴；腰/下摆抽绳剪短、去掉绳扣并在中间回针固定。最好在打样阶段就改掉。",
+   "en": "Remove hood/neck cords and use elastic, snaps or hook-and-loop instead; shorten waist/hem cords, remove toggles and bartack at centre. Best fixed at sampling.",
+   "ja": "フード・首回りのひもは取り外し、ゴム・スナップ・面ファスナーに変更。腰・裾は短くし、ストッパーを外し中央を閂止め。サンプル段階で直すのが最善。"
+  },
+  "japan": {
+   "zh": "日本有 JIS L 4129:2015《子ども用衣料の安全性—子ども用衣料に附属するひもの要求事項》（2015 年 12 月 21 日制定），是自愿性标准，但很多日本零售商、客户把它当采购标准；按头颈部、胸腰部、裾、背面、腕部等部位分别规定。",
+   "en": "Japan's JIS L 4129:2015 (cords and drawstrings on children's clothing, established 21 Dec 2015) is voluntary but widely used by retailers as a purchasing standard; it sets requirements by body area (head/neck, chest/waist, hem, back, arms).",
+   "ja": "JIS L 4129:2015「子ども用衣料の安全性－子ども用衣料に附属するひもの要求事項」（2015年12月21日制定）は任意規格だが、多くの小売・客先が調達基準にしている。頭部及びけい部、胸部及び腰部、裾、背面、腕などの部位別に規定。"
+  },
+  "pic": "child",
+  "keys": [
+   "童装抽绳",
+   "帽绳",
+   "drawstring",
+   "children's cord",
+   "ドローコード",
+   "子供服のひも"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户看童装样衣后",
+     "en": "Japanese buyer after reviewing a kids' sample",
+     "ja": "日本の客先が子供服サンプル確認後"
+    },
+    "who": "buyer",
+    "en": "This is a size 120 hoodie. Please remove the hood drawcord to meet JIS L 4129.",
+    "ja": "120サイズのパーカーなので、JIS L 4129に合わせてフードのドローコードを外してください。",
+    "zh": "这是 120 码的连帽衫，按 JIS L 4129 把帽绳拿掉。"
+   },
+   {
+    "scene": {
+     "zh": "验货员对工厂（美国订单）",
+     "en": "Inspector to factory (US order)",
+     "ja": "検品員から工場へ（米国向け）"
+    },
+    "who": "inspector",
+    "en": "The waist cord sticks out more than 3 inches when fully expanded and has toggles. That fails ASTM F1816.",
+    "ja": "ウエストのひもが最大に広げた時3インチ以上出ていて、ストッパーも付いています。ASTM F1816 不適合です。",
+    "zh": "腰绳撑到最宽时伸出超过 3 英寸，还有绳扣，不符合 ASTM F1816。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "日本規格協会 JIS L 4129:2015 子ども用衣料の安全性－子ども用衣料に附属するひもの要求事項（プレビュー）",
+    "url": "https://webdesk.jsa.or.jp/preview/pre_jis_l_04129_000_000_2015_j_ed10_ch.pdf"
+   },
+   {
+    "title": "Federal Register 2011-17961 – Substantial Product Hazard List: Children's Upper Outerwear With Drawstrings (16 CFR 1120)",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2011-07-19/html/2011-17961.htm"
+   },
+   {
+    "title": "16 CFR 1120.3 – Products deemed to be substantial product hazards (Cornell LII)",
+    "url": "https://www.law.cornell.edu/cfr/text/16/1120.3"
+   },
+   {
+    "title": "CPSC – Drawstrings in Children's Upper Outerwear FAQs",
+    "url": "https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Drawstrings-in-Childrens-Upper-Outerwear/Frequently-Asked-Questions-FAQs"
+   }
+  ],
+  "unverified": [],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "safety-child-small-parts",
+  "cat": "safety",
+  "level": "critical",
+  "level_note": {
+   "zh": "婴幼儿装上的纽扣、四合扣、亮片、水钻等能被拉下且属于小部件的，按 critical；成人装同类问题一般按 major。",
+   "en": "Buttons, snaps, sequins or rhinestones on infant/toddler wear that detach and are small parts are critical; on adult wear similar issues are usually major.",
+   "ja": "乳幼児服でボタン・スナップ・スパンコール・ラインストーンが取れて小部品になる場合は致命欠点、大人服では一般に重欠点。"
+  },
+  "name": {
+   "zh": "童装小部件脱落",
+   "en": "Detachable small parts on children's wear",
+   "ja": "子供服の小部品脱落"
+  },
+  "read": {
+   "ja": "こどもふくのしょうぶひんだつらく"
+  },
+  "look": {
+   "zh": "童装上的纽扣、四合扣、装饰珠、亮片、贴标被拉下来，掉下的小东西可能被孩子吞下。",
+   "en": "Buttons, snaps, beads, sequins or badges on kids' wear come off; small pieces could be swallowed.",
+   "ja": "子供服のボタン・スナップ・ビーズ・スパンコール・ワッペンが取れ、小さな部品を誤飲するおそれ。"
+  },
+  "check": {
+   "zh": "对每种附件做拉力测试（按客户或目标市场标准的力值），看是否脱落或碎成小件；装饰件多的款加做洗后再拉。",
+   "en": "Pull-test each attachment type at the buyer/market force, check for detachment or breakage into small parts; re-test after washing for heavily decorated styles.",
+   "ja": "付属ごとに客先・仕向け地基準の荷重で引張試験、取れる・割れて小部品にならないか確認。装飾が多い品番は洗濯後にも試験。"
+  },
+  "cause": {
+   "zh": "钉扣不牢、打扣压力不当、热转印/胶粘装饰附着力不足、薄面料没加衬。",
+   "en": "Weak button sewing, wrong snap-setting pressure, poor adhesion of heat-transfer/glued decorations, thin fabric without backing.",
+   "ja": "ボタン付けの弱さ、スナップ打ちの圧力不適、熱転写・接着装飾の接着不足、薄地の芯なし。"
+  },
+  "node": "buttonhole",
+  "fix": {
+   "zh": "加固或重新钉打并补衬；粘不牢的装饰改为缝钉或取消；婴童款设计阶段就尽量少用小部件。整改后重新拉力测试并留记录。",
+   "en": "Reinforce or reattach with backing; replace glued decorations with sewn ones or remove; minimise small parts at design stage for babies. Re-test and keep records.",
+   "ja": "補強または付け直し・芯補強。接着装飾は縫い付けに変更か廃止。乳幼児品は設計段階で小部品を減らす。是正後に再試験し記録。"
+  },
+  "pic": "child",
+  "keys": [
+   "小部件",
+   "纽扣脱落",
+   "small parts",
+   "choking hazard",
+   "小部品",
+   "誤飲"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "检测报告出来后，客户对工厂",
+     "en": "Buyer to factory after test report",
+     "ja": "試験報告後、客先から工場へ"
+    },
+    "who": "buyer",
+    "en": "The snaps on the baby romper came off at 50 N. Please reinforce them and retest before shipment.",
+    "ja": "ベビーロンパースのスナップが50Nで外れました。補強して出荷前に再試験してください。",
+    "zh": "婴儿连体衣的四合扣 50 牛就拉掉了，请加固并在出货前重新测试。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Intertek – EU/UK Security of Attachments for Children's Clothing Safety Published (EN 17394 series)",
+    "url": "https://www.intertek.com/products-retail/insight-bulletins/2021/eu-uk-security-of-attachments-for-childrens-clothing-safety-published/"
+   },
+   {
+    "title": "Eurofins – Newsflash Europe: 'Small parts' testing on children's garments",
+    "url": "https://eurofins.com/consumer-product-testing/media-centre/news/newsflash-europe-small-parts-testing-on-children-s-garments"
+   }
+  ],
+  "unverified": [
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ }
+]

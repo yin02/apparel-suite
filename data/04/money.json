@@ -1,0 +1,1282 @@
+{
+ "payments": [
+  {
+   "id": "tt-advance",
+   "name": {
+    "zh": "前 T/T（全额预付电汇）",
+    "en": "T/T in advance (100% prepayment)",
+    "ja": "前払い送金（T/T 全額前払い）"
+   },
+   "code": "T/T in advance",
+   "how": {
+    "zh": "买方先把 100% 货款电汇到你公司外币账户 → 你收到银行入账通知再排产/发货 → 货出后把提单正本寄给买方或直接电放。不经银行审单，凭你自己的发票和收款记录。",
+    "en": "Buyer wires 100% to your foreign-currency account first → you start production/ship only after the bank credit advice → after shipment you courier the original B/L or telex-release. No bank document check; your own invoice and the credit record are the evidence.",
+    "ja": "買い手が代金 100% を先に電信送金 → 着金通知を確認してから生産・出荷 → 出荷後に B/L 原本を送付またはサレンダー。銀行の書類審査はなく、インボイスと着金記録が根拠。"
+   },
+   "risk_seller": 1,
+   "risk_buyer": 5,
+   "cost": {
+    "zh": "只有汇款手续费：买方那头付汇出费，你这头银行收汇入费。例：三菱日联银行（中国）价目表，汇入电汇按金额 0.125%（最低 20 美元、最高 200 美元）；各行不同，以开户行价目表为准。",
+    "en": "Only remittance fees: buyer pays outward fees, your bank charges an inward fee. Example: MUFG Bank (China) tariff, inward T/T 0.125% of amount (min USD 20, max USD 200); varies by bank, check your own bank's tariff.",
+    "ja": "送金手数料のみ。買い手側が仕向送金手数料、受取側が被仕向手数料。例：三菱UFJ銀行（中国）の料金表で被仕向電信送金は金額の 0.125%（最低 20 米ドル・最高 200 米ドル）。銀行により異なる。"
+   },
+   "when": {
+    "zh": "样品单、小单（几百件）、第一次合作的新客户、网上来的散客。日本商社大货一般不接受全额预付，别指望；样衣费、打样费可以要求前 T/T。",
+    "en": "Sample orders, small lots (a few hundred pcs), first-time or online buyers. Japanese trading houses rarely accept full prepayment for bulk; but sample and development charges can be prepaid.",
+    "ja": "サンプル、小ロット（数百枚）、初取引・ネット経由の新規客。日本の商社は本生産で全額前払いをまず受けない。サンプル代・開発費は前払いを求めてよい。"
+   },
+   "watch": [
+    {
+     "zh": "以银行「入账」为准，不认买方发来的汇款水单截图（MT103 截图可以伪造或付了又撤）。",
+     "en": "Go by the actual bank credit, not a remittance slip screenshot from the buyer (an MT103 screenshot can be faked or recalled).",
+     "ja": "着金の確認は銀行の入金記帳で。買い手の送金控え（MT103）の画像だけで出荷しない。"
+    },
+    {
+     "zh": "中间行会扣费，到账可能比发票少 15–50 美元；合同写清「银行费用各自承担 / OUR」，否则差额谁补先说好。",
+     "en": "Intermediary banks deduct fees, so you may receive USD 15–50 less; state 'each party bears its own bank charges' or 'OUR' in the contract.",
+     "ja": "中継銀行手数料で着金額が目減りすることがある。契約で「銀行手数料は各自負担」または OUR 扱いを明記。"
+    },
+    {
+     "zh": "收到「我们换了收款账户」的邮件，先电话核实再改，详细见 20 号 app。",
+     "en": "If you get an email saying 'our bank account has changed', verify by phone before acting — see app 20.",
+     "ja": "「振込口座が変わった」メールは必ず電話で確認。詳しくは 20 番アプリ。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "新客户打样单要求预付",
+     "en": "Asking a new buyer to prepay a sample order",
+     "ja": "新規客のサンプル注文で前払いを依頼"
+    },
+    "who": "factory",
+    "en": "For the first order we need 100% T/T in advance. We'll start cutting as soon as the payment reaches our account.",
+    "ja": "初回のご注文は全額前払い（T/T）でお願いしております。着金を確認次第、裁断に入ります。",
+    "zh": "第一单需要 100% 前 T/T，款一到账我们就开裁。"
+   },
+   "sources": [
+    {
+     "title": "JETRO 国内取引との違い その5（前払い・後払い・信用状のリスク）",
+     "url": "https://www.jetro.go.jp/theme/export/basic/info/detail04.html"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（汇入汇款 0.125%，最低 20 / 最高 200 美元）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "watch[1] 里「中间行扣 15–50 美元」是行业经验值，未找到官方出处",
+    "when 里「日本商社大货一般不接受全额预付」为行业经验，未找到公开统计"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "tt-deposit",
+   "name": {
+    "zh": "T/T 30/70（定金 + 见提单副本付尾款）",
+    "en": "T/T 30% deposit, 70% against B/L copy",
+    "ja": "T/T 30% 前金・70% B/L コピー受領後払い"
+   },
+   "code": "T/T 30/70",
+   "how": {
+    "zh": "下单后买方先付 30% 定金 → 你买面料开裁 → 出货后把提单副本（扫描件）发给买方 → 买方付 70% 尾款 → 你收齐款再寄正本提单或电放。正本提单在你手里，就是货权在你手里。",
+    "en": "After PO the buyer pays 30% deposit → you buy fabric and cut → after shipment you email a B/L copy → buyer pays the 70% balance → only then you send the original B/L or telex-release. Holding the original B/L means you still control the goods.",
+    "ja": "発注後に前金 30% → 生地手配・裁断 → 出荷後に B/L コピーを送付 → 残金 70% 入金 → 入金確認後に B/L 原本送付またはサレンダー。原本を持っている限り貨物の支配権は売り手側。"
+   },
+   "risk_seller": 2,
+   "risk_buyer": 3,
+   "cost": {
+    "zh": "两笔汇款手续费（定金一笔、尾款一笔），每笔按开户行汇入费收；例：三菱日联银行（中国）汇入 0.125%，最低 20 / 最高 200 美元。",
+    "en": "Two remittance fees (deposit + balance), each charged at your bank's inward rate; e.g. MUFG Bank (China) inward 0.125%, min USD 20 / max USD 200.",
+    "ja": "送金 2 回分（前金・残金）の被仕向手数料。例：三菱UFJ銀行（中国）0.125%、最低 20・最高 200 米ドル。"
+   },
+   "when": {
+    "zh": "最常见的中小单条件；欧美中小品牌、电商客户常用。30% 至少要盖住面辅料成本，面料贵的单可以谈 40/60、50/50。",
+    "en": "The most common terms for small and mid orders, used by small EU/US brands and e-commerce buyers. The deposit should at least cover fabric and trims; for costly fabric ask 40/60 or 50/50.",
+    "ja": "中小ロットで最も一般的。欧米の中小ブランドや EC 客がよく使う。前金で生地・副資材代を賄えるように。生地が高い場合は 40/60、50/50 を交渉。"
+   },
+   "watch": [
+    {
+     "zh": "千万别在尾款到账前电放或寄正本提单；买方拿到货权后不付尾款，你只剩 30%。",
+     "en": "Never telex-release or send the original B/L before the balance is credited; if the buyer gets the goods first, you may end up with only the 30%.",
+     "ja": "残金着金前にサレンダーや原本送付をしない。先に貨物を渡すと前金 30% しか残らない恐れ。"
+    },
+    {
+     "zh": "海运短航线（上海→日本几天就到）货比单先到，买方会催电放；尾款不到就让货在码头等，滞港费合同里写由买方承担。",
+     "en": "On short routes (Shanghai–Japan takes days) the cargo arrives before payment and the buyer pushes for release; let the cargo wait and state in the contract that demurrage is on the buyer.",
+     "ja": "近距離航路（上海–日本は数日）は貨物が先に着き、買い手がサレンダーを急かす。残金未着なら貨物は港で待機、デマレージは買い手負担と契約に明記。"
+    },
+    {
+     "zh": "货若用 FOB、买方指定货代，有的货代会无单放货；尽量选信誉好的船公司正本提单，或改用你自己订舱。",
+     "en": "Under FOB with a buyer-nominated forwarder, some forwarders release cargo without the original B/L; use reputable carrier B/Ls or book the shipment yourself.",
+     "ja": "FOB で買い手指定フォワーダーの場合、B/L なしで貨物を渡されることがある。信頼できる船社 B/L を使うか自社で手配。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "买方要求先电放再付尾款",
+     "en": "Buyer asks for telex release before paying the balance",
+     "ja": "買い手が残金前にサレンダーを要求"
+    },
+    "who": "factory",
+    "en": "As agreed, the 70% balance is due against the B/L copy. We'll telex-release the B/L as soon as the balance is in our account.",
+    "ja": "お約束どおり、残金 70% は B/L コピーと引き換えでお願いします。着金を確認次第、サレンダー手配いたします。",
+    "zh": "按约定 70% 尾款见提单副本付，款一到我们马上电放。"
+   },
+   "sources": [
+    {
+     "title": "JETRO 国内取引との違い その5（前払い・後払いのリスク）",
+     "url": "https://www.jetro.go.jp/theme/export/basic/info/detail04.html"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "30/70 是最常见条件、40/60 50/50 的说法为行业惯例，未找到官方统计",
+    "watch[2] FOB 指定货代无单放货属行业常见风险提示，未找到官方出处"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "lc-sight",
+   "name": {
+    "zh": "即期信用证（L/C at sight）",
+    "en": "Sight letter of credit (L/C at sight)",
+    "ja": "一覧払い信用状（L/C at sight）"
+   },
+   "code": "L/C at sight",
+   "how": {
+    "zh": "买方让他的银行（开证行）开出信用证 → 你这边银行通知你 → 你按信用证要求出货、备齐单据（发票、装箱单、提单、产地证等）交给银行 → 开证行审单相符就付款。银行只看单据，不看货。按 UCP600：信用证即使没写也视为不可撤销（第 3 条）；银行审单最多 5 个银行工作日（第 14 条 b）；正本运输单据须在装运日后 21 个日历日内、且不晚于信用证有效期交单（第 14 条 c）。",
+    "en": "Buyer's bank (issuing bank) opens the L/C → your bank advises it → you ship and present the documents the L/C calls for (invoice, packing list, B/L, C/O…) → if the documents comply, the issuing bank pays. Banks deal with documents, not goods. Under UCP 600: a credit is irrevocable even without saying so (Art. 3); banks have max 5 banking days to examine (Art. 14(b)); original transport documents must be presented within 21 calendar days after shipment and before expiry (Art. 14(c)).",
+    "ja": "買い手の銀行（発行銀行）が信用状を発行 → 通知銀行経由で受領 → 条件どおり出荷し、インボイス・パッキングリスト・B/L・原産地証明などを銀行に呈示 → 書類が一致すれば発行銀行が支払う。銀行は書類のみを扱う。UCP600：記載がなくても取消不能（第3条）、審査は最大5銀行営業日（第14条b）、運送書類原本は船積後21暦日以内かつ有効期限内に呈示（第14条c）。"
+   },
+   "risk_seller": 2,
+   "risk_buyer": 2,
+   "cost": {
+    "zh": "卖方这头：通知费、审单/交单费、电报邮寄费。例：三菱日联银行（中国）价目表，信用证正本通知按金额 0.10%（最低 24、最高 200 美元），信用证项下托收手续费 0.125% + 无兑换手续费 0.125%（最低 20 美元），押汇/议付 0.15%，寄单邮费到日本 23 美元。不符点还会被开证行扣不符点费。各行不同，以开户行为准。",
+    "en": "Seller side: advising fee, document handling/negotiation, courier and SWIFT. E.g. MUFG Bank (China) tariff: L/C advising 0.10% (min USD 24, max USD 200), collection under L/C 0.125% + 0.125% in-lieu-of-exchange (min USD 20), negotiation 0.15%, courier to Japan USD 23. Issuing banks also deduct a discrepancy fee. Check your own bank.",
+    "ja": "売り手側：通知手数料、書類取扱・買取手数料、郵送・電信料。例：三菱UFJ銀行（中国）料金表で通知 0.10%（最低 24・最高 200 米ドル）、信用状取立 0.125%＋為替なし手数料 0.125%（最低 20 米ドル）、買取 0.15%、日本向け郵送 23 米ドル。ディスクレ料も差し引かれる。"
+   },
+   "when": {
+    "zh": "新客户、大单、买方所在国风险高、或买方现金流紧但信用好的时候。对日本老商社的大货少见（多用 T/T 后付），但新开发的日本中小进口商、中东和南美客户常用。",
+    "en": "New buyers, large orders, higher-risk countries, or creditworthy buyers short on cash. Rare with long-standing Japanese trading houses (mostly T/T after shipment), but used by new Japanese importers and buyers in the Middle East and Latin America.",
+    "ja": "新規客、大口、カントリーリスクが高い国、資金繰りの厳しい買い手。長年取引の日本商社では少ない（主に後払い T/T）が、新規の日本中小輸入者や中東・中南米では使われる。"
+   },
+   "watch": [
+    {
+     "zh": "收到信用证当天逐条核对：最迟装运日、有效期、交单期、溢短装、产地证要求、单据份数。做不到的条款立刻要求改证，别出了货再说。",
+     "en": "Check every clause the day you receive the L/C: latest shipment date, expiry, presentation period, tolerance, C/O type, number of copies. Ask for an amendment right away for anything you can't meet.",
+     "ja": "受領当日に全条項を確認：最終船積日、有効期限、呈示期間、過不足許容、原産地証明の種類、通数。対応できない条件は出荷前にアメンドを依頼。"
+    },
+    {
+     "zh": "不符点（拼写、日期、金额对不上）会让「银行保证付款」变成「看买方愿不愿付」。数量写「约」才有 ±10%；散货数量 UCP600 第 30 条给 ±5%，但服装按件计数通常不适用。",
+     "en": "Discrepancies (spelling, dates, amounts) turn 'bank guarantee' into 'buyer's goodwill'. 'About' allows ±10%; UCP 600 Art. 30(b) gives ±5% on quantity, but not when quantity is stated in packing units or individual items — garments in pieces usually don't get it.",
+     "ja": "ディスクレ（綴り・日付・金額の不一致）があると銀行保証が買い手の任意に変わる。「約」なら ±10%。第30条bの数量 ±5% は個数表示の場合は適用されず、枚数単位の衣料では通常使えない。"
+    },
+    {
+     "zh": "软条款要拒：如「货物须经买方代表检验签字的检验证书」——签不签字由买方说了算，等于没保证。",
+     "en": "Reject soft clauses such as 'inspection certificate signed by the applicant's representative' — the buyer controls the signature, so the guarantee is hollow.",
+     "ja": "「買い手代表者署名の検査証明書」のようなソフトクローズは拒否。署名するかは買い手次第で、保証にならない。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "收到信用证后要求改证",
+     "en": "Asking for an L/C amendment",
+     "ja": "信用状のアメンドを依頼"
+    },
+    "who": "factory",
+    "en": "We've checked the L/C. Please amend the latest shipment date to March 20 and allow partial shipments; otherwise we can't present compliant documents.",
+    "ja": "信用状を確認しました。最終船積日を3月20日に変更し、分割船積を許可するようアメンドをお願いします。このままでは書類が一致しません。",
+    "zh": "信用证看过了，请把最迟装运日改到 3 月 20 日并允许分批装运，不然我们交不了相符单据。"
+   },
+   "sources": [
+    {
+     "title": "ICC UCP 600 全文 PDF（第 3、14、30 条，课程资料转载）",
+     "url": "https://eclass-b.uoa.gr/modules/document/file.php/LAW1023/UCP%20600.pdf"
+    },
+    {
+     "title": "ICC Digital Library · UCP 600 Rules",
+     "url": "https://library.iccwbo.org/content/tfb/RULES/tfb-ucp600-rules.htm"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（信用证通知、托收、议付费率）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    },
+    {
+     "title": "JETRO 国内取引との違い その5（信用状で前払い・後払い双方のリスクを回避）",
+     "url": "https://www.jetro.go.jp/theme/export/basic/info/detail04.html"
+    }
+   ],
+   "unverified": [
+    "when 里「日本老商社大货少用 L/C、中东南美常用」为行业经验，未找到公开统计",
+    "MUFG 价目表多数条目生效日期为 2017-11-1，现行费率以开户行最新价目表为准"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "lc-usance",
+   "name": {
+    "zh": "远期信用证（L/C 90 天等）",
+    "en": "Usance L/C (e.g. 90 days after B/L date)",
+    "ja": "期限付き信用状（ユーザンス L/C、B/L 日付後 90 日など）"
+   },
+   "code": "Usance L/C",
+   "how": {
+    "zh": "流程和即期证一样交单，但开证行审单相符后不是马上付，而是承兑汇票或承诺延期付款，到期日（如提单日后 90 天）才付。UCP600 第 6 条 b：信用证必须写明是即期付款、延期付款、承兑还是议付。急用钱可以拿承兑后的远期证去银行贴现/押汇，提前拿钱，付贴息。",
+    "en": "Same presentation as a sight L/C, but after finding the documents compliant the issuing bank accepts a draft or incurs a deferred-payment undertaking and pays at maturity (e.g. 90 days after B/L). UCP 600 Art. 6(b): the credit must state sight payment, deferred payment, acceptance or negotiation. If you need cash, discount the accepted usance L/C at your bank and pay interest.",
+    "ja": "呈示手順は一覧払いと同じだが、書類一致後に発行銀行が手形引受または後日払約束をし、満期（B/L 日付後 90 日など）に支払う。UCP600 第6条b：一覧払い・後日払い・引受・買取のいずれかを明記。資金が必要なら引受済みの期限付き L/C を銀行で割引（金利負担）。"
+   },
+   "risk_seller": 2,
+   "risk_buyer": 2,
+   "cost": {
+    "zh": "即期证的全部费用 + 承兑费（多由开证行收、看证上写谁承担）+ 你如果要提前拿钱的贴息（按天数和银行报价）。例：三菱日联银行（中国）信用证项下押汇议付费 0.15%，利息另计。",
+    "en": "All sight-L/C fees + acceptance commission (by the issuing bank, borne per L/C terms) + discount interest if you cash it early. E.g. MUFG Bank (China) negotiation under L/C 0.15%, interest extra.",
+    "ja": "一覧払いの費用＋引受手数料（負担者は L/C 記載による）＋早期資金化する場合の割引料。例：三菱UFJ銀行（中国）信用状買取 0.15%、金利別。"
+   },
+   "when": {
+    "zh": "买方要账期、但你又想要银行保证的时候。JETRO 给日本出口商的建议里也举了「提单日后 90 天的远期信用证」作为从赊销改成有保障收款的例子。报价时把 90 天资金成本算进单价。",
+    "en": "When the buyer wants credit terms but you want a bank undertaking. JETRO's advice to Japanese exporters cites a '90 days after shipment usance L/C' as a safer replacement for open-account remittance. Build the 90-day finance cost into your price.",
+    "ja": "買い手が支払猶予を求めるが銀行保証も欲しい場合。JETRO も後払い送金からの切替例として「船積後 90 日のユーザンス付 L/C」を挙げている。90 日分の金利を単価に織り込む。"
+   },
+   "watch": [
+    {
+     "zh": "远期证的风险落在开证行信用上：小银行、高风险国家的证，可以要求加保兑（另付保兑费，价格与银行协商）或投保中信保。",
+     "en": "The risk sits on the issuing bank: for small banks or high-risk countries ask for confirmation (fee negotiated with the bank) or insure with Sinosure.",
+     "ja": "リスクは発行銀行の信用にかかる。小規模銀行や高リスク国ならコンファーム（料率は銀行と協議）か中国信保の付保を。"
+    },
+    {
+     "zh": "不符点在远期证里更伤：买方会借不符点压价或拖着不承兑，单据一次做对。",
+     "en": "Discrepancies hurt more on usance: buyers use them to demand discounts or delay acceptance. Get the documents right the first time.",
+     "ja": "期限付きではディスクレが値引き要求や引受遅延の口実になりやすい。書類は一発で正確に。"
+    },
+    {
+     "zh": "「假远期」（买方付利息、你即期拿钱）证上会写 usance interest borne by applicant，看清楚是谁出利息。",
+     "en": "In an 'usance payable at sight' L/C the wording says usance interest is borne by the applicant — check who pays the interest.",
+     "ja": "「ユーザンス金利は申請人負担」と書かれた L/C（実質一覧払い）もある。金利負担者を確認。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "买方要 90 天账期",
+     "en": "Buyer asks for 90-day terms",
+     "ja": "買い手が 90 日の支払猶予を要求"
+    },
+    "who": "factory",
+    "en": "We can accept 90 days, but only under a usance L/C issued by a first-class bank. The interest cost is included in the new price.",
+    "ja": "90 日サイトは可能ですが、一流銀行発行のユーザンス L/C に限らせてください。金利分は新しい単価に含めています。",
+    "zh": "90 天可以，但要一流银行开的远期信用证，利息已经算进新单价里了。"
+   },
+   "sources": [
+    {
+     "title": "ICC UCP 600 全文 PDF（第 6 条 b 等，课程资料转载）",
+     "url": "https://eclass-b.uoa.gr/modules/document/file.php/LAW1023/UCP%20600.pdf"
+    },
+    {
+     "title": "JETRO 輸出債権の保全策：日本（ユーザンス付 L/C・D/P・D/A・貿易保険）",
+     "url": "https://www.jetro.go.jp/world/qa/04J-090502.html"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（信用证保兑按协商、议付 0.15%）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "watch[2]「假远期」证条款写法为银行实务常见表述，未找到官方出处"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "dp",
+   "name": {
+    "zh": "付款交单 D/P（跟单托收）",
+    "en": "Documents against Payment (D/P collection)",
+    "ja": "支払渡し D/P（荷為替手形の取立）"
+   },
+   "code": "D/P",
+   "how": {
+    "zh": "你出货后把全套单据（提单正本、发票、装箱单、汇票）交给你的银行（托收行）→ 寄到买方所在地的代收行 → 买方付了款，代收行才把单据给他，他才能提货。按 ICC URC522 办，银行只是代办传递，不保证买方一定付款。",
+    "en": "After shipment you hand the full set (original B/L, invoice, packing list, draft) to your bank (remitting bank) → sent to the collecting bank in the buyer's country → the buyer gets the documents, and so the cargo, only after paying. Governed by ICC URC 522; banks only handle the documents and do not guarantee payment.",
+    "ja": "出荷後、船積書類一式（B/L 原本・インボイス・パッキングリスト・為替手形）を仕向銀行に渡す → 買い手国の取立銀行へ送付 → 買い手が支払って初めて書類（＝貨物）を受け取れる。ICC URC522 に準拠。銀行は書類を取り次ぐだけで支払いは保証しない。"
+   },
+   "risk_seller": 3,
+   "risk_buyer": 2,
+   "cost": {
+    "zh": "托收手续费 + 邮寄费 + 代收行费用（合同写由买方承担）。例：三菱日联银行（中国）非信用证项下托收 0.125% + 无兑换手续费 0.125%（最低 20 美元），寄单到日本邮费 23 美元，SWIFT 电报 22 美元。比信用证便宜，但没有银行保证。",
+    "en": "Collection commission + courier + collecting bank charges (put on the buyer in the contract). E.g. MUFG Bank (China): non-L/C collection 0.125% + 0.125% in lieu of exchange (min USD 20), courier to Japan USD 23, SWIFT USD 22. Cheaper than an L/C but no bank guarantee.",
+    "ja": "取立手数料＋郵送料＋取立銀行手数料（契約で買い手負担に）。例：三菱UFJ銀行（中国）信用状なし取立 0.125%＋為替なし手数料 0.125%（最低 20 米ドル）、日本向け郵送 23 米ドル、SWIFT 22 米ドル。L/C より安いが銀行保証なし。"
+   },
+   "when": {
+    "zh": "合作过几单、信用还行，但还不敢放赊销的买方；或买方不肯开信用证时的折中。JETRO 也把 D/P、D/A 作为信用证开不出来时的替代办法，并建议配出口信用保险。",
+    "en": "Buyers with a few orders of history whom you don't yet trust with open account, or a compromise when they won't open an L/C. JETRO also lists D/P and D/A as alternatives when an L/C is hard to get, with export credit insurance.",
+    "ja": "数回取引実績はあるが後払いには不安な買い手、または L/C を開設しない場合の折衷案。JETRO も L/C が難しいときの代替として D/P・D/A と保険付保を挙げている。"
+   },
+   "watch": [
+    {
+     "zh": "买方不付款也不赎单时，货会压在目的港，你要付滞港费、退运费或低价转卖；服装季节性强，压一个月就贬值。",
+     "en": "If the buyer neither pays nor takes up the documents, the cargo sits at destination: demurrage, return freight or a fire sale. Seasonal garments lose value fast.",
+     "ja": "買い手が支払わず書類も引き取らない場合、貨物は仕向港に滞留。デマレージ、返送費、投げ売り。季節品の衣料はすぐ価値が落ちる。"
+    },
+    {
+     "zh": "提单收货人写「TO ORDER」或代收行，别直接写买方名字，否则有的港口买方不拿正本也能提货。",
+     "en": "Consign the B/L 'TO ORDER' or to the collecting bank, not straight to the buyer, or in some ports the buyer can take delivery without the original.",
+     "ja": "B/L の荷受人は TO ORDER か取立銀行に。買い手を直接記載すると、港によっては原本なしで引き取られる恐れ。"
+    },
+    {
+     "zh": "上海→日本这种短航线，货早到、单晚到，买方会要你电放——电放了等于放弃 D/P 保障。",
+     "en": "On short routes like Shanghai–Japan the cargo beats the documents and the buyer will ask for telex release — releasing means giving up the D/P protection.",
+     "ja": "上海–日本のような近距離では書類より貨物が先に着き、サレンダーを求められる。応じれば D/P の保全は失われる。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "向银行说明托收条件",
+     "en": "Telling the bank the collection terms",
+     "ja": "銀行に取立条件を指示"
+    },
+    "who": "bank",
+    "en": "Please send this collection on D/P terms. All collecting bank charges are for the drawee's account, and do not waive them.",
+    "ja": "本件は D/P 条件で取立をお願いします。取立銀行の手数料はすべて支払人負担で、免除不可としてください。",
+    "zh": "这票请按 D/P 托收，代收行费用全部由付款人承担，不得放弃。"
+   },
+   "sources": [
+    {
+     "title": "ICC Digital Library · URC 522 Rules",
+     "url": "https://library.iccwbo.org/content/tfb/RULES/tfb-urc522-rules.htm"
+    },
+    {
+     "title": "JETRO 輸出債権の保全策：日本（L/C 困難時は D/P・D/A＋輸出手形保険）",
+     "url": "https://www.jetro.go.jp/world/qa/04J-090502.html"
+    },
+    {
+     "title": "JETRO 大分 貿易実務 輸出取引の仕組み（19）代金決済（D/P・D/A は支払保証のない取立扱い）",
+     "url": "https://www.jetro.go.jp/ext_images/jetro/japan/oita/magazine/145/trade_y.pdf"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（托收、邮费、电报费）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "URC522 条文本身在 ICC 数字图书馆需登录，未能逐条核对原文；「银行不保证付款」依据 JETRO 资料",
+    "watch[1] 提单直接写买方时部分港口可无单提货，为行业风险提示，未找到官方出处"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "da",
+   "name": {
+    "zh": "承兑交单 D/A（远期托收）",
+    "en": "Documents against Acceptance (D/A collection)",
+    "ja": "引受渡し D/A（期限付き手形の取立）"
+   },
+   "code": "D/A",
+   "how": {
+    "zh": "跟 D/P 一样走银行托收，但买方只要在远期汇票上签字承兑（答应 60/90 天后付），代收行就把单据给他，他先提货卖货，到期再付。你手里只剩一张买方承兑的汇票。URC522 第 7 条要求：远期汇票的托收指示必须写明是 D/A 还是 D/P。",
+    "en": "Bank collection like D/P, but the buyer only signs (accepts) a time draft promising to pay in 60/90 days, gets the documents, takes and sells the goods, and pays at maturity. All you hold is the accepted draft. URC 522 Art. 7: a collection with a time draft must state whether documents go against acceptance or payment.",
+    "ja": "D/P と同じく銀行取立だが、買い手は期限付き手形を引き受ける（60/90 日後払いを約束する）だけで書類を受け取り、先に貨物を引き取って販売、満期に支払う。手元に残るのは引受済み手形だけ。URC522 第7条：期限付き手形の取立指図には D/A か D/P かを明記。"
+   },
+   "risk_seller": 4,
+   "risk_buyer": 1,
+   "cost": {
+    "zh": "和 D/P 差不多（托收费 + 邮费 + 电报费），多一项承兑后到期提示的费用；想提前拿钱做托收押汇，例：三菱日联银行（中国）托收项下押汇议付费 0.20%，利息另计。最大的成本是坏账风险——建议配中信保。",
+    "en": "Roughly D/P costs (collection, courier, SWIFT) plus maturity presentation; to get cash early, e.g. MUFG Bank (China) negotiation under collection 0.20% plus interest. The real cost is bad-debt risk — pair it with Sinosure cover.",
+    "ja": "D/P とほぼ同じ（取立・郵送・電信料）。早期資金化する場合、例：三菱UFJ銀行（中国）取立手形買取 0.20%＋金利。最大のコストは貸倒れリスクで、中国信保との併用を推奨。"
+   },
+   "when": {
+    "zh": "只给合作多年、付款记录好的老客户，或已经在中信保拿到买方信用限额的客户；金额控制在限额内。",
+    "en": "Only for long-standing buyers with a clean payment record, or buyers with a Sinosure credit limit; keep exposure within the limit.",
+    "ja": "長年の取引で支払実績のよい買い手、または中国信保で与信枠を取得した買い手のみ。枠内に金額を抑える。"
+   },
+   "watch": [
+    {
+     "zh": "承兑后不付款，货早就被卖掉了，只能凭汇票去对方国家打官司，成本高；所以 D/A 风险接近赊销。",
+     "en": "If the buyer accepts but doesn't pay, the goods are long gone; you can only sue on the draft abroad at high cost. D/A risk is close to open account.",
+     "ja": "引受後に不払いでも貨物は既に売却済み。現地で手形訴訟をするしかなく高コスト。リスクは後払い送金に近い。"
+    },
+    {
+     "zh": "托收指示上 D/A 和 D/P 一定写清楚；写成远期汇票 + D/P 的组合，URC522 也不鼓励，容易扯皮。",
+     "en": "State D/A or D/P clearly in the collection instruction; URC 522 discourages a time draft combined with D/P, which causes disputes.",
+     "ja": "取立指図に D/A か D/P かを明記。期限付き手形＋D/P の組合せは URC522 でも推奨されず、紛争の元。"
+    },
+    {
+     "zh": "中信保要在出货后规定时间内申报，逾期申报可能不赔，保单条款看清楚。",
+     "en": "Sinosure requires declaring each shipment within a set period; late declarations may not be covered — read the policy.",
+     "ja": "中国信保では出荷後の所定期間内に申告が必要。遅れると補償されない場合があるので約款を確認。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "老客户要求从 D/P 改成 D/A",
+     "en": "Regular buyer asks to switch from D/P to D/A",
+     "ja": "既存客が D/P から D/A への変更を希望"
+    },
+    "who": "buyer",
+    "en": "Could we move to D/A 60 days from the next order? It would really help our cash flow.",
+    "ja": "次回発注から D/A 60 日に変更していただけませんか。資金繰りがかなり楽になります。",
+    "zh": "下一单开始能改成 D/A 60 天吗？对我们资金周转帮助很大。"
+   },
+   "sources": [
+    {
+     "title": "ICC Digital Library · URC 522 Rules",
+     "url": "https://library.iccwbo.org/content/tfb/RULES/tfb-urc522-rules.htm"
+    },
+    {
+     "title": "JETRO 大分 貿易実務 輸出取引の仕組み（19）代金決済",
+     "url": "https://www.jetro.go.jp/ext_images/jetro/japan/oita/magazine/145/trade_y.pdf"
+    },
+    {
+     "title": "中国信保 短期出口贸易险简介（商业风险含拒绝承兑、拖欠）",
+     "url": "https://www.sinosure.com.cn/ywjs/myxcp/dqckxybx/dqckxybxjj/index.shtml"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（托收项下押汇 0.20%）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "URC522 第 7 条内容来自搜索结果中的第三方转述，ICC 原文需登录未能直接核对",
+    "watch[2] 中信保出货申报期限按具体保单，本条未核到具体天数"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "oa",
+   "name": {
+    "zh": "O/A 赊销（出货后 T/T，含日本「月末締め翌月末払い」）",
+    "en": "Open account (T/T after shipment, incl. Japanese month-end closing terms)",
+    "ja": "後払い送金（O/A、月末締め翌月末払い など）"
+   },
+   "code": "O/A",
+   "how": {
+    "zh": "你先出货、把正本提单或电放直接交给买方 → 买方按约定账期电汇付款，例如「出货后 30 天」或日本式「月末締め翌月末払い」（当月出货月底结算，下个月底付款）。中间没有银行单据控制，全靠买方信用。",
+    "en": "You ship first and give the B/L (or telex release) straight to the buyer → the buyer wires on agreed terms, e.g. '30 days after shipment' or Japanese 'month-end closing, payment end of next month'. No bank control of documents — it rests on the buyer's credit.",
+    "ja": "先に出荷し B/L 原本（またはサレンダー）を直接買い手へ → 買い手が約定サイトで送金。例：「船積後 30 日」や「月末締め翌月末払い」。銀行による書類管理はなく、買い手の信用次第。"
+   },
+   "risk_seller": 5,
+   "risk_buyer": 1,
+   "cost": {
+    "zh": "银行费只有一笔汇入费（例：三菱日联银行（中国）0.125%，最低 20 / 最高 200 美元），最省；但你要垫 1–3 个月资金，按贷款利率算进单价，最好再加中信保（保费另计）。",
+    "en": "Only one inward remittance fee (e.g. MUFG Bank (China) 0.125%, min USD 20 / max USD 200) — the cheapest in bank fees. But you finance 1–3 months; price in the interest and ideally add Sinosure cover (premium extra).",
+    "ja": "銀行手数料は被仕向送金 1 回分のみ（例：三菱UFJ銀行（中国）0.125%、最低 20・最高 200 米ドル）で最安。ただし 1〜3 か月の立替資金が必要。金利を単価に織り込み、中国信保の付保も検討。"
+   },
+   "when": {
+    "zh": "合作多年的日本商社、欧美大品牌。日本国内交易最常见的是 30 天账期（月末締め翌月末払い），制造业也常用 60 天（月末締め翌々月末払い）；对日 OEM 工厂实际谈到的条件以合同为准。",
+    "en": "Long-standing Japanese trading houses and large EU/US brands. In Japanese domestic trade the most common is a 30-day site (month-end closing, paid end of next month); manufacturing often uses 60 days (paid end of the month after next). What your OEM contract says is what counts.",
+    "ja": "長年取引の日本商社、欧米大手ブランド。国内商取引で最も一般的なのは 30 日サイト（月末締め翌月末払い）、製造業では 60 日サイト（月末締め翌々月末払い）も多い。OEM 契約の条件を優先。"
+   },
+   "watch": [
+    {
+     "zh": "「月末締め」从哪天算要写清：按出货日（提单日）还是按到货/检收日？按检收日会多拖半个月以上。",
+     "en": "Define what the month-end closing counts from: shipment (B/L) date or arrival/inspection date? Inspection date can add half a month or more.",
+     "ja": "締めの起算日を明確に：船積日（B/L 日付）か入荷・検収日か。検収基準だと半月以上延びる。"
+    },
+    {
+     "zh": "单个客户赊销余额别超过你一个月的流动资金；超了就投中信保或要求部分预付。",
+     "en": "Keep one buyer's outstanding balance below a month of your working capital; beyond that, insure with Sinosure or ask for partial prepayment.",
+     "ja": "1 社あたりの売掛残高は運転資金 1 か月分以内に。超えるなら中国信保付保か一部前払いを。"
+    },
+    {
+     "zh": "改收款账户的邮件诈骗在赊销里最多（钱是买方主动汇），详见 20 号 app。",
+     "en": "Account-change email fraud is most common on open account because the buyer initiates the payment — see app 20.",
+     "ja": "口座変更メール詐欺は買い手が自ら送金する後払いで最も多い。20 番アプリ参照。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "和日本商社确认付款条件",
+     "en": "Confirming payment terms with a Japanese trading house",
+     "ja": "日本の商社と支払条件を確認"
+    },
+    "who": "buyer",
+    "en": "Our terms are month-end closing, payment by T/T at the end of the following month, based on the B/L date.",
+    "ja": "弊社の支払条件は B/L 日付基準の月末締め、翌月末 T/T 払いです。",
+    "zh": "我们的付款条件是按提单日月底结算，下个月底 T/T 付款。"
+   },
+   "sources": [
+    {
+     "title": "freee 支払いサイトとは（30 日＝月末締め翌月末払いが最も一般的、60 日＝翌々月末払い）",
+     "url": "https://www.freee.co.jp/kb/kb-accounting/payment-site/"
+    },
+    {
+     "title": "JETRO 国内取引との違い その5（後払いは輸出者が回収リスクを負う）",
+     "url": "https://www.jetro.go.jp/theme/export/basic/info/detail04.html"
+    },
+    {
+     "title": "JETRO 輸出債権の保全策：日本（全額後払い送金は支払確約がない）",
+     "url": "https://www.jetro.go.jp/world/qa/04J-090502.html"
+    },
+    {
+     "title": "三菱日联银行（中国）有限公司 服务价目表（汇入汇款 0.125%）",
+     "url": "https://www.bk.mufg.jp/global/globalnetwork/asiaoceania/pdf/shanghai/service_price_list_new.pdf"
+    }
+   ],
+   "unverified": [
+    "日本商社对中国 OEM 工厂实际使用「月末締め翌月/翌々月払い」的 T/T：只找到日本国内交易的支付サイト资料，未找到针对进口/对中国工厂的公开资料",
+    "watch[1] 资金占用比例为经验建议"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "sinosure",
+   "name": {
+    "zh": "赊销 + 中信保短期出口信用保险",
+    "en": "Open account / D/A + Sinosure short-term export credit insurance",
+    "ja": "後払い／D/A＋中国信保 短期輸出信用保険"
+   },
+   "code": "O/A + Sinosure",
+   "how": {
+    "zh": "先向中国出口信用保险公司投保短期险 → 给每个买方申请信用限额（限额批多少就保多少）→ 在限额内按 O/A、D/A、D/P 甚至信用证出货，并按时申报出货 → 买方破产、拖欠、拒收、拒绝承兑，或买方国家限制付汇、战争等，信保按比例赔，最高 90%。信用期限一般 1 年以内、最长不超过 2 年。",
+    "en": "Buy a Sinosure short-term policy → apply for a credit limit on each buyer → ship within the limit on O/A, D/A, D/P or even L/C and declare each shipment on time → if the buyer goes bankrupt, defaults, rejects goods or refuses acceptance, or the buyer's country blocks payment or has war, Sinosure pays up to 90%. Credit periods usually within 1 year, max 2 years.",
+    "ja": "中国輸出信用保険公司（中国信保）の短期保険に加入 → 買い手ごとに与信枠を申請 → 枠内で O/A・D/A・D/P・L/C で出荷し期限内に申告 → 買い手の破産・不払い・受取拒否・引受拒絶、または相手国の送金制限・戦争等で最大 90% 補償。信用期間は通常 1 年以内、最長 2 年。"
+   },
+   "risk_seller": 2,
+   "risk_buyer": 1,
+   "cost": {
+    "zh": "保费按买方国家、账期、支付方式定，官网没有公开统一费率，问当地信保分公司报价；另加 O/A 的汇款费。各地政府常有保费补贴，问商务局。",
+    "en": "Premium depends on buyer country, credit period and payment method; Sinosure publishes no flat rate — ask your local branch. Plus normal remittance fees. Local governments often subsidise premiums; ask the commerce bureau.",
+    "ja": "保険料は相手国・信用期間・決済方法で決まり、統一料率は非公開。地元支店で見積を。送金手数料は別。地方政府の保険料補助があることも。"
+   },
+   "when": {
+    "zh": "客户要赊销、你又不放心；或者想拿保单去银行做融资（保单融资）。对日商社的 O/A 大单、欧美新品牌的 D/A 都适合加保。",
+    "en": "When buyers demand open account and you're not sure; or when you want to use the policy for bank financing. Good for large O/A orders with Japanese trading houses and D/A with new EU/US brands.",
+    "ja": "後払いを求められるが不安な場合、または保険証券を使って銀行融資を受けたい場合。日本商社向けの大口 O/A、欧米新規ブランドの D/A に向く。"
+   },
+   "watch": [
+    {
+     "zh": "最高赔 90%，剩下 10% 自己扛；限额为零的买方不保，出货前确认限额已批。",
+     "en": "Max 90% — you keep 10%. Buyers with a zero limit are not covered; confirm the limit before shipping.",
+     "ja": "補償は最大 90%、残り 10% は自己負担。与信枠ゼロの買い手は対象外。出荷前に枠を確認。"
+    },
+    {
+     "zh": "汇率变动造成的损失不赔；汇率风险要另外用远期结汇锁。",
+     "en": "FX losses are excluded; hedge currency risk separately with a forward contract.",
+     "ja": "為替変動による損失は補償対象外。為替予約で別途ヘッジ。"
+    },
+    {
+     "zh": "出货漏申报、发现拖欠不及时报损、自己和买方私下改条件，都可能被拒赔；知道买方逾期就按保单时限报。",
+     "en": "Missed declarations, late default reporting, or changing terms with the buyer without telling Sinosure can void a claim; report overdue buyers within the policy deadline.",
+     "ja": "出荷の申告漏れ、延滞報告の遅れ、無断の条件変更は不払いの原因。延滞を知ったら約款の期限内に報告。"
+    }
+   ],
+   "talk": {
+    "scene": {
+     "zh": "向信保客户经理申请买方限额",
+     "en": "Applying for a buyer credit limit with Sinosure",
+     "ja": "中国信保の担当者に与信枠を申請"
+    },
+    "who": "factory",
+    "en": "We'd like to apply for a credit limit of USD 300,000 on this Japanese buyer, payment terms O/A 60 days.",
+    "ja": "この日本の買い手について、O/A 60 日、30 万米ドルの与信枠を申請したいです。",
+    "zh": "我们想给这个日本买方申请 30 万美元限额，付款条件 O/A 60 天。"
+   },
+   "sources": [
+    {
+     "title": "中国出口信用保险公司 产品服务-短期出口贸易险简介（最高赔偿 90%，信用期限一般 1 年内最长 2 年，商业/政治风险）",
+     "url": "https://www.sinosure.com.cn/ywjs/myxcp/dqckxybx/dqckxybxjj/index.shtml"
+    },
+    {
+     "title": "中国信保 短期出口信用保险中小企业综合保险（3.0 版）A 款产品说明书",
+     "url": "https://www.sinosure.com.cn/images/gywm/gsjj/xxpl/bxcpjbxx/2026/09/11/1548030770586193920.pdf"
+    },
+    {
+     "title": "JETRO 輸出債権の保全策：日本（貿易保険・取引信用保険）",
+     "url": "https://www.jetro.go.jp/world/qa/04J-090502.html"
+    }
+   ],
+   "unverified": [
+    "限额为零的买方不在承保范围、汇率变动损失不赔：来自搜索结果对中信保条款的摘要，未逐条打开保单原文核对",
+    "保费费率和地方保费补贴未找到公开统一标准",
+    "适用 L/C/D/P/D/A/O/A 各支付方式的具体范围以保单为准，官网简介页未列明"
+   ],
+   "checked": "2026-12-22"
+  }
+ ],
+ "savings": [
+  {
+   "id": "rcep-co",
+   "name": {
+    "zh": "对日出货用 RCEP 原产地证（日方按 RCEP 中国税率清关）",
+    "en": "RCEP certificate of origin for shipments to Japan",
+    "ja": "RCEP 原産地証明書の活用（中国原産品の RCEP 税率）"
+   },
+   "save": {
+    "zh": "按日本税关《実行関税率表》2026-12-03 版：素色棉针织 T 恤（6109.10-020）WTO 税率 7.4% → RCEP 中国税率 4.6%；棉梭织男裤（6203.42-200）和女裤（6204.62-200）9.1% → 5.7%。一票 CIF 1,000 万日元的棉裤，关税从 91 万降到 57 万，省约 34 万日元。税是日本进口商交的，省下的钱是你谈价、保单的筹码。",
+    "en": "Per Japan Customs tariff schedule (3 Dec 2026 edition): plain cotton knit T-shirts (6109.10-020) WTO 7.4% → RCEP (China) 4.6%; cotton woven men's/women's trousers (6203.42-200 / 6204.62-200) 9.1% → 5.7%. On a CIF JPY 10 million trouser shipment, duty falls from JPY 910k to 570k — about JPY 340k saved. The importer pays the duty, so the saving is your bargaining chip.",
+    "ja": "実行関税率表（2026年12月3日版）：綿製ニット T シャツ無地（6109.10-020）WTO 7.4% → RCEP（中国）4.6%、綿製布帛ズボン男子・女子（6203.42-200／6204.62-200）9.1% → 5.7%。CIF 1,000 万円のズボンなら関税 91 万円 → 57 万円、約 34 万円の節減。関税は輸入者負担なので価格交渉の材料になる。"
+   },
+   "how": [
+    {
+     "zh": "先跟日本客户确认 6 位 HS 编码（判断原产地用 6 位，查税率用日本 9 位），确认他要哪种证明：贸促会/海关签发的 RCEP 原产地证书，或经核准出口商的原产地声明，或日方进口商自主申告。",
+     "en": "Agree the 6-digit HS code with the Japanese buyer (6 digits for origin, Japan's 9 digits for the rate) and which proof they want: an RCEP certificate from CCPIT/customs, an approved exporter's declaration, or importer self-declaration.",
+     "ja": "日本側と HS 6 桁（原産性判断用）・9 桁（税率確認用）を確認し、証明方法を決める：中国の発給機関の原産地証明書、認定輸出者の原産地申告、または輸入者自己申告。"
+    },
+    {
+     "zh": "对照 RCEP 附件 3A 品目规则：第 61/62 章服装多为「CC」（章改变）——进口面料（第 50–60 章）在中国裁剪缝制成第 61/62 章服装即可满足。日本东京税关 2026-11-18 预裁定（登录号 1260825）就认定：全部非原产的涤纶面料、衬、纽扣、商标、缝线在中国裁剪缝制的 6211.33 服装是 RCEP 中国原产。",
+     "en": "Check RCEP Annex 3A product-specific rules: most Ch. 61/62 garments are 'CC' (change of chapter) — imported fabric (Ch. 50–60) cut and sewn in China qualifies. Tokyo Customs advance ruling 1260825 (18 Nov 2026) confirmed a 6211.33 garment made in China from all non-originating polyester fabric, interlining, buttons, labels and thread is RCEP China-originating.",
+     "ja": "附属書3A 品目別規則を確認。第61・62類の多くは「CC」（類変更）で、輸入生地（第50〜60類）を中国で裁断・縫製すれば満たす。東京税関の事前教示（登録番号1260825、2026年11月18日）は、全て非原産のポリエステル生地・芯地・ボタン・ラベル・縫糸を中国で裁断・縫製した 6211.33 の衣類を RCEP 中国原産と認定。"
+    },
+    {
+     "zh": "出货前在中国国际贸易单一窗口/贸促会系统申领 RCEP 原产地证（附发票、BOM 物料清单、生产工序）；高级认证企业可申请做经核准出口商，自己出具原产地声明。",
+     "en": "Before shipment apply for the RCEP certificate via China's Single Window / CCPIT system (with invoice, BOM, process). AEO advanced-certified firms can become approved exporters and self-declare origin.",
+     "ja": "出荷前に中国の国際貿易「単一窓口」／中国貿促会で RCEP 原産地証明書を申請（インボイス・BOM・工程表）。高級認証企業は認定輸出者として自ら原産地申告も可能。"
+    },
+    {
+     "zh": "证书数量单位按要求填 N/W 或 G/W，与发票、装箱单一致；日本税关反映中国证书因数量单位填错频繁要求重开。",
+     "en": "Fill the quantity unit (N/W or G/W) as required and match the invoice and packing list; Japan Customs notes frequent reissue requests for Chinese certificates over quantity units.",
+     "ja": "数量単位は N/W か G/W を記入し、インボイス・パッキングリストと一致させる。中国発給証明書は数量単位で再発行依頼が頻発と税関も指摘。"
+    },
+    {
+     "zh": "把证书正本/电子证号随单据给日方，日方报关时提交；完税价格合计 20 万日元以下可免交原产地证明（仍须是原产货）。",
+     "en": "Send the certificate (or e-cert number) with the documents; the importer submits it at declaration. If total dutiable value is JPY 200,000 or less, the proof can be omitted (goods must still originate).",
+     "ja": "証明書（電子証明番号）を書類と共に送付し、輸入者が輸入申告時に提出。課税価格の総額 20 万円以下は証明書の提出省略可（原産品であることは必要）。"
+    },
+    {
+     "zh": "BOM、面料采购发票、裁剪缝制记录留档；日方要保存 5 年，日本税关会事后核查，到时要你提供资料。",
+     "en": "Keep the BOM, fabric purchase invoices and cutting/sewing records; the importer must keep records for 5 years and Japan Customs may verify later and ask you for evidence.",
+     "ja": "BOM・生地購入インボイス・裁断縫製記録を保管。輸入者は 5 年保存義務があり、税関の事後確認で工場に資料提出を求められる。"
+    }
+   ],
+   "need": {
+    "zh": "货物在中国完成「实质性加工」并满足 RCEP 品目规则（服装多为 CC）；直运或经第三国转运时不得再加工；有完整生产记录。各款号的规则和税率按日本 9 位税号逐个查，部分款式（如绣花、蕾丝、提花）RCEP 中国税率不同。",
+    "en": "Goods must be substantially processed in China and meet the RCEP rule (mostly CC for garments); no further processing if routed via a third country; full production records. Check rule and rate per Japanese 9-digit code — embroidered, lace or patterned styles can carry different RCEP (China) rates.",
+    "ja": "中国で実質的加工を行い品目別規則（衣類は主に CC）を満たすこと。第三国経由でも加工しないこと。生産記録を完備。規則・税率は 9 桁ごとに確認。刺しゅう・レース・模様編みなどは RCEP（中国）税率が異なる場合がある。"
+   },
+   "risk": {
+    "zh": "原产地不符被日本税关事后否认：进口商补缴差额关税 + 附带税（延滞税、过少申告加算税），客户会向工厂追偿并停单；伪造或虚报原产地属违法，绝不能做。",
+    "en": "If Japan Customs later denies origin, the importer pays the duty difference plus penalties (delinquency and under-declaration tax) and will claim from the factory and stop orders. Falsifying origin is illegal — never do it.",
+    "ja": "事後確認で原産性が否認されると、輸入者は差額関税＋附帯税（延滞税・過少申告加算税）を納付し、工場へ求償・取引停止となる。原産地の偽装は違法。"
+   },
+   "markets": [
+    "japan",
+    "korea"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "日本客户问能不能出 RCEP 证",
+     "en": "Japanese buyer asks about an RCEP certificate",
+     "ja": "日本の客先が RCEP 証明について確認"
+    },
+    "who": "buyer",
+    "en": "Can you issue an RCEP certificate of origin for this order? Please show the HS code 6203.42 and the origin criterion CC.",
+    "ja": "今回の注文で RCEP の原産地証明書を発給してもらえますか。HS コード 6203.42、原産地基準は CC でお願いします。",
+    "zh": "这单能出 RCEP 原产地证吗？税号写 6203.42，原产地标准写 CC。"
+   },
+   "sources": [
+    {
+     "title": "税関 実行関税率表（2026年12月3日版）第61類",
+     "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm"
+    },
+    {
+     "title": "税関 実行関税率表（2026年12月3日版）第62類",
+     "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm"
+    },
+    {
+     "title": "税関 事前教示回答事例（原産地関係）登録番号1260825 男女兼用衣類 6211.33 RCEP 中国原産（東京税関 2026-11-18）",
+     "url": "https://www.customs.go.jp/tetsuzuki_search/origin/J1/26/J126460.htm"
+    },
+    {
+     "title": "税関 RCEP 条件3 必要な書類を作成又は準備し輸入申告時に税関に提出すること（20 万円以下省略）",
+     "url": "https://www.customs.go.jp/roo/origin/rcep3.html"
+    },
+    {
+     "title": "財務省関税局・税関「自己申告制度」利用の手引き RCEP協定（2025年6月，保存 5 年）",
+     "url": "https://www.customs.go.jp/roo/procedure/riyou_rcep.pdf"
+    },
+    {
+     "title": "税関 RCEP 発効2周年フォローアップセミナー Q&A（中国発給証明書の数量単位）",
+     "url": "https://www.customs.go.jp/kyotsu/kokusai/news/rcep/rcep_20231221_e.pdf"
+    },
+    {
+     "title": "国务院公报 海关总署《经核准出口商管理办法》",
+     "url": "https://www.gov.cn/gongbao/content/2022/content_5678088.htm"
+    }
+   ],
+   "unverified": [
+    "「第 61/62 章服装多为 CC」是从税关预裁定例推断的概括，未逐个税号核对附件 3A",
+    "markets 里 korea：中韩之间 RCEP/中韩 FTA 的服装税率本条未核",
+    "贸促会 RCEP 证书申领的具体材料清单、费用未找到官方页面，只核到海关总署经核准出口商办法"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "export-rebate",
+   "name": {
+    "zh": "按时足额申报出口退税（服装退税率以退税率文库为准，多为 13%）",
+    "en": "Claim the export VAT refund in full and on time (apparel mostly 13% — check the rate library)",
+    "ja": "輸出増値税還付を期限内に満額申告（衣料は多くが 13%、還付率ライブラリで確認）"
+   },
+   "save": {
+    "zh": "出口免税并退还进项增值税。2019 年第 39 号公告把原 16% 退税率统一降为 13%，服装多落在 13% 这一档，征税率与退税率都是 13% 时没有「征退差」，买面辅料付的进项税基本能退回或抵掉。粗算：FOB 折人民币 100 万元的一票货，免抵退税额最多约 13 万元（实际退多少还看进项和留抵）。",
+    "en": "Exports are VAT-exempt and input VAT is refunded. Notice 2019 No. 39 cut the former 16% refund rate to 13%; most apparel sits in that band, and when both the levy and refund rates are 13% there is no non-refundable gap, so the VAT paid on fabric and trims is largely refunded or offset. Rough figure: on a FOB RMB 1 million shipment, the exempt-credit-refund amount is up to about RMB 130k (actual refund depends on input VAT and credit balance).",
+    "ja": "輸出は増値税免除＋仕入税額還付。2019年第39号公告で旧16%の還付率は13%に統一され、衣料の多くはこの区分。課税率・還付率とも13%なら差額負担がなく、生地・副資材の仕入税額はほぼ還付または控除される。概算：FOB 人民元 100 万元なら免抵退税額は最大約 13 万元（実額は仕入税額・留抵による）。"
+   },
+   "how": [
+    {
+     "zh": "先在国家税务总局出口退税率文库（或单一窗口出口退税模块）用 10 位商品编码查本款服装的退税率，报关单商品编码与之一致。",
+     "en": "Look up the 10-digit commodity code in the STA export refund rate library (or the Single Window refund module) and make sure the customs declaration uses the same code.",
+     "ja": "国家税務総局の輸出還付率ライブラリ（または単一窓口）で 10 桁コードの還付率を確認し、通関申告書のコードと一致させる。"
+    },
+    {
+     "zh": "面辅料、加工费都向一般纳税人供应商要增值税专用发票，及时勾选认证。",
+     "en": "Get special VAT invoices from general-taxpayer suppliers for fabric, trims and CMT, and confirm them promptly.",
+     "ja": "生地・副資材・加工賃は一般納税者から増値税専用発票を取得し、速やかに認証。"
+    },
+    {
+     "zh": "以报关单上的出口日期为准，在出口次月起至次年 4 月 30 日前的增值税纳税申报期内申报退（免）税。",
+     "en": "Declare the refund in any VAT filing period from the month after export (per the export date on the customs declaration) until 30 April of the following year.",
+     "ja": "通関申告書の輸出日を基準に、翌月から翌年4月30日までの増値税申告期間内に還付申告。"
+    },
+    {
+     "zh": "按规定收汇：次年 4 月 30 日前没收汇的，已退税款要缴回；收汇凭证（银行水单）按票归档。",
+     "en": "Collect proceeds as required: if not collected by 30 April of the following year, refunded tax must be repaid. File the bank receipts per shipment.",
+     "ja": "規定どおり外貨を回収：翌年4月30日までに未回収なら還付済み税額を返納。入金証憑を案件ごとに保管。"
+    },
+    {
+     "zh": "单证备案：合同、提单/货代单据、装箱单等按要求留存，退税机关可以抽查。",
+     "en": "Keep the filing set (contract, B/L or forwarder docs, packing list) for tax audits.",
+     "ja": "契約書・B/L・パッキングリスト等の備案書類を保管し、税務調査に備える。"
+    }
+   ],
+   "need": {
+    "zh": "有进出口经营资格并办好出口退（免）税备案；真实出口、真实收汇；进项发票合规。2026-01-01 起施行财政部 税务总局公告 2026 年第 11 号：次年 4 月 30 日后还能在 36 个月内补齐凭证和收汇材料申报，超过 36 个月未申报视同内销要交税。",
+    "en": "Import-export registration and export refund filing; genuine exports and genuine FX receipts; compliant input invoices. Under MOF/STA Notice 2026 No. 11 (effective 1 Jan 2026), after 30 April you can still claim within 36 months once documents and FX proof are complete; beyond 36 months the export is treated as a domestic sale and taxed.",
+    "ja": "輸出入経営資格と輸出還付の届出、実在する輸出と外貨回収、適正な仕入発票。財政部・税務総局公告2026年第11号（2026年1月1日施行）：4月30日以降も36か月以内なら書類と回収資料をそろえて申告可、36か月を超えると国内販売とみなされ課税。"
+   },
+   "risk": {
+    "zh": "超期不报→视同内销补税；没按时收汇→退税款缴回；购进业务虚假、伪造备案单证或收汇材料→征税并按骗税处理，严重的追究刑事责任。",
+    "en": "Late claims → taxed as domestic sales; uncollected FX → refund clawed back; fake purchases or forged filing/FX documents → taxed and treated as refund fraud, possibly criminal.",
+    "ja": "申告遅延→国内販売とみなし課税。外貨未回収→還付返納。架空仕入・書類偽造→課税、還付詐欺として刑事責任も。"
+   },
+   "markets": [
+    "all"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "报价时向买方解释含税/退税价",
+     "en": "Explaining a quote net of VAT refund",
+     "ja": "還付を見込んだ見積の説明"
+    },
+    "who": "factory",
+    "en": "Our FOB price already reflects the 13% export VAT refund, so we can't offer a further discount on this style.",
+    "ja": "弊社の FOB 価格は輸出増値税還付 13% を織り込み済みのため、このスタイルでこれ以上の値引きは難しいです。",
+    "zh": "我们的 FOB 价已经把 13% 出口退税算进去了，这个款没法再降。"
+   },
+   "sources": [
+    {
+     "title": "财政部 税务总局关于出口业务增值税和消费税政策的公告（2026年第11号，江苏省税务局转载）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12064.html"
+    },
+    {
+     "title": "国家税务总局关于发布《出口业务增值税和消费税退(免)税管理办法》的公告（2026年第5号）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12065.html"
+    },
+    {
+     "title": "财政部 税务总局 海关总署关于深化增值税改革有关政策的公告（2019年第39号，16%→13%）",
+     "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html"
+    }
+   ],
+   "unverified": [
+    "服装（第 61/62 章）现行退税率具体为 13%：未能打开国家税务总局出口退税率文库逐个税号核对，按 2019 年第 39 号推断，以文库为准",
+    "「FOB 100 万元免抵退税额最多约 13 万元」为简化估算，实际按免抵退公式计算",
+    "退税率文库官方查询入口网址未在搜索结果中找到"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "incoterms",
+   "name": {
+    "zh": "选对贸易术语（集装箱用 FCA 代替 FOB、慎用 DDP、运费保费分开列）",
+    "en": "Choose the right Incoterms® rule (FCA over FOB for containers, DDP with care, list freight separately)",
+    "ja": "適切なインコタームズ選択（コンテナは FOB より FCA、DDP は慎重に、運賃・保険料を区分記載）"
+   },
+   "save": {
+    "zh": "省在三处：①美国按成交价征税，国际运费、保险费若在发票上单列并有承运人单据，可从完税价格中扣除（CBP），用 CIF/DDP 卖美国时不分开列等于对运费也交关税；②日本、欧盟按 CIF 价（到港价）计税，FOB 还是 CIF 不改变日方关税，别为「省税」改术语；③集装箱货用 FCA，风险在你把货交给承运人/码头时就转移，不用替买方担装船前码头那段风险和费用。",
+    "en": "Savings in three places: (1) the US taxes transaction value, and international freight and insurance shown separately with carrier documents can be deducted (CBP) — selling CIF/DDP to the US without splitting them means paying duty on freight; (2) Japan and the EU tax CIF value, so FOB vs CIF doesn't change their duty — don't switch terms to 'save tax'; (3) for containers use FCA: risk passes when you hand goods to the carrier/terminal, not after loading on board.",
+    "ja": "節約ポイントは3つ：①米国は取引価格課税で、国際運賃・保険料はインボイスに区分記載し運送書類があれば控除可（CBP）。CIF/DDP で区分しないと運賃にも関税がかかる。②日本・EU は CIF 価格課税で、FOB か CIF かで関税は変わらない。③コンテナ貨物は FCA：運送人・ターミナルへの引渡し時点で危険移転し、本船積込までの危険を負わない。"
+   },
+   "how": [
+    {
+     "zh": "整柜/拼柜集装箱货：报 FCA 上海（或你的装货地），不报 FOB；ICC 说明 FOB 不适合在集装箱码头交货的情况，应考虑 FCA。",
+     "en": "For FCL/LCL container cargo quote FCA Shanghai (or your loading place) instead of FOB; ICC says FOB is inappropriate when goods are handed over at a container terminal and FCA should be considered.",
+     "ja": "FCL/LCL のコンテナ貨物は FOB ではなく FCA 上海などで見積。ICC も、コンテナターミナルで引き渡す場合 FOB は不適切で FCA を検討すべきとしている。"
+    },
+    {
+     "zh": "卖美国时如果包运费（CFR/CIF/DAP），发票上把货值、国际运费、保险费分开写，留好船公司/货代账单给进口商报关用。",
+     "en": "If you include freight to the US (CFR/CIF/DAP), show goods value, international freight and insurance separately on the invoice and keep carrier/forwarder bills for the importer.",
+     "ja": "米国向けで運賃込み（CFR/CIF/DAP）の場合、インボイスに商品代・国際運賃・保険料を分けて記載し、船社・フォワーダーの請求書を輸入者に提供。"
+    },
+    {
+     "zh": "CIF 只要求最低险（ICC(C) 条款）；高价服装要跟买方约定加保到 ICC(A)，写进合同。",
+     "en": "CIF only requires minimum cover (Institute Cargo Clauses (C)); for high-value garments agree ICC (A) cover in the contract.",
+     "ja": "CIF の保険は最低限（ICC(C)）。高額衣料は ICC(A) への付保を契約で合意。"
+    },
+    {
+     "zh": "DDP 要你在对方国家办进口清关、交关税和进口税，做不了就别报；需要送到门可以报 DAP，由买方清关付税。",
+     "en": "DDP means you clear import and pay duties and taxes abroad; if you can't, don't quote it. Use DAP for door delivery with the buyer clearing and paying duty.",
+     "ja": "DDP は相手国での輸入通関・関税納付を売主が行う。できないなら使わず、戸口配送は DAP（通関・納税は買主）で。"
+    },
+    {
+     "zh": "合同写明「Incoterms® 2020」和具体地点（如 FCA Ningbo CFS），避免对费用分界扯皮。",
+     "en": "Write 'Incoterms® 2020' plus the exact place (e.g. FCA Ningbo CFS) in the contract to avoid cost disputes.",
+     "ja": "契約に「Incoterms® 2020」と具体的な場所（例：FCA Ningbo CFS）を明記し、費用分担の争いを防ぐ。"
+    }
+   ],
+   "need": {
+    "zh": "能拿到真实的运费、保费单据；对 DDP 而言，要有在进口国做进口商（IOR）/找报关行的能力。",
+    "en": "Actual freight and insurance documents; for DDP, the ability to act as importer of record or appoint a broker in the destination country.",
+    "ja": "実際の運賃・保険料の書類。DDP の場合は輸入国で輸入者（IOR）になる、または通関業者を手配できること。"
+   },
+   "risk": {
+    "zh": "运费写的是估算数、拿不出承运人单据，美国 CBP 会按全额征税；DDP 下关税暴涨（美国对华关税 2025–2026 多次变动）全部由你承担；拿运费科目来压低货值属于低报，违法。",
+    "en": "If freight is estimated and unsupported, CBP taxes the full amount; under DDP you absorb any duty hikes (US duties on China changed repeatedly in 2025–2026); shifting goods value into 'freight' is undervaluation and illegal.",
+    "ja": "運賃が見積額で証憑がなければ CBP は全額課税。DDP では関税引上げ（2025〜2026年の米国の対中関税変動）をすべて負担。商品代を運賃に付け替えるのは過少申告で違法。"
+   },
+   "markets": [
+    "all"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "和买方改术语",
+     "en": "Proposing a change of Incoterms",
+     "ja": "取引条件の変更を提案"
+    },
+    "who": "factory",
+    "en": "Since this is containerised cargo, could we quote FCA Shanghai CY instead of FOB? Freight and insurance will be shown separately on the invoice.",
+    "ja": "コンテナ貨物ですので、FOB ではなく FCA 上海 CY でお見積りしてもよろしいでしょうか。運賃と保険料はインボイスに分けて記載します。",
+    "zh": "这是集装箱货，我们改报 FCA 上海 CY 可以吗？运费和保险费会在发票上分开列。"
+   },
+   "sources": [
+    {
+     "title": "ICC Incoterms® 2020（7 条任何运输方式、4 条海运）",
+     "url": "https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/"
+    },
+    {
+     "title": "ICC Academy · FCA & FOB Incoterms® 2020 explained",
+     "url": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-fca-or-fob/"
+    },
+    {
+     "title": "ICC Academy · DAP & DDP Incoterms® 2020 explained",
+     "url": "https://academy.iccwbo.org/incoterms/article/incoterms-2020-dap-or-ddp/"
+    },
+    {
+     "title": "CBP How is Customs Value Determined?（国际运费保险不计入成交价）",
+     "url": "https://www.cbp.gov/trade/basic-import-export/customs-value"
+    },
+    {
+     "title": "税関 1110 輸入（納税）申告書の記載方法（CIF 価格を記入）",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1110_jr_20251012ver.html"
+    },
+    {
+     "title": "財務省・税関 関税評価の初歩（2023年10月，輸入港までの運賃・保険料は課税価格に含む）",
+     "url": "https://www.customs.go.jp/zeikan/seido/kanzeihyokashoho.pdf"
+    }
+   ],
+   "unverified": [
+    "欧盟按 CIF 计税本条未打开欧盟官方页面核对（按 WTO 估价协定通行做法写入）"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "lcl-fcl",
+   "name": {
+    "zh": "拼柜 LCL 还是整柜 FCL：按方数算账、凑柜出",
+    "en": "LCL vs FCL: do the CBM maths and consolidate",
+    "ja": "混載（LCL）か FCL か：容積で計算し、まとめて出す"
+   },
+   "save": {
+    "zh": "拼柜按方（CBM）或吨计费、取大者，每方单价比整柜贵，还多出 CFS 拆装箱费；货量到一定方数后整柜反而便宜。行业常用分界大约 13–15 方（随运价波动，舱位紧时会上移），要按你航线的实时报价算。马士基参数：20 尺干柜约 33 方、40 尺约 67 方、40 尺高柜约 76 方，实际能装的比这个少。",
+    "en": "LCL is charged per CBM or tonne (whichever is higher) at a higher unit rate than FCL, plus CFS charges; above a certain volume FCL is cheaper. The common rule of thumb is around 13–15 CBM (it moves with rates and rises when space is tight) — check live quotes on your lane. Maersk specs: 20' dry about 33 m³, 40' about 67 m³, 40' high cube about 76 m³; usable volume is less.",
+    "ja": "LCL は容積（CBM）か重量の大きい方で課金され、単価は FCL より高く CFS 料金も加わる。一定量を超えると FCL の方が安い。目安は約 13〜15 CBM（運賃相場で変動、船腹逼迫時は上昇）。航路のリアルタイム見積で確認。マースク仕様：20 フィート約 33 m³、40 フィート約 67 m³、40 フィートハイキューブ約 76 m³（実積載はこれより少ない）。"
+   },
+   "how": [
+    {
+     "zh": "按装箱单算总方数：外箱长×宽×高（米）×箱数；服装纸箱轻，一般按方计费。",
+     "en": "Total the CBM from the packing list: carton L×W×H (m) × cartons. Garment cartons are light, so they're usually charged by volume.",
+     "ja": "パッキングリストから総容積を計算：外箱の縦×横×高さ（m）×箱数。衣料は軽いので通常は容積建て。"
+    },
+    {
+     "zh": "同一周问货代要两种报价：LCL 全包价（含 CFS、文件费）和 20 尺整柜全包价（含拖车、码头费），比总价不比单价。",
+     "en": "Get two all-in quotes the same week: LCL (incl. CFS and doc fees) and 20' FCL (incl. trucking and THC). Compare totals, not unit rates.",
+     "ja": "同じ週に LCL オールイン（CFS・書類代込み）と 20 フィート FCL オールイン（ドレージ・THC 込み）を見積り、総額で比較。"
+    },
+    {
+     "zh": "货量在分界线附近时，跟日本客户商量把同一港口、相近交期的几个款合并成一柜出，或者交期微调凑柜。",
+     "en": "Near the break-even, ask the Japanese buyer to combine styles for the same port and similar dates into one container, or shift dates slightly to fill it.",
+     "ja": "分岐点付近なら、同じ仕向港・近い納期のスタイルを1本にまとめるよう客先と相談、または納期を微調整してコンテナを満たす。"
+    },
+    {
+     "zh": "整柜装箱前做装箱方案（纸箱规格统一、少用异形箱），20 尺柜实装通常按低于理论容积计划。",
+     "en": "Plan the stuffing before FCL loading (standard carton sizes, avoid odd shapes); plan a 20' at below its theoretical volume.",
+     "ja": "FCL は事前にバンニング計画（箱サイズ統一、変形箱を避ける）。20 フィートは理論容積より少なめに計画。"
+    }
+   ],
+   "need": {
+    "zh": "准确的装箱单和箱规；和客户确认能否合并出货；拼柜要留出 CFS 集港、拆箱多出的几天。",
+    "en": "Accurate packing list and carton specs; buyer agreement to combine shipments; for LCL allow extra days for CFS consolidation and devanning.",
+    "ja": "正確なパッキングリストと箱仕様、客先の合積み同意。LCL は CFS 搬入・デバンニングの日数を見込む。"
+   },
+   "risk": {
+    "zh": "拼柜货多次装卸，压箱、湿损、丢箱风险更高，日本客户对外箱破损很敏感；拼柜同柜里别人的货被查，你的货也要等。凑柜拖交期可能被客户扣款。",
+    "en": "LCL cargo is handled more, raising crush, water and loss risk — Japanese buyers are strict about carton damage; if someone else's cargo in the box is inspected, yours waits too. Delaying to fill a container can trigger late-delivery penalties.",
+    "ja": "LCL は荷役回数が多く、潰れ・濡れ・紛失のリスクが高い（日本の客先は外箱破損に厳しい）。同じコンテナの他社貨物が検査されると自社貨物も待たされる。コンテナを満たすための遅延は納期ペナルティの恐れ。"
+   },
+   "markets": [
+    "all"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "向货代要两种报价",
+     "en": "Asking the forwarder for two quotes",
+     "ja": "フォワーダーに2種類の見積を依頼"
+    },
+    "who": "forwarder",
+    "en": "We have about 14 CBM to Tokyo next week. Please quote both LCL all-in and one 20' FCL, including CFS and THC.",
+    "ja": "来週東京向けに約 14 CBM あります。LCL オールインと 20 フィート FCL 1 本の両方で、CFS と THC 込みの見積をお願いします。",
+    "zh": "下周到东京大概 14 方，请报 LCL 全包价和一个 20 尺整柜价，含 CFS 和码头费。"
+   },
+   "sources": [
+    {
+     "title": "Maersk FAQ · What is the weight limit for the cargo（20' 33.2 m³ / 40' 67.7 m³ / 40' HC 76.4 m³）",
+     "url": "https://www.maersk.com/support/faqs/cargo-weight-limit"
+    },
+    {
+     "title": "Flexport Help · LCL vs FCL（盈亏点=大票 LCL 价格等于 20 尺 FCL 价格；FCL 更快）",
+     "url": "https://www.flexport.com/help/lcl-vs-fcl/index.md"
+    },
+    {
+     "title": "DHL Global Forwarding · When to use LCL",
+     "url": "https://www.dhl.com/th-en/home/global-forwarding/freight-forwarding-education-center/when-to-use-lcl.html"
+    }
+   ],
+   "unverified": [
+    "13–15 方分界为行业经验值（搜索结果中多家货代说法），无官方出处",
+    "DHL 页面打开超时，只在搜索结果中出现",
+    "拼柜货损风险更高、日本客户对外箱破损敏感为行业经验"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "bonded-warehouse",
+   "name": {
+    "zh": "日本保税仓 / 海外仓：整柜进仓，卖多少完税多少",
+    "en": "Bonded / overseas warehouse: ship by full container, pay duty as you release",
+    "ja": "保税蔵置場・海外倉庫：FCL で搬入し、引き取る分だけ納税"
+   },
+   "save": {
+    "zh": "日本保税仓（保税蔵置場）里的外国货物，关税和消费税在存放期间暂缓征收，提出来进口时才交；存放期从首次批准入仓日起 2 年（可申请延长）。好处：①一次整柜运进仓，比零散拼柜/空运运费低；②关税、消费税随出库分批交，客户现金流压力小，更愿意加单；③没卖掉的货可以从保税状态退运或转口，不用先交税再申请退。",
+    "en": "In a Japanese bonded warehouse (hozei zōchijō) duty and consumption tax on foreign goods are deferred while stored and paid only when released for import; storage is up to 2 years from first approval (extendable). Benefits: (1) one FCL into the warehouse instead of many LCL/air shipments; (2) duty and tax paid per release, easing the buyer's cash flow; (3) unsold goods can be re-exported from bond without paying duty first.",
+    "ja": "保税蔵置場の外国貨物は、蔵置中は関税・消費税の徴収が留保され、引取り（輸入）時に納付。蔵置期間は最初の蔵置承認から 2 年（延長可）。利点：①FCL で一括搬入し LCL・航空便の小口輸送より運賃を抑える、②出庫ごとに納税でき客先の資金繰りが楽、③売れ残りは保税のまま積戻し可能。"
+   },
+   "how": [
+    {
+     "zh": "和日本客户（或其物流商）确认用哪家保税仓、谁是进口申报人，费用（仓储费、出入库费）谁出。",
+     "en": "Agree with the Japanese buyer (or its 3PL) which bonded warehouse, who is the importer of record, and who pays storage and handling.",
+     "ja": "客先（または物流業者）と保税蔵置場・輸入申告者・保管料と入出庫料の負担者を決める。"
+    },
+    {
+     "zh": "整柜运到日本港口后保税运输进仓，不做进口申报；存放超过 3 个月要办「蔵入承認」。",
+     "en": "After FCL arrival, move under bond into the warehouse without import declaration; for storage beyond 3 months, get storage approval (kura-iri shōnin).",
+     "ja": "FCL 到着後、輸入申告せず保税運送で搬入。3 か月を超えて蔵置する場合は蔵入承認を受ける。"
+    },
+    {
+     "zh": "客户按订单分批出库，每批做进口申报、交关税和消费税；能用 RCEP 原产地证的照样用，证书要在有效期内。",
+     "en": "The buyer releases lots per order, declaring each and paying duty and consumption tax; RCEP origin proof can still be used if valid.",
+     "ja": "注文に応じて分割出庫し、その都度輸入申告・関税・消費税を納付。RCEP の原産地証明も有効期間内なら使える。"
+    },
+    {
+     "zh": "中国这边按正常出口报关退税：货离境、报关单出口日期为准申报；出口到境内保税区的按离境单证出境日期算。",
+     "en": "On the Chinese side declare export and claim the VAT refund as normal by the customs export date; exports via Chinese bonded zones go by the departure date on the exit document.",
+     "ja": "中国側は通常どおり輸出申告・還付申告（輸出日基準）。中国の保税区経由の場合は出境書類の出境日基準。"
+    }
+   ],
+   "need": {
+    "zh": "日方有稳定的分批补货需求、有合作的保税仓或物流商；货要有清楚的款号/批次管理，便于每批报关对单。",
+    "en": "Steady replenishment demand on the Japanese side and a bonded warehouse or 3PL partner; clear style/lot control so each release matches its declaration.",
+    "ja": "日本側に継続的な分割補充の需要があり、保税蔵置場・物流業者と提携していること。品番・ロット管理を明確にし、出庫ごとの申告と一致させる。"
+   },
+   "risk": {
+    "zh": "超过 2 年不出仓，税关会收容并可能公卖；账货不符（数量对不上）会被追税；仓储费按天累积，滞销款要早处理。",
+    "en": "Goods left beyond 2 years can be seized and auctioned by customs; stock discrepancies lead to duty assessments; storage fees accrue daily, so clear slow sellers early.",
+    "ja": "2 年を超えて残すと税関が収容・公売する場合がある。在庫と記録の不一致は追徴の対象。保管料は日々かかるので滞留品は早めに処理。"
+   },
+   "markets": [
+    "japan"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "和日本客户谈保税仓分批出库",
+     "en": "Proposing bonded storage with staged releases",
+     "ja": "保税蔵置で分割引取りを提案"
+    },
+    "who": "factory",
+    "en": "We could ship the whole season in two 40' containers to your bonded warehouse, and you clear and pay duty only on what you release each week.",
+    "ja": "シーズン分を 40 フィート 2 本で御社の保税倉庫へ入れ、毎週引き取る分だけ通関・納税していただく形はいかがでしょうか。",
+    "zh": "整季的货我们用两个 40 尺柜运到贵司保税仓，你们每周出多少就清关交多少税，怎么样？"
+   },
+   "sources": [
+    {
+     "title": "税関 9203 保税制度の概要（カスタムスアンサー，保税蔵置場 2 年・延長可、関税徴収留保）",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/sonota/9203_jr.htm"
+    },
+    {
+     "title": "税関 保税地域の種類（gaiyo.pdf）",
+     "url": "https://www.customs.go.jp/hozei/contents/gaiyo.pdf"
+    },
+    {
+     "title": "財務省税関研修所 関税法（上）令和7年度（第43条の2 蔵置期間、蔵入承認、第72条、第80条）",
+     "url": "https://www.customs.go.jp/kaisei/kanzeihou_1.pdf"
+    },
+    {
+     "title": "财政部 税务总局公告 2026 年第 11 号（保税区出口按出境日期）",
+     "url": "https://jiangsu.chinatax.gov.cn/art/2026/1/30/art_23636_12064.html"
+    }
+   ],
+   "unverified": [
+    "消费税在保税期间同样暂缓：按「関税等の徴収が留保」推断，未单独核对消费税条文",
+    "未卖货可保税退运（積戻し）的手续细节未打开税关页面核对"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "advance-ruling",
+   "name": {
+    "zh": "正确归类 + 申请预裁定（事前教示 / Binding Ruling）",
+    "en": "Correct classification + advance ruling (Japan jizen kyōji / US binding ruling)",
+    "ja": "正しい関税分類＋事前教示（米国はバインディング・ルーリング）"
+   },
+   "save": {
+    "zh": "同样是服装，面料成分、针织还是梭织、色织/印花还是素色，税号和税率都不同。日本《実行関税率表》2026-12-03 版：棉针织 T 恤素色（6109.10-020）WTO 税率 7.4%，色织或印花的（6109.10-010）按 10.9%。归错了要么多交，要么少交被追补加罚。提前拿到日本税关的书面预裁定，3 年内报关审查时会被尊重，不用每票担心被改税号。",
+    "en": "Fabric content, knit vs woven, and yarn-dyed/printed vs plain all change the code and rate. Japan tariff schedule (3 Dec 2026): plain cotton knit T-shirts (6109.10-020) WTO 7.4%, yarn-dyed or printed (6109.10-010) 10.9%. Wrong codes mean overpaying or back duty plus penalties. A written Japan Customs advance ruling is respected at declaration for 3 years.",
+    "ja": "同じ衣料でも、素材構成・ニットか布帛か・先染め/プリントか無地かで税番と税率が変わる。実行関税率表（2026年12月3日版）：綿ニット T シャツ無地（6109.10-020）WTO 7.4%、異なる色の糸・なせんのもの（6109.10-010）10.9%。誤分類は払い過ぎか追徴・加算税。文書による事前教示は 3 年間、輸入申告の審査で尊重される。"
+   },
+   "how": [
+    {
+     "zh": "开发新款时把面料成分（按重量百分比）、织法（针织/梭织）、男女款、印花/色织、有无绣花蕾丝写进规格书，给日方报关行判断税号。",
+     "en": "Put fibre content (% by weight), construction (knit/woven), men's/women's, printed/yarn-dyed, and any embroidery or lace into the spec sheet for the broker to classify.",
+     "ja": "新規スタイルの仕様書に素材構成（重量%）、編織（ニット/布帛）、男女別、プリント/先染め、刺しゅう・レースの有無を記載し、通関業者が分類できるようにする。"
+    },
+    {
+     "zh": "金额大、款式难判断（如两用外套、套装、混纺）的，请日本进口商用税关様式 C-1000 书面申请事前教示，附样品、照片、成分表。",
+     "en": "For high-value or ambiguous items (convertible jackets, sets, blends) ask the importer to file Japan Customs Form C-1000 in writing, with sample, photos and composition.",
+     "ja": "高額・判断が難しい品目（2way ジャケット、セット、混紡など）は、輸入者が税関様式 C-1000 で文書照会。見本・写真・成分表を添付。"
+    },
+    {
+     "zh": "税关一般努力在 30 日内回答；拿到回答书后，发票上写明预裁定编号，报关单税号按回答书填。",
+     "en": "Customs aims to answer within 30 days; once received, cite the ruling number on documents and declare per the ruling.",
+     "ja": "回答は 30 日以内を目途。回答書受領後は番号を書類に記載し、回答どおりに申告。"
+    },
+    {
+     "zh": "对回答有异议，交付次日起 2 个月内可以申请再研究；美国客户可在 CBP 申请 binding ruling，可在 CROSS 查已有裁定参考。",
+     "en": "To contest, request reconsideration within 2 months of delivery; US buyers can request a CBP binding ruling and search existing ones in CROSS.",
+     "ja": "回答に異議があれば交付翌日から 2 か月以内に再検討の申出。米国向けは CBP のバインディング・ルーリング（CROSS で既存事例検索）。"
+    }
+   ],
+   "need": {
+    "zh": "准确的样品和成分检测（面料成分要和吊牌、检测报告一致）；申请人一般是进口方，工厂提供资料配合。",
+    "en": "Accurate samples and fibre testing (content must match labels and test reports); the importer usually applies, the factory supplies data.",
+    "ja": "正確な見本と素材試験（成分表示・試験報告と一致）。照会者は通常輸入者で、工場は資料を提供。"
+   },
+   "risk": {
+    "zh": "实际货物和申请时的样品不一致、法令修改、过了 3 年，回答书不再被尊重；故意把高税率款报成低税率税号属于伪报，会被追税加罚，不在本条「省钱」范围。",
+    "en": "If goods differ from the sample, the law changes or 3 years pass, the ruling no longer applies; deliberately declaring a lower-rate code is misdeclaration with back duty and penalties — not a saving.",
+    "ja": "現品が照会内容と異なる、法令改正、3 年経過の場合は尊重されない。意図的に低税率の税番で申告するのは虚偽申告で、追徴・罰則の対象。"
+   },
+   "markets": [
+    "japan",
+    "us"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "日方报关行问成分",
+     "en": "Japanese broker asks about composition",
+     "ja": "通関業者が素材を確認"
+    },
+    "who": "broker",
+    "en": "Is this fabric knitted or woven, and what is the exact fibre composition by weight? We may apply for an advance ruling.",
+    "ja": "この生地はニットですか布帛ですか。重量比の正確な素材構成を教えてください。事前教示を申請するかもしれません。",
+    "zh": "这块面料是针织还是梭织？按重量的准确成分是多少？我们可能要申请预裁定。"
+   },
+   "sources": [
+    {
+     "title": "税関 1202 品目分類の事前教示制度について（カスタムスアンサー，C-1000、3 年尊重）",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1202_jr.htm"
+    },
+    {
+     "title": "東京税関 事前教示制度について（30 日以内回答、2 か月以内の再検討申出）",
+     "url": "https://www.customs.go.jp/tokyo/zei/jizenkyoji.htm"
+    },
+    {
+     "title": "税関 実行関税率表（2026年12月3日版）第61類（6109.10-010 / -020）",
+     "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm"
+    },
+    {
+     "title": "CBP CROSS 裁定检索（例：Ruling H004683）",
+     "url": "https://rulings.cbp.gov/ruling/H004683"
+    }
+   ],
+   "unverified": [
+    "美国 CBP binding ruling 的申请流程本条未打开 CBP 官方说明页核对，只引用了 CROSS 检索系统"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "fx-forward",
+   "name": {
+    "zh": "接单就锁汇：远期结汇（日元/美元单）",
+    "en": "Lock the rate when you take the order: forward FX sale (JPY/USD orders)",
+    "ja": "受注時に為替を固定：先物為替（円・ドル建て）"
+   },
+   "save": {
+    "zh": "服装单从下单到收款常常 3–5 个月（生产 + 海运 + 月末結算账期），这期间日元或美元贬值，利润可能全被吃掉。下单时和银行签远期结汇合约，把到期结汇价锁死，报价时的利润就是到手的利润。比如 1,000 万日元的单，汇率波动 3% 就是 30 万日元（约 1.4 万元人民币量级）的差额。",
+    "en": "Garment orders often take 3–5 months from PO to payment (production + shipping + month-end terms); a weaker yen or dollar can wipe out the margin. Sign a forward sale with your bank when you take the order to fix the conversion rate, so the margin you quoted is the margin you get. On a JPY 10 million order, a 3% move is JPY 300k.",
+    "ja": "衣料は発注から入金まで 3〜5 か月かかることが多く（生産＋輸送＋月末締めサイト）、その間の円安・ドル安で利益が消える。受注時に銀行と先物為替予約（売り）を結び、換算レートを固定すれば見積時の利益が確定する。1,000 万円の注文で 3% 動けば 30 万円の差。"
+   },
+   "how": [
+    {
+     "zh": "接单时确认币种、金额、预计收款日（出货日 + 账期）。",
+     "en": "At PO confirm the currency, amount and expected receipt date (shipment date + terms).",
+     "ja": "受注時に通貨・金額・入金予定日（出荷日＋サイト）を確認。"
+    },
+    {
+     "zh": "带合同/PO 到有资质的银行办远期结汇（全额交割：到期按约定汇率把外币换成人民币），可选固定日期或一个区间（择期）应对收款日不确定。",
+     "en": "Take the contract/PO to a licensed bank for a forward sale (full delivery: convert at the agreed rate at maturity); choose a fixed date or a window (option-dated) if the receipt date is uncertain.",
+     "ja": "契約書・PO を持って資格のある銀行で先物売予約（全額受渡し）。入金日が不確定なら期間指定（オプション）も可。"
+    },
+    {
+     "zh": "只锁真实订单金额，不要超额；可以只锁 50–70%，剩下随行就市。",
+     "en": "Hedge only real order amounts, never more; you can hedge 50–70% and leave the rest at spot.",
+     "ja": "実需の金額だけを予約し、超過しない。50〜70% だけ予約し残りは実勢でもよい。"
+    },
+    {
+     "zh": "报价单写清汇率基准和有效期（如「按报价日汇率，7 天有效」），汇率大变时有理由调价。",
+     "en": "State the FX basis and validity on quotes (e.g. 'based on today's rate, valid 7 days') so you can re-price after big moves.",
+     "ja": "見積書に為替基準と有効期限（例：見積日レート、7 日間有効）を明記し、大きな変動時に価格改定できるようにする。"
+    }
+   ],
+   "need": {
+    "zh": "实需原则：要有真实、合规的贸易合同和外汇风险敞口；银行一般要求保证金或占用授信额度，比例以银行为准。",
+    "en": "Genuine-need principle: a real, compliant trade contract with FX exposure; banks usually require margin or a credit line, per bank policy.",
+    "ja": "実需原則：真正かつ適法な貿易契約と為替リスクがあること。銀行は通常、証拠金または与信枠の利用を求める。"
+   },
+   "risk": {
+    "zh": "锁了汇后汇率往有利方向走，你也只能按锁定价结（这是保险的代价，不是亏损）；订单取消或客户延付，到期没外汇交割要展期或平仓，可能产生损益；中信保不赔汇率损失，锁汇要单独做。不要拿远期合约去投机。",
+    "en": "If the rate moves in your favour you still convert at the locked rate (the cost of insurance); if the order is cancelled or paid late you must roll or close out, which can cost money; Sinosure excludes FX losses, so hedge separately. Never speculate with forwards.",
+    "ja": "有利に動いても予約レートで換算（保険の代価）。注文取消・入金遅延時は延長か反対取引で損益が出る場合あり。中国信保は為替損失を補償しないので別途ヘッジ。投機に使わない。"
+   },
+   "markets": [
+    "all"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "向银行询远期价",
+     "en": "Asking the bank for a forward quote",
+     "ja": "銀行に先物レートを照会"
+    },
+    "who": "bank",
+    "en": "We'll receive JPY 10 million around the end of April. Could you quote a forward sale with an option window from April 20 to May 10?",
+    "ja": "4月末ごろに1,000万円を受け取る予定です。4月20日から5月10日までのオプション期間付きで先物売予約のレートをいただけますか。",
+    "zh": "我们 4 月底左右收 1,000 万日元，能报一个 4 月 20 日到 5 月 10 日择期的远期结汇价吗？"
+   },
+   "sources": [
+    {
+     "title": "国家外汇管理局《关于完善远期结售汇业务有关外汇管理问题的通知》（汇发〔2018〕3号）政策问答（全额/差额交割、实需原则）",
+     "url": "https://www.safe.gov.cn:443/safe/file/file/20181112/0001aed59fa546559c89eec52aa7e731.pdf"
+    },
+    {
+     "title": "国家外汇管理局云南省分局 汇率避险产品手册（择期、保证金/授信）",
+     "url": "https://www.safe.gov.cn/yunnan/file/file/20210607/d0b95f4b0a0b47ce856df42aee76aa48.pdf"
+    },
+    {
+     "title": "中国信保 短期出口贸易险简介",
+     "url": "https://www.sinosure.com.cn/ywjs/myxcp/dqckxybx/dqckxybxjj/index.shtml"
+    }
+   ],
+   "unverified": [
+    "云南外汇局手册内容（择期、保证金）只来自搜索结果摘要，未打开原文核对",
+    "「3–5 个月」「锁 50–70%」为经验值",
+    "中信保不赔汇率损失来自搜索结果摘要（产品说明书除外责任），未逐条核对"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "samples",
+   "name": {
+    "zh": "寄日本的样衣：做成「真样品」才能免税（针织衣不享受 1 万日元免税）",
+    "en": "Samples to Japan: make them bona fide samples to qualify (knit garments don't get the JPY 10,000 exemption)",
+    "ja": "日本向けサンプル：真正見本にして免税を（編物製衣類は 1 万円以下免税の対象外）"
+   },
+   "save": {
+    "zh": "日本对样品有专门的「商品見本」免税（関税定率法第 14 条第 6 号）：标「SAMPLE/見本」、打孔或剪口不能正常穿用的，可按样品免关税。注意：课税价格合计 1 万日元以下免关税和消费税的规定，明确把编织类服装（T 恤、毛衣等）排除在外，所以针织样衣就算很便宜也会被征税；免费样品也是课税对象。做对了，频繁寄的确认样、产前样能省下每次的关税、消费税和快递清关代垫费。",
+    "en": "Japan has a dedicated 'commercial sample' exemption (Customs Tariff Act Art. 14(6)): items marked 'SAMPLE/見本', or punched or cut so they can't be used normally, can enter duty-free as samples. Note: the JPY 10,000 small-value exemption from duty and consumption tax explicitly excludes knitted garments (T-shirts, sweaters), so cheap knit samples are still taxed, and free samples are taxable too. Done right, you save duty, tax and courier disbursement fees on frequent approval and PP samples.",
+    "ja": "関税定率法第14条第6号の商品見本免税：「SAMPLE／見本」表示や、穴あけ・切込みで本来の使用ができないものは見本として免税になり得る。注意：課税価格 1 万円以下の関税・消費税免税は編物製衣類（T シャツ、セーター等）を除外しており、安価なニットサンプルも課税される。無償見本も課税対象。正しく対応すれば、確認サンプル・PP サンプルのたびにかかる関税・消費税・立替手数料を節約できる。"
+   },
+   "how": [
+    {
+     "zh": "确认样、尺码样在不影响客户看版的位置剪口或打孔（如吊牌附近、内侧下摆），并在衣服上盖「SAMPLE / 見本」字样。",
+     "en": "Cut or punch approval and size samples where it doesn't affect the review (near the label, inside hem) and stamp 'SAMPLE / 見本' on them.",
+     "ja": "確認・サイズサンプルは検品に影響しない位置（ラベル付近や裾裏）に切込み・穴あけをし、「SAMPLE／見本」と表示。"
+    },
+    {
+     "zh": "包裹外贴形式发票（Proforma Invoice）：写真实单价、「No Commercial Value – Sample for order taking」、件数、成分；不要写 0 或乱写低价。",
+     "en": "Attach a proforma invoice outside the parcel with the real unit value, 'No Commercial Value – Sample for order taking', quantity and composition; don't write zero or an arbitrary low value.",
+     "ja": "外装にプロフォーマインボイスを添付：実際の単価、「No Commercial Value – Sample for order taking」、数量、素材を記載。0 円や根拠のない低価格は書かない。"
+    },
+    {
+     "zh": "需要完好可穿的样（如展会样、拍照样）就按正常货物报关交税，或者问日方用暂时进口（ATA 单证册）等其他制度。",
+     "en": "Samples that must stay wearable (showroom, photo shoot) are declared and taxed normally, or ask the buyer about temporary admission (ATA Carnet) etc.",
+     "ja": "着用可能な状態が必要なサンプル（展示会・撮影用）は通常どおり申告・納税するか、ATA カルネ等の一時輸入制度を客先と相談。"
+    },
+    {
+     "zh": "同一时间寄同一收件人的多个包裹，税关会合并计算价值，别拆包裹想凑免税——这属于拆单逃税。",
+     "en": "Parcels sent to the same recipient at the same time are aggregated by customs; don't split parcels to get under thresholds — that's evasion.",
+     "ja": "同一名宛人へ同時期に分割発送しても税関は合算する。免税狙いの分割は脱税行為。"
+    }
+   ],
+   "need": {
+    "zh": "样品必须真用于接单/确认，数量合理（一款一两件），价值低；最终是否算「商品見本」由日本税关按价格、种类、形状、标记、包装个案判断。",
+    "en": "Samples must genuinely be for order taking/approval, in reasonable quantities (1–2 per style) and low value; Japan Customs decides case by case based on price, type, shape, marking and packing.",
+    "ja": "注文取集め・確認のための真正な見本で、数量が妥当（1 スタイル 1〜2 枚）かつ低価格であること。見本に当たるかは価格・種類・形状・表示・包装により税関が個別判断。"
+   },
+   "risk": {
+    "zh": "把大货伪装成样品、价格写低，会被补税加罚并影响日本客户的通关信用；没有发票时税关会按同类货价格估价，可能比实际更高。",
+    "en": "Disguising bulk as samples or under-declaring brings back duty and penalties and hurts the buyer's customs record; without an invoice customs values the parcel by similar goods, possibly higher.",
+    "ja": "本生産品を見本と偽る、低価で申告すると追徴・罰則、客先の通関信用にも影響。インボイスがないと同種品の価格で評価され、実際より高くなることも。"
+   },
+   "markets": [
+    "japan"
+   ],
+   "talk": {
+    "scene": {
+     "zh": "日本客户提醒样品被征税",
+     "en": "Japanese buyer says samples were taxed",
+     "ja": "客先からサンプル課税の連絡"
+    },
+    "who": "buyer",
+    "en": "We were charged duty on the last knit samples. Next time, please punch a hole, mark them 'SAMPLE' and attach an invoice.",
+    "ja": "前回のニットサンプルに関税がかかりました。次回は穴をあけて「SAMPLE」と表示し、インボイスを添付してください。",
+    "zh": "上次的针织样衣被征了关税，下次请打个孔、标上 SAMPLE，再附发票。"
+   },
+   "sources": [
+    {
+     "title": "税関 1006 課税価格の合計額が1万円以下の物品の免税適用について（編物製衣類は対象外、1 インボイス分割は合算）",
+     "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm"
+    },
+    {
+     "title": "東京税関 Q 贈り物（ギフト）や無償の商品見本などにも税金が課されますか？",
+     "url": "https://www.customs.go.jp/tokyo/yuubin/postal_qa/giftmusyomihon.htm"
+    },
+    {
+     "title": "財務省税関研修所 関税定率法（令和7年度）（第14条第6号 商品見本）",
+     "url": "https://www.customs.go.jp/kaisei/kanzeiteirituhou.pdf"
+    }
+   ],
+   "unverified": [
+    "「SAMPLE 表示、打孔/剪口」作为商品見本判断例：来自搜索结果对税关 FAQ 的摘要，未打开该 FAQ 原文（URL 未取得）",
+    "ATA 单证册用于服装样品的适用性未核对"
+   ],
+   "checked": "2026-12-22"
+  }
+ ]
+}

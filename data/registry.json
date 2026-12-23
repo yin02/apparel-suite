@@ -1,0 +1,484 @@
+{
+ "groups": {
+  "product": {
+   "zh": "认识产品",
+   "en": "Know the product",
+   "ja": "商品を知る"
+  },
+  "factory": {
+   "zh": "工厂内部",
+   "en": "Inside the factory",
+   "ja": "工場の中"
+  },
+  "trade": {
+   "zh": "进出口与钱",
+   "en": "Trade & money",
+   "ja": "貿易とお金"
+  },
+  "people": {
+   "zh": "找人",
+   "en": "Find people",
+   "ja": "人を探す"
+  },
+  "sell": {
+   "zh": "卖出去",
+   "en": "Sell",
+   "ja": "売る"
+  },
+  "defense": {
+   "zh": "风险与防守",
+   "en": "Risk & defense",
+   "ja": "リスクと防御"
+  },
+  "auto": {
+   "zh": "替代与提效",
+   "en": "Automate",
+   "ja": "自動化・効率化"
+  }
+ },
+ "start": "2026-12-25",
+ "apps": [
+  {
+   "no": "01",
+   "slug": "fabric-atlas",
+   "group": "product",
+   "name": {
+    "zh": "面料图鉴",
+    "en": "Fabric Atlas",
+    "ja": "素材図鑑"
+   },
+   "blurb": {
+    "zh": "纤维和组织：产地、辨别、特性、三语名、进出口",
+    "en": "Fibers & structures: origin, ID, properties, trade",
+    "ja": "繊維と組織：産地・見分け方・特性・貿易"
+   },
+   "order": 1,
+   "ready": true
+  },
+  {
+   "no": "02",
+   "slug": "style-atlas",
+   "group": "product",
+   "name": {
+    "zh": "风格图谱",
+    "en": "Style Atlas",
+    "ja": "スタイル図鑑"
+   },
+   "blurb": {
+    "zh": "通用风格 + 我们自己定义的风格，AI lookbook",
+    "en": "Common & our own named styles, AI lookbooks",
+    "ja": "定番＋オリジナル命名スタイル、AIルックブック"
+   },
+   "order": 10,
+   "ready": false
+  },
+  {
+   "no": "03",
+   "slug": "production-line",
+   "group": "factory",
+   "name": {
+    "zh": "流水线地图",
+    "en": "Production Line",
+    "ja": "生産ライン"
+   },
+   "blurb": {
+    "zh": "每个工序做什么、会出什么问题",
+    "en": "What each step does and what goes wrong",
+    "ja": "各工程の作業と起きやすい問題"
+   },
+   "order": 2,
+   "ready": true
+  },
+  {
+   "no": "04",
+   "slug": "import-export",
+   "group": "trade",
+   "name": {
+    "zh": "进出口路线图",
+    "en": "Import/Export Guide",
+    "ja": "輸出入ガイド"
+   },
+   "blurb": {
+    "zh": "路径、税、单证、去哪查、合法省钱",
+    "en": "Routes, duties, documents, legal savings",
+    "ja": "ルート・税・書類・合法的な節約"
+   },
+   "order": 4,
+   "ready": true
+  },
+  {
+   "no": "05",
+   "slug": "replace-busywork",
+   "group": "auto",
+   "name": {
+    "zh": "冗余操作替代",
+    "en": "Replace Busywork",
+    "ja": "業務自動化"
+   },
+   "blurb": {
+    "zh": "所有重复活的一键替代清单",
+    "en": "One-click replacements for repetitive work",
+    "ja": "繰り返し作業のワンクリック化"
+   },
+   "order": 19,
+   "ready": false
+  },
+  {
+   "no": "06",
+   "slug": "trend-radar",
+   "group": "product",
+   "name": {
+    "zh": "趋势雷达",
+    "en": "Trend Radar",
+    "ja": "トレンドレーダー"
+   },
+   "blurb": {
+    "zh": "全球颜色、面料、廓形趋势",
+    "en": "Global color, fabric and silhouette trends",
+    "ja": "世界の色・素材・シルエット動向"
+   },
+   "order": 11,
+   "ready": false
+  },
+  {
+   "no": "07",
+   "slug": "supplier-finder",
+   "group": "people",
+   "name": {
+    "zh": "供应商地图",
+    "en": "Supplier Finder",
+    "ja": "サプライヤー検索"
+   },
+   "blurb": {
+    "zh": "面料商、辅料商、工厂去哪找、怎么比",
+    "en": "Find and compare mills, trims, factories",
+    "ja": "生地・副資材・工場の探し方と比較"
+   },
+   "order": 14,
+   "ready": false
+  },
+  {
+   "no": "08",
+   "slug": "cost-engine",
+   "group": "trade",
+   "name": {
+    "zh": "成本利润计算器",
+    "en": "Cost Engine",
+    "ja": "原価計算"
+   },
+   "blurb": {
+    "zh": "面料到零售价的完整成本和利润",
+    "en": "Full cost from fabric to retail price",
+    "ja": "生地から小売価格までの原価と利益"
+   },
+   "order": 5,
+   "ready": false
+  },
+  {
+   "no": "09",
+   "slug": "buyer-finder",
+   "group": "people",
+   "name": {
+    "zh": "买家开发",
+    "en": "Buyer Finder",
+    "ja": "バイヤー開拓"
+   },
+   "blurb": {
+    "zh": "海外品牌、批发、进口商从哪找",
+    "en": "Where to find brands, wholesalers, importers",
+    "ja": "ブランド・卸・輸入商の見つけ方"
+   },
+   "order": 15,
+   "ready": false
+  },
+  {
+   "no": "10",
+   "slug": "marketing",
+   "group": "sell",
+   "name": {
+    "zh": "服装市场营销",
+    "en": "Marketing",
+    "ja": "マーケティング"
+   },
+   "blurb": {
+    "zh": "出海获客训练营入口 + 对日内容日历",
+    "en": "Marketing course + Japan content calendar",
+    "ja": "集客講座＋日本向けコンテンツ暦"
+   },
+   "order": 25,
+   "ready": false
+  },
+  {
+   "no": "11",
+   "slug": "trade-language",
+   "group": "sell",
+   "name": {
+    "zh": "外贸三语",
+    "en": "Trade Language",
+    "ja": "貿易語学"
+   },
+   "blurb": {
+    "zh": "中英日词汇、邮件句型、AI 角色扮演",
+    "en": "Trilingual terms, emails, AI role-play",
+    "ja": "三か国語の用語・メール・AIロールプレイ"
+   },
+   "order": 9,
+   "ready": false
+  },
+  {
+   "no": "12",
+   "slug": "tech-pack",
+   "group": "factory",
+   "name": {
+    "zh": "打样与工艺单",
+    "en": "Sampling & Tech Pack",
+    "ja": "サンプル・仕様書"
+   },
+   "blurb": {
+    "zh": "tech pack、尺寸表、尺码换算",
+    "en": "Tech packs, size specs, size conversion",
+    "ja": "仕様書・寸法表・サイズ換算"
+   },
+   "order": 8,
+   "ready": false
+  },
+  {
+   "no": "13",
+   "slug": "order-tracker",
+   "group": "factory",
+   "name": {
+    "zh": "跟单看板",
+    "en": "Order Tracker",
+    "ja": "受注進捗"
+   },
+   "blurb": {
+    "zh": "订单从询价到回款的看板",
+    "en": "Order board from inquiry to payment",
+    "ja": "問い合わせから入金までの進捗ボード"
+   },
+   "order": 7,
+   "ready": false
+  },
+  {
+   "no": "14",
+   "slug": "qc-aql",
+   "group": "factory",
+   "name": {
+    "zh": "验货质检",
+    "en": "QC & AQL",
+    "ja": "検品"
+   },
+   "blurb": {
+    "zh": "AQL 抽样、疵点图鉴、日本检针",
+    "en": "AQL sampling, defect library, needle check",
+    "ja": "AQL抜き取り・欠点図鑑・検針"
+   },
+   "order": 3,
+   "ready": true
+  },
+  {
+   "no": "15",
+   "slug": "compliance-labels",
+   "group": "trade",
+   "name": {
+    "zh": "合规认证与洗标",
+    "en": "Compliance & Labels",
+    "ja": "品質表示"
+   },
+   "blurb": {
+    "zh": "各国标签法、认证、洗标生成",
+    "en": "Label laws, certifications, care labels",
+    "ja": "各国表示法・認証・洗濯表示"
+   },
+   "order": 6,
+   "ready": false
+  },
+  {
+   "no": "16",
+   "slug": "market-intel",
+   "group": "sell",
+   "name": {
+    "zh": "全球市场情报",
+    "en": "Market Intelligence",
+    "ja": "市場インテリジェンス"
+   },
+   "blurb": {
+    "zh": "各国市场规模、价格、进口来源",
+    "en": "Market size, prices, import sources",
+    "ja": "市場規模・価格帯・輸入元"
+   },
+   "order": 12,
+   "ready": false
+  },
+  {
+   "no": "17",
+   "slug": "tariff-policy",
+   "group": "trade",
+   "name": {
+    "zh": "关税与政治风险",
+    "en": "Tariff & Policy Watch",
+    "ja": "関税・政策リスク"
+   },
+   "blurb": {
+    "zh": "政策变化对生意的影响和情景计算",
+    "en": "Policy impact and scenario math",
+    "ja": "政策変化の影響とシナリオ試算"
+   },
+   "order": 13,
+   "ready": false
+  },
+  {
+   "no": "18",
+   "slug": "drama-promo",
+   "group": "sell",
+   "name": {
+    "zh": "漫剧带货工作流",
+    "en": "Short Drama Promo",
+    "ja": "ショートドラマ販促"
+   },
+   "blurb": {
+    "zh": "选题到投放的一条龙",
+    "en": "From idea to ads, end to end",
+    "ja": "企画から配信までの一連の流れ"
+   },
+   "order": 23,
+   "ready": false
+  },
+  {
+   "no": "19",
+   "slug": "automate-floor",
+   "group": "auto",
+   "name": {
+    "zh": "车间岗位替代",
+    "en": "Automate the Floor",
+    "ja": "省人化"
+   },
+   "blurb": {
+    "zh": "每个岗位能被什么替代、多久回本",
+    "en": "What replaces each job and payback",
+    "ja": "各工程の自動化と回収期間"
+   },
+   "order": 20,
+   "ready": false
+  },
+  {
+   "no": "20",
+   "slug": "fraud-defense",
+   "group": "defense",
+   "name": {
+    "zh": "外贸黑产识别",
+    "en": "Fraud Defense",
+    "ja": "詐欺対策"
+   },
+   "blurb": {
+    "zh": "骗局套路、识别信号、怎么应对",
+    "en": "Scam patterns, red flags, response",
+    "ja": "詐欺の手口・兆候・対処"
+   },
+   "order": 17,
+   "ready": false
+  },
+  {
+   "no": "21",
+   "slug": "apparel-ai",
+   "group": "auto",
+   "name": {
+    "zh": "服装大模型",
+    "en": "Apparel AI",
+    "ja": "アパレルAI"
+   },
+   "blurb": {
+    "zh": "把全部资料做成能问的助手",
+    "en": "Ask-anything assistant over all data",
+    "ja": "全データに質問できるアシスタント"
+   },
+   "order": 26,
+   "ready": false
+  },
+  {
+   "no": "22",
+   "slug": "preference-survey",
+   "group": "sell",
+   "name": {
+    "zh": "喜好调研",
+    "en": "Preference Survey",
+    "ja": "好み調査"
+   },
+   "blurb": {
+    "zh": "滑卡问卷、结果看板",
+    "en": "Swipe surveys and result dashboard",
+    "ja": "スワイプ式アンケートと集計"
+   },
+   "order": 18,
+   "ready": false
+  },
+  {
+   "no": "23",
+   "slug": "team-delegation",
+   "group": "auto",
+   "name": {
+    "zh": "管理下属与替代",
+    "en": "Team & Delegation",
+    "ja": "部下管理"
+   },
+   "blurb": {
+    "zh": "派活看板、SOP、哪些交给 AI",
+    "en": "Task board, SOPs, what AI can take",
+    "ja": "タスク管理・SOP・AIに任せる範囲"
+   },
+   "order": 21,
+   "ready": false
+  },
+  {
+   "no": "24",
+   "slug": "negotiation-helpers",
+   "group": "people",
+   "name": {
+    "zh": "谈判与找帮手",
+    "en": "Negotiation & Helpers",
+    "ja": "交渉・人材"
+   },
+   "blurb": {
+    "zh": "AI 陪练谈判、去哪雇帮手",
+    "en": "AI negotiation drills, hiring help",
+    "ja": "AI交渉練習・外部人材の探し方"
+   },
+   "order": 16,
+   "ready": false
+  },
+  {
+   "no": "25",
+   "slug": "ai-seo",
+   "group": "sell",
+   "name": {
+    "zh": "AI 搜索优化",
+    "en": "AI SEO",
+    "ja": "AI検索最適化"
+   },
+   "blurb": {
+    "zh": "让 AI 搜索推荐我们的工厂",
+    "en": "Get AI search to recommend us",
+    "ja": "AI検索に推薦される方法"
+   },
+   "order": 22,
+   "ready": false
+  },
+  {
+   "no": "26",
+   "slug": "redteam-cases",
+   "group": "defense",
+   "name": {
+    "zh": "破甲与应用",
+    "en": "Red-Team Cases",
+    "ja": "破甲事例"
+   },
+   "blurb": {
+    "zh": "服装外贸里的 AI 攻防案例（防守）",
+    "en": "AI attack cases in trade (defensive)",
+    "ja": "貿易におけるAI攻防事例（防御側）"
+   },
+   "order": 24,
+   "ready": false
+  }
+ ]
+}

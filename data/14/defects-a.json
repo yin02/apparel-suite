@@ -1,0 +1,1986 @@
+[
+ {
+  "id": "fabric-hole",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "成衣上任何能看见的破洞一般都算 major，不分大小和部位；很多客户对破洞零容忍，不按区域降级。",
+   "en": "Any visible hole on a finished garment is usually counted as major regardless of size or zone; many buyers do not downgrade holes by location.",
+   "ja": "製品上で目視できる穴は大きさ・部位を問わず一般に重欠点扱い。部位による格下げをしない客先も多い。"
+  },
+  "name": {
+   "zh": "破洞",
+   "en": "Hole",
+   "ja": "穴あき（ピンホール）"
+  },
+  "read": {
+   "ja": "あなあき（ぴんほーる）"
+  },
+  "look": {
+   "zh": "面料上有小孔或纱线断开的洞眼，对光看透光，针织布容易沿线圈继续脱散。",
+   "en": "A small opening or broken yarns in the fabric; light shows through, and on knits it can run further.",
+   "ja": "生地に小さな穴や糸切れがあり、光にかざすと透ける。ニットは編目がほつれて広がりやすい。"
+  },
+  "check": {
+   "zh": "验布时在验布机灯箱上逐码看；成衣检验时把衣服套在检验板上对光看前身、后身、袖子，特别是缝线两边 1cm 内。",
+   "en": "During fabric inspection check every yard on the lightbox; on garments, pull the body over an inspection board and look against the light at front, back and sleeves, especially within 1 cm of seams.",
+   "ja": "検反時は検反機のライトで全長を確認。製品検品では検品台に着せて前身・後身・袖を光に透かし、特に縫い目の両側 1cm 以内を見る。"
+  },
+  "cause": {
+   "zh": "织造/编织时断针、机件毛刺刮破；裁剪、剪线时剪刀误伤；车缝时针头钝或针号太粗把纱线打断。",
+   "en": "Broken knitting needles or rough machine parts at the mill; accidental cuts from scissors during cutting or trimming; blunt or oversized sewing needles breaking yarns.",
+   "ja": "編機の針折れや機械部品のバリによる傷、裁断・糸切り時のハサミ傷、縫製時の針先摩耗や太すぎる針による地糸切れ。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "面料阶段：验布时打标记，裁剪时避开。成衣上的破洞基本不能修，换片重做；换不了的挑出来做 B 品或报废，不能混进大货。",
+   "en": "At fabric stage: flag it during inspection and cut around it. On garments a hole generally cannot be repaired: replace the panel; if that is impossible, pull the piece out as B-grade or scrap, never mix it into the shipment.",
+   "ja": "生地段階：検反でマーキングし、裁断時に避ける。製品の穴は基本的に修理不可。パーツ交換し、できなければ B 品・廃棄として良品に混ぜない。"
+  },
+  "japan": {
+   "zh": "日本检品所会把整批套上检品台对光看，一件有洞就可能要求全数再检品。",
+   "en": "Japanese inspection centres typically check garments against light on a form; one hole can trigger a demand for 100% re-inspection.",
+   "ja": "日本の検品所では検品台に着せて透かし検品するのが一般的。穴が 1 枚出ると全数再検品を求められることもある。"
+  },
+  "pic": "hole",
+  "keys": [
+   "破洞",
+   "hole",
+   "穴あき",
+   "ピンホール"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员在尾查时发现前身破洞",
+     "en": "Inspector finds a hole on the front during final inspection",
+     "ja": "最終検品で前身頃に穴を発見"
+    },
+    "who": "inspector",
+    "en": "There's a pinhole on the left front, about 3 cm below the pocket. Please pull all pieces from this carton and check them against the light.",
+    "ja": "左前身、ポケットの下 3cm くらいにピンホールがあります。このケースの分は全部出して、透かして確認してください。",
+    "zh": "左前片口袋下面大约 3 公分有个小洞。这一箱全部拿出来，对着灯再查一遍。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "滋賀県 北部産業技術共創センター 技術相談事例（繊維・デザイン）No.49 アパレル製品の小さな穴あき（ピンホール）",
+    "url": "https://www.pref.shiga.lg.jp/hik/32602.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "slub-yarn",
+  "cat": "fabric",
+  "level": "minor",
+  "level_note": {
+   "zh": "常见做法按大小和部位分：粗节明显（比如超过约 3mm）或在正面显眼处算 major，细小且在里侧算 minor。具体尺寸看客户的疵点分类表。",
+   "en": "Commonly graded by size and zone: a prominent slub (e.g. over about 1/8\") or one in a visible front area is major; a small one in a hidden area is minor. Exact sizes follow the buyer's defect list.",
+   "ja": "一般に大きさと部位で判定。目立つ節（例：約 1/8 インチ超）や前面の目立つ位置は重欠点、小さく見えにくい位置なら軽欠点。基準寸法は客先の欠点分類表に従う。"
+  },
+  "name": {
+   "zh": "粗节 / 纱疵",
+   "en": "Slub (thick yarn)",
+   "ja": "節（フシ）・糸ムラ"
+  },
+  "read": {
+   "ja": "ふし・いとむら"
+  },
+  "look": {
+   "zh": "布面上一小段纱特别粗、发亮或鼓起，像米粒或一截棉团织在里面。",
+   "en": "A short section of yarn that is noticeably thicker, shiny or raised, like a grain or a lump woven in.",
+   "ja": "布面に一部だけ太い糸、光る・盛り上がった箇所があり、米粒や綿のかたまりを織り込んだように見える。"
+  },
+  "check": {
+   "zh": "验布机上顺光、侧光各看一遍；成衣上平铺在台面，眼睛离布约 1 臂距离看正面，再用手摸有没有凸起。",
+   "en": "On the inspection machine look with both direct and side light; on garments lay flat and view the face at about arm's length, then run a hand over it to feel for lumps.",
+   "ja": "検反機で正面光と斜光の両方で確認。製品は台に平置きし、腕一本分の距離から表面を見て、手で触って凸がないか確認。"
+  },
+  "cause": {
+   "zh": "纺纱时飞花被纺进纱里、梳棉不良或纱线粗细不匀；织造时多织进一段纱。",
+   "en": "Fly waste spun into the yarn, poor carding or uneven yarn at spinning; an extra piece of yarn caught during weaving or knitting.",
+   "ja": "紡績時に風綿（フライ）が巻き込まれる、カード不良や糸の太さムラ、製織・編立時に余分な糸が入る。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "面料上可以用镊子小心挑掉表面的松散纤维团；织进去的粗节挑不掉，裁剪时避开或在显眼位置换片。批量多就找面料厂按验布记录索赔。",
+   "en": "Loose surface fibre lumps can sometimes be picked off with tweezers; slubs woven into the structure cannot be removed, so cut around them or replace panels in visible areas. If frequent, claim against the mill using the inspection record.",
+   "ja": "表面の浮いた繊維はピンセットで取れる場合がある。組織に織り込まれた節は取れないので裁断で避けるか、目立つ部位はパーツ交換。多発する場合は検反記録をもとに生地メーカーへクレーム。"
+  },
+  "pic": "yarn",
+  "keys": [
+   "粗节",
+   "纱疵",
+   "slub",
+   "thick yarn",
+   "節",
+   "糸ムラ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂验布员向跟单报告",
+     "en": "Factory fabric inspector reports to the merchandiser",
+     "ja": "工場の検反担当が営業に報告"
+    },
+    "who": "factory",
+    "en": "Roll 12 has slubs every couple of metres. I've flagged them; can we cut around them, or should we send the roll back?",
+    "ja": "12 番の反は数メートルおきに節があります。マーキングはしましたが、避けて裁断しますか、それとも返品しますか。",
+    "zh": "12 号卷每隔两三米就有粗节，我都贴了标记。是裁的时候避开，还是退给布厂？"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "Kohl's Global Defect Classification List – Soft Lines (search result)",
+    "url": "https://link.kohls.com/content/dam/klink/Kohls%20Global%20Defect%20Classification%20List_SOFT%20LINES.pdf"
+   }
+  ],
+  "unverified": [
+   "level",
+   "check",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "barre",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "横档贯穿整片、正面一眼能看到时一般算 major；只有侧光下隐约可见、在里侧时有的客户算 minor。",
+   "en": "Barre running across a whole panel and visible at a glance on the face is usually major; faint barre visible only under side light in a hidden area may be minor for some buyers.",
+   "ja": "パーツ全体に横段が出て表から一目で分かる場合は一般に重欠点。斜光でかすかに見える程度で見えにくい部位なら軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "横档 / 档子",
+   "en": "Barre (barré)",
+   "ja": "段（よこ段）"
+  },
+  "read": {
+   "ja": "だん（よこだん）"
+  },
+  "look": {
+   "zh": "布面横向出现一条条深浅或光泽不同的条带，有规律地重复。",
+   "en": "Horizontal bands of different shade or lustre repeating across the fabric.",
+   "ja": "布面に横方向の濃淡や光沢差のある帯が周期的に繰り返し出る。"
+  },
+  "check": {
+   "zh": "成衣平铺，在灯下从侧面低角度看，再拿远 1–2 米看整体；针织 T 恤前后片都看。",
+   "en": "Lay the garment flat and view under light from a low side angle, then step back 1–2 m to see the whole panel; check both front and back on knit tops.",
+   "ja": "製品を平置きし、ライトの下で低い角度から斜めに見て、さらに 1〜2m 離れて全体を見る。ニットは前後身頃とも確認。"
+  },
+  "cause": {
+   "zh": "针织时各路纱线张力不一样、纱支不匀、不同批次的纱混用、纱筒硬度不一；梭织时纬密忽大忽小。",
+   "en": "Uneven yarn tension between feeders, yarn count variation, mixing yarn lots or uneven package hardness in knitting; weft density changes in weaving.",
+   "ja": "編立時の給糸張力差、番手ムラ、糸ロットの混用、チーズ硬度のばらつき。織物では緯密度の変動。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "成衣上修不了。面料阶段发现就整卷退换；已经裁了的按卷挑出有档子的裁片换掉；做成成衣的降 B 品。",
+   "en": "Cannot be repaired on garments. At fabric stage, return or replace the roll; if already cut, pull and replace the affected cut panels; finished garments are downgraded to B-grade.",
+   "ja": "製品では修理不可。生地段階なら反ごと返品・交換。裁断済みなら該当パーツを抜いて交換。製品化したものは B 品扱い。"
+  },
+  "japan": {
+   "zh": "日本习惯叫「段」或「横段」，商社常说「段が出ている」。",
+   "en": "In Japan it is called \"dan\" or \"yoko-dan\"; trading-company staff often say \"dan ga dete iru\" (barre is showing).",
+   "ja": "日本では「段」「横段」と呼び、商社では「段が出ている」とよく言う。"
+  },
+  "pic": "streak",
+  "keys": [
+   "横档",
+   "档子",
+   "barre",
+   "barré",
+   "段",
+   "横段"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户看产前样后打电话",
+     "en": "Japanese buyer calls after reviewing the pre-production sample",
+     "ja": "日本の客先が量産前サンプルを見て電話"
+    },
+    "who": "buyer",
+    "en": "The front body shows barre when you look from an angle. Please check the yarn lot before you start bulk knitting.",
+    "ja": "前身頃、斜めから見ると段が出ています。本生産の編立前に糸ロットを確認してください。",
+    "zh": "前片斜着看有横档。大货开机织之前，请确认一下纱线批次。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   },
+   {
+    "title": "滋賀県 北部産業技術共創センター 技術相談事例 No.29 広幅絹織物のよこ段",
+    "url": "https://www.pref.shiga.lg.jp/hik/32602.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "shade-within-garment",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "同一件衣服上相邻两片（比如前片和袖子）能看出深浅，一般算 major；要拿到灯箱下才勉强看出的，有的客户算 minor。",
+   "en": "A shade difference visible between adjacent panels of one garment (e.g. body vs sleeve) is usually major; one only just visible in a light box may be minor for some buyers.",
+   "ja": "同一製品の隣接パーツ（身頃と袖など）で濃淡が分かれば一般に重欠点。光源ボックスでやっと分かる程度なら軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "同件色差",
+   "en": "Shading within a garment",
+   "ja": "色ブレ（同一品内の色違い）"
+  },
+  "read": {
+   "ja": "いろぶれ"
+  },
+  "look": {
+   "zh": "一件衣服上前后片、左右袖或口袋和大身颜色深浅不一样。",
+   "en": "Front and back, left and right sleeves, or pocket and body of one garment differ in shade.",
+   "ja": "1 枚の中で前後身頃、左右の袖、ポケットと身頃の色の濃さが違う。"
+  },
+  "check": {
+   "zh": "把整件平放在灯箱下（常用 D65 光源），并排比较相邻裁片；袖子要两只并起来看；灯管颜色按客户指定。",
+   "en": "Lay the whole garment flat in a light box (D65 is common) and compare adjacent panels side by side; put both sleeves together; use the light source the buyer specifies.",
+   "ja": "製品全体を光源ボックス（D65 がよく使われる）に平置きし、隣り合うパーツを並べて比べる。袖は左右を合わせて見る。光源は客先指定に従う。"
+  },
+  "cause": {
+   "zh": "裁剪时不同卷、不同缸的布混在一起裁；捆扎、编号错，把不同层的裁片配到一件；灯芯绒、丝绒、摇粒绒倒顺毛方向搞反。",
+   "en": "Mixing rolls or dye lots in one lay; wrong bundling or numbering that pairs panels from different plies; wrong pile direction on corduroy, velvet or polar fleece.",
+   "ja": "異なる反・染めロットを同じ延反で裁断、束ね・番号付けミスで別の段の裁片を組み合わせる、コーデュロイ・ベロア・フリースの毛並み方向の逆差し。"
+  },
+  "node": "cutting",
+  "fix": {
+   "zh": "拆下色差那一片，按编号从同一层找配片重新缝；找不到同层的就换片。批量发生要回头查裁床编号是否混乱。",
+   "en": "Unpick the off-shade panel and resew using a panel from the same ply number; if none is available, replace it. If widespread, audit the cutting-room numbering.",
+   "ja": "色違いのパーツをほどき、同じ段番号のパーツで縫い直す。なければパーツ交換。多発時は裁断の番号付けを見直す。"
+  },
+  "pic": "shade",
+  "keys": [
+   "同件色差",
+   "shading",
+   "shade variation",
+   "色ブレ",
+   "色違い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "车间组长发现袖子颜色对不上",
+     "en": "Line leader notices sleeves don't match",
+     "ja": "ラインリーダーが袖の色違いに気付く"
+    },
+    "who": "factory",
+    "en": "These two sleeves are different shades. Check the bundle tickets — someone mixed up the ply numbers.",
+    "ja": "この左右の袖、色が違います。バンドル票を確認して。段番号が混ざっています。",
+    "zh": "这两只袖子颜色不一样。查一下扎票，层号被人弄混了。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "shade-lot-variation",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "跟确认色样或别的箱比较差距明显时算 major；同一箱、同一尺码内一致，只是批次之间略有差异，很多客户允许按缸分箱出货。",
+   "en": "Major when clearly off the approved shade or other cartons; slight lot-to-lot difference may be accepted by many buyers if each carton/size is consistent and lots are packed separately.",
+   "ja": "承認色や他ケースとの差が明らかなら重欠点。ロット間の差がわずかで、ケース・サイズ内で揃っていれば、ロット別梱包で認める客先も多い。"
+  },
+  "name": {
+   "zh": "片间色差 / 缸差",
+   "en": "Lot-to-lot shade variation",
+   "ja": "色違い（ロット差・反違い）"
+  },
+  "read": {
+   "ja": "いろちがい（ろっとさ・たんちがい）"
+  },
+  "look": {
+   "zh": "同款同色的几件衣服放一起，有的深有的浅，或跟确认色样对不上。",
+   "en": "Garments of the same style and colour differ in shade when placed together, or don't match the approved swatch.",
+   "ja": "同品番同色の製品を並べると濃淡がある、または承認色見本と合わない。"
+  },
+  "check": {
+   "zh": "从不同箱各抽几件，和确认色卡一起放灯箱下比；面料进厂时每卷剪布头做色卡（shade band）。",
+   "en": "Take pieces from different cartons and compare with the approved swatch in a light box; at fabric receipt cut a strip from every roll to make a shade band.",
+   "ja": "異なるケースから数枚ずつ抜き、承認色見本と一緒に光源ボックスで比較。生地入荷時は全反から端切れを取りシェードバンドを作る。"
+  },
+  "cause": {
+   "zh": "染色时间、温度、速度每缸不一样；坯布或纱线批次不同；裁剪时没按缸分床。",
+   "en": "Differences in dyeing time, temperature or speed between lots; different greige or yarn lots; not separating dye lots in cutting.",
+   "ja": "染色の時間・温度・速度のロット差、生機・糸ロットの違い、裁断時に染めロット別に分けていない。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "成衣颜色改不了。按缸号把成衣分开，同一箱只装同一缸；超出客户能接受范围的整缸报客户确认，退不了就降价或另做。",
+   "en": "Shade on garments can't be corrected. Segregate garments by dye lot so each carton has one lot; lots outside the buyer's tolerance go to the buyer for a decision — accept at discount or remake.",
+   "ja": "製品の色は直せない。染めロット別に仕分け、1 ケース 1 ロットで梱包。許容外のロットは客先判断を仰ぎ、値引き受け入れか再生産。"
+  },
+  "pic": "shade",
+  "keys": [
+   "缸差",
+   "片间色差",
+   "shade lot",
+   "dye lot",
+   "色違い",
+   "ロット差"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员对工厂说明处理办法",
+     "en": "Inspector explains how to handle it",
+     "ja": "検品員が工場に対応を説明"
+    },
+    "who": "inspector",
+    "en": "Lot B is visibly darker than the approved swatch. Separate it by dye lot and don't mix lots in one carton.",
+    "ja": "B ロットは承認色より明らかに濃いです。染めロット別に分けて、1 ケースにロットを混ぜないでください。",
+    "zh": "B 缸比确认色样明显深。按缸号分开，一箱里不要混缸。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "oil-stain",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "正面显眼处、一臂距离能看到的污渍一般算 major；里侧、很小、能洗掉的有的客户算 minor。",
+   "en": "A stain visible at arm's length on a prominent area is usually major; a tiny stain inside the garment that can be removed may be minor for some buyers.",
+   "ja": "目立つ部位で腕一本分の距離から見える汚れは一般に重欠点。裏側の小さく落とせる汚れは軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "油污 / 污渍",
+   "en": "Oil stain / soiling",
+   "ja": "油汚れ・汚れ"
+  },
+  "read": {
+   "ja": "あぶらよごれ・よごれ"
+  },
+  "look": {
+   "zh": "布面上有黄黑色油点、油线，或灰色手印、粉笔印、铅笔印。",
+   "en": "Yellow-black oil spots or lines, grey hand marks, chalk or pencil marks on the fabric.",
+   "ja": "黄〜黒の油シミや油筋、灰色の手垢、チャコ・鉛筆の跡がある。"
+  },
+  "check": {
+   "zh": "全件翻看正反面，特别看车缝线附近（机油）、领口袖口（手汗）、下摆（地面）；白色、浅色要在白光下看。",
+   "en": "Check both sides of the whole garment, especially near seams (machine oil), collar and cuffs (hand soiling) and hem (floor); view light colours under white light.",
+   "ja": "表裏全体を確認。特に縫い目付近（ミシン油）、衿・袖口（手垢）、裾（床）を見る。白・淡色は白色光の下で見る。"
+  },
+  "cause": {
+   "zh": "缝纫机漏油、上油过多；地面脏、裁片放地上；布卷储存没包膜，被染料或灰尘弄脏。",
+   "en": "Leaking or over-oiled sewing machines; dirty floors or panels left on the floor; fabric rolls stored without wrapping, soiled by dye or dust.",
+   "ja": "ミシンの油漏れ・注油過多、床の汚れや裁片の床置き、生地を包装せずに保管して染料やほこりで汚れる。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "先在里侧不显眼处试去污剂，确认不掉色、不留圈再处理；能去掉的局部清洗后烫干；去不掉的换片或降 B 品。",
+   "en": "Test spot remover on a hidden area first to make sure it doesn't fade or leave a ring; clean and press dry if removable; otherwise replace the panel or downgrade to B-grade.",
+   "ja": "まず目立たない箇所でシミ抜き剤を試し、色落ち・輪ジミが出ないことを確認。落ちれば部分洗い後に乾かしてプレス。落ちなければパーツ交換か B 品。"
+  },
+  "japan": {
+   "zh": "「汚れ」是日本检品退货最多的项目之一，客户常会要求工厂在出货前全数检查污渍。",
+   "en": "\"Yogore\" (soiling) is one of the most frequent reasons for rejection at Japanese inspection centres; buyers often ask factories to check every piece before shipping.",
+   "ja": "「汚れ」は日本の検品で返品理由として多い項目の一つで、出荷前の全数チェックを求める客先も多い。"
+  },
+  "pic": "stain",
+  "keys": [
+   "油污",
+   "污渍",
+   "oil stain",
+   "soil",
+   "汚れ",
+   "油ジミ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员在车间巡查",
+     "en": "Inspector on an in-line walk",
+     "ja": "検品員がライン巡回中"
+    },
+    "who": "inspector",
+    "en": "I found oil spots near the side seam on three pieces. Please check machine 7 for leaks and put a cloth over the bed.",
+    "ja": "脇の縫い目の近くに油ジミが 3 枚ありました。7 番ミシンの油漏れを確認して、テーブルに布をかけてください。",
+    "zh": "有 3 件侧缝旁边有油点。检查一下 7 号机是不是漏油，台板上铺块布。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   },
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "crocking-bleeding",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "白布一擦就明显掉色、或深浅拼色处已经串色的，一般算 major；具体合格等级看客户测试标准（摩擦牢度一般按 1–5 级灰卡评级）。",
+   "en": "Obvious colour transfer on a white rub cloth, or colour already migrated into lighter panels, is usually major; the pass grade follows the buyer's test standard (rubbing fastness is rated on a 1–5 grey scale).",
+   "ja": "白布でこすって明らかに色が付く、または淡色部に色移りしている場合は一般に重欠点。合格等級は客先の試験基準による（摩擦堅ろう度はグレースケール 1〜5 級で判定）。"
+  },
+  "name": {
+   "zh": "掉色 / 沾色",
+   "en": "Crocking & colour bleeding",
+   "ja": "色落ち・色移り（色泣き）"
+  },
+  "read": {
+   "ja": "いろおち・いろうつり（いろなき）"
+  },
+  "look": {
+   "zh": "白布擦一下就沾颜色；深色拼浅色的地方，浅色被染上一圈。",
+   "en": "Colour rubs off onto a white cloth; where dark and light parts meet, the light part is stained.",
+   "ja": "白布でこすると色が付く。濃色と淡色の切り替え部で淡色側に色がにじむ。"
+  },
+  "check": {
+   "zh": "现场用白色棉布干擦、湿擦各一次，和灰卡比较；深浅拼色款看拼接线两侧有没有串色。正式结果以实验室按 ISO 105-X12 等标准测试为准。",
+   "en": "On site, rub with a dry and a wet white cotton cloth and compare against the grey scale; on colour-blocked styles check both sides of the joining seam. Formal results come from a lab test such as ISO 105-X12.",
+   "ja": "現場で白綿布を乾・湿それぞれでこすり、グレースケールと比較。切り替えデザインは接ぎ目の両側に色移りがないか確認。正式な判定は ISO 105-X12 などのラボ試験による。"
+  },
+  "cause": {
+   "zh": "染料没固色好、水洗不充分留有浮色；深浅色一起湿处理或包装时还没干透。",
+   "en": "Poor dye fixation or insufficient washing-off leaving loose dye; dark and light parts wet-processed together or packed before fully dry.",
+   "ja": "染料の固着不足、ソーピング不足による未固着染料の残留。濃淡を一緒に湿式処理したり、乾燥不十分のまま梱包したりする。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "面料牢度不合格要在裁剪前退给染厂重新固色或换布；已经串色的成衣基本不能修，降 B 品或报废。",
+   "en": "Fabric failing fastness should go back to the dyer for re-fixing or replacement before cutting; garments already stained by bleeding generally cannot be repaired — B-grade or scrap.",
+   "ja": "堅ろう度不合格の生地は裁断前に染工場へ戻して再フィックスか交換。すでに色移りした製品は基本的に修理不可で B 品・廃棄。"
+  },
+  "pic": "shade",
+  "keys": [
+   "掉色",
+   "沾色",
+   "crocking",
+   "colour bleeding",
+   "色落ち",
+   "色移り"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户收到测试报告后发邮件",
+     "en": "Japanese buyer emails after getting the test report",
+     "ja": "日本の客先が試験結果を受けてメール"
+    },
+    "who": "buyer",
+    "en": "The navy failed wet rubbing. Please don't start cutting until the mill re-treats the fabric and we get a new test report.",
+    "ja": "ネイビーが湿摩擦で不合格でした。生地を再処理して再試験の結果が出るまで、裁断は止めてください。",
+    "zh": "藏青色湿摩擦不合格。布厂重新处理、新测试报告出来之前，先别开裁。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ISO 105-X12:2016 Textiles — Tests for colour fastness — Part X12: Colour fastness to rubbing",
+    "url": "https://www.iso.org/standard/65207.html"
+   },
+   {
+    "title": "Garment Quality Control & Inspection Procedures | QIMA",
+    "url": "https://www.qima.com/blog/inspection/garment-quality-inspection-procedures"
+   }
+  ],
+  "unverified": [
+   "level",
+   "cause",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "pilling",
+  "cat": "fabric",
+  "level": "minor",
+  "level_note": {
+   "zh": "新衣服出厂时已经有明显毛球（尤其正面）一般算 major；起球性能本身属于面料测试项目，按客户要求的级数判合格。",
+   "en": "Visible pills on a brand-new garment (especially on the face) are usually major; pilling resistance itself is a fabric test judged against the buyer's required grade.",
+   "ja": "新品の時点で目立つ毛玉（特に表面）があれば一般に重欠点。抗ピル性自体は生地試験項目で、客先要求の級で合否判定。"
+  },
+  "name": {
+   "zh": "起球",
+   "en": "Pilling",
+   "ja": "毛玉（ピリング）"
+  },
+  "read": {
+   "ja": "けだま（ぴりんぐ）"
+  },
+  "look": {
+   "zh": "布面有一粒粒小毛球，或表面起毛发糊。",
+   "en": "Small balls of fibre or fuzzy, hairy patches on the surface.",
+   "ja": "表面に小さな毛玉が付く、または毛羽立って白っぽくぼやける。"
+  },
+  "check": {
+   "zh": "成衣看腋下、袖内侧、侧缝等易摩擦部位；面料按 JIS L 1076 等方法做起球测试，对照标准照片评级（1–5 级）。",
+   "en": "On garments look at underarms, inner sleeves and side seams; for fabric, run a pilling test such as JIS L 1076 and grade against standard photos (grades 1–5).",
+   "ja": "製品は脇下・袖内側・脇線など擦れやすい部位を確認。生地は JIS L 1076 などのピリング試験を行い、判定標準写真で 1〜5 級評価。"
+  },
+  "cause": {
+   "zh": "短纤维、纱线捻度低、长浮线结构；机器表面粗糙摩擦、烘干机翻滚、反复回修加工。",
+   "en": "Short staple fibre, low yarn twist, long floats; abrasion from rough machine surfaces, tumble drying, repeated reprocessing.",
+   "ja": "短繊維、甘撚り、長い浮き組織。機械の粗い面との摩擦、タンブル乾燥、再加工の繰り返し。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "个别已起毛球的成衣可以用除毛球器轻轻处理，注意别剃出薄处或破洞；面料测试不合格就换面料或做抗起球处理。",
+   "en": "Garments with a few pills can be gently cleaned with a fabric shaver without thinning or holing the fabric; if fabric fails the test, change fabric or apply anti-pilling finish.",
+   "ja": "少量の毛玉は毛玉取り器で軽く処理（薄くしたり穴を開けたりしないよう注意）。試験不合格なら生地変更か抗ピル加工。"
+  },
+  "pic": "yarn",
+  "keys": [
+   "起球",
+   "毛球",
+   "pilling",
+   "pills",
+   "毛玉",
+   "ピリング"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "跟单和面料厂沟通",
+     "en": "Merchandiser talks to the fabric mill",
+     "ja": "営業が生地メーカーと相談"
+    },
+    "who": "factory",
+    "en": "The customer needs grade 3 or better on the pilling test. This lot came out at grade 2 — can you add an anti-pilling finish?",
+    "ja": "客先はピリング 3 級以上が条件です。このロットは 2 級でした。抗ピル加工をお願いできますか。",
+    "zh": "客户要求起球 3 级以上，这批测出来只有 2 级。能不能加抗起球整理？"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JIS L 1076:2012 織物及び編物のピリング試験方法（JSA プレビュー）",
+    "url": "https://webdesk.jsa.or.jp/preview/pre_jis_l_01076_000_000_2012_j_ed10_ch.pdf"
+   },
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "skew-bow",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "条格面料纬斜、或洗后侧缝扭到前面，一般算 major；素色面料轻微纬斜看不出时，很多客户只在面料检验阶段按百分比判。",
+   "en": "Skew on stripes/checks, or side seams twisting to the front after washing, is usually major; slight skew on solids that isn't visible is often judged only at fabric inspection by percentage.",
+   "ja": "柄物の斜行、洗濯後に脇線が前に回るものは一般に重欠点。無地で目立たない軽い斜行は、検反段階で％で判定する客先が多い。"
+  },
+  "name": {
+   "zh": "纬斜 / 斜行",
+   "en": "Skew / bow (spirality in knits)",
+   "ja": "斜行・目曲がり"
+  },
+  "read": {
+   "ja": "しゃこう・めまがり"
+  },
+  "look": {
+   "zh": "纬纱或横条不跟布边垂直，歪斜或成弧形；T 恤洗后侧缝扭到前面。",
+   "en": "Weft yarns or stripes are not square to the selvedge — slanted or arched; T-shirt side seams twist forward after washing.",
+   "ja": "緯糸や横柄が耳に対して直角でなく斜め・弓なり。Tシャツは洗濯後に脇線が前に回る。"
+  },
+  "check": {
+   "zh": "验布时用直尺沿一根纬纱或横条量偏移量，算出占幅宽的百分比；成衣按客户洗涤方法洗一次，量侧缝偏移。",
+   "en": "At fabric inspection, measure how far one weft or stripe deviates across the width and express it as a % of width; for garments, wash once per the buyer's method and measure side-seam displacement.",
+   "ja": "検反時に緯糸または横柄のずれ量を測り、幅に対する％で出す。製品は客先指定の洗濯を 1 回行い、脇線のずれを測る。"
+  },
+  "cause": {
+   "zh": "梭织：拉幅定型时两边进布不匀；针织：纱线捻度过高或不平衡、织造张力不均、定型时布两边喂入速度不一样。",
+   "en": "Wovens: uneven feeding into the stenter; knits: high or unbalanced yarn twist, uneven knitting tension, unequal edge feed on the stenter or compactor.",
+   "ja": "織物：テンター投入時の左右の送りムラ。ニット：糸の撚りが強い・不均衡、編立張力ムラ、テンターやコンパクターで左右の送り速度差。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "面料阶段退回定型厂重新整纬；已经做成成衣的修不了，超标的降 B 品。裁剪时按丝缕方向排料、不要歪着放样板。",
+   "en": "At fabric stage send back for re-straightening on the stenter; finished garments can't be fixed, so out-of-tolerance pieces become B-grade. In cutting, align patterns with the grain.",
+   "ja": "生地段階で整理工場に戻して斜行矯正。製品化後は修理不可で、規格外は B 品。裁断時は地の目に合わせて型紙を置く。"
+  },
+  "pic": "stripe",
+  "keys": [
+   "纬斜",
+   "斜行",
+   "skew",
+   "bow",
+   "spirality",
+   "目曲がり"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂验布员向车间主任报告",
+     "en": "Fabric inspector reports to the production manager",
+     "ja": "検反担当が工場長に報告"
+    },
+    "who": "factory",
+    "en": "This border fabric has about 4% skew. If we cut it as is, the stripes won't be straight. I suggest sending it back for straightening.",
+    "ja": "このボーダー生地、斜行が 4% くらいあります。このまま裁断すると柄が曲がるので、矯正に戻したほうがいいです。",
+    "zh": "这批横条布纬斜大约 4%，直接裁条纹会歪，建议退回去整纬。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "Bowing and Skewing Defects in Fabrics – Definition and Evaluations | Online Clothing Study",
+    "url": "https://www.onlineclothingstudy.com/2023/12/bowing-and-skewing-defects-in-fabrics.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "foreign-fiber",
+  "cat": "fabric",
+  "level": "minor",
+  "level_note": {
+   "zh": "浅色布上织进去的深色异纤、正面显眼时一般算 major；表面浮着能摘掉的飞花算 minor 或现场清除即可。",
+   "en": "A dark foreign fibre woven into light fabric on a visible area is usually major; loose fly lint on the surface that can be picked off is minor or simply removed on site.",
+   "ja": "淡色生地に濃色の異繊維が織り込まれ表で目立つ場合は一般に重欠点。表面に付いた取れる風綿は軽欠点、またはその場で除去。"
+  },
+  "name": {
+   "zh": "异色纤维 / 飞花",
+   "en": "Foreign fibre / fly contamination",
+   "ja": "異繊維混入・風綿（フライ）"
+  },
+  "read": {
+   "ja": "いせんいこんにゅう・ふうめん"
+  },
+  "look": {
+   "zh": "布面夹着一根别的颜色的纤维或一小撮毛絮，浅色布上特别明显。",
+   "en": "A strand of differently coloured fibre or a tuft of lint trapped in the fabric, very visible on light colours.",
+   "ja": "布面に異色の繊維や綿ぼこりが入り込み、淡色生地で特に目立つ。"
+  },
+  "check": {
+   "zh": "白色、浅色面料在验布机上逐码看；成衣用手轻刮一下，能掉的是表面飞花，刮不掉的是织进去的异纤。",
+   "en": "Check light fabrics yard by yard on the inspection machine; on garments scratch lightly — if it comes off it is surface lint, if not it is woven-in foreign fibre.",
+   "ja": "白・淡色生地は検反機で全長確認。製品は軽く爪でこすり、取れれば表面の風綿、取れなければ織り込まれた異繊維。"
+  },
+  "cause": {
+   "zh": "原棉里混有死纤维、杂质或有色纤维；隔壁机台的有色飞花飘过来织进去。",
+   "en": "Dead fibres, trash or dyed/synthetic fibres in the raw material; coloured fly drifting in from neighbouring machines.",
+   "ja": "原綿中の死繊維・夾雑物・有色繊維。隣の機台から飛んできた有色の風綿が織り込まれる。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "表面的用镊子或粘毛滚筒清除；织进去的可以用镊子小心挑出，挑后布面不能留洞或变形，否则换片或降级。",
+   "en": "Remove surface lint with tweezers or a lint roller; woven-in fibres can be carefully picked out if no hole or distortion is left, otherwise replace the panel or downgrade.",
+   "ja": "表面のものはピンセットや粘着ローラーで除去。織り込まれたものはピンセットで慎重に抜き、穴や歪みが残る場合はパーツ交換か格下げ。"
+  },
+  "pic": "yarn",
+  "keys": [
+   "异纤",
+   "飞花",
+   "foreign fibre",
+   "fly",
+   "異繊維",
+   "風綿"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员指着白 T 恤",
+     "en": "Inspector points at a white T-shirt",
+     "ja": "検品員が白 T シャツを指して"
+    },
+    "who": "inspector",
+    "en": "There's a black fibre knitted into the front. It won't come off with a lint roller, so this one counts as a defect.",
+    "ja": "前身に黒い異繊維が編み込まれています。粘着ローラーで取れないので、これは不良にカウントします。",
+    "zh": "前片织进去一根黑色纤维，粘毛器粘不掉，这件算疵点。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "滋賀県 北部産業技術共創センター 技術相談事例（異物・汚れ No.43–47）",
+    "url": "https://www.pref.shiga.lg.jp/hik/32602.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix",
+   "name.ja"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "print-defect",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "印花位置偏、套色错位、漏印、龟裂明显的一般算 major；轻微小点、在里侧不显眼处有的客户算 minor。",
+   "en": "Misplaced print, misregistration, missing print or obvious cracking is usually major; tiny specks in a hidden area may be minor for some buyers.",
+   "ja": "プリント位置ずれ、版ずれ、抜け、明らかなひび割れは一般に重欠点。目立たない部位の小さな点は軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "印花不良",
+   "en": "Print defect (misprint / misregistration)",
+   "ja": "プリント不良（版ズレ・カスレ）"
+  },
+  "read": {
+   "ja": "ぷりんとふりょう（はんずれ・かすれ）"
+  },
+  "look": {
+   "zh": "图案位置歪、套色对不齐、颜色缺一块、印浆渗开或干裂。",
+   "en": "Pattern placed off, colours out of register, part of the print missing, ink bleeding or cracking.",
+   "ja": "柄の位置ずれ、色の重なりのずれ、一部抜け、インクのにじみやひび割れ。"
+  },
+  "check": {
+   "zh": "拿确认样或位置图比对，用尺量印花离领口、中线的距离；轻拉印花处看会不会裂；对比颜色。",
+   "en": "Compare with the approved sample or placement chart, measure the print's distance from neckline and centre line; gently stretch the print to see if it cracks; compare colours.",
+   "ja": "承認サンプルや位置指示書と照合し、衿ぐり・中心線からの距離を測る。プリント部を軽く伸ばしてひび割れを確認。色も比較。"
+  },
+  "cause": {
+   "zh": "印版松动移位、布没有固定好；印浆配方、烘干温度不对。",
+   "en": "Printing screen/plate shifted or fabric not fixed during printing; wrong ink formulation or curing temperature.",
+   "ja": "版の位置ずれや生地の固定不良。インク配合や乾燥・キュア温度の不適。"
+  },
+  "node": "embellishment",
+  "fix": {
+   "zh": "裁片印花阶段发现：换裁片重印。成衣印花错了一般修不了，降 B 品；印花工厂要先做首件确认再批量。",
+   "en": "If found on cut panels, replace and reprint. Wrong prints on finished garments generally cannot be fixed — B-grade; printers should get first-piece approval before bulk.",
+   "ja": "裁片プリントの段階ならパーツ交換して再プリント。製品後のプリント不良は基本的に修理不可で B 品。量産前に初品確認を取る。"
+  },
+  "pic": "print",
+  "keys": [
+   "印花不良",
+   "套色不准",
+   "misprint",
+   "misregistration",
+   "プリント不良",
+   "版ズレ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂 QC 检查印花厂送回的裁片",
+     "en": "Factory QC checks printed panels back from the printer",
+     "ja": "工場の QC がプリント工場から戻った裁片を確認"
+    },
+    "who": "factory",
+    "en": "The logo is 1.5 cm lower than the placement chart on this bundle. Send these back to the printer and ask for replacement panels.",
+    "ja": "この束はロゴが位置指示より 1.5cm 下がっています。プリント工場に返して、パーツ交換を依頼してください。",
+    "zh": "这一扎的 logo 比位置图低了 1.5 公分。退回印花厂，让他们换片重印。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "Garment Quality Control & Inspection Procedures | QIMA",
+    "url": "https://www.qima.com/blog/inspection/garment-quality-inspection-procedures"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "needle-line",
+  "cat": "fabric",
+  "level": "major",
+  "level_note": {
+   "zh": "贯穿整片、一臂距离能看到的直条一般算 major；很淡、只在侧光下能看到的有的客户算 minor。",
+   "en": "A vertical line running through a panel and visible at arm's length is usually major; a faint line visible only in side light may be minor for some buyers.",
+   "ja": "パーツを縦に貫き、腕一本分の距離で見える筋は一般に重欠点。斜光でのみ見える薄い筋は軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "针路 / 直条（针织）",
+   "en": "Needle line (knit)",
+   "ja": "たて筋（針筋）"
+  },
+  "read": {
+   "ja": "たてすじ（はりすじ）"
+  },
+  "look": {
+   "zh": "针织布上沿直向有一条连续的细线，线圈比旁边稀或密。",
+   "en": "A continuous thin vertical line in knit fabric where loops are looser or tighter than their neighbours.",
+   "ja": "ニット生地にタテ方向の細い筋が続き、その列だけ編目が粗い・詰まっている。"
+  },
+  "check": {
+   "zh": "布拉平在灯下侧光看，沿直向看到底；同一卷前后都出现在同一位置就是织机某根针的问题。",
+   "en": "Spread flat and view under side light along the length; if the line appears at the same position throughout the roll, it comes from one machine needle.",
+   "ja": "平らに広げ、斜光でタテ方向に通して見る。反の前後で同じ位置に出ていれば編機の特定の針が原因。"
+  },
+  "cause": {
+   "zh": "织针针舌、针钩或针杆弯曲损伤；针筒或针盘里排针顺序错。",
+   "en": "Bent latch, hook or stem of a knitting needle; wrong needle sequence in the cylinder or dial.",
+   "ja": "編針のベラ・フック・軸の曲がりや傷、シリンダー・ダイヤルの針の配列ミス。"
+  },
+  "node": "fabric-inspection",
+  "fix": {
+   "zh": "成衣上修不了。面料阶段按位置找出坏针换掉，有问题的布退换；裁剪时能避开就避开，避不开就换布。",
+   "en": "Cannot be fixed on garments. At the mill, trace and replace the damaged needle and return/replace affected fabric; avoid the line in cutting where possible, otherwise change fabric.",
+   "ja": "製品では修理不可。編立工場で該当の針を特定して交換し、不良生地は返品・交換。裁断で避けられれば避け、無理なら生地交換。"
+  },
+  "pic": "streak",
+  "keys": [
+   "针路",
+   "直条",
+   "needle line",
+   "vertical line",
+   "たて筋",
+   "針筋"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂跟单打电话给针织厂",
+     "en": "Factory merchandiser calls the knitting mill",
+     "ja": "工場の営業が編立工場に電話"
+    },
+    "who": "factory",
+    "en": "Rolls 3 to 6 all have a vertical line at the same spot. Please check that machine for a bad needle and replace these rolls.",
+    "ja": "3 番から 6 番の反、全部同じ位置にたて筋があります。その編機の針を確認して、反の交換をお願いします。",
+    "zh": "3 到 6 号卷同一个位置都有直条，麻烦查一下那台机的坏针，这几卷给我们换掉。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Common Defects in Knitted Fabrics with Causes and Remedies | Textile Learner",
+    "url": "https://textilelearner.net/?p=27211"
+   },
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   },
+   {
+    "title": "滋賀県 北部産業技術共創センター 技術相談事例 No.37 ニット生地のたて筋（編み針の傷が原因）",
+    "url": "https://www.pref.shiga.lg.jp/hik/32602.html"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "skipped-stitch",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "受力缝（侧缝、裆缝、袖窿）上的跳针一般算 major，因为一拉就会开；装饰明线上单个跳针、在里侧的，有的客户算 minor。",
+   "en": "Skips on stressed seams (side, crotch, armhole) are usually major because the seam can open; a single skip on a decorative topstitch or hidden area may be minor for some buyers.",
+   "ja": "脇・股・袖ぐりなど力のかかる縫い目の目飛びは、ほつれにつながるため一般に重欠点。飾りステッチの 1 目飛びや見えない部位なら軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "跳针",
+   "en": "Skipped stitch",
+   "ja": "目飛び"
+  },
+  "read": {
+   "ja": "めとび"
+  },
+  "look": {
+   "zh": "缝线中间有一针或几针没有锁上，线迹变长、断续。",
+   "en": "One or more stitches are not formed, leaving a longer, broken-looking stitch.",
+   "ja": "縫い目の途中で 1 目〜数目が形成されず、そこだけ縫い目が長く途切れて見える。"
+  },
+  "check": {
+   "zh": "沿缝线看一遍，再把缝两边轻轻横向拉开看线迹是否连续；弹力面料和厚薄交接处（如裤腰、口袋角）重点看。",
+   "en": "Follow the seam visually, then gently pull the seam crosswise to see whether stitches are continuous; focus on stretch fabrics and thickness changes (waistband, pocket corners).",
+   "ja": "縫い目を目で追い、さらに縫い目を横に軽く引いて縫い目が連続しているか確認。伸縮素材や段差部（ウエスト、ポケット角）を重点的に。"
+  },
+  "cause": {
+   "zh": "针号、针型不合适或针头磨损、针装歪；机器调整不好（旋梭/弯针时间不对）；车工车太快。",
+   "en": "Wrong needle size/type, worn or misaligned needle; machine poorly set (hook or looper timing); operator sewing too fast.",
+   "ja": "針の番手・種類の不適、針先摩耗や針の付け方不良。釜・ルーパーのタイミングなどミシン調整不良。縫製スピードの出し過ぎ。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆掉跳针前后各约 2cm，用同色同号线按原针距重新车，接头要重叠回针；同一台机连续出现就停机换针、调机。",
+   "en": "Unpick about 2 cm either side of the skip and resew with the same thread and stitch length, overlapping the joins; if one machine keeps skipping, stop it, change the needle and reset.",
+   "ja": "目飛びの前後約 2cm をほどき、同色・同番手の糸で元の運針どおり縫い直し、継ぎ目は重ねて返し縫い。同じミシンで続く場合は停止して針交換・調整。"
+  },
+  "pic": "seam-skip",
+  "keys": [
+   "跳针",
+   "skipped stitch",
+   "skip",
+   "目飛び"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员把有跳针的裤子交给工厂",
+     "en": "Inspector hands over trousers with skipped stitches",
+     "ja": "検品員が目飛びのパンツを工場に渡す"
+    },
+    "who": "inspector",
+    "en": "Skipped stitches on the inseam — three pieces from the same line. Please check the needle on that machine before you continue.",
+    "ja": "股下に目飛びがあります。同じラインから 3 枚です。続ける前にそのミシンの針を確認してください。",
+    "zh": "内裆缝跳针，同一条线出来的有 3 件。继续做之前先检查那台机的针。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "babylock アクセサリーカタログ 2024（工業用ミシン針の説明に「地糸切れ」「目飛び」「針折れ」「上糸切れ」）",
+    "url": "https://babylock.co.jp/accessories/wp-content/uploads/2024/10/babyloc202409.pdf"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "broken-stitch",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "缝线断了会越拆越开，几乎都算 major；只有不受力的装饰线、且已打结不会散开的，个别客户算 minor。",
+   "en": "A broken stitch can unravel further, so it is almost always major; only a secured, non-structural decorative stitch may be minor for some buyers.",
+   "ja": "糸切れはほつれが広がるため、ほぼ重欠点。力のかからない飾りステッチで止めてありほつれない場合のみ軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "断线",
+   "en": "Broken stitch / thread breakage",
+   "ja": "糸切れ"
+  },
+  "read": {
+   "ja": "いときれ"
+  },
+  "look": {
+   "zh": "缝线中间断开，有线头翘出来，旁边的线迹开始松脱。",
+   "en": "The sewing thread is broken mid-seam, with a loose end sticking out and nearby stitches loosening.",
+   "ja": "縫い糸が途中で切れ、糸端が出てその周りの縫い目が緩み始めている。"
+  },
+  "check": {
+   "zh": "沿所有缝线看，有翘起的线头要顺着拉一下看是不是断线；受力缝（侧缝、裆缝、肩缝）用双手适度拉一下。",
+   "en": "Inspect all seams; if a thread end sticks out, tug it lightly to see if the stitch is broken; give stressed seams (side, crotch, shoulder) a moderate two-hand pull.",
+   "ja": "全ての縫い目を確認し、糸端が出ていれば軽く引いて糸切れか確認。脇・股・肩など力のかかる縫い目は両手で適度に引っ張る。"
+  },
+  "cause": {
+   "zh": "上线张力太大、线质差或线太细；针孔、过线位置有毛刺把线磨断；针号不对。",
+   "en": "Excess needle-thread tension, poor or too-fine thread; burrs in the needle eye or thread path; wrong needle size.",
+   "ja": "上糸張力が強すぎる、糸の品質不良や細すぎる糸、針穴や糸道のバリで糸が擦り切れる、針番手の不適。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆掉断线前后约 2cm，重新车并和原线迹重叠、两头回针；包缝（拷边）断线要整段重拷。",
+   "en": "Unpick about 2 cm either side, resew overlapping the original stitching with backtacks at both ends; for broken overlock, re-overlock the whole section.",
+   "ja": "糸切れの前後約 2cm をほどき、元の縫い目に重ねて縫い直し両端を返し縫い。ロック（オーバーロック）の糸切れは区間ごとかけ直す。"
+  },
+  "pic": "seam-open",
+  "keys": [
+   "断线",
+   "broken stitch",
+   "thread break",
+   "糸切れ",
+   "上糸切れ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "车间组长对车工说",
+     "en": "Line leader to an operator",
+     "ja": "班長がミシン担当に"
+    },
+    "who": "factory",
+    "en": "Your thread keeps breaking. Loosen the top tension a little and check the needle eye for burrs.",
+    "ja": "糸切れが続いていますね。上糸の調子を少し緩めて、針穴にバリがないか見てください。",
+    "zh": "你这台一直断线。上线张力松一点，看看针孔有没有毛刺。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "babylock アクセサリーカタログ 2024（工業用ミシン針の説明に「上糸切れ」）",
+    "url": "https://babylock.co.jp/accessories/wp-content/uploads/2024/10/babyloc202409.pdf"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "cause",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "open-seam",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "开缝影响穿着，通行分类里一般算 major；QIMA 的文章把开缝称为必须盯紧的「critical issue」，有的客户对裆部、童装开缝会按 critical 处理。",
+   "en": "Open seams affect wearability and are normally major; QIMA calls open seams a \"critical issue\" inspectors must watch, and some buyers treat open crotch seams or kids'-wear seams as critical.",
+   "ja": "縫い外れは着用に支障があるため通常は重欠点。QIMA は検品員が必ず注意すべき「critical issue」としており、股部や子供服では致命欠点扱いにする客先もある。"
+  },
+  "name": {
+   "zh": "开缝 / 漏缝",
+   "en": "Open seam",
+   "ja": "縫い外れ・パンク"
+  },
+  "read": {
+   "ja": "ぬいはずれ・ぱんく"
+  },
+  "look": {
+   "zh": "两片布之间有一段没缝住或缝份太窄脱出来，能看到缝隙。",
+   "en": "A section where two panels are not joined, or the seam allowance has slipped out, leaving a gap.",
+   "ja": "2 枚の生地が一部縫い合わさっていない、または縫い代が足りず抜けて隙間ができている。"
+  },
+  "check": {
+   "zh": "翻到反面看缝份是否都被缝住；侧缝、裆缝、袖窿、领圈用手适度拉开看有没有口子；口袋角、门襟底这些转角重点看。",
+   "en": "Turn inside out and check that the full seam allowance is caught; pull side, crotch, armhole and neck seams moderately to look for gaps; focus on corners like pocket corners and placket bottoms.",
+   "ja": "裏返して縫い代が全部縫い込まれているか確認。脇・股・袖ぐり・衿ぐりを適度に引いて口が開かないか見る。ポケット角や前立て下など角部を重点的に。"
+  },
+  "cause": {
+   "zh": "缝份不够或车工没对齐布边；断线没接上；机器调整、保养不好；面料太滑、织得太松导致缝线滑脱（パンク）。",
+   "en": "Insufficient seam allowance or edges not aligned by the operator; broken thread not rejoined; poor machine setup and maintenance; slippery or loosely woven fabric pulling away from the stitches.",
+   "ja": "縫い代不足や布端のずれ、糸切れの継ぎ忘れ、ミシンの調整・保守不良。滑りやすい・粗い織物で縫い目から生地が抜ける（パンク）。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "缝份够的：拆开重缝，线迹和原线重叠约 2cm；缝份不够或面料已经被扯破的：换片。滑脱问题要加宽缝份或改线迹。",
+   "en": "If allowance is sufficient, unpick and resew overlapping the original stitches by about 2 cm; if allowance is too narrow or fabric is torn, replace the panel. For slippage, widen the allowance or change the stitch type.",
+   "ja": "縫い代が足りる場合はほどいて約 2cm 重ねて縫い直し。縫い代不足や生地が裂けている場合はパーツ交換。滑脱の場合は縫い代を広げるか縫い方を変える。"
+  },
+  "japan": {
+   "zh": "日本现场「縫い外れ」指没缝上、缝份脱出；「パンク」多指缝线处面料被扯开、滑脱。两者常一起说。",
+   "en": "On Japanese shop floors \"nui-hazure\" means the seam missed the fabric edge, while \"panku\" usually means the fabric has pulled apart or slipped at the seam; they are often mentioned together.",
+   "ja": "現場では「縫い外れ」は縫い代が外れて縫えていない状態、「パンク」は縫い目部分で生地が裂けたり滑脱したりした状態を指すことが多い。"
+  },
+  "pic": "seam-open",
+  "keys": [
+   "开缝",
+   "漏缝",
+   "open seam",
+   "seam slippage",
+   "縫い外れ",
+   "パンク"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户检品后打电话",
+     "en": "Japanese buyer calls after inspection",
+     "ja": "日本の客先が検品後に電話"
+    },
+    "who": "buyer",
+    "en": "We found open seams at the side seam on five pieces. Please re-inspect everything still in your warehouse before the next shipment.",
+    "ja": "脇の縫い外れが 5 枚見つかりました。次の出荷までに、倉庫にある分を全数再検品してください。",
+    "zh": "侧缝开缝发现了 5 件。下批出货前，仓库里的货请全部重新检一遍。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "Garment Quality Control & Inspection Procedures | QIMA (seam slippage test for wovens)",
+    "url": "https://www.qima.com/blog/inspection/garment-quality-inspection-procedures"
+   }
+  ],
+  "unverified": [
+   "level",
+   "fix",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "seam-pucker",
+  "cat": "sewing",
+  "level": "minor",
+  "level_note": {
+   "zh": "按部位和长度分：正面显眼区（A 区）起皱长度较长（例如 Kohl's 疵点表以 1/2 英寸为界）算 major，里侧短的算 minor。门襟、领子、口袋这类显眼部位客户最敏感。",
+   "en": "Graded by zone and length: longer puckering in visible Zone A (Kohl's list, for example, splits at 1/2\") is major, short puckering in hidden areas is minor. Plackets, collars and pockets are where buyers are most sensitive.",
+   "ja": "部位と長さで判定。目立つ A ゾーンで長いもの（例：Kohl's の欠点表は 1/2 インチで区分）は重欠点、見えにくい部位で短いものは軽欠点。前立て・衿・ポケットは客先が特に厳しい。"
+  },
+  "name": {
+   "zh": "起皱 / 缝皱",
+   "en": "Seam puckering",
+   "ja": "パッカリング（縫いじわ・つれ）"
+  },
+  "read": {
+   "ja": "ぱっかりんぐ"
+  },
+  "look": {
+   "zh": "缝线两边布面皱起、起波浪，烫平后又回来。",
+   "en": "Fabric gathers or ripples along the seam, and comes back after pressing.",
+   "ja": "縫い目に沿って生地が縮んで波打ち、プレスしても戻る。"
+  },
+  "check": {
+   "zh": "成衣平放，沿门襟、侧缝、袖缝看是否波浪；有怀疑时剪断一小段缝线：皱消失说明是线张力过大，没消失看送布或面料本身。",
+   "en": "Lay flat and look along plackets, side and sleeve seams for waviness; if in doubt, cut a short length of stitching — if the pucker relaxes, thread tension is the cause; if not, look at feeding or the fabric itself.",
+   "ja": "平置きして前立て・脇・袖下に波打ちがないか確認。疑わしい場合は縫い糸を短く切り、しわが消えれば糸張力が原因、消えなければ送りや生地自体を疑う。"
+  },
+  "cause": {
+   "zh": "线张力太大；高密度面料容纳不下线迹；上下层送布不匀（压脚压力、车工拽布）；线和面料洗后缩率不同。",
+   "en": "Excess thread tension; dense fabric with no room for the stitch (structural jamming); uneven feeding of plies (presser-foot pressure, operator pulling); different shrinkage of thread and fabric after washing.",
+   "ja": "糸張力が強すぎる、高密度生地で縫い目が収まらない、上下の送りムラ（押え圧・作業者の引っ張り）、洗濯後の糸と生地の収縮差。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆掉重缝：调低张力、换细针细线、减少针密、调整压脚和送布牙；轻微的可以喷蒸汽整烫改善，但洗后可能再现。",
+   "en": "Unpick and resew with lower tension, finer needle and thread, fewer stitches per inch and adjusted presser foot/feed dog; light puckering can be improved by steam pressing, but may return after washing.",
+   "ja": "ほどいて縫い直し：張力を下げ、細い針・糸に替え、運針を減らし、押えと送り歯を調整。軽いものはスチームプレスで改善するが、洗濯で再発することがある。"
+  },
+  "japan": {
+   "zh": "日本客户对衬衫门襟、领子的パッカリング特别挑，常要求洗后再看一次。",
+   "en": "Japanese buyers are particularly strict about puckering on shirt plackets and collars, and often check again after washing.",
+   "ja": "日本の客先はシャツの前立て・衿のパッカリングに特に厳しく、洗濯後に再確認することも多い。"
+  },
+  "pic": "seam-pucker",
+  "keys": [
+   "起皱",
+   "缝皱",
+   "puckering",
+   "pucker",
+   "パッカリング",
+   "つれ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户看完产前样",
+     "en": "Japanese buyer after reviewing the pre-production sample",
+     "ja": "日本の客先が量産前サンプル確認後"
+    },
+    "who": "buyer",
+    "en": "The front placket has puckering. Please adjust the thread tension and send us two pieces again after washing.",
+    "ja": "前立てにパッカリングが出ています。糸調子を調整して、洗い後の状態で 2 枚再送してください。",
+    "zh": "门襟起皱了。请调一下线的张力，洗过之后再寄 2 件给我们看。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Eliminating Seam Puckering (Coats Bulletin 03) | Coats",
+    "url": "https://www.coats.com/it/?p=13281"
+   },
+   {
+    "title": "Kohl's Global Defect Classification List – Soft Lines (search result: Puckering/Shirring Zone A ≥ 1/2\")",
+    "url": "https://link.kohls.com/content/dam/klink/Kohls%20Global%20Defect%20Classification%20List_SOFT%20LINES.pdf"
+   }
+  ],
+  "unverified": [
+   "level",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "crooked-stitching",
+  "cat": "sewing",
+  "level": "minor",
+  "level_note": {
+   "zh": "正面明线（门襟、口袋、领子）歪得一臂距离能看出来算 major；里侧或轻微弯曲算 minor。",
+   "en": "Crooked topstitching on visible areas (placket, pocket, collar) noticeable at arm's length is major; slight waviness or hidden seams are minor.",
+   "ja": "前立て・ポケット・衿など表から見えるステッチの曲がりが腕一本分の距離で分かれば重欠点。軽い曲がりや裏側なら軽欠点。"
+  },
+  "name": {
+   "zh": "缝线不顺 / 线迹歪",
+   "en": "Crooked / wavy stitching",
+   "ja": "縫い曲がり・ステッチ蛇行"
+  },
+  "read": {
+   "ja": "ぬいまがり・すてっちだこう"
+  },
+  "look": {
+   "zh": "明线弯弯曲曲，离布边宽窄不一；双针线两条不平行。",
+   "en": "Topstitching wanders, its distance from the edge varies, or twin-needle rows are not parallel.",
+   "ja": "ステッチが蛇行し、端からの幅が一定でない。2 本針の 2 本が平行でない。"
+  },
+  "check": {
+   "zh": "看明线离边距离，用尺在几个点量，宽窄差多少；左右对称部位（两个口袋、两边领尖）对比看。",
+   "en": "Measure the stitch-to-edge distance at several points to see the variation; compare symmetrical parts (both pockets, both collar points).",
+   "ja": "ステッチと端の距離を数か所測ってばらつきを確認。左右対称の部位（両ポケット、両衿先）を比べる。"
+  },
+  "cause": {
+   "zh": "车工手法不熟、速度太快；没用定规（导边器）；面料滑或有弹性。",
+   "en": "Unskilled or rushed operator; no edge guide/attachment used; slippery or stretchy fabric.",
+   "ja": "作業者の技能不足やスピード過多、ガイド（定規）不使用、滑りやすい・伸びる生地。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆掉重车，加导边器；拆线时注意不要留针孔痕迹，薄料、皮料拆后针孔明显的要换片。",
+   "en": "Unpick and resew using an edge guide; take care not to leave visible needle holes — on fine or coated fabrics where holes remain, replace the panel.",
+   "ja": "ほどいてガイドを付けて縫い直す。針穴跡が残らないよう注意し、薄地・コーティング地で針穴が目立つ場合はパーツ交換。"
+  },
+  "pic": "seam-wavy",
+  "keys": [
+   "缝线不顺",
+   "线迹歪",
+   "crooked stitching",
+   "wavy",
+   "縫い曲がり",
+   "蛇行"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "车间组长检查口袋明线",
+     "en": "Line leader checks pocket topstitching",
+     "ja": "班長がポケットのステッチを確認"
+    },
+    "who": "factory",
+    "en": "The stitching on this pocket wanders — 3 mm at the top, 5 mm at the bottom. Use the edge guide and redo it.",
+    "ja": "このポケットのステッチ、上が 3mm、下が 5mm で曲がっています。ガイドを付けてやり直して。",
+    "zh": "这个口袋明线歪了，上面 3 毫米、下面 5 毫米。装上导边器重车。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA (defective stitches: machine setup, operators sewing too fast)",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS (wrong stitching)",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "raw-edge",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "正面或穿着能看到的毛边、或会继续脱散的一般算 major；里侧缝份上很短的毛边、已包缝不会散的，有的客户算 minor。",
+   "en": "A raw edge visible on the outside or one that will keep fraying is usually major; a very short raw edge on an inside allowance that is already secured may be minor for some buyers.",
+   "ja": "表や着用時に見える、またはほつれが進む裁ち端は一般に重欠点。裏の縫い代でごく短く、ほつれ止めされているものは軽欠点とする客先もある。"
+  },
+  "name": {
+   "zh": "毛边外露",
+   "en": "Raw edge (exposed)",
+   "ja": "裁ち端出・端ほつれ"
+  },
+  "read": {
+   "ja": "たちはしで・はしほつれ"
+  },
+  "look": {
+   "zh": "布的剪口边没有被包进去或拷边，露出毛茬、纱线散开。",
+   "en": "The cut edge isn't enclosed or overlocked, so frayed yarns are exposed.",
+   "ja": "裁ち端が縫い込まれず、ロックもかかっておらず、糸がほつれて出ている。"
+  },
+  "check": {
+   "zh": "正面看折边、贴边、领口、门襟有没有毛茬露出；翻到反面看缝份是否都拷边、拷边线是否吃住布边。",
+   "en": "From the outside check hems, facings, neckline and placket for exposed fray; turn inside out to confirm all allowances are overlocked and the overlock catches the edge.",
+   "ja": "表から裾・見返し・衿ぐり・前立てにほつれが出ていないか確認。裏返して縫い代すべてにロックがかかり、端を拾っているか確認。"
+  },
+  "cause": {
+   "zh": "缝份太窄、折边时没折进去；拷边刀位不对没吃住布边；裁片边缘不齐。",
+   "en": "Allowance too narrow or edge not turned in when folding; overlock knife set wrong so the edge isn't caught; uneven cut edges.",
+   "ja": "縫い代不足や折り込み不良、ロックのメス位置不良で端を拾えていない、裁断端の不揃い。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "剪齐毛茬后重新拷边或重新折边车缝；缝份不够包不进去的换片。",
+   "en": "Trim the fray, then re-overlock or refold and resew; if the allowance is too narrow to enclose, replace the panel.",
+   "ja": "ほつれを切りそろえてロックをかけ直す、または折り直して縫い直す。縫い代不足で包めない場合はパーツ交換。"
+  },
+  "pic": "seam-open",
+  "keys": [
+   "毛边",
+   "毛茬",
+   "raw edge",
+   "fraying",
+   "裁ち端",
+   "ほつれ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员检查领口",
+     "en": "Inspector checks the neckline",
+     "ja": "検品員が衿ぐりを確認"
+    },
+    "who": "inspector",
+    "en": "The raw edge is showing inside the neck facing. The overlock didn't catch the edge — please re-overlock these.",
+    "ja": "衿の見返しの内側で裁ち端が出ています。ロックが端を拾えていないので、かけ直してください。",
+    "zh": "领口贴边里面露毛边了，拷边没吃住布边，这些重新拷一下。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS (raw edges listed under sewing defects)",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "cause",
+   "fix",
+   "name.ja"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "uneven-spi",
+  "cat": "sewing",
+  "level": "minor",
+  "level_note": {
+   "zh": "针距明显不符合工艺单（太稀影响牢度）一般算 major；同一条线局部轻微疏密不匀算 minor。",
+   "en": "Stitch density clearly off the spec (too few stitches weakens the seam) is usually major; slight local unevenness along one seam is minor.",
+   "ja": "運針が仕様書と明らかに違う（粗すぎて強度不足）場合は一般に重欠点。1 本の縫い目で部分的にわずかなムラは軽欠点。"
+  },
+  "name": {
+   "zh": "针距不匀 / 针密不对",
+   "en": "Uneven stitch density (SPI)",
+   "ja": "運針ムラ（針目不揃い）"
+  },
+  "read": {
+   "ja": "うんしんむら（はりめふぞろい）"
+  },
+  "look": {
+   "zh": "同一条缝线上针脚有长有短，或整体针距比工艺单稀。",
+   "en": "Stitches along one seam vary in length, or overall density is lower than the spec.",
+   "ja": "1 本の縫い目で針目の長さが不揃い、または全体の運針が仕様より粗い。"
+  },
+  "check": {
+   "zh": "用尺量 3cm（或 1 英寸）内有几针，和工艺单比；主要缝、明线各量几个位置。",
+   "en": "Count stitches within 3 cm (or 1 inch) with a ruler and compare with the spec; measure several points on main seams and topstitching.",
+   "ja": "定規で 3cm（または 1 インチ）あたりの針数を数え、仕様書と比較。主要な縫い目とステッチを数か所測る。"
+  },
+  "cause": {
+   "zh": "针距没按工艺单调；送布牙磨损或压脚压力不对；车工拉布或推布。",
+   "en": "Stitch length not set per spec; worn feed dog or wrong presser-foot pressure; operator pulling or pushing the fabric.",
+   "ja": "運針を仕様どおりに設定していない、送り歯の摩耗や押え圧の不適、作業者が生地を引く・押す。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "整机调回工艺单针距；不合格的缝拆掉重缝；开机前做首件量针距，每天巡检时抽量。",
+   "en": "Reset the machine to the specified stitch length and resew failing seams; measure stitch density on the first piece and spot-check daily on patrol.",
+   "ja": "ミシンを仕様の運針に戻し、不合格の縫い目は縫い直す。開始時に初品で運針を測り、毎日の巡回で抜き取り確認。"
+  },
+  "pic": "seam-wavy",
+  "keys": [
+   "针距",
+   "针密",
+   "SPI",
+   "stitch density",
+   "運針",
+   "針目"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员量针距",
+     "en": "Inspector checks stitch density",
+     "ja": "検品員が運針を測る"
+    },
+    "who": "inspector",
+    "en": "The spec says 14 stitches per 3 cm, but the side seam is only 11. Please reset the machines and resew.",
+    "ja": "仕様は 3cm あたり 14 針ですが、脇は 11 針しかありません。ミシンを調整して縫い直してください。",
+    "zh": "工艺单要求 3 公分 14 针，侧缝只有 11 针。把机器调好重缝。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA (low stitch count from inaccurate machine settings)",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "Eliminating Seam Puckering (Coats Bulletin 03) | Coats (feed dog / presser foot settings)",
+    "url": "https://www.coats.com/it/?p=13281"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "fix",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "stripe-mismatch",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "前中、口袋和大身、左右前片这些显眼处条格错位一般算 major；侧缝、袖底不要求对的地方按客户规定。错位多少算不合格看客户（常见按几毫米规定）。",
+   "en": "Mismatch at centre front, pocket-to-body and left/right fronts is usually major; side seams and underarms follow the buyer's rule. The allowed offset (often a few millimetres) is set by the buyer.",
+   "ja": "前中心、ポケットと身頃、左右前身など目立つ箇所の柄ずれは一般に重欠点。脇・袖下は客先規定による。許容ずれ（数 mm 単位が多い）は客先基準。"
+  },
+  "name": {
+   "zh": "对条对格不准",
+   "en": "Stripe / plaid mismatch",
+   "ja": "柄合わせ不良（柄ズレ）"
+  },
+  "read": {
+   "ja": "がらあわせふりょう（がらずれ）"
+  },
+  "look": {
+   "zh": "缝合处两边的条纹或格子没对上，错开一截。",
+   "en": "Stripes or checks don't line up across a seam and are visibly offset.",
+   "ja": "縫い合わせ部分で縞や格子が合っておらず、ずれている。"
+  },
+  "check": {
+   "zh": "门襟两边、口袋与大身、领子左右、侧缝两边对齐看，用尺量错开几毫米，和客户标准比。",
+   "en": "Check both sides of the placket, pocket against body, left/right collar and side seams; measure the offset in millimetres and compare with the buyer's tolerance.",
+   "ja": "前立ての左右、ポケットと身頃、衿の左右、脇の両側を合わせて見て、ずれを mm で測り客先基準と比較。"
+  },
+  "cause": {
+   "zh": "排料、裁剪时没按条格对位；面料纬斜；车缝时没对准标记、布被拉伸。",
+   "en": "Markers or cutting not aligned to the pattern repeat; skewed fabric; operator not matching notches or stretching the fabric during sewing.",
+   "ja": "マーキング・裁断時に柄合わせをしていない、生地の斜行、縫製時にノッチを合わせない・生地を伸ばす。"
+  },
+  "node": "cutting",
+  "fix": {
+   "zh": "错位的那片拆下来，用单独对格裁的片重新缝；条格款排料时显眼部位要单裁对格，口袋这类小片最好一片片对着裁。",
+   "en": "Remove the mismatched panel and resew with a panel cut to match; for stripes/checks, block-cut key panels individually and match small parts like pockets piece by piece.",
+   "ja": "ずれたパーツを外し、柄合わせして裁ち直したパーツで縫い直す。柄物は目立つパーツを粗裁ち後に柄合わせで本裁ちし、ポケットなどは 1 枚ずつ合わせて裁断。"
+  },
+  "pic": "stripe",
+  "keys": [
+   "对条对格",
+   "对格",
+   "stripe matching",
+   "plaid mismatch",
+   "柄合わせ",
+   "柄ズレ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户检查格子衬衫",
+     "en": "Japanese buyer checks a plaid shirt",
+     "ja": "日本の客先がチェックシャツを確認"
+    },
+    "who": "buyer",
+    "en": "The pocket check doesn't match the body. On this style, please match pockets and centre front within 2 mm.",
+    "ja": "ポケットの柄が身頃と合っていません。この品番はポケットと前中心の柄合わせを 2mm 以内でお願いします。",
+    "zh": "口袋的格子和大身没对上。这款口袋和前中请对格在 2 毫米以内。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA (defective joints: mismatched pieces)",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "Garment Quality Control & Inspection Procedures | QIMA (stripe matching at seams)",
+    "url": "https://www.qima.com/blog/inspection/garment-quality-inspection-procedures"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "untrimmed-thread",
+  "cat": "sewing",
+  "level": "minor",
+  "level_note": {
+   "zh": "一般算 minor；正面显眼、较长（很多客户以约 1/2 英寸或 1cm 为界）或一件上很多根的，有的客户算 major。日本客户对线头特别严。",
+   "en": "Usually minor; long ends on the face (many buyers draw the line around 1/2\" or 1 cm) or many ends on one piece can be major for some buyers. Japanese buyers are especially strict.",
+   "ja": "通常は軽欠点。表から見える長い糸端（約 1/2 インチや 1cm を境にする客先が多い）や 1 枚に多数ある場合は重欠点とする客先もある。日本の客先は特に厳しい。"
+  },
+  "name": {
+   "zh": "线头未剪",
+   "en": "Untrimmed threads",
+   "ja": "糸端・糸くず（糸始末不良）"
+  },
+  "read": {
+   "ja": "いとはし・いとくず（いとしまつふりょう）"
+  },
+  "look": {
+   "zh": "缝线头没剪干净留一截，或衣服上粘着剪下来的碎线。",
+   "en": "Thread ends left after sewing, or loose cut threads clinging to the garment.",
+   "ja": "縫い終わりの糸端が残っている、または切った糸くずが製品に付いている。"
+  },
+  "check": {
+   "zh": "正反面都看：领口、袖口、下摆、口袋角、扣眼周围、里布；翻到反面看缝份上的长线头。",
+   "en": "Check both sides: neckline, cuffs, hem, pocket corners, around buttonholes and lining; turn inside out for long ends on seam allowances.",
+   "ja": "表裏とも確認：衿ぐり、袖口、裾、ポケット角、ボタンホール周り、裏地。裏返して縫い代の長い糸端も見る。"
+  },
+  "cause": {
+   "zh": "剪刀、刀片钝；剪线工位安排不合理、赶工；车缝机没自动剪线功能。",
+   "en": "Dull scissors or blades; poorly organised trimming stations or rushing; machines without automatic thread trimmers.",
+   "ja": "ハサミ・刃の切れ味不良、糸切り工程の配置不良や急ぎ作業、自動糸切りのないミシン。"
+  },
+  "node": "finishing",
+  "fix": {
+   "zh": "用线剪贴根剪干净，不要剪到缝线；粘毛滚筒清理碎线；包装前加一道全数剪线、清线工序。",
+   "en": "Trim close with thread nippers without cutting the seam; remove loose threads with a lint roller; add a 100% trimming and cleaning step before packing.",
+   "ja": "糸切りバサミで根元から切る（縫い糸を切らないよう注意）。粘着ローラーで糸くず除去。梱包前に全数の糸切り・糸くず取り工程を入れる。"
+  },
+  "japan": {
+   "zh": "「糸くず」「糸端」是日本检品所最常见的退货原因之一，很多日本客户要求包装前全数检查线头。",
+   "en": "\"Ito-kuzu\" and \"ito-hashi\" (loose threads, thread ends) are among the most common rejection reasons at Japanese inspection centres; many Japanese buyers require 100% thread checks before packing.",
+   "ja": "「糸くず」「糸端」は日本の検品所で最も多い返品理由の一つ。梱包前の全数糸始末チェックを求める客先が多い。"
+  },
+  "pic": "thread",
+  "keys": [
+   "线头",
+   "untrimmed thread",
+   "loose thread",
+   "糸端",
+   "糸くず"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "工厂组长对后道剪线工说",
+     "en": "Finishing leader to trimming staff",
+     "ja": "仕上げ班長が糸切り担当に"
+    },
+    "who": "factory",
+    "en": "This is for the Japanese customer — check inside and out, and no thread ends at the cuffs or hem. Use the lint roller before folding.",
+    "ja": "これは日本向けです。表裏とも見て、袖口と裾の糸端はゼロに。たたむ前に粘着ローラーをかけて。",
+    "zh": "这批是日本客户的，里外都要看，袖口下摆一根线头都不能有。折之前用粘毛器滚一遍。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA (untrimmed threads: dull knives and scissors, factory layout)",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   },
+   {
+    "title": "Kohl's Global Defect Classification List – Soft Lines (search result: untrimmed thread graded by length)",
+    "url": "https://link.kohls.com/content/dam/klink/Kohls%20Global%20Defect%20Classification%20List_SOFT%20LINES.pdf"
+   },
+   {
+    "title": "How to classify defects for garment inspection | Global Sources (search result: untrimmed threads as minor defects)",
+    "url": "https://www.globalsources.com/knowledge/how-to-classify-defects-for-garment-inspection/"
+   }
+  ],
+  "unverified": [
+   "level_note",
+   "japan"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "needle-hole",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "针孔处纱线被切断、拉一下会变成洞的（地糸切れ）一般算 major；只是拆线后留下的针眼痕、没有断纱的，按部位算 minor 或 major。",
+   "en": "Needle holes where yarns are cut and can open into a hole when stretched (ground-yarn damage) are usually major; needle marks left after unpicking without broken yarns are minor or major depending on location.",
+   "ja": "針穴部で地糸が切れ、引っ張ると穴になるもの（地糸切れ）は一般に重欠点。ほどいた後の針穴跡だけで糸切れがないものは部位により軽欠点〜重欠点。"
+  },
+  "name": {
+   "zh": "针洞 / 针眼",
+   "en": "Needle holes / needle damage",
+   "ja": "針穴・地糸切れ"
+  },
+  "read": {
+   "ja": "はりあな・じいときれ"
+  },
+  "look": {
+   "zh": "缝线旁边一排小孔，针织布上纱线断了，一拉就变成小洞。",
+   "en": "A row of small holes along the seam; on knits the yarns are cut and open into holes when stretched.",
+   "ja": "縫い目に沿って小さな穴が並び、ニットでは地糸が切れて引っ張ると穴になる。"
+  },
+  "check": {
+   "zh": "沿缝线两侧对光看，再把缝线横向轻轻拉开，看针孔处有没有断纱；针织、弹力面料的领口、袖口、腰头重点看。",
+   "en": "Look along both sides of the seam against light, then stretch the seam crosswise gently to see whether yarns are broken at the holes; focus on neck, cuffs and waistbands of knits and stretch fabrics.",
+   "ja": "縫い目の両側を光に透かして見て、縫い目を横に軽く引き、針穴で地糸が切れていないか確認。ニット・伸縮素材の衿ぐり・袖口・ウエストを重点的に。"
+  },
+  "cause": {
+   "zh": "针太粗、针尖不对（针织应该用圆头针）、针头钝或有毛刺；面料太干（棉针织干燥时更容易断纱）；缝速太快针发热。",
+   "en": "Needle too thick, wrong point (knits need ball-point), blunt or burred needle; fabric too dry (cotton knits break more easily when dry); high speed heating the needle.",
+   "ja": "針が太すぎる、針先形状の不適（ニットはボールポイント）、針先の摩耗やバリ。生地の乾燥（綿ニットは乾燥時に地糸切れしやすい）、高速縫製による針の発熱。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "断纱的针洞修不好，换片重做；马上换细号、圆头针，检查针尖。拆线留的针眼可以喷蒸汽、用指甲轻刮让纱线复位，复不了的换片。",
+   "en": "Needle holes with cut yarns can't be repaired — replace the panel; switch immediately to a finer ball-point needle and check the tip. Needle marks from unpicking can be steamed and gently scratched to close; if not, replace.",
+   "ja": "地糸切れの針穴は修理不可でパーツ交換。すぐに細い番手・ボールポイント針に替え、針先を点検。ほどき跡の針穴はスチームを当て爪で軽くならして戻す。戻らなければ交換。"
+  },
+  "japan": {
+   "zh": "日本缝制现场把针织布被针打断纱叫「地糸切れ」，是针织缝制的老问题，有专门的学术研究和防地糸切れ机针。",
+   "en": "Japanese sewing floors call yarn severance by the needle \"ji-ito-kire\"; it is a long-standing knit-sewing issue with academic studies and needles designed to reduce it.",
+   "ja": "日本の縫製現場ではミシン針による編地の糸切断を「地糸切れ」と呼ぶ。ニット縫製の古くからの課題で、研究論文や地糸切れ対策針もある。"
+  },
+  "pic": "hole",
+  "keys": [
+   "针洞",
+   "针眼",
+   "needle hole",
+   "needle damage",
+   "針穴",
+   "地糸切れ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员发现领口针洞",
+     "en": "Inspector finds needle holes at the neckline",
+     "ja": "検品員が衿ぐりの針穴を発見"
+    },
+    "who": "inspector",
+    "en": "When I stretch the neck rib, the needle holes open up. Please change to a finer ball-point needle on the neckline machine.",
+    "ja": "衿リブを伸ばすと針穴が開きます。地糸切れです。衿付けのミシンを細いボールポイント針に替えてください。",
+    "zh": "领口罗纹一拉针孔就开，是断纱了。上领那台机换细号圆头针。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "綿編地の地糸切れ防止策とミシン針の編地貫通力に関する研究（CiNii）",
+    "url": "https://cir.nii.ac.jp/crid/1390282679272476288"
+   },
+   {
+    "title": "babylock アクセサリーカタログ 2024（「地糸切れ」「目飛び」「針折れ」低減の工業用ミシン針）",
+    "url": "https://babylock.co.jp/accessories/wp-content/uploads/2024/10/babyloc202409.pdf"
+   },
+   {
+    "title": "10 Most Common Defects in Garments (with Pictures) | V-Trust",
+    "url": "https://www.v-trust.com/en/blog/most-common-defects-in-garments"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "uneven-hem",
+  "cat": "sewing",
+  "level": "minor",
+  "level_note": {
+   "zh": "下摆明显波浪、扭曲、前后长短差超过工艺单公差的一般算 major；轻微不平、整烫后能改善的算 minor。",
+   "en": "Clearly wavy, twisted hems or front/back length differences beyond spec tolerance are usually major; slight unevenness that improves with pressing is minor.",
+   "ja": "裾が明らかに波打つ・ねじれる、前後の丈差が仕様公差を超える場合は一般に重欠点。プレスで改善する軽い不揃いは軽欠点。"
+  },
+  "name": {
+   "zh": "下摆不平",
+   "en": "Uneven / wavy hem",
+   "ja": "裾の波打ち・裾不揃い"
+  },
+  "read": {
+   "ja": "すそのなみうち・すそふぞろい"
+  },
+  "look": {
+   "zh": "下摆起波浪、往一边扭，或折边宽窄不一、两边长短不齐。",
+   "en": "The hem ripples or twists to one side, the hem width varies, or one side is longer.",
+   "ja": "裾が波打つ・片方にねじれる、折り幅が不揃い、左右で丈が違う。"
+  },
+  "check": {
+   "zh": "衣服挂起来或平铺看下摆是否平直；用尺量折边宽度几个点、左右侧缝处衣长。",
+   "en": "Hang or lay the garment flat to see whether the hem is straight; measure hem width at several points and the length at left and right side seams.",
+   "ja": "吊るすか平置きして裾がまっすぐか確認。折り幅を数か所、左右脇での着丈を測る。"
+  },
+  "cause": {
+   "zh": "车折边时拉布或送布不匀；针织布被拉长；折边宽窄没用折边器控制；裁片下摆不齐。",
+   "en": "Stretching or uneven feeding while hemming; knit fabric pulled long; hem width not controlled with a folder; uneven cut hems.",
+   "ja": "裾縫い時の生地の引っ張りや送りムラ、ニット生地の伸び、ラッパ（三つ折り器）を使わない、裁断裾の不揃い。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆掉下摆重新车，用折边器、差动送布；轻微的用蒸汽整烫拉平。长短差超标的修剪下摆后重折（注意衣长不能超公差）。",
+   "en": "Unpick and re-hem using a folder and differential feed; slight waviness can be steamed flat. If lengths differ, trim and re-fold (keep body length within tolerance).",
+   "ja": "裾をほどいてラッパと差動送りで縫い直す。軽い波打ちはスチームで整える。丈差がある場合は裾を切りそろえて折り直す（着丈の公差内に収める）。"
+  },
+  "pic": "seam-wavy",
+  "keys": [
+   "下摆不平",
+   "uneven hem",
+   "wavy hem",
+   "裾波打ち",
+   "裾不揃い"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "车间组长检查 T 恤下摆",
+     "en": "Line leader checks T-shirt hems",
+     "ja": "班長が T シャツの裾を確認"
+    },
+    "who": "factory",
+    "en": "These hems are wavy — the fabric is being stretched. Turn the differential feed up a little and don't pull the fabric.",
+    "ja": "裾が波打っています。生地が伸ばされています。差動を少し上げて、生地を引っ張らないで。",
+    "zh": "这些下摆起波浪了，布被拉长了。差动调大一点，别拽布。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS (irregular hems)",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   },
+   {
+    "title": "Eliminating Seam Puckering (Coats Bulletin 03) | Coats (feed pucker from uneven ply feeding)",
+    "url": "https://www.coats.com/it/?p=13281"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "cause",
+   "fix"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "asymmetric-sewing",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "左右口袋高低、领尖长短、袖口宽窄差超过工艺单公差，或一臂距离能看出来的，一般算 major；在公差内的轻微差异不算疵点。",
+   "en": "Left/right differences in pocket height, collar points or cuffs beyond spec tolerance, or visible at arm's length, are usually major; slight differences within tolerance are not defects.",
+   "ja": "左右のポケット高さ、衿先の長さ、袖口幅の差が仕様公差を超える、または腕一本分の距離で分かる場合は一般に重欠点。公差内のわずかな差は欠点ではない。"
+  },
+  "name": {
+   "zh": "左右不对称（缝制）",
+   "en": "Asymmetric sewing (left/right mismatch)",
+   "ja": "左右差（付け位置ズレ）"
+  },
+  "read": {
+   "ja": "さゆうさ（つけいちずれ）"
+  },
+  "look": {
+   "zh": "两个口袋一高一低、两边领尖长短不同、袖子装偏。",
+   "en": "One pocket higher than the other, collar points of different length, sleeves set off-position.",
+   "ja": "ポケットの高さが左右で違う、衿先の長さが違う、袖付けがずれている。"
+  },
+  "check": {
+   "zh": "平铺对折，左右重叠比对；用尺量口袋离肩点/前中距离、领尖长度，左右各量一次，差值和工艺单公差比。",
+   "en": "Lay flat and fold along centre to compare sides; measure pocket position from HPS/centre front and collar point length on both sides, and compare the difference with spec tolerance.",
+   "ja": "平置きして中心で折り、左右を重ねて比べる。ポケット位置（肩頸点・前中心から）や衿先寸法を左右とも測り、差を仕様公差と比べる。"
+  },
+  "cause": {
+   "zh": "没打刀眼、点位，或车工没对刀眼；裁片左右不一样；样板错。",
+   "en": "Notches or drill marks missing, or operator not matching them; left and right panels cut differently; pattern error.",
+   "ja": "ノッチ・印がない、または合わせていない。左右の裁片の差、型紙ミス。"
+  },
+  "node": "sewing",
+  "fix": {
+   "zh": "拆下偏位的部件按点位重新装；样板问题要先改样板再生产；拆后留针孔明显的换片。",
+   "en": "Remove the misplaced part and reattach to the marks; fix the pattern first if that is the cause; replace panels if unpicking leaves visible holes.",
+   "ja": "ずれた部品を外し、印に合わせて付け直す。型紙が原因なら先に型紙を修正。ほどき跡の針穴が目立つ場合はパーツ交換。"
+  },
+  "pic": "measure",
+  "keys": [
+   "左右不对称",
+   "高低袋",
+   "asymmetric",
+   "uneven parts",
+   "左右差",
+   "付け位置ズレ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货员量口袋位置",
+     "en": "Inspector measures pocket positions",
+     "ja": "検品員がポケット位置を測る"
+    },
+    "who": "inspector",
+    "en": "The left chest pocket is 8 mm higher than the right. Tolerance is 5 mm, so this is a major. Check if the notch marks are on the panels.",
+    "ja": "左胸ポケットが右より 8mm 高いです。公差 5mm なので重欠点です。パーツにノッチが入っているか確認してください。",
+    "zh": "左胸袋比右边高 8 毫米，公差是 5 毫米，算主要疵点。查一下裁片上有没有刀眼。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Garment Defects Prevention for Apparel and Textiles | HQTS (uneven parts)",
+    "url": "https://www.hqts.com/defect-prevention-for-apparel-and-textiles/"
+   },
+   {
+    "title": "Your 6-Step Action Plan to Tackle Major Garment Defects | QIMA (defective joints; generous marking)",
+    "url": "https://www.qima.com/blog/digital/your-6-step-action-plan-to-tackle-major-garment-defects"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "fix",
+   "talk"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "leg-twist",
+  "cat": "sewing",
+  "level": "major",
+  "level_note": {
+   "zh": "裤子平放时侧缝明显转到前面、或洗后扭腿超过客户规定的一般算 major；具体允许几厘米/百分之几看客户标准。",
+   "en": "When a trouser laid flat shows the side seam clearly rotated to the front, or twist after washing exceeds the buyer's limit, it is usually major; the allowed amount (cm or %) follows the buyer's standard.",
+   "ja": "平置きで脇線が明らかに前に回る、または洗濯後のねじれが客先規定を超える場合は一般に重欠点。許容値（cm・％）は客先基準。"
+  },
+  "name": {
+   "zh": "扭腿",
+   "en": "Leg twist",
+   "ja": "脚ねじれ（パンツのねじれ）"
+  },
+  "read": {
+   "ja": "あしねじれ"
+  },
+  "look": {
+   "zh": "裤腿平放时侧缝、内裆缝往前或往后扭，裤脚歪向一边。",
+   "en": "With the trouser laid flat, the side seam or inseam rotates forward or back and the hem swings to one side.",
+   "ja": "パンツを平置きすると脇線・股下線が前後にねじれ、裾が片側に振れる。"
+  },
+  "check": {
+   "zh": "裤子按中线对折平放，看侧缝离裤脚边的偏移量，用尺量；洗水款按客户洗涤方法洗一次后再量。",
+   "en": "Fold the trouser on its crease and lay flat, then measure how far the side seam has moved at the hem; for washed styles, wash once per the buyer's method and measure again.",
+   "ja": "パンツを折り目で合わせて平置きし、裾での脇線のずれ量を測る。洗い加工品は客先指定の洗濯を 1 回して再測定。"
+  },
+  "cause": {
+   "zh": "斜纹面料结构本身的扭力（斜纹角度影响最大），洗后释放；面料没做预斜处理或纬斜；排料时样板偏离丝缕；前后片车缝时拉伸不一样。",
+   "en": "Torque built into twill fabric (the twill angle matters most) released in washing; no compensating skew in finishing, or uncontrolled skew; patterns placed off-grain in the marker; front and back panels stretched differently in sewing.",
+   "ja": "綾織物の組織によるねじれ力（綾角度の影響が大きい）が洗濯で出る。仕上げでの補正斜行がない・斜行管理不良、マーキング時に型紙が地の目からずれる、縫製時の前後パーツの伸ばし差。"
+  },
+  "node": "cutting",
+  "fix": {
+   "zh": "做好的裤子扭腿基本修不了，超标的降 B 品；预防：面料厂按斜纹做预斜整理，排料严格按丝缕方向，产前洗水测试确认。",
+   "en": "Finished trousers with twist generally can't be fixed — out-of-tolerance pieces become B-grade. Prevent it with mill-applied skew compensation for twills, on-grain markers and a pre-production wash test.",
+   "ja": "製品化後のねじれは基本的に修理不可で規格外は B 品。予防として綾織物は生地メーカーで斜行補正を行い、マーキングは地の目を厳守、量産前に洗い試験で確認。"
+  },
+  "pic": "seam-wavy",
+  "keys": [
+   "扭腿",
+   "裤腿扭",
+   "leg twist",
+   "twisting",
+   "ねじれ",
+   "脚ねじれ"
+  ],
+  "talk": [
+   {
+    "scene": {
+     "zh": "日本客户看了洗水样",
+     "en": "Japanese buyer reviews the washed sample",
+     "ja": "日本の客先が洗い加工サンプルを確認"
+    },
+    "who": "buyer",
+    "en": "After washing, the side seam twists about 3 cm to the front. Please check the fabric skew and the marker before bulk cutting.",
+    "ja": "洗い後、脇線が前に 3cm ほどねじれています。本裁断の前に、生地の斜行とマーキングを確認してください。",
+    "zh": "洗水后侧缝往前扭了大约 3 公分。大货开裁前请检查面料纬斜和排料。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "US3959826A - Method of skewing twill fabric to avoid leg twist - Google Patents",
+    "url": "https://patents.google.com/patent/US3959826"
+   },
+   {
+    "title": "Method of skewing twill fabric to avoid leg twist (US 4015318) | Justia Patents",
+    "url": "https://patents.justia.com/patent/4015318"
+   }
+  ],
+  "unverified": [
+   "level",
+   "level_note",
+   "check",
+   "name.ja"
+  ],
+  "checked": "2026-12-22"
+ }
+]

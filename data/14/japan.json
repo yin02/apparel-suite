@@ -1,0 +1,996 @@
+{
+ "sections": [
+  {
+   "id": "why",
+   "title": {
+    "zh": "为什么日本客户最在意检针",
+    "en": "Why Japanese buyers care most about needles",
+    "ja": "日本の客先が検針を最重視する理由"
+   },
+   "one": {
+    "zh": "衣服里有针=PL 法上的产品缺陷，日本进口商先赔，再找工厂追偿。",
+    "en": "A needle in a garment is a product defect under the PL Act; the Japanese importer pays first, then claims from the factory.",
+    "ja": "製品内の針は PL 法上の欠陥。日本の輸入者がまず賠償し、工場に求償する。"
+   },
+   "points": [
+    {
+     "zh": "日本《製造物責任法》（PL 法）第 3 条：产品缺陷伤到人，制造业者等要赔偿；受害人只要证明「有缺陷」，不用证明你有过失。",
+     "en": "Japan's Product Liability Act Art. 3: if a defect injures someone, the manufacturer etc. must compensate; the victim only proves the defect, not negligence.",
+     "ja": "製造物責任法第3条：欠陥で他人の生命・身体・財産を侵害したら製造業者等が賠償。被害者は過失ではなく欠陥を立証すればよい。"
+    },
+    {
+     "zh": "第 2 条第 3 款：进口商、贴自己品牌名的公司也算「制造业者等」——所以日本品牌/商社先被告，他们一定会回头找中国工厂。",
+     "en": "Art. 2(3): importers and companies putting their brand on the product also count as 'manufacturers etc.' — so the Japanese brand/trading house is sued first and will come back to the factory.",
+     "ja": "第2条第3項：輸入した者や自社名・商標を表示した者も「製造業者等」。日本のブランド・商社が先に責任を問われ、工場へ求償する。"
+    },
+    {
+     "zh": "缝针、断针尖混在衣服里属于「制造上的缺陷」（制造过程混入异物），是最典型的一类。",
+     "en": "A sewing needle or broken tip left in a garment is a 'manufacturing defect' (foreign matter mixed in during production), the most typical type.",
+     "ja": "縫い針・折れ針の混入は「製造上の欠陥」（製造過程での異物混入）の典型。"
+    },
+    {
+     "zh": "追诉期：知道损害和赔偿人起 3 年（伤到人身是 5 年），交货起 10 年——一批货的检针记录至少留到这个期限更稳。",
+     "en": "Time limits: 3 years from knowing the damage and liable party (5 years for bodily injury), 10 years from delivery — keep detection records for this lot at least that long to be safe.",
+     "ja": "消滅時効：損害と賠償義務者を知ってから3年（生命・身体は5年）、引渡しから10年。検針記録はこの期間を目安に保管すると安心。"
+    },
+    {
+     "zh": "JETRO 建议日本进口商在合同里写明 PL 责任分担和赔偿条款、要求海外工厂上 PL 保险——所以下单合同/品质协议里常见「断针事故全额由卖方承担」这类条款，签前要看清。",
+     "en": "JETRO advises Japanese importers to fix PL liability sharing and indemnity in the contract and ask overseas makers for PL insurance — so 'seller bears all costs of needle incidents' clauses are common; read before signing.",
+     "ja": "JETRO は輸入者に、契約で PL 責任分担・補償条項を定め、海外製造者にも PL 保険加入を求めるよう助言。品質協定の「針混入事故は売主負担」条項は署名前に確認。"
+    },
+    {
+     "zh": "日本市场确实出现过因「可能混入裁缝针」整批自主回收的纺织品（如 2026 年 6 月家居店坐垫回收的新闻）；一次针混入投诉，很多客户会直接停单。",
+     "en": "Japan has seen whole-lot voluntary recalls of textile goods over a possible sewing needle (e.g. a June 2026 floor-cushion recall headline); many buyers stop orders after one needle complaint.",
+     "ja": "裁縫針混入の可能性による自主回収の例もある（2026年6月のフロアクッション回収の報道など）。針混入クレーム1件で取引停止にする客先も多い。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "製造物責任法（平成6年法律第85号）e-Gov 法令検索",
+     "url": "https://laws.e-gov.go.jp/law/406AC0000000085"
+    },
+    {
+     "title": "消費者庁 製造物責任法の概要Q&A（欠陥の3類型・欠陥の立証）",
+     "url": "https://www.caa.go.jp/policies/policy/consumer_safety/other/pl_qa.html"
+    },
+    {
+     "title": "JETRO 輸入品の品質欠陥に起因する人的・財的損害が発生した際の製造物責任者",
+     "url": "https://www.jetro.go.jp/world/qa/04A-000917.html"
+    },
+    {
+     "title": "ライブドアニュース「カインズが『フロアクッション』の自主回収を発表 裁縫針が混入の可能性」（2026-06-17 見出し）",
+     "url": "https://news.livedoor.com/article/detail/31579318/"
+    }
+   ],
+   "unverified": [
+    "points[5]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "machine",
+   "title": {
+    "zh": "检针机与灵敏度",
+    "en": "Needle detectors and sensitivity",
+    "ja": "検針機と感度"
+   },
+   "one": {
+    "zh": "全数用输送带机，手持机只找位置；φ1.0mm 测试片开工、中途、收工都测。",
+    "en": "Conveyor for 100%, handheld only to locate; test piece usually φ1.0 mm steel ball, test at start, middle and end.",
+    "ja": "全数はコンベア式、ハンディは位置特定用。テストピースは鉄球 φ1.0mm が標準、始業・途中・終業で確認。"
+   },
+   "points": [
+    {
+     "zh": "三种机：输送带式（检针机，全数用）、台式（注意感应高度和宽度）、手持式（报警件里找针用）；全数检针一定用输送带式。",
+     "en": "Three types: conveyor (for 100% detection), table-top (mind its detection height/width), handheld (to find the needle in alarmed pieces); 100% detection must use a conveyor.",
+     "ja": "コンベア型（全数検針用）、卓上型（感知高さ・巾に注意）、ハンディ型（反応品の針探し用）。全数検針はコンベア型で。"
+    },
+    {
+     "zh": "工厂常见的是磁感应式，只对铁起反应：黄铜、不锈钢大头针、不含铁的钩针头都测不出来——车间别用这类针来「躲」检针机，而是根本不让它们进车间。",
+     "en": "Most factory machines are magnetic-induction and react only to iron: brass, stainless pins and non-ferrous crochet hook tips are NOT detected — keep them out of the floor entirely.",
+     "ja": "一般の磁気誘導式は鉄にしか反応しない。真鍮・ステンレス製まち針、鉄を含まないかぎ針の先は感知しない。そもそも工場に持ち込ませない。"
+    },
+    {
+     "zh": "测试片（テストピース）标准是 φ1.0mm 铁球；很多日本客户要求 φ1.0mm 必须响，童装/婴儿用品有的要求 φ0.8mm，以客户品质基准书为准。",
+     "en": "Standard test piece is a φ1.0 mm steel ball; many Japanese buyers require φ1.0 mm to alarm, some kids'/baby items φ0.8 mm — follow the buyer's quality manual.",
+     "ja": "テストピースは 1mmφ が標準。多くの客先は鉄球 φ1.0mm 検出を要求、ベビー・子供服で φ0.8mm の例も。客先の品質基準書に従う。"
+    },
+    {
+     "zh": "灵敏度和通道高度挂钩：例如某款输送带机通道高 120mm 能测到 φ0.8，高 170mm 只能测到 φ1.2——羽绒服、厚外套要选高通道机型并重新确认能测到客户要求的球径。",
+     "en": "Sensitivity depends on tunnel height: e.g. one conveyor model detects φ0.8 at 120 mm but only φ1.2 at 170 mm — for down/thick coats pick a taller model and reconfirm the required ball size.",
+     "ja": "感度は探知高さで変わる（例：探知高さ 120mm で鋼球 φ0.8、170mm では φ1.2）。ダウン・厚物は高さのある機種で、要求径が検出できるか再確認。"
+    },
+    {
+     "zh": "测试片要放在最难测到的位置测（通道中间高处、传送带左中右），并且开工前、中途、收工各测一次（电压会波动），结果写进点检表。",
+     "en": "Test at the hardest spot (mid-height of the tunnel, left/centre/right of belt), at start, midway and end of work (voltage fluctuates); log results.",
+     "ja": "テストピースは一番感知しにくい所で確認。電圧変化を考慮し前・中・後に確認し、点検表に記録。"
+    },
+    {
+     "zh": "每件换个方向再过一次（「角度を変えた２度検針」）：针进入通道的角度不同，灵敏度就不同；很多日本客户/检品所按这个做。",
+     "en": "Pass each piece twice, turned to a different angle: sensitivity changes with the needle's angle into the tunnel; many Japanese buyers/inspection houses do this.",
+     "ja": "角度を変えた２度検針：針の進入角度で感度が変わるため。日本向け検品工場で一般的。"
+    },
+    {
+     "zh": "测试不响：立刻停机，上一次测试合格之后过的货全部隔离重检；平时还常见每 1–2 小时加测一次、灵敏度旋钮封签不许私调。",
+     "en": "If the test fails: stop at once, quarantine and re-check everything since the last good test; also common: extra test every 1–2 h and seal the sensitivity dial.",
+     "ja": "テストで反応しなければ即停止、前回正常以降の製品を隔離し再検針。1〜2時間ごとの追加確認・感度ツマミの封印も一般的。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "サンコウ電子研究所 コンベアタイプ検針機 APA-6900（探知高さ別の鋼球検出径）",
+     "url": "https://pr.mono.ipros.com/sanko-denshi/product/detail/2000659990/"
+    },
+    {
+     "title": "ハシマ ハンディ式検針機 HN-30（探知面より5mmで鉄球φ0.8mm）",
+     "url": "https://mono.ipros.com/product/detail/2000382933"
+    },
+    {
+     "title": "アンリツインフィビス Technical Note Vol.11 テストピースの固定方法（位置で感度が変わる）",
+     "url": "https://dl.cdn-anritsu.com/anritsu-infivis/ja-jp/technical-note/technicalnote-vol11.pdf"
+    },
+    {
+     "title": "Oshima: Garment needle detection in pre-shipment QC（失败时停用并评估上次合格后的产品）",
+     "url": "https://www.oshima.com.tw/blog/garment-needle-detection-pre-shipment-quality-control"
+    }
+   ],
+   "unverified": [
+    "points[2]",
+    "points[6]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "broken-needle",
+   "title": {
+    "zh": "断针管理（折れ針管理）",
+    "en": "Broken-needle control",
+    "ja": "折れ針管理"
+   },
+   "one": {
+    "zh": "一根针一本账：以旧换新，断针拼回整根贴台账，找不齐就扣货搜查。",
+    "en": "One needle, one record: new only for old, reassemble broken needles on the log, quarantine and search if pieces are missing.",
+    "ja": "針は1本ずつ台帳管理。旧針と交換で支給、折れ針は復元して貼付、そろわなければ製品を止めて探索。"
+   },
+   "points": [
+    {
+     "zh": "设针管理员（常由机修兼），新针一次只发 1 根，凭旧针/断针换，登记在发针簿（払い出し帳）。",
+     "en": "Appoint a needle controller (often the mechanic); issue only 1 new needle at a time against the old/broken one, logged in the issue book.",
+     "ja": "針管理者を置き（ミシン保全係が兼務の例も）、針は1本しか渡さない。旧針と引き換え、払い出し帳で管理。"
+    },
+    {
+     "zh": "断针：车工马上停手报告，把针尖、针身碎片全部找回，拼成整根（復元），用透明胶贴在断针台账上，写机号、工位、时间、处理人签字。",
+     "en": "When a needle breaks: operator stops and reports at once, recovers tip and shank, reassembles the whole needle, tapes it on the broken-needle log with machine no., station, time and signatures.",
+     "ja": "折れたら即作業停止・報告。先端と本体をすべて回収して復元し、台帳に貼付。機番・工程・時刻・処理者を記入。"
+    },
+    {
+     "zh": "找不齐：不能凭车工一句「应该没掉进去」就放行；把这台车正在缝的那一扎/前后货全部隔离，用手持检针器逐件搜，再全数过输送带机，结果记录后才放行。",
+     "en": "If pieces are missing: never release on the operator's word; quarantine the bundle being sewn and the pieces before/after, search each with a handheld detector, then pass all through the conveyor; release only after logging.",
+     "ja": "そろわない場合は作業者の判断だけで出さない。その束と前後の製品を隔離し、ハンディ検針器で1枚ずつ探索、さらにコンベア検針を全数、記録後に解除。"
+    },
+    {
+     "zh": "车间收集断针、废金属用专用红盒/罐，带锁或专人管，不和普通垃圾混。",
+     "en": "Collect broken needles and scrap metal in a dedicated red box/can, locked or under one person's control, never in general waste.",
+     "ja": "折れ針・金属くずは専用の赤い箱・缶に回収、施錠または専任管理。一般ゴミと混ぜない。"
+    },
+    {
+     "zh": "手缝针、大头针、订书钉、刀片也要点数：上班发、下班收、数目对得上；剪刀用绳拴在机台上。包装台禁用订书机和别针。",
+     "en": "Count hand needles, pins, staples and blades too: issue at start, collect at end, numbers must match; tie scissors to the machine; no staplers or pins at the packing table.",
+     "ja": "手針・まち針・ホッチキス針・刃物も数量管理：始業時に渡し終業時に回収、数を合わせる。ハサミはひもで機台に固定。包装台ではホッチキス・ピン禁止。"
+    },
+    {
+     "zh": "员工个人物品（剪刀、笔、发夹等）也要管理，检针后区域不许带针和剪刀进入；检后返修的衣服必须重新过机。",
+     "en": "Control workers' personal items (scissors, pens, hairpins); no needles or scissors in the post-detection area; anything reworked after detection must be re-passed.",
+     "ja": "作業者の持ち物（ハサミ・筆記用具など）も管理。検針済エリアへ針・ハサミの持ち込み禁止、検針後の手直し品は必ず再検針。"
+    },
+    {
+     "zh": "检针只是最后一道补救：机器没有 100% 完美的，检针后在日本仍偶有发现针的例子，所以重点是生产过程里的针管理。",
+     "en": "Detection is only the last safety net: no detector is perfect and needles are occasionally still found in Japan after detection, so control needles during production.",
+     "ja": "完璧な検針機はない。検針済品でも稀に日本で針混入の例がある。製造工程での管理を徹底し、検針は補完と位置付ける。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "Oshima: Garment needle detector quality control（碎片找不齐不得仅凭作业员判断放行）",
+     "url": "https://www.oshima.com.tw/blog/garment-needle-detector-quality-control"
+    },
+    {
+     "title": "Online Clothing Study: Broken needle policy for garment（断针登记簿、红色金属回收盒）",
+     "url": "https://onlineclothingstudy.com/2019/11/broken-needle-policy-for-garment.html"
+    }
+   ],
+   "unverified": [
+    "points[2]",
+    "points[4]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "metal-parts",
+   "title": {
+    "zh": "金属辅料怎么配检针",
+    "en": "Metal trims and needle detection",
+    "ja": "金属付属と検針"
+   },
+   "one": {
+    "zh": "日本单的扣、钩、拉链尽量用「検針対応」辅料，装好后整件先过机试。",
+    "en": "For Japan orders use detector-safe (検針対応) buttons, hooks and zippers, and test the finished garment on the detector first.",
+    "ja": "日本向けは検針対応付属を使い、全部付けた状態で検針テストする。"
+   },
+   "points": [
+    {
+     "zh": "「検針対応」辅料＝不含铁、过检针机不响的扣子、四合扣、裤钩（前カン）等；价格比普通铁件贵，下单报价时要算进去。",
+     "en": "'Detector-safe' trims = non-ferrous buttons, snaps, trouser hooks etc. that don't trigger the detector; they cost more, so include them in the quote.",
+     "ja": "検針対応付属＝鉄を含まず検針機に反応しない釦・ホック・前カンなど。価格は高いので見積に入れる。"
+    },
+    {
+     "zh": "树脂件最省事：例如 YKK 的树脂四合扣 SOFIX 标明「検針対応・アンチニッケル対応」，直径 8/10/13mm，缝上就能用。",
+     "en": "Resin parts are easiest: e.g. YKK's resin snap SOFIX is labelled detector-safe and anti-nickel, 8/10/13 mm, just sew on.",
+     "ja": "樹脂製が簡単：例 YKK 樹脂スナップ SOFIX は「検針対応・アンチニッケル対応」、径 8・10・13mm、縫い付けるだけ。"
+    },
+    {
+     "zh": "确认要看「整件」：所有辅料装好后拿 1 件样衣过客户要求灵敏度的检针机；辅料多的部位几件金属叠在一起会叠加报警。",
+     "en": "Confirm on the finished garment: pass 1 fully-trimmed sample at the buyer's sensitivity; where many metal trims overlap they can add up and alarm.",
+     "ja": "全部品を付けた状態のサンプルで客先感度の検針を確認。付属が多い部分は相乗効果で反応することがある。"
+    },
+    {
+     "zh": "找供应商要「検針対応」证明或测试记录（写明用 φ几 mm 铁球测过），存档跟检针记录放一起。",
+     "en": "Get a detector-safe certificate or test record from the trim supplier (stating which φ mm ball it was tested with); file it with detection records.",
+     "ja": "付属メーカーから検針対応の証明・試験記録（鉄球 φ何mm で確認したか）を取り、検針記録と一緒に保管。"
+    },
+    {
+     "zh": "没法避开铁件（如铁芯拉链头、金属标牌）：先跟客户书面确认处理方式——常见是辅料装上前先过机、或用手持机避开金属件局部检，不能自己决定直接放行。",
+     "en": "If ferrous parts can't be avoided (e.g. steel zipper sliders, metal badges): agree the method with the buyer in writing first — commonly detect before attaching, or check locally with a handheld avoiding the trim; never just release.",
+     "ja": "鉄部品が避けられない場合（鉄芯スライダー・金属プレート等）は客先と書面で処置を合意。付属付け前に検針、ハンディで金属部を避けた部分検針などが一般的。勝手に出荷しない。"
+    },
+    {
+     "zh": "纸卡、台纸里也可能夹带小铁屑：衬纸、吊牌卡纸进厂抽几张过机。",
+     "en": "Backing boards and card can contain tiny iron bits: pass a few incoming sheets through the detector.",
+     "ja": "台紙の中に小さな鉄が混入していることがある。入荷時に数枚検針する。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "YKK ジャパンカンパニー 樹脂スナップ SOFIX（検針対応・アンチニッケル対応）",
+     "url": "https://pr.mono.ipros.com/ykkfastening/product/detail/2000608942/"
+    },
+    {
+     "title": "モリト Webカタログ（付属を全部付けた状態で検針確認、相乗効果による反応）",
+     "url": "https://www.morito.co.jp/webcatalog/pageindices/index130.html"
+    },
+    {
+     "title": "シロ産業 ハンディ検針機 MC29Y-20ZS（金属ボタンを避けた部分検針、残針の位置確認）",
+     "url": "https://mono.ipros.com/product/detail/2000083187"
+    }
+   ],
+   "unverified": [
+    "points[3]",
+    "points[4]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "proof",
+   "title": {
+    "zh": "检针证据：贴标、记录、证明书",
+    "en": "Proof: stickers, logs, certificate",
+    "ja": "検針の証拠：シール・記録・証明書"
+   },
+   "one": {
+    "zh": "没有记录就等于没检：点检表、检针记录、断针台账、检针证明书四样齐全。",
+    "en": "No record means no detection: check sheet, detection log, broken-needle log and certificate.",
+    "ja": "記録がなければ検針していないのと同じ。点検表・検針記録・折れ針台帳・検針証明書をそろえる。"
+   },
+   "points": [
+    {
+     "zh": "检针机点检表：每次测试写时间、测试片规格（如 φ1.0mm）、位置（左/中/右）、响没响、测试人签字。",
+     "en": "Detector check sheet: for each test write time, test piece (e.g. φ1.0 mm), position (L/C/R), alarm yes/no, tester's signature.",
+     "ja": "検針機点検表：時刻・テストピース（例 φ1.0mm）・位置（左中右）・反応の有無・確認者サイン。"
+    },
+    {
+     "zh": "检针记录：品番、颜色/尺码、批号、过机件数、报警件数、报警原因（断针/铁屑/辅料）和处理结果；有 USB 导出记录的机型可直接打印附上。",
+     "en": "Detection log: style no., colour/size, lot, pieces passed, alarms, cause (needle/iron bit/trim) and result; models with USB log output can print it directly.",
+     "ja": "検針記録：品番・色サイズ・ロット・検針数・反応数・原因（折れ針・鉄片・付属）と処置。USB で検針記録を出力できる機種もある。"
+    },
+    {
+     "zh": "检针后的货贴「検針済」シール或盖章，堆在检后区，路线单向走，检前货和检后货绝不能倒流混放。",
+     "en": "Mark detected goods with a '検針済' sticker or stamp, stack them in the post-detection zone, one-way flow — never let undetected goods flow back into detected stock.",
+     "ja": "検針済品に「検針済」シールまたはスタンプ。検針済エリアに置き、一方通行で未検針品に逆流させない。"
+    },
+    {
+     "zh": "「検針済」贴在哪（胶袋外/吊牌/纸箱）、贴几张，很多客户在品质基准书里指定，按客户写的做，别自己发挥。",
+     "en": "Where to put the 検針済 sticker (polybag, hangtag or carton) and how many is often specified in the buyer's quality manual — follow it exactly.",
+     "ja": "検針済シールの位置（袋・下げ札・ケース）や枚数は客先の品質基準書で指定されることが多い。指定どおりに。"
+    },
+    {
+     "zh": "検針証明書：常见内容＝工厂名、品番、数量、检针日期、检针机型号、灵敏度（铁球 φ几 mm）、检针负责人签字盖章；按客户格式出，随出货资料或验货时交。",
+     "en": "Needle detection certificate: commonly factory, style no., qty, date, detector model, sensitivity (steel ball φ mm), signed/stamped by the person in charge; in buyer's format, with shipping docs or at inspection.",
+     "ja": "検針証明書：工場名・品番・数量・検針日・検針機型式・感度（鉄球 φ mm）・検針責任者サイン捺印が一般的。客先書式で出荷書類または検査時に提出。"
+    },
+    {
+     "zh": "设专门的检针负责人（検針責任者），记录至少保存到客户要求年限；PL 法的追诉期最长交货后 10 年，可作参考。",
+     "en": "Appoint a dedicated detection manager; keep records at least as long as the buyer requires — the PL Act's outer limit of 10 years after delivery is a useful reference.",
+     "ja": "検針責任者を置き、記録は客先指定期間以上保管。PL 法の引渡しから10年が目安。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "サンコウ電子研究所 APA-6900（USB出力による検針記録）",
+     "url": "https://pr.mono.ipros.com/sanko-denshi/product/detail/2000659990/"
+    },
+    {
+     "title": "製造物責任法 第5条（消滅時効）e-Gov 法令検索",
+     "url": "https://laws.e-gov.go.jp/law/406AC0000000085"
+    }
+   ],
+   "unverified": [
+    "points[0]",
+    "points[3]",
+    "points[4]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "kenpin",
+   "title": {
+    "zh": "检品：全检、抽检和检品所",
+    "en": "Kenpin: 100% vs AQL sampling and inspection houses",
+    "ja": "検品：全数検品・抜き取り検品・検品工場"
+   },
+   "one": {
+    "zh": "日本单常是工厂全检＋检品所再检＋AQL 抽检，线头和脏污最容易被退。",
+    "en": "Japan orders often get factory 100% check + inspection house + AQL sampling; loose threads and soiling are the most common rejects.",
+    "ja": "日本向けは工場全数検品＋検品工場＋AQL 抜き取りが多い。糸くず・汚れが最も返されやすい。"
+   },
+   "points": [
+    {
+     "zh": "抽检依据：日本用 JIS Z 9015-1（对应 ISO 2859-1）AQL 抽样表；服装常见设定是一般检查水平 II，致命 0、主要 2.5、次要 4.0。",
+     "en": "Sampling basis: Japan uses JIS Z 9015-1 (= ISO 2859-1) AQL tables; common apparel setting is General Level II, critical 0, major 2.5, minor 4.0.",
+     "ja": "抜き取りの根拠は JIS Z 9015-1（ISO 2859-1 対応）の AQL 表。衣料では通常検査水準 II、致命 0・重 2.5・軽 4.0 が一般的。"
+    },
+    {
+     "zh": "算个数：一批 4,000 件、水平 II → 字码 L → 抽 200 件；按 AQL 2.5，不良 ≤10 件合格，≥11 件判退货。",
+     "en": "Example: lot of 4,000, Level II → code L → sample 200; at AQL 2.5, ≤10 defectives pass, ≥11 reject.",
+     "ja": "例：ロット 4,000 枚・水準 II → 記号 L → 200 枚抜き取り。AQL 2.5 なら不良 10 枚以下で合格、11 枚以上で不合格。"
+    },
+    {
+     "zh": "断针、铁屑属于致命缺陷，AQL 为 0：抽到 1 件就整批不合格，要全数重检。",
+     "en": "Needles/metal are critical defects with AQL 0: one found and the whole lot fails and must be re-checked 100%.",
+     "ja": "針・金属片は致命欠点で AQL 0。1 枚でも出ればロット不合格、全数再検品。"
+    },
+    {
+     "zh": "检品所（検品工場）的流程：收货→点数→先行检品（负责人先查几十件，定不良倾向和判定尺度）→全数检品→返修/叠衣/装袋→抽检复核→检针→点数→装箱。",
+     "en": "Inspection house flow: receive → count → pre-inspection (lead checks a few dozen pieces to set defect trends and judging level) → 100% inspection → repair/fold/bag → sampling re-check → needle detection → count → pack.",
+     "ja": "検品工場の流れ：荷受→検数→先行検品（数十枚で不良傾向・判定程度を決める）→検品→修正・タタミ・袋入れ→抜取検査→検針→検数→梱包。"
+    },
+    {
+     "zh": "先行检品不良率太高，检品所会直接退回工厂；所以出厂前自己先全检，别指望检品所帮你挑。",
+     "en": "If the pre-inspection defect rate is too high the inspection house sends the goods back; do your own 100% check before shipping.",
+     "ja": "先行検品で不良率が高ければ工場へ返品されることもある。出荷前に自社で全数検品を。"
+    },
+    {
+     "zh": "检品台照度 750 lux 以上，一般做到 1,000 lux 以上；台高约 80cm，台面用米色/灰色/卡其等不刺眼的颜色。",
+     "en": "Inspection table lighting ≥750 lux, usually ≥1,000 lux; table height ~80 cm; beige/grey/khaki surface.",
+     "ja": "検査台上 750 ルックス以上、一般的には 1,000 ルックス以上。台の高さ 80cm 基本、色はベージュ・グレー・カーキ等。"
+    },
+    {
+     "zh": "日本客户最常挑的：线头（糸くず/糸残り）、小脏污（汚れ）、烫痕/极光、尺寸、左右不对称；挑出的 B 品（B品）单独装箱标记，不得混进正品，处理（返修/折价/销毁）听客户。",
+     "en": "What Japanese buyers reject most: loose threads, small soiling, press marks/shine, measurements, asymmetry; B-grade goods are packed and marked separately, never mixed with A-grade; disposal (repair/discount/destroy) per buyer.",
+     "ja": "日本の客先が多く指摘するのは糸くず・糸残り、汚れ、アタリ・テカリ、寸法、左右差。B品は別梱包・表示し良品に混ぜない。処置（修正・値引き・廃棄）は客先指示。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "JIS Z 9015-1:2006 計数値検査に対する抜取検査手順―第1部（ISO 2859-1:1999 対応）JSA プレビュー",
+     "url": "https://webdesk.jsa.or.jp/preview/pre_jis_z_09015_001_000_2006_j_ed20_ch.pdf"
+    },
+    {
+     "title": "QIMA: AQL Acceptable Quality Limit（4,000 units, Level II → L → 200, Ac10/Re11）",
+     "url": "https://www.qima.com/aql-acceptable-quality-limit"
+    },
+    {
+     "title": "SPS Commerce: Quality Control and Inspection Standards in Apparel（Critical 0 / Major 2.5 / Minor 4.0）",
+     "url": "https://www.spscommerce.com/community/articles/quality-control-and-inspection-standards-in-apparel"
+    }
+   ],
+   "unverified": [
+    "points[6]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "packing",
+   "title": {
+    "zh": "日本客户的包装要求",
+    "en": "Japanese buyers' packing requirements",
+    "ja": "日本向けの包装要求"
+   },
+   "one": {
+    "zh": "按客户「納品仕様書」做：叠法、袋、贴纸、箱唛一样不能错，包装台不许有针钉。",
+    "en": "Follow the buyer's delivery spec exactly: folding, bags, stickers, case marks; no pins or staples at the packing table.",
+    "ja": "客先の納品仕様書どおりに：タタミ・袋・シール・ケースマーク。包装台に針・ホッチキス禁止。"
+   },
+   "points": [
+    {
+     "zh": "叠法（たたみ方）：按客户给的尺寸和图示叠（常见叠成固定宽×长、领口朝上），叠衣时注意不要夹进头发、虫子等异物。",
+     "en": "Folding: follow the buyer's size and diagram (commonly a fixed width × length, collar up); keep hair, insects and other foreign matter out.",
+     "ja": "たたみ方は客先指定の寸法・図どおり。髪・虫などの異物が混入しないように。"
+    },
+    {
+     "zh": "个装袋（個装袋/PE 袋）一件一袋，袋外贴品番・颜色・尺码贴纸（品番シール/サイズシール），内容和吊牌、洗标三处一致。",
+     "en": "One piece per polybag; stick a style/colour/size sticker on the bag; it must match the hangtag and care label.",
+     "ja": "1枚1袋。袋に品番・色・サイズシールを貼り、下げ札・洗濯ネームと一致させる。"
+    },
+    {
+     "zh": "洗标：日本销售的衣服要按《家庭用品品質表示法》的繊維製品品質表示規程标组成（%）和 JIS L 0001 洗涤符号；标签内容由日本客户给，工厂按稿车缝，别自己改。",
+     "en": "Care labels: garments sold in Japan need fibre composition (%) and JIS L 0001 care symbols under the Household Goods Quality Labeling Act rules; the buyer supplies the content — sew exactly as given.",
+     "ja": "家庭用品品質表示法・繊維製品品質表示規程に基づき組成（%）と JIS L 0001 の取扱い表示。内容は客先支給どおりに縫い付け、勝手に変えない。"
+    },
+    {
+     "zh": "包装台和装箱区禁止订书机、大头针、回形针；吊牌用塑料枪针，检针后才装袋的话装袋后不再加任何金属。",
+     "en": "No staplers, pins or paper clips at packing/cartoning; attach tags with plastic tag pins; once detected, add no metal after bagging.",
+     "ja": "包装・梱包エリアでホッチキス・まち針・クリップ禁止。下げ札はプラスチックのタグピン。検針後は金属を一切加えない。"
+    },
+    {
+     "zh": "箱唛（ケースマーク）没有固定格式，照客户出货指示写：主唛、目的港、箱号（1/10…10/10 连号）、原产国、毛重/净重、体积；日本单常还要品番、颜色、尺码、入数。",
+     "en": "Case marks have no fixed format; follow the buyer's instructions: main mark, port, case no. (1/10…10/10), origin, gross/net weight, measurement; Japan orders usually add style, colour, size, quantity.",
+     "ja": "ケースマークに決まった様式はなく、客先指示どおり：主マーク・仕向港・ケース番号（1/10〜10/10 の連番）・原産国・総重量/純重量・容積。日本向けは品番・色・サイズ・入数も一般的。"
+    },
+    {
+     "zh": "装箱前让衣服散透蒸汽：夏天集装箱外壁可超过 80℃，烫后没散潮的货到日本会发霉、有异味。",
+     "en": "Let pressed garments release steam before packing: in summer container walls can exceed 80 °C, and goods packed damp may arrive mouldy or smelly.",
+     "ja": "梱包前に蒸気を十分抜く。夏のコンテナ外板は80℃を超えることもあり、蒸気抜き不足はカビ・異臭の原因。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    },
+    {
+     "title": "JETRO 荷印（ケースマーク）の記載内容および記載方法：日本",
+     "url": "https://www.jetro.go.jp/world/qa/04A-010113.html"
+    },
+    {
+     "title": "消費者庁 繊維製品品質表示規程",
+     "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+    },
+    {
+     "title": "消費者庁 繊維製品の表示について",
+     "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_show.html"
+    }
+   ],
+   "unverified": [
+    "points[0]",
+    "points[1]",
+    "points[3]",
+    "points[4]"
+   ],
+   "checked": "2026-12-22"
+  },
+  {
+   "id": "claim",
+   "title": {
+    "zh": "被查出问题之后：クレーム与再検品",
+    "en": "After a problem is found: claims and re-inspection",
+    "ja": "問題発覚後：クレームと再検品"
+   },
+   "one": {
+    "zh": "先停发、再全检、24 小时内回报，原因对策书写清楚；费用按合同，通常工厂承担。",
+    "en": "Stop shipping, re-check 100%, reply within 24 h, write a clear root-cause/countermeasure report; costs per contract, usually on the factory.",
+    "ja": "出荷停止・全数再検品・24時間以内に一次報告、原因対策書を提出。費用は契約どおり、通常は工場負担。"
+   },
+   "points": [
+    {
+     "zh": "收到クレーム当天：停止同品番出货，库存、在途、已到日本的货全部清点数量，隔离待查。",
+     "en": "Day of the claim: stop shipping that style; count and quarantine stock, in-transit and goods already in Japan.",
+     "ja": "クレーム受領当日：同品番の出荷停止、在庫・輸送中・日本着の数量を把握し隔離。"
+    },
+    {
+     "zh": "一般 24 小时内先给客户一次性回复（初動報告）：发生了什么、影响多少件、已采取的临时措施；之后按客户期限交原因对策书（多为 3–7 天）。",
+     "en": "Typically give a first response within 24 h (what happened, quantity affected, interim actions), then the root-cause/countermeasure report by the buyer's deadline (often 3–7 days).",
+     "ja": "一般に24時間以内に初動報告（事象・影響数量・暫定処置）、その後客先期限（3〜7日が多い）で原因対策書。"
+    },
+    {
+     "zh": "再検品：在工厂或日本检品所对剩余货全数重检（针的问题是全数重新检针）；在日本做的检品费、运费、人工常由工厂承担。",
+     "en": "Re-inspection: 100% re-check of remaining goods at the factory or a Japanese inspection house (for needles, 100% re-detection); inspection, freight and labour costs in Japan are commonly charged to the factory.",
+     "ja": "再検品：残品を工場または日本の検品所で全数（針は全数再検針）。日本での検品費・運賃・人件費は工場負担が一般的。"
+    },
+    {
+     "zh": "原因对策书写 4 件事：原因（为什么发生、为什么没检出）、对象范围（哪批哪几天哪台车）、对策（马上做的 + 永久的）、效果确认（怎么证明不再发生），附断针台账、点检表、检针记录复印件。",
+     "en": "Root-cause report covers 4 things: cause (why it happened and why it escaped), scope (lot, dates, machine), countermeasures (immediate + permanent), verification; attach broken-needle log, check sheets, detection records.",
+     "ja": "原因対策書は4点：発生原因と流出原因、対象範囲（ロット・日付・機番）、対策（暫定・恒久）、効果確認。折れ針台帳・点検表・検針記録の写しを添付。"
+    },
+    {
+     "zh": "针混入如果伤到消费者：日本进口商按 PL 法先赔，再按合同向工厂追偿；JETRO 建议进口商在合同里写赔偿条款、让海外工厂加入 PL 保险——工厂最好自己确认有没有对应保险。",
+     "en": "If a needle injures a consumer, the Japanese importer pays under the PL Act and then claims from the factory per contract; JETRO advises indemnity clauses and asking overseas makers to carry PL insurance — check your coverage.",
+     "ja": "針で消費者が負傷した場合、輸入者が PL 法で賠償し契約に基づき工場へ求償。JETRO は補償条項と海外製造者の PL 保険加入を推奨。自社の保険を確認。"
+    },
+    {
+     "zh": "别犯三个错：①没查清就说「不可能是我们」②反复把同一件过机到不响就算合格 ③重检记录不留——这些都会让客户直接停单。",
+     "en": "Avoid three mistakes: ① denying before investigating ② re-passing the same garment until it stops alarming ③ keeping no re-check records — any of these can lose the account.",
+     "ja": "やってはいけない3つ：①調べる前に否定 ②反応しなくなるまで同じ製品を何度も通す ③再検品の記録を残さない。"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JETRO 輸入品の品質欠陥に起因する人的・財的損害が発生した際の製造物責任者（求償・特約・PL保険）",
+     "url": "https://www.jetro.go.jp/world/qa/04A-000917.html"
+    },
+    {
+     "title": "製造物責任法 e-Gov 法令検索",
+     "url": "https://laws.e-gov.go.jp/law/406AC0000000085"
+    },
+    {
+     "title": "Oshima: Garment needle detection in pre-shipment QC（同一件反复过机不能代替调查）",
+     "url": "https://www.oshima.com.tw/blog/garment-needle-detection-pre-shipment-quality-control"
+    },
+    {
+     "title": "繊維流通研究会『アパレル編』（日本語・中国語併記）5. 検針機／6. 工場の現状",
+     "url": "https://www.apparel-mag.com/resources/data_free/b03_theory101_cn.pdf"
+    }
+   ],
+   "unverified": [
+    "points[0]",
+    "points[1]",
+    "points[2]",
+    "points[3]"
+   ],
+   "checked": "2026-12-22"
+  }
+ ],
+ "terms": [
+  {
+   "zh": "检针",
+   "en": "needle detection",
+   "ja": "検針",
+   "kana": "けんしん",
+   "where": {
+    "zh": "工序名、检针记录、验货报告、客户品质基准书",
+    "en": "Process name, detection log, inspection report, buyer's quality manual",
+    "ja": "工程名・検針記録・検査報告・品質基準書"
+   },
+   "when": {
+    "zh": "整烫后或装袋后全数过机时；客户问「検針は？」就是问有没有全数检",
+    "en": "After pressing or bagging for the 100% pass; '検針は？' means 'did you detect every piece?'",
+    "ja": "プレス後・袋入れ後の全数検針時"
+   },
+   "talk": {
+    "scene": {
+     "zh": "商社跟单确认出货前检针",
+     "en": "Trading-house merchandiser confirms detection before shipment",
+     "ja": "商社担当が出荷前の検針を確認"
+    },
+    "who": "buyer",
+    "en": "Has every piece been needle-detected after bagging? Please send the records with the packing list.",
+    "ja": "袋入れ後に全数検針は済んでいますか？検針記録をパッキングリストと一緒に送ってください。",
+    "zh": "装袋后全数检针做完了吗？请把检针记录和装箱单一起发过来。"
+   }
+  },
+  {
+   "zh": "断针",
+   "en": "broken needle",
+   "ja": "折れ針",
+   "kana": "おればり",
+   "where": {
+    "zh": "断针台账、车间报告、客户投诉",
+    "en": "Broken-needle log, floor reports, complaints",
+    "ja": "折れ針台帳・現場報告・クレーム"
+   },
+   "when": {
+    "zh": "车缝中针断了、或客户在衣服里发现针时",
+    "en": "When a needle breaks in sewing or one is found in a garment",
+    "ja": "縫製中に針が折れた時・製品から針が見つかった時"
+   },
+   "talk": {
+    "scene": {
+     "zh": "车工向组长报告断针",
+     "en": "Sewer reports a broken needle to the line leader",
+     "ja": "縫製者が班長に折れ針を報告"
+    },
+    "who": "factory",
+    "en": "My needle broke on machine 12. I found the tip but not the other piece yet.",
+    "ja": "12番ミシンで針が折れました。先は見つかりましたが、もう一片がまだ見つかりません。",
+    "zh": "12 号车断针了，针尖找到了，另一截还没找到。"
+   }
+  },
+  {
+   "zh": "断针台账 / 换针登记",
+   "en": "needle exchange log",
+   "ja": "針交換台帳（折れ針台帳）",
+   "kana": "はりこうかんだいちょう",
+   "where": {
+    "zh": "针管理员处；验厂、验货时客户会翻看",
+    "en": "At the needle controller's desk; buyers check it during audits and inspections",
+    "ja": "針管理者の机。監査・検査時に客先が確認"
+   },
+   "when": {
+    "zh": "每次发新针、收旧针/断针时登记，断针拼整根贴上",
+    "en": "Every time a new needle is issued against an old/broken one; tape reassembled broken needles on it",
+    "ja": "新針支給・旧針回収のたびに記入、折れ針は復元して貼付"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本验货员检查针管理",
+     "en": "Japanese inspector checks needle control",
+     "ja": "日本の検査員が針管理を確認"
+    },
+    "who": "inspector",
+    "en": "Can I see the needle exchange log for this line? I want to check that every broken needle is complete.",
+    "ja": "このラインの針交換台帳を見せてください。折れ針が全部そろっているか確認します。",
+    "zh": "请给我看这条线的换针台账，我要确认每根断针都拼齐了。"
+   }
+  },
+  {
+   "zh": "检针机（输送带式）",
+   "en": "needle detector (conveyor type)",
+   "ja": "検針機（コンベア式）",
+   "kana": "けんしんき",
+   "where": {
+    "zh": "检针区、检针机点检表、验货报告",
+    "en": "Detection area, check sheet, inspection report",
+    "ja": "検針場・点検表・検査報告"
+   },
+   "when": {
+    "zh": "全数检针时；验货员会当场用测试片测你的机器",
+    "en": "For 100% detection; inspectors test your machine on the spot",
+    "ja": "全数検針時。検査員がその場でテストする"
+   },
+   "talk": {
+    "scene": {
+     "zh": "验货员要求现场测机",
+     "en": "Inspector asks to test the detector",
+     "ja": "検査員が検針機の確認を依頼"
+    },
+    "who": "inspector",
+    "en": "Please run the test piece through the detector at the left, centre and right of the belt.",
+    "ja": "テストピースをベルトの左・中央・右で検針機に通してください。",
+    "zh": "请把测试片在传送带左、中、右各过一次检针机。"
+   }
+  },
+  {
+   "zh": "手持检针器",
+   "en": "handheld needle detector",
+   "ja": "ハンディ検針器",
+   "kana": "はんでぃけんしんき",
+   "where": {
+    "zh": "报警件处理台、断针找不齐时的搜查",
+    "en": "Alarm-handling table; searching when fragments are missing",
+    "ja": "反応品処理台・折れ針探索"
+   },
+   "when": {
+    "zh": "输送带机报警后找具体位置时用，不能代替输送带机做全数检",
+    "en": "To pinpoint the spot after a conveyor alarm — never a substitute for 100% conveyor detection",
+    "ja": "コンベアで反応後の位置特定に。全数検針の代わりにはならない"
+   },
+   "talk": {
+    "scene": {
+     "zh": "检针员处理报警件",
+     "en": "Operator handles an alarmed garment",
+     "ja": "検針担当が反応品を処理"
+    },
+    "who": "factory",
+    "en": "The detector reacted on this jacket. I'll find the exact spot with the handheld detector and open the seam.",
+    "ja": "このジャケットが検針機に反応しました。ハンディ検針器で位置を特定して、縫い目を開けます。",
+    "zh": "这件夹克检针机报警了，我用手持检针器找到具体位置再拆线。"
+   }
+  },
+  {
+   "zh": "测试片（铁球测试卡）",
+   "en": "test piece (steel ball test card)",
+   "ja": "テストピース",
+   "kana": "てすとぴーす",
+   "where": {
+    "zh": "检针机旁，点检表上写规格（如 φ1.0mm）",
+    "en": "Beside the detector; size noted on the check sheet (e.g. φ1.0 mm)",
+    "ja": "検針機横。点検表に径（例 φ1.0mm）を記入"
+   },
+   "when": {
+    "zh": "开工前、中途、收工、换批次、停电或挪机后测机",
+    "en": "At start, midway, end, lot change, after power cuts or moving the machine",
+    "ja": "始業・途中・終業・ロット替え・停電や移動後"
+   },
+   "talk": {
+    "scene": {
+     "zh": "客户确认测试片规格",
+     "en": "Buyer confirms the test piece size",
+     "ja": "客先がテストピースの径を確認"
+    },
+    "who": "buyer",
+    "en": "For this order, the detector must react to a 1.0 mm steel ball test piece. Please check it every two hours.",
+    "ja": "今回のオーダーは、鉄球1.0mmのテストピースに反応すること。2時間ごとに確認してください。",
+    "zh": "这单检针机要能测出 1.0mm 铁球测试片，请每 2 小时测一次。"
+   }
+  },
+  {
+   "zh": "检针合格贴纸",
+   "en": "'needle checked' sticker",
+   "ja": "検針済シール",
+   "kana": "けんしんずみしーる",
+   "where": {
+    "zh": "个装袋、吊牌或纸箱上（位置按客户指定）",
+    "en": "On the polybag, hangtag or carton (position per buyer)",
+    "ja": "個装袋・下げ札・ケース（位置は客先指定）"
+   },
+   "when": {
+    "zh": "过机合格后马上贴，和未检货分区放",
+    "en": "Right after passing detection; keep apart from undetected goods",
+    "ja": "検針合格直後に貼付、未検針品と区分"
+   },
+   "talk": {
+    "scene": {
+     "zh": "日本检品所发现漏贴",
+     "en": "Japanese inspection house finds missing stickers",
+     "ja": "日本の検品所でシール貼り漏れを発見"
+    },
+    "who": "buyer",
+    "en": "Some bags in carton 15 have no needle-checked sticker. Were they actually detected?",
+    "ja": "15番ケースに検針済シールが貼られていない袋があります。本当に検針しましたか？",
+    "zh": "15 号箱有些袋子没贴检针合格贴纸，这些到底检过针没有？"
+   }
+  },
+  {
+   "zh": "检针证明书",
+   "en": "needle detection certificate",
+   "ja": "検針証明書",
+   "kana": "けんしんしょうめいしょ",
+   "where": {
+    "zh": "出货资料、验货资料",
+    "en": "Shipping documents, inspection documents",
+    "ja": "出荷書類・検査書類"
+   },
+   "when": {
+    "zh": "客户要求随货或验货时交；写机型、灵敏度、数量、日期、签字",
+    "en": "With shipment or at inspection as required; states model, sensitivity, qty, date, signature",
+    "ja": "出荷時・検査時に提出。型式・感度・数量・日付・サイン"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂跟单发出货资料",
+     "en": "Factory merchandiser sends shipping documents",
+     "ja": "工場担当が出荷書類を送付"
+    },
+    "who": "factory",
+    "en": "Attached are the invoice, packing list and needle detection certificate for PO 2381.",
+    "ja": "PO 2381 のインボイス、パッキングリスト、検針証明書を添付いたします。",
+    "zh": "附上 PO 2381 的发票、装箱单和检针证明书。"
+   }
+  },
+  {
+   "zh": "检针对应辅料",
+   "en": "detector-safe trims",
+   "ja": "検針対応（付属）",
+   "kana": "けんしんたいおう",
+   "where": {
+    "zh": "辅料采购单、BOM、辅料供应商证明",
+    "en": "Trim POs, BOM, supplier certificates",
+    "ja": "付属発注書・資材表・付属メーカーの証明"
+   },
+   "when": {
+    "zh": "下单配辅料时就要定；整件装好后再过机确认",
+    "en": "Decide when ordering trims; confirm on the finished garment",
+    "ja": "付属手配時に決める。完成品で検針確認"
+   },
+   "talk": {
+    "scene": {
+     "zh": "客户提醒用检针对应扣",
+     "en": "Buyer reminds to use detector-safe snaps",
+     "ja": "客先が検針対応スナップを指示"
+    },
+    "who": "buyer",
+    "en": "Please use detector-safe snaps on the baby items. Regular steel snaps will set off the detector.",
+    "ja": "ベビー商品は検針対応のスナップを使ってください。普通の鉄製だと検針機に反応します。",
+    "zh": "婴儿款请用检针对应的四合扣，普通铁扣会让检针机报警。"
+   }
+  },
+  {
+   "zh": "全检",
+   "en": "100% inspection",
+   "ja": "全数検品",
+   "kana": "ぜんすうけんぴん",
+   "where": {
+    "zh": "工厂尾部检验、日本检品所、客户品质要求",
+    "en": "Factory final check, Japanese inspection houses, buyer requirements",
+    "ja": "工場の仕上げ検品・検品工場・客先要求"
+   },
+   "when": {
+    "zh": "出厂前工厂自己做；问题批次客户也会要求全检",
+    "en": "Done by the factory before shipping; buyers demand it for problem lots too",
+    "ja": "出荷前に工場が実施。問題ロットは客先も要求"
+   },
+   "talk": {
+    "scene": {
+     "zh": "客户要求问题批全检",
+     "en": "Buyer requests 100% inspection of a problem lot",
+     "ja": "客先が問題ロットの全数検品を要求"
+    },
+    "who": "buyer",
+    "en": "The defect rate was too high in the sample, so please do a 100% inspection before shipping.",
+    "ja": "抜き取りで不良率が高かったので、出荷前に全数検品をお願いします。",
+    "zh": "抽检不良率太高，出货前请全数检品。"
+   }
+  },
+  {
+   "zh": "抽检（AQL）",
+   "en": "sampling inspection (AQL)",
+   "ja": "抜き取り検品",
+   "kana": "ぬきとりけんぴん",
+   "where": {
+    "zh": "第三方验货、客户验货、检品所复核",
+    "en": "Third-party, buyer and inspection-house checks",
+    "ja": "第三者検査・客先検査・検品工場の確認"
+   },
+   "when": {
+    "zh": "出货前按 AQL 表抽件判定整批合格与否",
+    "en": "Before shipment, sample per AQL table to accept or reject the lot",
+    "ja": "出荷前に AQL 表で抜き取り、ロットの合否判定"
+   },
+   "talk": {
+    "scene": {
+     "zh": "验货员说明抽样数量",
+     "en": "Inspector explains sample size",
+     "ja": "検査員がサンプル数を説明"
+    },
+    "who": "inspector",
+    "en": "The lot is 4,000 pieces, so I'll pull 200 at random. More than 10 major defects means the lot fails.",
+    "ja": "ロットが4,000枚なので、200枚をランダムに抜き取ります。重欠点が10枚を超えたら不合格です。",
+    "zh": "这批 4,000 件，我随机抽 200 件，主要缺陷超过 10 件就判不合格。"
+   }
+  },
+  {
+   "zh": "先行检品",
+   "en": "pre-inspection",
+   "ja": "先行検品",
+   "kana": "せんこうけんぴん",
+   "where": {
+    "zh": "检品所开始全检前",
+    "en": "At the inspection house before full inspection",
+    "ja": "検品工場で本検品の前"
+   },
+   "when": {
+    "zh": "先查几十件定不良倾向和判定尺度；不良太多会直接退回工厂",
+    "en": "A few dozen pieces checked to set defect trends and judging level; too many defects and goods go back",
+    "ja": "数十枚で不良傾向・判定程度を決める。不良が多ければ工場へ返品"
+   },
+   "talk": {
+    "scene": {
+     "zh": "检品所通知工厂先行检品结果",
+     "en": "Inspection house tells the factory pre-inspection results",
+     "ja": "検品工場が先行検品結果を工場に連絡"
+    },
+    "who": "inspector",
+    "en": "In the pre-inspection, 6 of 40 pieces had loose threads. We'll stop here and send them back for rework.",
+    "ja": "先行検品で40枚中6枚に糸くずがありました。ここで止めて、手直しのため返品します。",
+    "zh": "先行检品 40 件里 6 件有线头，我们先停，退回去返工。"
+   }
+  },
+  {
+   "zh": "次品（B 品）",
+   "en": "B-grade goods / seconds",
+   "ja": "B品",
+   "kana": "びーひん",
+   "where": {
+    "zh": "检品报告、次品箱、客户处理指示",
+    "en": "Inspection reports, seconds cartons, buyer disposal instructions",
+    "ja": "検品報告・B品ケース・客先の処置指示"
+   },
+   "when": {
+    "zh": "检品挑出修不好的件；单独装箱标记，处理听客户",
+    "en": "Unrepairable pieces pulled at inspection; packed and marked separately, disposal per buyer",
+    "ja": "修正できない不良品。別梱包・表示し、処置は客先指示"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂问客户 B 品怎么处理",
+     "en": "Factory asks buyer how to handle B-grade",
+     "ja": "工場が客先にB品の処置を確認"
+    },
+    "who": "factory",
+    "en": "We have 35 B-grade pieces from this lot. Should we ship them separately or dispose of them here?",
+    "ja": "このロットでB品が35枚出ました。別送しますか、それともこちらで廃棄しますか？",
+    "zh": "这批有 35 件 B 品，是单独发过去，还是我们这边销毁？"
+   }
+  },
+  {
+   "zh": "线头",
+   "en": "loose threads",
+   "ja": "糸くず・糸残り",
+   "kana": "いとくず・いとのこり",
+   "where": {
+    "zh": "检品报告最常见的缺陷栏；衣服表面、口袋里、袋子里",
+    "en": "Most common defect line in inspection reports; on the surface, in pockets, inside the bag",
+    "ja": "検品報告で最も多い欠点。表面・ポケット内・袋の中"
+   },
+   "when": {
+    "zh": "剪线、整烫、装袋前都要清；日本客户对袋里有线头也会退",
+    "en": "Clear at trimming, pressing and before bagging; Japanese buyers reject loose threads even inside the bag",
+    "ja": "糸始末・仕上げ・袋入れ前に除去。袋の中の糸くずも指摘される"
+   },
+   "talk": {
+    "scene": {
+     "zh": "客户投诉线头",
+     "en": "Buyer complains about loose threads",
+     "ja": "客先から糸くずの指摘"
+    },
+    "who": "buyer",
+    "en": "We found thread ends inside many pockets and bags. Please re-check all cartons before the next shipment.",
+    "ja": "多くのポケットや袋の中に糸くずがありました。次回出荷前に全ケース再検品してください。",
+    "zh": "很多口袋和袋子里有线头，下次出货前请全部箱子重新检品。"
+   }
+  },
+  {
+   "zh": "重检",
+   "en": "re-inspection",
+   "ja": "再検品（再検針）",
+   "kana": "さいけんぴん（さいけんしん）",
+   "where": {
+    "zh": "客户投诉后、验货不合格后、检针机测试失败后",
+    "en": "After complaints, failed inspections or a failed detector test",
+    "ja": "クレーム後・検査不合格後・検針機テスト不良後"
+   },
+   "when": {
+    "zh": "把有问题范围内的货全部重新检；费用通常工厂承担",
+    "en": "Re-check all goods in the affected scope; costs usually on the factory",
+    "ja": "対象範囲を全数やり直し。費用は通常工場負担"
+   },
+   "talk": {
+    "scene": {
+     "zh": "检针机下午测试不响后工厂通知客户",
+     "en": "Factory informs buyer after the afternoon detector test failed",
+     "ja": "午後の点検不良後に工場が客先へ連絡"
+    },
+    "who": "factory",
+    "en": "The 3 p.m. test failed, so we are re-detecting all 1,200 pieces passed since 1 p.m. Records will follow tonight.",
+    "ja": "15時の点検で反応しなかったため、13時以降に通した1,200枚を全数再検針しています。記録は今夜送ります。",
+    "zh": "下午 3 点测试不响，1 点以后过机的 1,200 件我们正在全部重新检针，记录今晚发给您。"
+   }
+  },
+  {
+   "zh": "客诉 / 索赔",
+   "en": "claim / complaint",
+   "ja": "クレーム",
+   "kana": "くれーむ",
+   "where": {
+    "zh": "客户邮件、原因对策书、扣款通知",
+    "en": "Buyer emails, root-cause reports, chargeback notices",
+    "ja": "客先メール・原因対策書・費用請求"
+   },
+   "when": {
+    "zh": "日本客户发现质量问题时；「クレーム」在日语里既是投诉也包括索赔",
+    "en": "When the Japanese buyer finds a quality issue; クレーム covers both complaint and compensation claim",
+    "ja": "品質問題発覚時。苦情と損害請求の両方を含む"
+   },
+   "talk": {
+    "scene": {
+     "zh": "工厂回复客户投诉",
+     "en": "Factory replies to a claim",
+     "ja": "工場がクレームに回答"
+    },
+    "who": "factory",
+    "en": "We sincerely apologise. We have stopped shipment and will send our root-cause and countermeasure report within three days.",
+    "ja": "大変申し訳ございません。出荷を停止し、3日以内に原因と対策の報告書を提出いたします。",
+    "zh": "非常抱歉。我们已停止出货，3 天内提交原因和对策报告。"
+   }
+  }
+ ]
+}

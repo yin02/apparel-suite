@@ -1,0 +1,5146 @@
+[
+ {
+  "id": "plain-weave",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "平纹",
+   "en": "Plain weave",
+   "ja": "平織り"
+  },
+  "read": {
+   "zh": "píng wén",
+   "en": "/pleɪn wiːv/",
+   "ja": "ひらおり"
+  },
+  "aka": {
+   "zh": "平织；化纤长丝平纹叫塔夫绸；细布、府绸、帆布、雪纺都是平纹的变化",
+   "en": "Also called tabby weave. In filament yarn it is called taffeta. Poplin, canvas and chiffon are all plain weaves.",
+   "ja": "平織（ひらおり）。化繊フィラメントの平織りはタフタ。ブロード、帆布、シフォンも平織りの仲間です。"
+  },
+  "one": {
+   "zh": "经纱纬纱一上一下交错，最基本、最结实的组织。",
+   "en": "The basic weave: each weft yarn goes over one warp and under the next.",
+   "ja": "たて糸とよこ糸が一本ずつ交互に上下する、いちばん基本の織り方です。"
+  },
+  "source": {
+   "zh": "织机上把经纱分成单数、双数两组，每投一根纬纱两组就上下换一次，两片综框就能织。同样是平纹，换纱支和密度就变成细布、府绸、帆布、雪纺。棉、麻、涤纶、尼龙、真丝都能织成平纹。",
+   "en": "On the loom the warp is split into odd and even ends, and the two groups swap places after every pick, so two harnesses are enough. By changing yarn count and density, the same weave becomes lawn, poplin, canvas or chiffon. Cotton, linen, polyester, nylon and silk are all woven this way.",
+   "ja": "たて糸を奇数と偶数の二組に分け、よこ糸を一本入れるたびに上下を入れ替えます。綜絖（そうこう）は二枚で織れます。番手と打ち込みを変えれば、ローン、ブロード、帆布、シフォンになります。綿、麻、ポリエステル、ナイロン、絹のどれでも織れます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "棉平纹在山东、江苏、河北、河南；化纤平纹（塔夫、春亚纺）集中在江苏吴江盛泽、浙江绍兴柯桥。",
+     "en": "Cotton plain weaves come from Shandong, Jiangsu, Hebei and Henan. Polyester taffeta is concentrated in Shengze, Jiangsu and Keqiao, Zhejiang.",
+     "ja": "綿の平織りは山東・江蘇・河北・河南。ポリエステルのタフタは江蘇省盛沢と浙江省柯橋に集まっています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "棉坯布和印染平纹量大，产地在古吉拉特、马哈拉施特拉、泰米尔纳德。",
+     "en": "Large output of cotton greige and printed plain weaves, in Gujarat, Maharashtra and Tamil Nadu.",
+     "ja": "綿の生機（きばた）とプリント用の平織りが多く、グジャラート州、マハラシュトラ州、タミル・ナードゥ州が産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "棉坯布出口多，费萨拉巴德是主要织造城市。",
+     "en": "A big exporter of cotton greige; Faisalabad is the main weaving city.",
+     "ja": "綿の生機の輸出が多く、ファイサラバードが主な織布の町です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "量小但精：遠州（滨松）的棉细布、播州（西脇）的色织布。",
+     "en": "Small volume, high quality: cotton lawn from Enshu (Hamamatsu) and yarn-dyed cloth from Banshu (Nishiwaki).",
+     "ja": "量は少ないが高品質です。遠州（浜松）の綿ローン、播州（西脇）の先染めが有名です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "平整、略硬挺，正反面摸起来一样。",
+    "en": "Flat and a little crisp. Both sides feel the same.",
+    "ja": "平らで少しハリがあり、表と裏の手触りが同じです。"
+   },
+   "look": {
+    "zh": "用照布镜看是细小的「十字」格子，没有斜线，也没有特别亮的一面。",
+    "en": "Under a pick glass you see a tiny checkerboard, with no diagonal lines and no shiny side.",
+    "ja": "ルーペで見ると細かい市松模様で、斜めの線も光る面もありません。"
+   },
+   "other": {
+    "zh": "从布边抽几根纱，看是不是一上一下；用照布镜数每英寸经纬根数（打样单上的密度）。",
+    "en": "Pull a few yarns from the edge and check the one-up, one-down pattern. Count ends and picks per inch with a pick glass.",
+    "ja": "耳から糸を数本抜いて一本ずつ上下しているか確認します。ルーペで一インチあたりの打ち込み本数を数えます。"
+   }
+  },
+  "weave": {
+   "kind": "plain",
+   "note": {
+    "zh": "1上1下，一个循环 2 根经 × 2 根纬；交织点最多，所以最结实、最不滑。",
+    "en": "One up, one down; the repeat is two ends by two picks. It has the most interlacings, so it is the firmest and least slippery weave.",
+    "ja": "一上一下、完全組織は二本×二本。交錯点がいちばん多いので、丈夫で滑りにくい織りです。"
+   }
+  },
+  "gsm": "40–300",
+  "fibers": {
+   "zh": "棉、麻、涤纶、尼龙、真丝、人造丝，什么都有。",
+   "en": "Cotton, linen, polyester, nylon, silk, rayon — almost any fibre.",
+   "ja": "綿、麻、ポリエステル、ナイロン、絹、レーヨンなど、ほぼすべての繊維。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 3,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "结实耐磨，不容易勾丝。",
+    "en": "Strong and abrasion resistant; does not snag easily.",
+    "ja": "丈夫で摩耗に強く、引っかけにくいです。"
+   },
+   {
+    "zh": "正反面一样，排料省布、不会裁反。",
+    "en": "Both sides look the same, so marker layouts are efficient and you cannot cut the wrong side.",
+    "ja": "表裏が同じなので、用尺が少なく、裏返しの裁断ミスもありません。"
+   },
+   {
+    "zh": "便宜、品种多、现货多，交期短。",
+    "en": "Cheap, widely available and quick to source.",
+    "ja": "安くて種類と在庫が多く、納期が短いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易皱，棉麻平纹尤其明显。",
+    "en": "Wrinkles easily, especially in cotton and linen.",
+    "ja": "シワになりやすく、綿や麻は特に目立ちます。"
+   },
+   {
+    "zh": "没有弹性，垂感一般。",
+    "en": "No stretch and only average drape.",
+    "ja": "伸びがなく、ドレープ性は普通です。"
+   },
+   {
+    "zh": "密度低的薄布容易纬斜、缝口滑移。",
+    "en": "Loose, light cloth tends to skew and has seam slippage.",
+    "ja": "打ち込みの甘い薄地は、斜行や縫い目滑脱が起きやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "按纤维洗：棉麻平纹 30–40℃ 机洗，半干时熨平；涤纶平纹低温熨烫。",
+   "en": "Wash according to fibre: cotton or linen at 30 to 40 degrees, iron while slightly damp; polyester with a cool iron.",
+   "ja": "繊維に合わせて洗います。綿・麻は 30〜40℃で洗い、半乾きでアイロン。ポリエステルは低温アイロンです。"
+  },
+  "uses": {
+   "zh": "衬衫、连衣裙、里布、口袋布、童装、睡衣、羽绒服面料（塔夫）。",
+   "en": "Shirts, dresses, linings, pocketing, kidswear, pyjamas, and down jacket shells (taffeta).",
+   "ja": "シャツ、ワンピース、裏地、袋布、子ども服、パジャマ、ダウンの表地（タフタ）。"
+  },
+  "factory": {
+   "zh": "大货前先做缩水测试，按结果放码或要求布厂预缩。开裁前对折布边检查纬斜，纬斜大的衣服洗后会扭。薄平纹用细针（9–11 号）、针距密一点，防止缝皱和抽纱。",
+   "en": "Test shrinkage before bulk and either add allowance or ask the mill to pre-shrink. Fold the selvedges together to check skew before cutting; skewed cloth makes garments twist after washing. Use fine needles (size 9 to 11) and short stitches on light plain weaves to avoid puckering.",
+   "ja": "量産前に収縮率を測り、型紙に反映するか、生地屋に防縮を依頼します。裁断前に耳を合わせて斜行を確認します。斜行が大きいと洗濯後に服がねじれます。薄い平織りは 9〜11番の細い針で運針を細かくし、パッカリングを防ぎます。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "纯棉、每平方米不超过 200 克的平纹布在 5208；超过 200 克在 5209；涤纶长丝平纹（塔夫）在 5407。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Plain-woven cotton of 85% or more cotton up to 200 g/m² is 5208; heavier is 5209; polyester filament taffeta is 5407. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上・200g/m² 以下の平織りは 5208、それより重いものは 5209、ポリエステル長繊維のタフタは 5407 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国最多，其次印度、巴基斯坦、印尼、土耳其；高端细布有日本、意大利。",
+    "en": "China leads, followed by India, Pakistan, Indonesia and Turkey; Japan and Italy supply premium fine cloth.",
+    "ja": "中国が最大で、インド、パキスタン、インドネシア、トルコが続きます。高級なローンは日本とイタリアです。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉、柬埔寨这些成衣加工国大量进口布来缝；欧美日主要进口成衣。",
+    "en": "Garment-making countries such as Vietnam, Bangladesh and Cambodia import fabric to sew; the US, EU and Japan mostly import finished garments.",
+    "ja": "ベトナム、バングラデシュ、カンボジアなど縫製国が生地を大量に輸入します。欧米と日本は主に製品で輸入します。"
+   },
+   "how": {
+    "zh": "国内去柯桥中国轻纺城、盛泽东方丝绸市场找现货；展会看上海 Intertextile 面辅料展。出口给欧洲常被要 OEKO-TEX 100；棉布出口美国要能证明棉花不是新疆来源（UFLPA）。",
+    "en": "In China, source stock fabric at Keqiao China Textile City or the Shengze market, and visit Intertextile Shanghai. European buyers often ask for OEKO-TEX Standard 100. For cotton going to the US, be ready to prove the cotton is not from Xinjiang under UFLPA.",
+    "ja": "国内では柯橋の中国軽紡城や盛沢の市場で在庫生地を探し、上海の Intertextile 展も見ます。欧州向けは OEKO-TEX 100 を求められることが多く、米国向けの綿は UFLPA で新疆綿でない証明が必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「平織り」，具体品名用ブロード、ローン、タフタ。日本客户会看「打ち込み」（经纬密度）和「番手」（纱支），色牢度要过 JIS L 0844（洗涤）、L 0849（摩擦），一般要求 4 级。",
+    "en": "In Japan it is hiraori, and fabrics are named broad, lawn or taffeta. Japanese buyers check thread density and yarn count, and colour fastness to JIS L 0844 for washing and L 0849 for rubbing, usually grade 4.",
+    "ja": "日本では「平織り」と呼び、品名はブロード、ローン、タフタなど。日本のお客様は打ち込みと番手を見ます。染色堅牢度は JIS L 0844（洗濯）と L 0849（摩擦）で、通常 4級以上が求められます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "What is the thread count and weight of this plain weave?",
+    "ja": "この平織りの打ち込みと目付はいくつですか。",
+    "zh": "这块平纹的经纬密度和克重是多少？"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The fabric is skewed, so the side seams will twist after washing.",
+    "ja": "生地が斜行しているので、洗うと脇線がねじれます。",
+    "zh": "这布纬斜了，洗完侧缝会扭。"
+   },
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "supplier",
+    "en": "We can pre-shrink it, and the shrinkage will be under three percent.",
+    "ja": "防縮加工をすれば、収縮率は三パーセント以内に収まります。",
+    "zh": "我们可以做预缩，缩水率能控制在 3% 以内。"
+   }
+  ],
+  "pair": [
+   "twill",
+   "poplin",
+   "cotton",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Plain weave",
+    "url": "https://en.wikipedia.org/wiki/Plain_weave"
+   },
+   {
+    "title": "Wikipedia（日本語）: 平織",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B9%B3%E7%B9%94"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "twill",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "斜纹",
+   "en": "Twill",
+   "ja": "綾織り（ツイル）"
+  },
+  "read": {
+   "zh": "xié wén",
+   "en": "/twɪl/",
+   "ja": "あやおり / ツイル"
+  },
+  "aka": {
+   "zh": "卡其、华达呢、哔叽、斜纹布、人字呢都是斜纹的变化",
+   "en": "Drill, gabardine, serge, chino and herringbone are all twills.",
+   "ja": "チノ、ギャバジン、サージ、ドリル、ヘリンボーンも綾織りの仲間です。"
+  },
+  "one": {
+   "zh": "组织点连成斜线的织法，比平纹软、垂、耐脏。",
+   "en": "A weave whose interlacings form diagonal lines; softer and more drapey than plain weave.",
+   "ja": "組織点が斜めの線になる織り方で、平織りより柔らかく、落ち感があります。"
+  },
+  "source": {
+   "zh": "经纱浮过 2 根或 3 根纬纱再沉下去，每一根纬纱把起落点往旁边移一格，就形成斜线。常见 2/1、3/1、2/2。要 3–4 片综框，织得比平纹密、厚。",
+   "en": "Each warp floats over two or three picks before going under, and the starting point shifts by one end on each pick, which builds the diagonal. Common types are 2/1, 3/1 and 2/2. It needs three or four harnesses and can be packed denser than plain weave.",
+   "ja": "たて糸がよこ糸を二本か三本浮いてから沈み、一本ごとに一目ずつずれるので斜めの線ができます。2/1、3/1、2/2 が一般的です。綜絖は三〜四枚必要で、平織りより密に厚く織れます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "棉斜纹、卡其在山东、江苏、河北；涤棉工装斜纹在江苏南通、常州一带。",
+     "en": "Cotton twill and drill from Shandong, Jiangsu and Hebei; poly-cotton workwear twill around Nantong and Changzhou.",
+     "ja": "綿ツイルとチノは山東・江蘇・河北。ポリエステル綿の作業着用ツイルは南通・常州あたりです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "棉卡其、工装斜纹出口多。",
+     "en": "Exports a lot of cotton drill and workwear twill.",
+     "ja": "綿のチノやワークウェア用ツイルの輸出が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "棉斜纹和制服面料量大。",
+     "en": "Large output of cotton twill and uniform fabric.",
+     "ja": "綿ツイルと制服地の生産が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "就近供应欧洲快时尚。",
+     "en": "Supplies nearby European fast-fashion brands.",
+     "ja": "近い欧州のファストファッションに供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "西脇、浜松、岡山有高密度棉斜纹和チノ。",
+     "en": "Nishiwaki, Hamamatsu and Okayama make high-density cotton twill and chino cloth.",
+     "ja": "西脇、浜松、岡山で高密度の綿ツイルやチノクロスを織っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比同样厚的平纹软，有垂感，表面有一点凹凸。",
+    "en": "Softer and drapier than a plain weave of the same weight, with a slight ridge.",
+    "ja": "同じ厚さの平織りより柔らかく、落ち感があり、少し凹凸があります。"
+   },
+   "look": {
+    "zh": "正面能看到清楚的斜线，常见是右上斜（像 / ）；反面斜线较淡或方向相反。",
+    "en": "The face shows clear diagonal lines, usually rising to the right; the back is fainter or runs the other way.",
+    "ja": "表に斜めの綾目がはっきり見え、多くは右上がりです。裏は綾目が薄いか、逆向きです。"
+   },
+   "other": {
+    "zh": "看斜线角度：45° 左右是普通斜纹，越陡（60° 以上）通常经密越高，如华达呢。用照布镜数浮长是 2 根还是 3 根。",
+    "en": "Check the twill angle: about 45 degrees is regular twill; a steep angle above 60 degrees means high warp density, as in gabardine. Count the float length with a pick glass.",
+    "ja": "綾目の角度を見ます。45度前後が普通の綾、60度以上の急な綾はギャバジンのようにたて密度が高い生地です。ルーペで浮きが二本か三本かを数えます。"
+   }
+  },
+  "weave": {
+   "kind": "twill",
+   "note": {
+    "zh": "常见 2/1、3/1、2/2；浮长比平纹长，所以更软更密，但也更容易勾丝。",
+    "en": "Common types are 2/1, 3/1 and 2/2. Floats are longer than in plain weave, so it is softer and denser but snags a little more.",
+    "ja": "2/1、3/1、2/2 が一般的です。浮きが平織りより長いので、柔らかく密になりますが、引っかけには少し弱くなります。"
+   }
+  },
+  "gsm": "150–350",
+  "fibers": {
+   "zh": "棉最多，其次涤棉、毛（华达呢、哔叽）、粘胶、天丝。",
+   "en": "Mostly cotton, then poly-cotton, wool (gabardine, serge), viscose and lyocell.",
+   "ja": "綿がいちばん多く、ポリエステル綿、ウール（ギャバジン、サージ）、レーヨン、リヨセルもあります。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "比平纹软、有垂感，又能织得厚实。",
+    "en": "Softer and drapier than plain weave, yet can be woven heavy.",
+    "ja": "平織りより柔らかく落ち感があり、厚地にもできます。"
+   },
+   {
+    "zh": "耐磨、耐脏，斜线能藏住小污渍。",
+    "en": "Hard-wearing, and the diagonal hides small stains.",
+    "ja": "摩耗に強く、綾目が小さな汚れを目立たなくします。"
+   },
+   {
+    "zh": "皱痕没平纹明显。",
+    "en": "Wrinkles show less than on plain weave.",
+    "ja": "シワが平織りほど目立ちません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易扭腿：斜纹裤洗后侧缝往前转。",
+    "en": "Leg twist: trouser side seams rotate forward after washing.",
+    "ja": "ねじれやすく、綾織りのパンツは洗うと脇線が前に回ります。"
+   },
+   {
+    "zh": "有方向性，排料不能随便掉头，用布比平纹多。",
+    "en": "It is directional, so pieces cannot be turned freely, which uses more fabric.",
+    "ja": "方向性があるので差し込みができず、用尺が平織りより増えます。"
+   },
+   {
+    "zh": "深色斜纹折边、膝盖处容易磨白。",
+    "en": "Dark twills wear white at the hem folds and knees.",
+    "ja": "濃色のツイルは裾の折り山やひざがアタリで白くなりやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "反面洗、30–40℃，深色单独洗；中温熨烫，熨反面防止起极光。",
+   "en": "Wash inside out at 30 to 40 degrees, dark colours separately; iron on the back at medium heat to avoid shine.",
+   "ja": "裏返して 30〜40℃で洗い、濃色は分けて洗います。テカリ防止のため裏から中温でアイロンします。"
+  },
+  "uses": {
+   "zh": "卡其裤、工装、风衣（华达呢）、西裤、校服、衬衫斜纹。",
+   "en": "Chinos, workwear, trench coats (gabardine), trousers, school uniforms and twill shirts.",
+   "ja": "チノパン、ワークウェア、トレンチコート（ギャバジン）、スラックス、学生服、ツイルシャツ。"
+  },
+  "factory": {
+   "zh": "裤子扭腿是头号投诉：大货前洗水测扭度，纸样按斜纹方向调整或要求布厂做防扭整理。所有裁片要同一方向排料。深色斜纹熨烫用垫布或烫反面，不然有极光。",
+   "en": "Leg twist is the top complaint: wash-test the twist before bulk, adjust the pattern to the twill direction or ask the mill for anti-skew finishing. Lay all pieces in one direction. Use a press cloth or iron the back on dark twills to avoid shine.",
+   "ja": "パンツのねじれがクレームの第一位です。量産前に洗いでねじれ量を測り、型紙を綾の向きに合わせるか、生地屋に斜行矯正を依頼します。パーツはすべて一方向で裁断します。濃色はあて布をするか裏からアイロンしないとテカリが出ます。"
+  },
+  "hs": {
+   "code": "5209",
+   "note": {
+    "zh": "纯棉、每平方米超过 200 克的斜纹（卡其、工装布）在 5209；轻于 200 克在 5208；涤棉混纺看主要纤维，多在 5513/5514。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Cotton twill over 200 g/m² (drill, workwear) is 5209; lighter is 5208; polyester-cotton blends follow the main fibre, mostly 5513 or 5514. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上で 200g/m² を超えるツイル（チノ、作業着地）は 5209、軽いものは 5208。ポリエステル綿混は主な繊維で決まり、多くは 5513・5514 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、巴基斯坦、印度、土耳其。",
+    "en": "China, Pakistan, India and Turkey.",
+    "ja": "中国、パキスタン、インド、トルコ。"
+   },
+   "importers": {
+    "zh": "孟加拉、越南、柬埔寨做裤子工厂进口多；工装、制服需求在欧美日稳定。",
+    "en": "Bangladesh, Vietnam and Cambodia import it for trouser factories. Demand for workwear and uniforms is steady in the US, Europe and Japan.",
+    "ja": "パンツ工場のあるバングラデシュ、ベトナム、カンボジアが多く輸入します。作業服と制服の需要は欧米と日本で安定しています。"
+   },
+   "how": {
+    "zh": "柯桥、南通（家纺和工装布）找货；工装客户常要阻燃、防静电、耐工业洗涤报告。出口美国的棉斜纹要做棉花溯源（UFLPA）。",
+    "en": "Source in Keqiao and Nantong. Workwear buyers often need flame-retardant, anti-static and industrial-laundry test reports. Cotton twill for the US needs cotton traceability for UFLPA.",
+    "ja": "柯橋や南通で探します。作業服のお客様は難燃、制電、工業洗濯の試験報告を求めることが多いです。米国向け綿ツイルは UFLPA のため綿のトレーサビリティが必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「綾織り」「ツイル」，裤子面料常叫「チノ」「ギャバ」。日本客户看「綾目」方向和清晰度、「ねじれ」（扭腿），工装客户（如作业服品牌）会要 JIS 的洗涤收缩和色牢度报告。",
+    "en": "In Japan it is ayaori or twill, and trouser cloth is called chino or gabardine. Japanese buyers check the twill line and leg twist; workwear brands ask for JIS shrinkage and colour fastness reports.",
+    "ja": "日本では「綾織り」「ツイル」と呼び、パンツ地は「チノ」「ギャバ」と言います。日本のお客様は綾目の向きときれいさ、ねじれを見ます。作業服ブランドは JIS の洗濯収縮と堅牢度の報告書を求めます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "After washing, the side seams moved to the front by three centimetres.",
+    "ja": "洗濯後、脇線が三センチ前に回ってしまいました。",
+    "zh": "洗完以后侧缝往前转了 3 厘米。"
+   },
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "factory",
+    "en": "Do you want a right-hand twill or a left-hand twill?",
+    "ja": "綾目は右綾と左綾のどちらにしますか。",
+    "zh": "斜纹要右斜还是左斜？"
+   },
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Please quote this 3/1 cotton twill at around 250 grams per square metre.",
+    "ja": "この 3/1 綿ツイル、目付 250 グラム前後で見積もりをお願いします。",
+    "zh": "这款 3/1 纯棉斜纹，克重 250 左右，请报个价。"
+   }
+  ],
+  "pair": [
+   "plain-weave",
+   "denim",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Twill",
+    "url": "https://en.wikipedia.org/wiki/Twill"
+   },
+   {
+    "title": "Wikipedia（日本語）: 綾織",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B6%BE%E7%B9%94"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "satin",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "缎纹",
+   "en": "Satin",
+   "ja": "朱子織り（サテン）"
+  },
+  "read": {
+   "zh": "duàn wén",
+   "en": "/ˈsæt.ɪn/",
+   "ja": "しゅすおり / サテン"
+  },
+  "aka": {
+   "zh": "色丁（satin 音译）、贡缎（棉缎纹）、真丝缎；日文也写「繻子」",
+   "en": "Sateen is the cotton version; charmeuse and duchess satin are silk versions.",
+   "ja": "繻子（しゅす）とも書きます。綿の朱子はサテンやサティーン、絹はシャルムーズなど。"
+  },
+  "one": {
+   "zh": "浮线很长、交织点分散，所以布面特别光滑、有光泽。",
+   "en": "Long floats and scattered interlacings give a very smooth, shiny face.",
+   "ja": "浮きが長く交錯点が散らばっているので、表面がなめらかで光沢があります。"
+  },
+  "source": {
+   "zh": "经纱（或纬纱）一次浮过 4 根以上再沉下，交织点隔开排列、不连成斜线，所以表面几乎全是浮线。常见 5 枚、8 枚缎。现在服装里大多是涤纶长丝缎（色丁），真丝缎和棉贡缎较贵。",
+   "en": "The warp (or weft) floats over four or more yarns before going under, and the interlacings are spread out so they do not form a line, leaving the face almost all float. Five-end and eight-end satins are common. In apparel most satin today is polyester filament; silk satin and cotton sateen cost more.",
+   "ja": "たて糸（またはよこ糸）が四本以上浮いてから沈み、交錯点が線にならないよう散らしてあるので、表面はほぼ浮き糸です。五枚朱子と八枚朱子が一般的です。今の衣料ではポリエステル長繊維のサテンが大半で、絹サテンや綿サテンは高価です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "涤纶缎、仿真丝缎集中在吴江盛泽、绍兴柯桥；真丝缎在浙江湖州、杭州、江苏苏州。",
+     "en": "Polyester satin is concentrated in Shengze and Keqiao; silk satin comes from Huzhou, Hangzhou and Suzhou.",
+     "ja": "ポリエステルサテンは盛沢と柯橋、絹サテンは湖州・杭州・蘇州です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "大邱一带有化纤长丝织造。",
+     "en": "Daegu has filament weaving.",
+     "ja": "大邱周辺に化繊長繊維の織布産地があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "科莫湖一带做高端真丝缎。",
+     "en": "The Como area makes luxury silk satin.",
+     "ja": "コモ周辺で高級な絹サテンを作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "北陆（福井、石川）化纤长丝织物强，有高级聚酯缎。",
+     "en": "Hokuriku (Fukui, Ishikawa) is strong in synthetic filament fabrics, including high-grade polyester satin.",
+     "ja": "北陸（福井・石川）は合繊長繊維織物が強く、高級なポリエステルサテンがあります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常滑、凉，正面像镜面，反面发涩。",
+    "en": "Very slick and cool; the face is mirror-like, the back is dull.",
+    "ja": "とても滑らかでひんやり。表は鏡のよう、裏はマットです。"
+   },
+   "look": {
+    "zh": "正面高光泽、看不到明显斜线；反面暗哑。一块布一面亮一面哑，基本就是缎。",
+    "en": "The face is glossy with no clear diagonal; the back is matt. Shiny on one side and dull on the other usually means satin.",
+    "ja": "表は強い光沢で綾目がほぼ見えず、裏はマットです。片面だけ光る生地は、ほぼ朱子です。"
+   },
+   "other": {
+    "zh": "照布镜下看浮线长度，数一个循环是 5 根还是 8 根；用指甲刮一下容易起毛、勾丝。真丝还是涤纶要看成分或燃烧，组织本身判断不了。",
+    "en": "Check float length with a pick glass and count a five-end or eight-end repeat. A fingernail scratch easily snags it. Silk versus polyester has to be checked by label or burn test, not by structure.",
+    "ja": "ルーペで浮きの長さを見て、五枚か八枚かを数えます。爪でこするとすぐスナッグします。絹かポリエステルかは組成表示か燃焼で判断し、組織では分かりません。"
+   }
+  },
+  "weave": {
+   "kind": "satin",
+   "note": {
+    "zh": "5 枚缎、8 枚缎最常见；经面缎（经纱浮在面上）最亮，纬面缎多用在棉贡缎。",
+    "en": "Five-end and eight-end satins are most common. Warp-faced satin is the shiniest; weft-faced is used more in cotton sateen.",
+    "ja": "五枚朱子と八枚朱子が一般的です。たて朱子がいちばん光り、よこ朱子は綿サテンに多いです。"
+   }
+  },
+  "gsm": "70–200",
+  "fibers": {
+   "zh": "涤纶长丝最多，其次真丝、醋酸、粘胶、棉（贡缎）。",
+   "en": "Mostly polyester filament, then silk, acetate, viscose and cotton (sateen).",
+   "ja": "ポリエステル長繊維がいちばん多く、絹、アセテート、レーヨン、綿（サテン）もあります。"
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 2,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "光泽好、显高级，垂感好。",
+    "en": "Lustrous, looks expensive and drapes well.",
+    "ja": "光沢があり高級感があり、落ち感もよいです。"
+   },
+   {
+    "zh": "手感滑，做里布穿脱顺。",
+    "en": "Slippery, so linings slide on and off easily.",
+    "ja": "滑りがよく、裏地にすると着脱がスムーズです。"
+   },
+   {
+    "zh": "涤纶缎价格便宜、好打理。",
+    "en": "Polyester satin is cheap and easy care.",
+    "ja": "ポリエステルサテンは安くて手入れが楽です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "浮线长，非常容易勾丝、起毛。",
+    "en": "Long floats snag and fuzz very easily.",
+    "ja": "浮きが長いので、とてもスナッグや毛羽立ちが起きやすいです。"
+   },
+   {
+    "zh": "缝口容易滑移、裂开，尤其是包臀裙、裤裆。",
+    "en": "Seams slip and pull apart, especially on fitted skirts and crotch seams.",
+    "ja": "縫い目滑脱が起きやすく、タイトスカートや股ぐりで特に注意です。"
+   },
+   {
+    "zh": "有水渍、压痕、熨烫极光，返修难。",
+    "en": "Shows water marks, pressing marks and shine, and is hard to rework.",
+    "ja": "水ジミ、押し跡、アイロンのテカリが出やすく、手直しが難しいです。"
+   }
+  ],
+  "care": {
+   "zh": "手洗或洗衣袋弱洗，不拧干；低温熨反面，真丝缎建议干洗。",
+   "en": "Hand wash or gentle cycle in a net, do not wring; iron on the back at low heat. Dry clean silk satin.",
+   "ja": "手洗いか、ネットに入れて弱水流で洗い、絞らないでください。裏から低温でアイロン。絹サテンはドライクリーニングがおすすめです。"
+  },
+  "uses": {
+   "zh": "睡衣、衬衫、吊带裙、礼服、西装里布、领带、发饰。",
+   "en": "Pyjamas, blouses, slip dresses, eveningwear, suit linings, ties and hair accessories.",
+   "ja": "パジャマ、ブラウス、キャミワンピース、ドレス、スーツの裏地、ネクタイ、ヘアアクセサリー。"
+  },
+  "factory": {
+   "zh": "裁床要铺纸、用锋利刀，避免抽丝；同一件衣服裁片光泽方向要一致，否则看起来色差。缝口滑移要做测试，高风险部位加宽缝份、用包缝或来去缝。用细针（9 号）、圆头针，减少针洞和勾丝。",
+   "en": "Lay paper on the cutting table and use a sharp blade to avoid pulled yarns. Keep the shine direction the same on all pieces of a garment or it will look off-shade. Test seam slippage, use wider seam allowances and French seams at stress points, and sew with fine size 9 ball-point needles.",
+   "ja": "裁断台に紙を敷き、よく切れる刃で糸引きを防ぎます。一着の中で光沢の向きをそろえないと色違いに見えます。縫い目滑脱の試験を行い、負荷のかかる部分は縫い代を広くして袋縫いにします。9番の細いボールポイント針で針穴とスナッグを減らします。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "涤纶长丝缎在 5407；真丝缎在 5007；棉贡缎在 5208/5209；粘胶长丝缎在 5408。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Polyester filament satin is 5407; silk satin 5007; cotton sateen 5208 or 5209; viscose filament satin 5408. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "ポリエステル長繊維のサテンは 5407、絹サテンは 5007、綿サテンは 5208・5209、レーヨン長繊維のサテンは 5408 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国（涤纶缎为主）、韩国、台湾；高端真丝缎来自意大利、中国。",
+    "en": "China (mainly polyester), South Korea and Taiwan; luxury silk satin from Italy and China.",
+    "ja": "中国（主にポリエステル）、韓国、台湾。高級な絹サテンはイタリアと中国です。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉的成衣厂，以及中东、南亚的礼服和民族服装市场需求大。",
+    "en": "Garment factories in Vietnam and Bangladesh, plus eveningwear and traditional dress markets in the Middle East and South Asia.",
+    "ja": "ベトナムやバングラデシュの縫製工場、中東と南アジアのドレスや民族衣装市場で需要が大きいです。"
+   },
+   "how": {
+    "zh": "盛泽东方丝绸市场、柯桥找涤纶缎现货；真丝缎去湖州、杭州丝绸厂。真丝出口要有成分检测；欧洲客户常要 OEKO-TEX 100，再生涤纶缎要 GRS。",
+    "en": "Find polyester satin stock in Shengze and Keqiao; silk satin from mills in Huzhou and Hangzhou. Silk exports need fibre content tests; European buyers often want OEKO-TEX 100, and recycled polyester satin needs GRS.",
+    "ja": "ポリエステルサテンは盛沢や柯橋の市場で、絹サテンは湖州・杭州の工場で探します。絹は組成試験が必要で、欧州向けは OEKO-TEX 100、再生ポリエステルは GRS を求められます。"
+   },
+   "japan": {
+    "zh": "日本叫「サテン」或「朱子」。日本客户很在意「スナッグ」（勾丝）和「縫い目滑脱」，会要 JIS L 1096 滑脱试验数据；里布用途常指定「キュプラ」缎（铜氨），透气不起静电。",
+    "en": "In Japan it is called satin or shusu. Japanese buyers care about snagging and seam slippage and ask for JIS L 1096 slippage data. For linings they often specify cupro satin because it breathes and does not cling.",
+    "ja": "日本では「サテン」「朱子」と呼びます。スナッグと縫い目滑脱を気にされ、JIS L 1096 の滑脱試験データを求められます。裏地にはムレにくく静電気が起きにくいキュプラのサテンがよく指定されます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "There are snags on the front panel, so we will recut it.",
+    "ja": "前身頃にスナッグがあるので、裁断し直します。",
+    "zh": "前片有勾丝，我们重新裁一片。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The back seam of the skirt opened after only one wear.",
+    "ja": "スカートの後ろ中心が、一回着ただけで滑脱しました。",
+    "zh": "裙子后中缝只穿了一次就滑开了。"
+   },
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "supplier",
+    "en": "This is a 75-denier polyester satin, and we have six colours in stock.",
+    "ja": "こちらは 75 デニールのポリエステルサテンで、在庫は六色あります。",
+    "zh": "这是 75D 涤纶缎，现货有 6 个颜色。"
+   }
+  ],
+  "pair": [
+   "twill",
+   "chiffon",
+   "polyester",
+   "mulberry-silk"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Satin",
+    "url": "https://en.wikipedia.org/wiki/Satin"
+   },
+   {
+    "title": "Wikipedia（日本語）: 繻子織",
+    "url": "https://ja.wikipedia.org/wiki/%E7%B9%BB%E5%AD%90%E7%B9%94"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "denim",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "牛仔布",
+   "en": "Denim",
+   "ja": "デニム"
+  },
+  "read": {
+   "zh": "niú zǎi bù",
+   "en": "/ˈdɛn.ɪm/",
+   "ja": "でにむ"
+  },
+  "aka": {
+   "zh": "丹宁；赤耳牛仔＝布边带红线的窄幅布（selvedge denim）；原色牛仔＝没洗水的生牛仔",
+   "en": "Selvedge denim is woven on narrow shuttle looms; raw or rigid denim is unwashed.",
+   "ja": "セルビッジデニム（赤耳）、生デニム（リジッド）とも言います。"
+  },
+  "one": {
+   "zh": "靛蓝经纱、白色纬纱织成的 3/1 斜纹棉布。",
+   "en": "A 3/1 cotton twill with indigo warp and white weft.",
+   "ja": "インディゴのたて糸と白いよこ糸で織った 3/1 の綿ツイルです。"
+  },
+  "source": {
+   "zh": "经纱先用靛蓝绳染或片染，只染外层、芯是白的，所以越洗越褪出白芯；纬纱用本白纱。在织机上织 3/1 右斜纹，正面蓝、反面白。之后烧毛、上浆、预缩（防缩），成衣再做洗水（石洗、酵素洗、喷砂替代的激光等）。",
+   "en": "The warp is rope-dyed or slasher-dyed in indigo, which colours only the outside of the yarn and leaves a white core, so it fades with wear. The weft is undyed. It is woven as a 3/1 right-hand twill, blue on the face and white on the back. Then it is singed, sized and sanforised, and garments are washed with stones, enzymes or laser.",
+   "ja": "たて糸はロープ染色やスラッシャー染色でインディゴに染め、外側だけ染まり芯は白く残るので、着るほど色落ちします。よこ糸は未晒しです。3/1 の右綾で織り、表は青、裏は白になります。その後、毛焼き、糊付け、防縮加工をし、製品ではストーンウォッシュや酵素洗い、レーザー加工をします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东增城新塘（「牛仔之都」）、江门开平是织布和洗水集群，另有江苏常州、山东。",
+     "en": "Xintang in Zengcheng and Kaiping in Guangdong are the main weaving and laundry clusters, plus Changzhou and Shandong.",
+     "ja": "広東省の増城・新塘と江門・開平が織布と洗い加工の集積地で、ほかに江蘇省常州や山東省もあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "卡拉奇、拉合尔有大型一体化牛仔厂，棉花自产。",
+     "en": "Large vertical denim mills in Karachi and Lahore using local cotton.",
+     "ja": "カラチとラホールに大手の一貫デニム工場があり、自国の綿を使っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "离欧洲近、质量好，欧洲品牌主力供应。",
+     "en": "Close to Europe with good quality; a key supplier to European brands.",
+     "ja": "欧州に近く品質がよく、欧州ブランドの主要な供給元です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "牛仔成衣出口量大，布厂越来越多。",
+     "en": "A large exporter of denim garments, with a growing number of fabric mills.",
+     "ja": "デニム製品の輸出が多く、生地工場も増えています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "冈山儿岛、井原，广岛福山是赤耳牛仔和高级牛仔的产地。",
+     "en": "Kojima and Ibara in Okayama and Fukuyama in Hiroshima make selvedge and premium denim.",
+     "ja": "岡山の児島・井原、広島の福山がセルビッジや高級デニムの産地です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "厚实、硬挺，生牛仔发硬发涩，洗水后变软。",
+    "en": "Thick and stiff; raw denim feels hard and dry, and softens after washing.",
+    "ja": "厚くてハリがあり、生デニムは硬くゴワゴワ、洗うと柔らかくなります。"
+   },
+   "look": {
+    "zh": "正面蓝色斜纹线，反面偏白；纱线有竹节感（slub）的是复古风格。赤耳布边有一条红/彩色线。",
+    "en": "Blue diagonal lines on the face, whitish back. Slubby yarns give a vintage look. Selvedge denim has a coloured line along the edge.",
+    "ja": "表は青い綾目、裏は白っぽいです。ムラ糸は古着風の表情。赤耳は耳に色糸が一本入っています。"
+   },
+   "other": {
+    "zh": "用白布沾水在正面用力擦，看掉色程度（摩擦色牢度）；看吊牌上的盎司（oz）数和弹力成分。",
+    "en": "Rub the face with a damp white cloth to see how much colour transfers (crocking). Check the ounce weight and stretch content on the hang tag.",
+    "ja": "湿らせた白布で表を強くこすり、色移り（摩擦堅牢度）を見ます。下げ札でオンスとストレッチ混率を確認します。"
+   }
+  },
+  "weave": {
+   "kind": "twill",
+   "note": {
+    "zh": "以 3/1 右斜纹为主，也有左斜（手感软）和破斜纹；经纱靛蓝、纬纱本白。",
+    "en": "Mostly 3/1 right-hand twill; left-hand twill is softer, and broken twill reduces leg twist. Warp is indigo, weft is undyed.",
+    "ja": "3/1 右綾が中心で、柔らかい左綾や、ねじれを抑えるブロークンツイルもあります。たてはインディゴ、よこは未晒しです。"
+   }
+  },
+  "gsm": "200–500",
+  "fibers": {
+   "zh": "棉为主；弹力牛仔加 1–3% 氨纶；也有涤纶、莱赛尔、麻混纺。",
+   "en": "Mainly cotton; stretch denim adds 1 to 3 percent spandex; blends with polyester, lyocell or hemp also exist.",
+   "ja": "綿が中心で、ストレッチデニムはポリウレタンを 1〜3%加えます。ポリエステル、リヨセル、ヘンプとの混紡もあります。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 5,
+   "durable": 5,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "非常耐磨，越穿越有味道。",
+    "en": "Extremely durable and ages well.",
+    "ja": "とても丈夫で、着るほど味が出ます。"
+   },
+   {
+    "zh": "洗水工艺多，同一块布能做出很多效果。",
+    "en": "Many wash finishes, so one fabric can give many looks.",
+    "ja": "洗い加工が多彩で、同じ生地からいろいろな表情が作れます。"
+   },
+   {
+    "zh": "需求稳定、全世界都卖。",
+    "en": "Stable demand everywhere in the world.",
+    "ja": "世界中で需要が安定しています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "掉色、染色，浅色衣物和包包被染蓝是常见投诉。",
+    "en": "Indigo rubs off, and staining light clothes or bags is a common complaint.",
+    "ja": "色落ち・色移りが多く、淡色の服やバッグが青く染まるクレームがよくあります。"
+   },
+   {
+    "zh": "缩水大、扭腿，没预缩的生牛仔缩水可达 10% 左右。",
+    "en": "High shrinkage and leg twist; unsanforised raw denim can shrink around 10 percent.",
+    "ja": "縮みとねじれが大きく、防縮していない生デニムは 10%前後縮むことがあります。"
+   },
+   {
+    "zh": "洗水耗水耗化学品，环保要求越来越严。",
+    "en": "Washing uses a lot of water and chemicals, and environmental rules keep getting stricter.",
+    "ja": "洗い加工は水と薬品を多く使い、環境規制が年々厳しくなっています。"
+   }
+  ],
+  "care": {
+   "zh": "反面冷水洗、单独洗，少洗；不要漂白，晾干不烘。",
+   "en": "Wash inside out in cold water, separately and not too often; no bleach, line dry.",
+   "ja": "裏返して水で単独洗い、洗いすぎないこと。漂白剤は使わず、乾燥機ではなく陰干しします。"
+  },
+  "uses": {
+   "zh": "牛仔裤、夹克、衬衫、裙子、工装、包。",
+   "en": "Jeans, jackets, shirts, skirts, workwear and bags.",
+   "ja": "ジーンズ、ジャケット、シャツ、スカート、ワークウェア、バッグ。"
+  },
+  "factory": {
+   "zh": "洗水后尺寸会变：纸样按洗水后缩率放大，每缸洗水抽量尺寸。厚布缝制用 16–18 号针、粗线（如 20/3），裤袢、腰头交叉处容易断针跳线。不同匹（缸号）颜色有差，裁床按缸号分包，一件衣服不能混缸。",
+   "en": "Sizes change in the wash, so grade the pattern up by the post-wash shrinkage and measure every wash batch. Use size 16 to 18 needles and heavy thread on thick denim; belt loops and waistband cross seams often break needles or skip stitches. Shade varies by roll, so bundle cut parts by dye lot and never mix lots in one garment.",
+   "ja": "洗い後に寸法が変わるので、洗い縮みを見込んで型紙を大きくし、洗いのロットごとに寸法を測ります。厚地は 16〜18番針と太い糸を使い、ベルトループやウエストの重なりで針折れや目飛びが起きやすいです。反ごとに色差があるので、ロット別に仕分け、一着の中で混ぜないようにします。"
+  },
+  "hs": {
+   "code": "5209",
+   "note": {
+    "zh": "纯棉、超过 200 克的牛仔布在 5209（5209.42），棉占 85% 以下的混纺牛仔在 5211（5211.42）。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Denim of 85 percent or more cotton over 200 g/m² is 5209 (5209.42); blended denim under 85 percent cotton is 5211 (5211.42). Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上・200g/m² 超のデニムは 5209（5209.42）、綿 85%未満の混紡デニムは 5211（5211.42）です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、巴基斯坦、土耳其、印度、孟加拉；日本出口高端赤耳布。",
+    "en": "China, Pakistan, Turkey, India and Bangladesh; Japan exports premium selvedge.",
+    "ja": "中国、パキスタン、トルコ、インド、バングラデシュ。日本は高級セルビッジを輸出しています。"
+   },
+   "importers": {
+    "zh": "孟加拉、越南、柬埔寨、墨西哥的牛仔裤工厂进口布；美国、欧洲是最大的成衣消费市场。",
+    "en": "Jeans factories in Bangladesh, Vietnam, Cambodia and Mexico import fabric; the US and Europe are the largest garment markets.",
+    "ja": "バングラデシュ、ベトナム、カンボジア、メキシコのジーンズ工場が生地を輸入し、最大の消費市場は米国と欧州です。"
+   },
+   "how": {
+    "zh": "新塘、开平有布行和洗水厂一条龙；展会看 Kingpins、Denim Première Vision、上海 Intertextile。欧美品牌常要 BCI/有机棉（GOTS、OCS）、洗水厂的 ZDHC 废水报告；出口美国注意 UFLPA 棉花溯源。",
+    "en": "Xintang and Kaiping offer fabric traders and laundries in one place. Trade shows: Kingpins, Denim Première Vision and Intertextile Shanghai. Western brands often require organic or recycled cotton (GOTS, OCS, GRS) and ZDHC wastewater reports from laundries; for the US, prove cotton origin under UFLPA.",
+    "ja": "新塘と開平には生地商と洗い工場がそろっています。展示会は Kingpins、Denim Première Vision、上海 Intertextile。欧米ブランドはオーガニックや再生綿（GOTS、OCS、GRS）と、洗い工場の ZDHC 排水報告を求めます。米国向けは UFLPA の綿の原産証明が必要です。"
+   },
+   "japan": {
+    "zh": "日本用「オンス（oz）」说厚度，会问是否「防縮」还是「生（リジッド）」、是不是「セルビッジ（赤耳）」。日本客户对「色落ち」「色移り」非常敏感，吊牌常要加「色移りします」的注意标签；摩擦色牢度按 JIS L 0849 测。",
+    "en": "Japanese buyers talk in ounces, ask whether it is sanforised or rigid and whether it is selvedge. They are very sensitive to colour transfer and often add a caution label saying the colour may transfer; crocking is tested to JIS L 0849.",
+    "ja": "日本ではオンスで厚さを言い、防縮かリジッドか、セルビッジかを聞かれます。色落ち・色移りにとても敏感で、「色移りします」の注意表示を付けることが多いです。摩擦堅牢度は JIS L 0849 で測ります。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "We are looking for a 13.5-ounce sanforised selvedge denim.",
+    "ja": "13.5 オンスの防縮セルビッジデニムを探しています。",
+    "zh": "我们在找 13.5 盎司、做过预缩的赤耳牛仔布。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "Customers say the jeans stained their white bags blue.",
+    "ja": "ジーンズの色が白いバッグに移ったというお客様の声があります。",
+    "zh": "顾客反映牛仔裤把白色包包染蓝了。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We will cut by dye lot so there is no shade difference within one pair.",
+    "ja": "反ごとに裁断を分けて、一本の中で色差が出ないようにします。",
+    "zh": "我们按缸号分开裁，保证同一条裤子没有色差。"
+   }
+  ],
+  "pair": [
+   "twill",
+   "canvas",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Denim",
+    "url": "https://en.wikipedia.org/wiki/Denim"
+   },
+   {
+    "title": "Wikipedia（日本語）: デニム",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%87%E3%83%8B%E3%83%A0"
+   },
+   {
+    "title": "Wikipedia: Selvage",
+    "url": "https://en.wikipedia.org/wiki/Selvage"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "oxford",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "牛津纺",
+   "en": "Oxford cloth",
+   "ja": "オックスフォード"
+  },
+  "read": {
+   "zh": "niú jīn fǎng",
+   "en": "/ˈɒks.fərd klɒθ/",
+   "ja": "おっくすふぉーど"
+  },
+  "aka": {
+   "zh": "牛津布；箱包用的涤纶/尼龙「牛津布」（210D、600D）是另一类粗旦平纹，名字相同别搞混",
+   "en": "OCBD means oxford-cloth button-down. Polyester or nylon 'oxford' for bags (210D, 600D) is a different heavy plain weave with the same name.",
+   "ja": "オックス（OX）とも言います。バッグ用のナイロンやポリエステルの「オックス」（210D、600D）は同名の別物です。"
+  },
+  "one": {
+   "zh": "两根经纱并在一起当一根织的方平组织，布面有小颗粒感，常做休闲衬衫。",
+   "en": "A basket weave with two warp ends woven as one, giving a pebbly look; the classic casual shirt fabric.",
+   "ja": "たて糸を二本引きそろえて織る斜子（ななこ）系の組織で、粒々感があり、カジュアルシャツの定番です。"
+  },
+  "source": {
+   "zh": "经纱两根一组、纬纱一根较粗的纱（或两根），按平纹方式交织，叫 2/1 方平或变化平纹。常用色经白纬，所以有「霜花」般的混色效果。经典是棉，现在也有涤棉。",
+   "en": "Warp ends are woven in pairs against a single thicker weft (or two picks), a variation of plain weave called basket weave. Often a coloured warp is used with a white weft, giving a frosted, heathered look. Traditionally cotton, now also poly-cotton.",
+   "ja": "たて糸を二本一組にし、太めのよこ糸一本（または二本）と平織りの要領で交差させる、平織りの変化組織です。色たて・白よこが多く、霜降りのような表情になります。綿が定番で、ポリエステル綿もあります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "山东（如淄博的大型色织衬衫布厂）、江苏、浙江是色织衬衫布主产区。",
+     "en": "Shandong (with large yarn-dyed shirting mills around Zibo), Jiangsu and Zhejiang lead in yarn-dyed shirting.",
+     "ja": "山東（淄博の大手先染めシャツ地メーカーなど）、江蘇、浙江が先染めシャツ地の中心です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "衬衫布出口多，价格有竞争力。",
+     "en": "Exports a lot of shirting at competitive prices.",
+     "ja": "シャツ地の輸出が多く、価格競争力があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "高支高端衬衫布。",
+     "en": "High-count, luxury shirting.",
+     "ja": "高番手の高級シャツ地。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "兵库西脇（播州织）以色织衬衫布闻名。",
+     "en": "Nishiwaki in Hyogo (Banshu-ori) is known for yarn-dyed shirting.",
+     "ja": "兵庫県西脇の播州織が先染めシャツ地で有名です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比府绸厚、松软，有点粗粝感，越洗越软。",
+    "en": "Thicker, softer and a bit rougher than poplin; softens with washing.",
+    "ja": "ブロードより厚く柔らかく、少しざらっとしていて、洗うほど柔らかくなります。"
+   },
+   "look": {
+    "zh": "布面有小方块颗粒，色经白纬时呈混色霜花效果；正反面差不多。",
+    "en": "Small square pebbles on the surface; with coloured warp and white weft it looks heathered. Both sides are similar.",
+    "ja": "表面に小さな四角い粒が並び、色たて白よこだと霜降り調です。表裏はほぼ同じです。"
+   },
+   "other": {
+    "zh": "用照布镜看：经纱是两根并排走的，这是和普通平纹最大的区别。",
+    "en": "Under a pick glass you can see the warp ends travelling in pairs, which is the key difference from plain weave.",
+    "ja": "ルーペで見ると、たて糸が二本並んで動いています。普通の平織りとの一番の違いです。"
+   }
+  },
+  "weave": {
+   "kind": "plain",
+   "note": {
+    "zh": "变化平纹（方平 / 斜子），2 根经当 1 根织；精细版叫 pinpoint oxford，用更细的纱。",
+    "en": "A plain-weave variation (basket weave) with paired warp; pinpoint oxford uses finer yarn.",
+    "ja": "平織りの変化組織（斜子）で、たて糸を二本引きそろえます。細い糸を使ったものはピンポイントオックスと呼びます。"
+   }
+  },
+  "gsm": "110–160",
+  "fibers": {
+   "zh": "棉最多（常见 40 支经、20 支纬），也有涤棉 CVC、T/C。",
+   "en": "Mostly cotton, often 40s warp and 20s weft, plus CVC and T/C poly-cotton.",
+   "ja": "綿が中心（たて 40番・よこ 20番が多い）で、CVC や T/C もあります。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "耐穿、耐洗，越洗越好看。",
+    "en": "Durable, washes well and looks better with age.",
+    "ja": "丈夫で洗濯に強く、洗うほど味が出ます。"
+   },
+   {
+    "zh": "透气、不透光，一件就能穿。",
+    "en": "Breathable and opaque enough to wear on its own.",
+    "ja": "通気性があり透けにくく、一枚で着られます。"
+   },
+   {
+    "zh": "色织款可以做条纹、格子。",
+    "en": "Yarn-dyed versions come in stripes and checks.",
+    "ja": "先染めでストライプやチェックも作れます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易皱，需要熨烫或做免烫整理。",
+    "en": "Wrinkles; needs ironing or easy-care finishing.",
+    "ja": "シワになりやすく、アイロンか形態安定加工が必要です。"
+   },
+   {
+    "zh": "比府绸粗，正装衬衫显得休闲。",
+    "en": "Coarser than poplin, so it looks casual for dress shirts.",
+    "ja": "ブロードより粗く、ドレスシャツにはカジュアルに見えます。"
+   },
+   {
+    "zh": "纯棉缩水，领子、门襟容易起皱变形。",
+    "en": "Pure cotton shrinks, and collars and plackets can pucker.",
+    "ja": "綿 100%は縮み、衿や前立てがパッカリングしやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "40℃ 以下机洗，扣好纽扣，半干时熨。",
+   "en": "Machine wash below 40 degrees with buttons done up; iron while slightly damp.",
+   "ja": "ボタンを留めて 40℃以下で洗い、半乾きでアイロンします。"
+  },
+  "uses": {
+   "zh": "扣领衬衫（OCBD）、休闲衬衫、校服衬衫、轻薄外套。",
+   "en": "Button-down shirts, casual shirts, school shirts and light overshirts.",
+   "ja": "ボタンダウンシャツ、カジュアルシャツ、制服シャツ、薄手のシャツジャケット。"
+  },
+  "factory": {
+   "zh": "领、门襟用衬要和面布缩率匹配，否则洗后起泡起皱。条格款裁剪要对条对格，用料多算 5–10%。缝线张力不能太紧，避免缝皱（尤其侧缝、袖窿）。",
+   "en": "Collar and placket interlining must match the shell's shrinkage or it will bubble after washing. Stripes and checks must be matched, so allow 5 to 10 percent more fabric. Keep thread tension moderate to avoid puckering at side seams and armholes.",
+   "ja": "衿と前立ての芯地は表地と収縮率を合わせないと、洗濯後に浮きやシワが出ます。ストライプやチェックは柄合わせが必要で、用尺を 5〜10%多めに見ます。糸調子を強くしすぎず、脇や袖ぐりのパッカリングを防ぎます。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "纯棉 200 克以下的色织牛津纺在 5208（5208.4x 色织）；涤棉以涤为主的在 5513。箱包用的尼龙/涤纶牛津布在 5407。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Yarn-dyed cotton oxford under 200 g/m² is 5208 (5208.4x); polyester-rich poly-cotton is 5513. Nylon or polyester bag oxford is 5407. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上・200g/m² 以下の先染めオックスは 5208（5208.4x）、ポリエステル主体の混紡は 5513。バッグ用のナイロン・ポリエステルのオックスは 5407 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、印度、意大利、日本、泰国。",
+    "en": "China, India, Italy, Japan and Thailand.",
+    "ja": "中国、インド、イタリア、日本、タイ。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉、柬埔寨衬衫厂；欧美日是衬衫消费市场，美式休闲风格需求稳定。",
+    "en": "Shirt factories in Vietnam, Bangladesh and Cambodia; consumer demand in the US, Europe and Japan, especially for American casual style.",
+    "ja": "ベトナム、バングラデシュ、カンボジアのシャツ工場が輸入します。消費市場は欧米と日本で、アメカジ需要が安定しています。"
+   },
+   "how": {
+    "zh": "找色织衬衫布去山东、江苏的大厂或柯桥布行；高端看米兰 Milano Unica。品牌常要 OEKO-TEX 100、BCI 或有机棉（GOTS）。",
+    "en": "For yarn-dyed shirting, go to big mills in Shandong and Jiangsu or traders in Keqiao; for premium, Milano Unica. Brands often ask for OEKO-TEX 100 and BCI or organic cotton (GOTS).",
+    "ja": "先染めシャツ地は山東・江蘇の大手工場か柯橋の生地商で探し、高級品はミラノ・ウニカを見ます。OEKO-TEX 100、BCI、オーガニック綿（GOTS）を求められます。"
+   },
+   "japan": {
+    "zh": "日本简称「オックス」，衬衫是「オックスフォードシャツ」「OXボタンダウン」。日本客户会指定「播州織」或「形態安定」（免烫）；SPA 品牌对缩水率要求严，一般要求 3% 以内。",
+    "en": "In Japan it is called ox for short, as in oxford button-down. Buyers may specify Banshu-ori or wrinkle-free finishing. Japanese SPA brands are strict on shrinkage, usually within 3 percent.",
+    "ja": "日本では「オックス」と略し、「OX ボタンダウン」と言います。播州織や形態安定加工を指定されることがあり、SPA ブランドは収縮率に厳しく、3%以内が一般的です。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Can you make it in a blue oxford with a white weft?",
+    "ja": "ブルーのたてに白よこのオックスで作れますか。",
+    "zh": "能用蓝经白纬的牛津纺做吗？"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The collar has bubbles after washing because the fusing did not match.",
+    "ja": "接着芯が合っていなかったので、洗濯後に衿に浮きが出ました。",
+    "zh": "衬没配好，洗完领子起泡了。"
+   }
+  ],
+  "pair": [
+   "poplin",
+   "plain-weave",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Oxford (cloth)",
+    "url": "https://en.wikipedia.org/wiki/Oxford_%28cloth%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "poplin",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "府绸",
+   "en": "Poplin",
+   "ja": "ブロード（ポプリン）"
+  },
+  "read": {
+   "zh": "fǔ chóu",
+   "en": "/ˈpɒp.lɪn/",
+   "ja": "ぶろーど / ぽぷりん"
+  },
+  "aka": {
+   "zh": "美国叫 broadcloth；日本衬衫业一般叫「ブロード」",
+   "en": "Called broadcloth in the US; the Japanese shirt trade says 'broad'.",
+   "ja": "米国ではブロードクロス、日本のシャツ業界では「ブロード」と呼びます。"
+  },
+  "one": {
+   "zh": "经密远高于纬密的高密平纹，布面细腻、有横向细罗纹，正装衬衫标配。",
+   "en": "A high-density plain weave with far more warp than weft, smooth with fine horizontal ribs; the standard dress-shirt fabric.",
+   "ja": "たて密度がよこよりずっと高い高密度の平織りで、細かいよこ畝があり、ドレスシャツの定番です。"
+  },
+  "source": {
+   "zh": "平纹组织，但经纱密度大约是纬纱的两倍，经纱把纬纱包住，布面出现很细的横向「颗粒罗纹」。常用 40–100 支精梳棉，丝光后有柔和光泽。",
+   "en": "It is a plain weave, but the warp density is roughly twice the weft, so the warp wraps the weft and forms very fine crosswise ribs. It usually uses 40s to 100s combed cotton and is mercerised for a soft sheen.",
+   "ja": "平織りですが、たて密度がよこの約二倍あり、たて糸がよこ糸を包むので細かいよこ畝が出ます。40〜100番のコーマ綿が一般的で、シルケット加工でやさしい光沢を出します。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "山东、江苏、浙江有大量高支府绸和衬衫布。",
+     "en": "Shandong, Jiangsu and Zhejiang produce large volumes of fine poplin and shirting.",
+     "ja": "山東・江蘇・浙江で高番手のブロードやシャツ地を大量に作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "棉府绸和印花府绸量大。",
+     "en": "Large volumes of cotton and printed poplin.",
+     "ja": "綿ブロードとプリントブロードが多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "中低档棉府绸出口。",
+     "en": "Exports mid- and low-range cotton poplin.",
+     "ja": "中低価格帯の綿ブロードを輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "高支（100 支以上）高端衬衫布。",
+     "en": "Luxury shirting of 100s and finer.",
+     "ja": "100番以上の高級シャツ地。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "西脇（播州）、浜松（遠州）有高密度ブロード。",
+     "en": "Nishiwaki (Banshu) and Hamamatsu (Enshu) make high-density broadcloth.",
+     "ja": "西脇（播州）と浜松（遠州）で高密度のブロードを作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "薄、滑、挺括，手摸有轻微沙沙感。",
+    "en": "Thin, smooth and crisp, with a faint rustle.",
+    "ja": "薄くて滑らかでハリがあり、少しシャリ感があります。"
+   },
+   "look": {
+    "zh": "迎光看有很细的横向罗纹，表面平整有柔光；正反面几乎一样。",
+    "en": "Against the light you can see very fine crosswise ribs and a soft sheen. Both sides look almost the same.",
+    "ja": "光に透かすと細かいよこ畝が見え、表面は平らでやさしい光沢があります。表裏はほぼ同じです。"
+   },
+   "other": {
+    "zh": "照布镜数密度：经密明显大于纬密（如 133×72、144×80）。这组数字就是府绸的「名片」。",
+    "en": "Count the density with a pick glass: warp is clearly higher than weft, such as 133 by 72 or 144 by 80. These numbers identify poplin.",
+    "ja": "ルーペで密度を数えると、たてがよこより明らかに多いです（133×72、144×80 など）。この数字がブロードの名刺です。"
+   }
+  },
+  "weave": {
+   "kind": "plain",
+   "note": {
+    "zh": "高经密平纹，常见规格写法「40×40 / 133×72」= 经纬纱支 × 经纬密度（根/英寸）。",
+    "en": "High warp-density plain weave. A spec like 40×40 / 133×72 means yarn counts and ends by picks per inch.",
+    "ja": "高たて密度の平織り。「40×40／133×72」は、たてよこの番手と一インチあたりの打ち込み本数です。"
+   }
+  },
+  "gsm": "90–130",
+  "fibers": {
+   "zh": "精梳棉为主，也有涤棉 T/C、CVC、棉弹（加氨纶）。",
+   "en": "Mainly combed cotton; also T/C, CVC and stretch cotton with spandex.",
+   "ja": "コーマ綿が中心で、T/C、CVC、ポリウレタン入りのストレッチもあります。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 2,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "细腻挺括，适合正装衬衫。",
+    "en": "Smooth and crisp, ideal for dress shirts.",
+    "ja": "きめ細かくハリがあり、ドレスシャツに向いています。"
+   },
+   {
+    "zh": "透气、吸湿，夏天也能穿。",
+    "en": "Breathable and absorbent, comfortable in summer.",
+    "ja": "通気性と吸湿性があり、夏でも快適です。"
+   },
+   {
+    "zh": "印花效果清晰，适合印花衬衫和裙子。",
+    "en": "Prints come out sharp, good for printed shirts and dresses.",
+    "ja": "プリントがきれいに出るので、柄シャツやワンピースに向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "纯棉很容易皱，要免烫整理。",
+    "en": "Pure cotton wrinkles easily and needs easy-care finishing.",
+    "ja": "綿 100%はとてもシワになりやすく、形態安定加工が必要です。"
+   },
+   {
+    "zh": "白色薄款容易透。",
+    "en": "Light white versions can be see-through.",
+    "ja": "白の薄手は透けやすいです。"
+   },
+   {
+    "zh": "高密度布缝线处容易缝皱。",
+    "en": "Seams pucker easily in such a dense weave.",
+    "ja": "高密度なので縫い目がパッカリングしやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "40℃ 以下洗，白色可用氧系漂白；高温熨烫，免烫款可低温。",
+   "en": "Wash below 40 degrees; use oxygen bleach on whites; iron hot, or cooler for easy-care finishes.",
+   "ja": "40℃以下で洗い、白は酸素系漂白剤が使えます。アイロンは高温、形態安定品は低めで。"
+  },
+  "uses": {
+   "zh": "正装衬衫、校服衬衫、女衬衫、连衣裙、童装、睡衣。",
+   "en": "Dress shirts, school shirts, blouses, dresses, kidswear and pyjamas.",
+   "ja": "ドレスシャツ、制服シャツ、ブラウス、ワンピース、子ども服、パジャマ。"
+  },
+  "factory": {
+   "zh": "缝皱是头号问题：用细针（9–11 号）、细线、针距 14–16 针/3cm，送布压脚调轻。白色府绸注意针油、手汗污渍，车间要干净。免烫整理后检测甲醛，日本婴儿服要求更严。",
+   "en": "Puckering is the main problem: use size 9 to 11 needles, fine thread, about 14 to 16 stitches per 3 cm and light presser-foot pressure. On white poplin watch for machine oil and hand marks. Test formaldehyde after easy-care finishing; Japan is stricter for baby clothes.",
+   "ja": "パッカリングが最大の問題です。9〜11番の細い針と細い糸、3cm あたり 14〜16 針程度にし、押さえ圧を軽くします。白は油ジミや手アカに注意。形態安定加工後はホルムアルデヒドを検査し、日本の乳幼児用はさらに厳しいです。"
+  },
+  "hs": {
+   "code": "5208",
+   "note": {
+    "zh": "纯棉 200 克以下的府绸在 5208（漂白 5208.2x、染色 5208.3x、色织 5208.4x、印花 5208.5x）；涤棉以涤为主在 5513。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Cotton poplin under 200 g/m² is 5208 (bleached 5208.2x, dyed 5208.3x, yarn-dyed 5208.4x, printed 5208.5x); polyester-rich blends are 5513. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上・200g/m² 以下のブロードは 5208（晒し 5208.2x、無地染め 5208.3x、先染め 5208.4x、プリント 5208.5x）。ポリエステル主体は 5513 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、印度、巴基斯坦、意大利、日本。",
+    "en": "China, India, Pakistan, Italy and Japan.",
+    "ja": "中国、インド、パキスタン、イタリア、日本。"
+   },
+   "importers": {
+    "zh": "衬衫加工国（越南、孟加拉、柬埔寨、缅甸）；欧美日是衬衫和制服市场。",
+    "en": "Shirt-making countries (Vietnam, Bangladesh, Cambodia, Myanmar); the US, Europe and Japan are the shirt and uniform markets.",
+    "ja": "シャツ縫製国（ベトナム、バングラデシュ、カンボジア、ミャンマー）。シャツと制服の市場は欧米と日本です。"
+   },
+   "how": {
+    "zh": "柯桥、山东大厂直接拿；问清是否丝光、是否免烫。欧洲要 OEKO-TEX 100；有机棉府绸要 GOTS 证书和每批 TC（交易证书）。",
+    "en": "Buy directly from mills in Keqiao or Shandong and confirm mercerising and easy-care finishing. Europe expects OEKO-TEX 100; organic poplin needs GOTS and a transaction certificate for each shipment.",
+    "ja": "柯橋や山東の工場から直接仕入れ、シルケットと形態安定の有無を確認します。欧州は OEKO-TEX 100、オーガニックは GOTS と出荷ごとの TC（取引証明書）が必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「ブロード」，规格说「40双（そう）ブロード」「100双」（双＝双股线）。日本客户要「形態安定」并检测ホルムアルデヒド：24 个月以下婴儿用品不能检出（按有害物质含有家庭用品规制法）。",
+    "en": "In Japan it is broad, and specs say 40-two-ply or 100-two-ply broad. Buyers want wrinkle-free finishing and formaldehyde testing; baby items for under 24 months must show none under the Japanese law on household products containing harmful substances.",
+    "ja": "日本では「ブロード」と呼び、「40双ブロード」「100双」のように言います。形態安定加工とホルムアルデヒド試験が求められ、生後 24 か月以下の乳幼児用品は有害物質含有家庭用品規制法で検出されてはいけません。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Please quote a 100-two-ply cotton broadcloth with a non-iron finish.",
+    "ja": "綿 100 双ブロードで、形態安定加工付きの見積もりをお願いします。",
+    "zh": "请报 100 支双股纯棉府绸、带免烫整理的价格。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We changed to a size nine needle to stop the puckering on the side seams.",
+    "ja": "脇のパッカリングを止めるため、針を 9 番に替えました。",
+    "zh": "为了解决侧缝起皱，我们换成 9 号针了。"
+   }
+  ],
+  "pair": [
+   "oxford",
+   "plain-weave",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Poplin",
+    "url": "https://en.wikipedia.org/wiki/Poplin"
+   },
+   {
+    "title": "Wikipedia（日本語）: ブロード (織物)",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%96%E3%83%AD%E3%83%BC%E3%83%89_%28%E7%B9%94%E7%89%A9%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "chiffon",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "雪纺",
+   "en": "Chiffon",
+   "ja": "シフォン"
+  },
+  "read": {
+   "zh": "xuě fǎng",
+   "en": "/ʃɪˈfɒn/",
+   "ja": "しふぉん"
+  },
+  "aka": {
+   "zh": "乔其纱（georgette）比雪纺略厚、更有颗粒感；仿真丝雪纺多是涤纶",
+   "en": "Georgette is slightly heavier and more grainy; most 'silk-like' chiffon is polyester.",
+   "ja": "ジョーゼットはシフォンより少し厚く、シボ感があります。シルクライクのシフォンはほぼポリエステルです。"
+  },
+  "one": {
+   "zh": "用强捻细纱织的稀疏平纹，又薄又透又轻。",
+   "en": "A sheer, light, open plain weave made from fine, highly twisted yarns.",
+   "ja": "強撚の細い糸で粗く織った平織りで、薄く透けて軽い生地です。"
+  },
+  "source": {
+   "zh": "经纬都用加了很多捻的细纱（常 S 捻、Z 捻交替），织成稀疏的平纹，再经过精练让纱线回缩，布面产生细小起伏和弹性。以前是真丝，现在服装里多是 50D–75D 涤纶长丝。",
+   "en": "Both warp and weft use fine, high-twist yarns, often alternating S and Z twist, woven as an open plain weave. Scouring makes the yarns relax and crimp, giving a slightly pebbly, springy surface. It used to be silk; most apparel chiffon today is 50 to 75 denier polyester filament.",
+   "ja": "たてよこに強撚の細い糸（S撚りと Z撚りを交互に）を使い、粗い平織りにしてから精練で糸を縮ませ、細かいシボと弾力を出します。昔は絹でしたが、今の衣料は 50〜75 デニールのポリエステル長繊維が主流です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "涤纶雪纺集中在江苏吴江盛泽、浙江绍兴柯桥；真丝雪纺在湖州、杭州、苏州。",
+     "en": "Polyester chiffon is concentrated in Shengze and Keqiao; silk chiffon in Huzhou, Hangzhou and Suzhou.",
+     "ja": "ポリエステルシフォンは盛沢と柯橋、絹シフォンは湖州・杭州・蘇州です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "大邱有涤纶长丝织物。",
+     "en": "Daegu weaves polyester filament fabrics.",
+     "ja": "大邱でポリエステル長繊維の織物を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "苏拉特（古吉拉特）大量生产涤纶雪纺、乔其纱，供纱丽等。",
+     "en": "Surat in Gujarat makes large volumes of polyester chiffon and georgette, including for saris.",
+     "ja": "グジャラート州スーラトでサリー用などのポリエステルシフォン、ジョーゼットを大量に作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "北陆（福井、石川）做高品质涤纶雪纺。",
+     "en": "Hokuriku (Fukui, Ishikawa) makes high-quality polyester chiffon.",
+     "ja": "北陸（福井・石川）で高品質なポリエステルシフォンを作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "极轻、薄、有微微的沙粒感和弹性，攥一把松开能回弹。",
+    "en": "Very light and thin, slightly grainy and springy; it bounces back after you squeeze it.",
+    "ja": "とても軽く薄く、少しざらっとした弾力があり、握っても戻ります。"
+   },
+   "look": {
+    "zh": "半透明，能透过布看到手指；表面没有光泽或只有柔光。",
+    "en": "Semi-transparent, you can see your fingers through it; matt or with a soft sheen.",
+    "ja": "半透明で、指が透けて見えます。光沢はないか、やわらかい程度です。"
+   },
+   "other": {
+    "zh": "从边上抽一根纱，退捻能看到很强的捻度（纱会自己卷起来）；真丝还是涤纶看成分或燃烧。",
+    "en": "Pull a yarn from the edge; it curls up on its own because of the high twist. Check silk versus polyester by label or burn test.",
+    "ja": "耳から糸を一本抜くと、強撚なので自然にくるくる縮れます。絹かポリエステルかは表示か燃焼で判断します。"
+   }
+  },
+  "weave": {
+   "kind": "plain",
+   "note": {
+    "zh": "稀疏平纹，经纬用强捻纱；乔其纱捻度更高、颗粒感更强。",
+    "en": "An open plain weave in high-twist yarns; georgette uses even more twist and is grainier.",
+    "ja": "強撚糸の粗い平織りで、ジョーゼットはさらに撚りが強くシボがはっきりしています。"
+   }
+  },
+  "gsm": "30–80",
+  "fibers": {
+   "zh": "涤纶长丝最多，其次真丝、粘胶、尼龙。",
+   "en": "Mostly polyester filament, then silk, viscose and nylon.",
+   "ja": "ポリエステル長繊維が最も多く、絹、レーヨン、ナイロンもあります。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 2,
+   "warmth": 1,
+   "stretch": 2,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 3,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "轻盈飘逸，层次感好。",
+    "en": "Light and floaty, great for layered looks.",
+    "ja": "軽やかで揺れ感があり、重ね使いがきれいです。"
+   },
+   {
+    "zh": "涤纶雪纺便宜、不皱、好洗。",
+    "en": "Polyester chiffon is cheap, wrinkle-free and easy to wash.",
+    "ja": "ポリエステルシフォンは安くてシワになりにくく、洗濯も簡単です。"
+   },
+   {
+    "zh": "印花、染色都漂亮。",
+    "en": "Takes prints and dyes beautifully.",
+    "ja": "プリントも無地染めもきれいに出ます。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "透，一般要加里布。",
+    "en": "Sheer, so it usually needs a lining.",
+    "ja": "透けるので、たいてい裏地が必要です。"
+   },
+   {
+    "zh": "滑、软，裁剪缝制难，容易走形。",
+    "en": "Slippery and soft, hard to cut and sew, easily distorted.",
+    "ja": "滑って柔らかく、裁断・縫製が難しく、形が崩れやすいです。"
+   },
+   {
+    "zh": "缝口容易滑移、脱散，涤纶雪纺易起静电。",
+    "en": "Seams slip and fray easily; polyester chiffon builds static.",
+    "ja": "縫い目滑脱やほつれが起きやすく、ポリエステルは静電気も起きます。"
+   }
+  ],
+  "care": {
+   "zh": "洗衣袋弱洗或手洗，不拧，低温熨烫（涤纶 110℃ 左右）。",
+   "en": "Wash in a net on gentle cycle or by hand, do not wring, iron cool (around 110 degrees for polyester).",
+   "ja": "ネットに入れて弱水流か手洗いし、絞らずに。アイロンは低温（ポリエステルで 110℃前後）です。"
+  },
+  "uses": {
+   "zh": "女衬衫、连衣裙、半裙、围巾、袖子和外罩层、晚礼服。",
+   "en": "Blouses, dresses, skirts, scarves, sleeves and overlays, and eveningwear.",
+   "ja": "ブラウス、ワンピース、スカート、スカーフ、袖や重ねの部分、ドレス。"
+  },
+  "factory": {
+   "zh": "裁剪前铺纸夹层、用重物压，单层或少层裁，防止滑动走形。缝份用来去缝、卷边（三线细包或卷边压脚），针用 9 号以下，线用细涤纶线。做滑移测试，裙摆、袖窿这些受力位加宽缝份。",
+   "en": "Before cutting, sandwich it between paper and hold it down with weights; cut single plies or low stacks so it does not slide. Use French seams and rolled hems, size 9 or finer needles and fine polyester thread. Test seam slippage and widen allowances at stress points like armholes.",
+   "ja": "裁断前に紙で挟み、重しで押さえ、一枚か少ない枚数で裁ちます。袋縫いや三つ巻き・ロックの細巻きで始末し、9番以下の針と細いポリエステル糸を使います。滑脱試験を行い、袖ぐりなど負荷のかかる部分は縫い代を広げます。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "涤纶长丝雪纺在 5407；真丝雪纺在 5007；粘胶长丝在 5408。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Polyester filament chiffon is 5407; silk chiffon 5007; viscose filament 5408. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "ポリエステル長繊維のシフォンは 5407、絹は 5007、レーヨン長繊維は 5408 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国最大，其次韩国、印度、台湾。",
+    "en": "China is the largest, followed by South Korea, India and Taiwan.",
+    "ja": "中国が最大で、韓国、インド、台湾が続きます。"
+   },
+   "importers": {
+    "zh": "越南、孟加拉、柬埔寨成衣厂；中东、南亚（头巾、纱丽、礼服）需求大。",
+    "en": "Garment factories in Vietnam, Bangladesh and Cambodia; strong demand in the Middle East and South Asia for scarves, saris and eveningwear.",
+    "ja": "ベトナム、バングラデシュ、カンボジアの縫製工場、中東と南アジア（スカーフ、サリー、ドレス）で需要が大きいです。"
+   },
+   "how": {
+    "zh": "盛泽东方丝绸市场、柯桥轻纺城现货最多；真丝雪纺要做成分检测。再生涤纶雪纺要 GRS 和每批 TC；欧洲客户常要 OEKO-TEX 100。",
+    "en": "Shengze and Keqiao markets have the most stock. Silk chiffon needs fibre testing. Recycled polyester chiffon needs GRS and a transaction certificate per shipment; European buyers usually want OEKO-TEX 100.",
+    "ja": "盛沢と柯橋の市場に在庫が最も多いです。絹シフォンは組成試験が必要で、再生ポリエステルは GRS と出荷ごとの TC、欧州は OEKO-TEX 100 を求めます。"
+   },
+   "japan": {
+    "zh": "日本叫「シフォン」「ジョーゼット」，日本女装品牌（如百货、OL 风格）用得多。日本客户会看「透け感」（透明度）、「縫い目滑脱」和「静電気」，常要求加抗静电整理，并标注「透けます」类提示。",
+    "en": "In Japan it is chiffon or georgette, used heavily by women's brands in department stores and office styles. Buyers check sheerness, seam slippage and static, often ask for antistatic finishing and a caution label about transparency.",
+    "ja": "日本では「シフォン」「ジョーゼット」と呼び、百貨店系や OL 向けのレディースブランドでよく使われます。透け感、縫い目滑脱、静電気を見られ、制電加工や透け注意の表示を求められることが多いです。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Please add a lining, because the body is too sheer.",
+    "ja": "身頃が透けすぎるので、裏地を付けてください。",
+    "zh": "衣身太透了，请加里布。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We cut the chiffon one layer at a time with paper underneath.",
+    "ja": "シフォンは下に紙を敷いて、一枚ずつ裁断しています。",
+    "zh": "雪纺我们垫纸一层一层裁。"
+   }
+  ],
+  "pair": [
+   "satin",
+   "plain-weave",
+   "polyester",
+   "mulberry-silk"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Chiffon (fabric)",
+    "url": "https://en.wikipedia.org/wiki/Chiffon_%28fabric%29"
+   },
+   {
+    "title": "Wikipedia（日本語）: シフォン",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B7%E3%83%95%E3%82%A9%E3%83%B3"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "corduroy",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "灯芯绒",
+   "en": "Corduroy",
+   "ja": "コーデュロイ（コール天）"
+  },
+  "read": {
+   "zh": "dēng xīn róng",
+   "en": "/ˈkɔːr.də.rɔɪ/",
+   "ja": "こーでゅろい / こーるてん"
+  },
+  "aka": {
+   "zh": "条绒；平绒（velveteen）是同样织法但不分条",
+   "en": "Also called cord or needlecord; velveteen uses the same method without ribs.",
+   "ja": "コール天、別珍（ベッチン）は同じ織り方で畝がないものです。"
+  },
+  "one": {
+   "zh": "纬纱浮线割开后形成一条条竖直绒条的起绒棉布。",
+   "en": "A cut-pile cotton cloth with vertical ribs made by cutting weft floats.",
+   "ja": "よこ糸の浮きをカットして、たての畝を作ったパイル織物です。"
+  },
+  "source": {
+   "zh": "先织一层地布，再加一组纬纱按规律浮在表面；下机后用割绒机把浮线割开，刷起来就成了绒条（这是纬起绒）。用「条数」（每英寸几条，wale）分粗细：粗条 6–8 条、中条 11–14 条、细条 16–21 条。",
+   "en": "A ground cloth is woven with an extra set of weft yarns floating on the surface. After weaving, a cutting machine slices the floats and they are brushed up into ribs, which is weft pile. Size is given in wales per inch: wide wale 6 to 8, medium 11 to 14, pinwale 16 to 21.",
+   "ja": "地組織に、表に浮くよこ糸を加えて織り、織り上がってから浮き糸をカットして起毛し、畝にします（よこパイル）。太さは一インチあたりの畝数（ウェール）で、太畝 6〜8、中畝 11〜14、細畝 16〜21 本程度です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，河北、山东、江苏都有灯芯绒织造和割绒厂。",
+     "en": "The largest producer, with weaving and pile-cutting mills in Hebei, Shandong and Jiangsu.",
+     "ja": "最大の産地で、河北、山東、江蘇に織布とカット工場があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "棉灯芯绒出口。",
+     "en": "Exports cotton corduroy.",
+     "ja": "綿コーデュロイを輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "国内 95% 以上在静冈县磐田市（旧福田町），量少但品质高。",
+     "en": "Over 95 percent of Japan's corduroy is made in Iwata, Shizuoka (former Fukude town); small volume, high quality.",
+     "ja": "国内の 95%以上が静岡県磐田市（旧福田町）で作られています。量は少ないが高品質です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "德国",
+     "en": "Germany",
+     "ja": "ドイツ"
+    },
+    "note": {
+     "zh": "Kindermann 是欧洲仅存的灯芯绒厂。",
+     "en": "Kindermann is described as the last corduroy maker in Europe.",
+     "ja": "キンダーマン社が欧州に現存する唯一のコーデュロイメーカーとされています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "厚实、温暖，顺毛摸滑、逆毛摸涩。",
+    "en": "Thick and warm; smooth one way, rough the other way.",
+    "ja": "厚くて暖かく、毛並みに沿うとなめらか、逆だとざらつきます。"
+   },
+   "look": {
+    "zh": "表面一条条竖直的绒条，绒条间有凹槽露出地布；不同角度看颜色深浅不同。",
+    "en": "Vertical pile ribs with grooves showing the ground cloth in between; the colour changes with the viewing angle.",
+    "ja": "たての畝が並び、畝の間に地組織が見えます。見る角度で色の濃淡が変わります。"
+   },
+   "other": {
+    "zh": "数每英寸几条绒（wale 数）；用手顺、逆两个方向抹一下确定毛向，打样单要写清倒顺。",
+    "en": "Count the wales per inch. Stroke both ways to find the pile direction and note it on the spec sheet.",
+    "ja": "一インチの畝数を数えます。両方向になでて毛並みを確かめ、仕様書に毛の向きを書きます。"
+   }
+  },
+  "weave": {
+   "kind": "pile",
+   "note": {
+    "zh": "纬起绒：地组织（平纹或斜纹）+ 浮纬，割开后成绒条；条数越多越细。",
+    "en": "Weft pile: a plain or twill ground plus floating weft that is cut into ribs; more wales means finer ribs.",
+    "ja": "よこパイル：平織りか綾織りの地組織に浮きよこ糸を加え、カットして畝にします。畝数が多いほど細くなります。"
+   }
+  },
+  "gsm": "200–400",
+  "fibers": {
+   "zh": "棉为主，常加 2–3% 氨纶做弹力款，也有涤棉。",
+   "en": "Mainly cotton, often with 2 to 3 percent spandex for stretch, also poly-cotton.",
+   "ja": "綿が中心で、ストレッチ用にポリウレタン 2〜3%入りも多く、ポリエステル綿もあります。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 4,
+   "stretch": 2,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "保暖、有复古感，秋冬热卖。",
+    "en": "Warm and retro, a strong autumn-winter seller.",
+    "ja": "暖かくレトロで、秋冬によく売れます。"
+   },
+   {
+    "zh": "耐磨，做裤子、外套都行。",
+    "en": "Hard-wearing for trousers and jackets.",
+    "ja": "摩耗に強く、パンツにもジャケットにも使えます。"
+   },
+   {
+    "zh": "粗细条选择多，风格范围广。",
+    "en": "Many wale sizes for different styles.",
+    "ja": "畝の太さが選べて、スタイルの幅が広いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "有毛向，同一件衣服毛向不一致会像色差。",
+    "en": "Pile has a direction; mixing it in one garment looks like a shade difference.",
+    "ja": "毛並みがあり、一着の中で向きが違うと色差のように見えます。"
+   },
+   {
+    "zh": "容易掉毛、压倒、磨秃（膝盖、臀部）。",
+    "en": "Sheds, crushes and wears bald at knees and seat.",
+    "ja": "毛抜けや毛倒れが起き、ひざやお尻がすり切れやすいです。"
+   },
+   {
+    "zh": "缩水大，熨烫会压出亮痕。",
+    "en": "Shrinks a lot, and pressing leaves shiny marks.",
+    "ja": "縮みが大きく、アイロンでアタリが出ます。"
+   }
+  ],
+  "care": {
+   "zh": "反面洗、冷水或温水，不要烘干和拧；熨反面、用蒸汽不压实，或用针板。",
+   "en": "Wash inside out in cold or warm water, no tumble drying or wringing. Steam from the back without pressing flat, or use a needle board.",
+   "ja": "裏返して水かぬるま湯で洗い、乾燥機と絞りは避けます。アイロンは裏からスチームで浮かせるか、針板を使います。"
+  },
+  "uses": {
+   "zh": "裤子、衬衫外套、夹克、半裙、童装、帽子。",
+   "en": "Trousers, overshirts, jackets, skirts, kidswear and caps.",
+   "ja": "パンツ、シャツジャケット、ジャケット、スカート、子ども服、帽子。"
+  },
+  "factory": {
+   "zh": "排料全部「一方向」（倒顺毛统一），一般逆毛向上裁颜色更深更均匀；用料比普通布多。车缝时上下层容易错位，用上下送布或减小压脚压力。整烫不能直接压，要用针板或蒸汽悬烫，否则绒条被压扁出亮痕。",
+   "en": "All pieces must be laid one way; cutting with the pile running up usually gives a deeper, even colour, and it uses more fabric. Layers creep when sewing, so use a walking foot or lighter presser pressure. Never press flat; use a needle board or steam so the pile is not crushed.",
+   "ja": "パーツはすべて一方向で裁断し、毛を逆立てる向き（下から上）で裁つと色が深く均一になります。用尺は普通の布より増えます。縫製時は上下がずれやすいので、上下送りか押さえ圧を下げます。プレスは直接当てず、針板かスチームで浮かせないと畝がつぶれてアタリが出ます。"
+  },
+  "hs": {
+   "code": "5801",
+   "note": {
+    "zh": "灯芯绒不按棉布归 52 章，而是归 58 章特种机织物：棉制割绒灯芯绒 5801.22，化纤制 5801.32。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Corduroy is not in Chapter 52 but in Chapter 58, special woven fabrics: cotton cut corduroy is 5801.22, man-made fibre corduroy 5801.32. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "コーデュロイは 52類ではなく 58類の特殊織物です。綿のカットコーデュロイは 5801.22、化繊は 5801.32 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国占大头，其次印度、巴基斯坦、土耳其；日本、意大利有高端品。",
+    "en": "China dominates, followed by India, Pakistan and Turkey; Japan and Italy for premium.",
+    "ja": "中国が大半で、インド、パキスタン、トルコが続きます。高級品は日本とイタリアです。"
+   },
+   "importers": {
+    "zh": "欧美日秋冬市场；越南、孟加拉的裤子厂进口布。",
+    "en": "Autumn-winter markets in the US, Europe and Japan; trouser factories in Vietnam and Bangladesh import fabric.",
+    "ja": "欧米と日本の秋冬市場、ベトナムやバングラデシュのパンツ工場が輸入します。"
+   },
+   "how": {
+    "zh": "找割绒厂和布行要早，秋冬旺季（3–6 月下单）交期紧。棉灯芯绒出口美国要做 UFLPA 棉花溯源；欧洲要 OEKO-TEX 100。",
+    "en": "Contact mills early, because autumn-winter orders (placed March to June) have tight lead times. Cotton corduroy to the US needs UFLPA cotton traceability; Europe expects OEKO-TEX 100.",
+    "ja": "秋冬物の発注期（3〜6月）は納期が厳しいので早めに手配します。米国向け綿コーデュロイは UFLPA の綿トレーサビリティ、欧州は OEKO-TEX 100 が必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「コーデュロイ」「コール天」，说粗细用「太畝」「中畝」「細畝」或「○ウェール」。日本国内产地是磐田（福田），日本客户会问「毛羽落ち」（掉毛）、「アタリ」（压痕亮光）和「毛並みの向き」。",
+    "en": "In Japan it is corduroy or kōruten, with sizes called wide, medium or fine wale. The domestic source is Iwata (Fukude). Buyers ask about shedding, pressing marks and pile direction.",
+    "ja": "日本では「コーデュロイ」「コール天」と呼び、「太畝・中畝・細畝」や「何ウェール」で言います。国内産地は磐田（福田）です。毛羽落ち、アタリ、毛並みの向きを聞かれます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Do you have a fourteen-wale stretch corduroy in beige?",
+    "ja": "ベージュの 14 ウェールのストレッチコーデュロイはありますか。",
+    "zh": "有米色 14 条的弹力灯芯绒吗？"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The left leg looks darker because the pile was cut the other way.",
+    "ja": "毛並みが逆に裁断されていたので、左脚だけ色が濃く見えます。",
+    "zh": "左裤腿颜色深，是因为毛向裁反了。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "Please press with steam only, or the ribs will shine.",
+    "ja": "スチームだけで仕上げてください。押さえるとアタリが出ます。",
+    "zh": "只用蒸汽烫，压了绒条会发亮。"
+   }
+  ],
+  "pair": [
+   "twill",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Corduroy",
+    "url": "https://en.wikipedia.org/wiki/Corduroy"
+   },
+   {
+    "title": "Wikipedia（日本語）: コーデュロイ",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%83%A5%E3%83%AD%E3%82%A4"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "canvas",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "帆布",
+   "en": "Canvas",
+   "ja": "帆布（キャンバス）"
+  },
+  "read": {
+   "zh": "fān bù",
+   "en": "/ˈkæn.vəs/",
+   "ja": "はんぷ / きゃんばす"
+  },
+  "aka": {
+   "zh": "duck（美式叫法，偏重的平纹帆布）；老日语叫「ズック」",
+   "en": "Called duck in the US for heavy plain canvas.",
+   "ja": "古くはオランダ語由来の「ズック」とも呼びました。英語ではダック（duck）とも言います。"
+  },
+  "one": {
+   "zh": "用粗股线密织的厚重平纹布，非常结实。",
+   "en": "A heavy, tightly woven plain cloth made from thick plied yarns; very strong.",
+   "ja": "太い撚り糸で密に織った厚手の平織りで、とても丈夫です。"
+  },
+  "source": {
+   "zh": "用多股合捻的粗棉纱（或麻、涤纶）织成高密平纹（有时是方平），原本是做船帆的。日本用「号」表示厚度，1 号最厚、11 号最薄；国外用盎司（oz）。",
+   "en": "It is a dense plain weave, sometimes a basket weave, using thick plied cotton yarn (or linen, polyester). It was originally made for sails. Japan grades it by number, from No. 1, the thickest, to No. 11, the thinnest; elsewhere it is given in ounces.",
+   "ja": "太い合撚糸の綿（または麻・ポリエステル）で高密度の平織り（斜子もある）にした布で、もとは船の帆用でした。日本では号数で厚さを表し、1号が最も厚く 11号が最も薄いです。海外ではオンスで表します。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "最大产地，河北、山东、江苏、浙江有大量棉帆布和涤纶帆布厂。",
+     "en": "The largest producer, with many cotton and polyester canvas mills in Hebei, Shandong, Jiangsu and Zhejiang.",
+     "ja": "最大の産地で、河北、山東、江蘇、浙江に綿帆布やポリエステル帆布の工場が多くあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "棉帆布、帐篷布出口多。",
+     "en": "Exports a lot of cotton canvas and tent duck.",
+     "ja": "綿帆布とテント地の輸出が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "棉帆布、家纺帆布出口。",
+     "en": "Exports cotton and home-textile canvas.",
+     "ja": "綿帆布やホームテキスタイル用の帆布を輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "国内帆布约七成产自冈山县仓敷市郷内地区（倉敷帆布）。",
+     "en": "About 70 percent of Japan's canvas is made in the Gōnai area of Kurashiki, Okayama (Kurashiki Hanpu).",
+     "ja": "国内の帆布の約七割は岡山県倉敷市の郷内地区で作られています（倉敷帆布）。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "硬、厚、粗，用力折会有明显折痕。",
+    "en": "Hard, thick and coarse; folds leave clear creases.",
+    "ja": "硬く厚く粗く、強く折ると折り目がはっきり残ります。"
+   },
+   "look": {
+    "zh": "平纹，纱很粗、颗粒明显，布面紧密不透光；正反面一样。",
+    "en": "Plain weave with very thick yarns and visible grain, tightly packed and opaque. Both sides are the same.",
+    "ja": "平織りで糸が太く、粒がはっきりし、目が詰まって光を通しません。表裏は同じです。"
+   },
+   "other": {
+    "zh": "问号数或盎司数；拆纱看是不是多股线（如 20/3、10/4）。",
+    "en": "Ask for the number grade or ounce weight; untwist a yarn to see if it is plied, such as 20/3 or 10/4.",
+    "ja": "号数かオンスを確認し、糸をほどいて双糸・三子糸など合撚糸かを見ます。"
+   }
+  },
+  "weave": {
+   "kind": "plain",
+   "note": {
+    "zh": "高密平纹或方平，经纬都用多股粗线。",
+    "en": "Dense plain or basket weave with thick plied yarns in both directions.",
+    "ja": "高密度の平織りか斜子で、たてよこに太い合撚糸を使います。"
+   }
+  },
+  "gsm": "250–700",
+  "fibers": {
+   "zh": "棉、麻、涤纶、棉涤；户外款会做防水涂层（蜡布、PU）。",
+   "en": "Cotton, linen, polyester and blends; outdoor versions get waxed or PU coatings.",
+   "ja": "綿、麻、ポリエステル、混紡。アウトドア用はパラフィンや PU でコーティングします。"
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 5,
+   "durable": 5,
+   "shrink": 2,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "非常结实，耐磨耐撕。",
+    "en": "Extremely strong, resists abrasion and tearing.",
+    "ja": "非常に丈夫で、摩耗や引き裂きに強いです。"
+   },
+   {
+    "zh": "挺括有型，做包、工装有质感。",
+    "en": "Holds its shape, giving bags and workwear a solid look.",
+    "ja": "ハリがあって形が出るので、バッグやワークウェアに向いています。"
+   },
+   {
+    "zh": "可以做洗水、蜡、涂层，效果多。",
+    "en": "Can be washed, waxed or coated for many effects.",
+    "ja": "洗い、パラフィン、コーティングなど加工の幅が広いです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "硬、重，贴身穿不舒服。",
+    "en": "Stiff and heavy, uncomfortable next to the skin.",
+    "ja": "硬くて重く、肌に直接は快適ではありません。"
+   },
+   {
+    "zh": "缩水大，洗水后变形。",
+    "en": "Shrinks a lot and can distort after washing.",
+    "ja": "縮みが大きく、洗い後に形が崩れることがあります。"
+   },
+   {
+    "zh": "折痕、磨白明显，深色更明显。",
+    "en": "Fold lines and abrasion marks show, especially on dark colours.",
+    "ja": "折りジワやアタリが目立ち、濃色は特にです。"
+   }
+  ],
+  "care": {
+   "zh": "冷水手洗或局部清洗，不要烘干；涂层/蜡布不能机洗。",
+   "en": "Hand wash cold or spot clean; no tumble drying. Coated or waxed canvas should not be machine washed.",
+   "ja": "水で手洗いか部分洗い、乾燥機は不可。コーティングやパラフィン加工は洗濯機不可です。"
+  },
+  "uses": {
+   "zh": "包、鞋、工装外套、围裙、帽子、户外服。",
+   "en": "Bags, shoes, work jackets, aprons, hats and outdoor clothing.",
+   "ja": "バッグ、靴、ワークジャケット、エプロン、帽子、アウトドアウェア。"
+  },
+  "factory": {
+   "zh": "缝制用重型机、18–21 号针、粗线（如 #20 或尼龙线），多层交叉处要放慢或用锤子先压平。成衣洗水前做缩率测试，缩率大要先预缩布。裁刀要锋利，厚布容易裁偏（上下层尺寸差）。",
+   "en": "Sew on heavy-duty machines with size 18 to 21 needles and heavy or nylon thread; slow down at multi-layer crossings or flatten them with a hammer first. Test shrinkage before garment washing and pre-shrink if it is high. Use a sharp blade, since thick stacks cut unevenly from top to bottom.",
+   "ja": "厚物用ミシンで 18〜21番針と太い糸（#20 やナイロン糸）を使い、重なり部分はゆっくり縫うか金づちで平らにしてから縫います。製品洗いの前に収縮率を測り、大きければ生地で防縮します。厚地は上下で寸法がずれやすいので、よく切れる刃で裁ちます。"
+  },
+  "hs": {
+   "code": "5209",
+   "note": {
+    "zh": "纯棉、超过 200 克的帆布在 5209；混纺在 5211；做成帐篷、篷布、帆的制成品在 6306。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Cotton canvas over 200 g/m² is 5209; blends 5211; finished tents, tarpaulins and sails are 6306. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "綿 85%以上・200g/m² 超の帆布は 5209、混紡は 5211、テント・シート・帆の製品は 6306 です。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、印度、巴基斯坦；日本出口高端仓敷帆布。",
+    "en": "China, India and Pakistan; Japan exports premium Kurashiki canvas.",
+    "ja": "中国、インド、パキスタン。日本は高級な倉敷帆布を輸出しています。"
+   },
+   "importers": {
+    "zh": "欧美日的箱包、鞋、工装、户外品牌；东南亚包袋和鞋厂。",
+    "en": "Bag, shoe, workwear and outdoor brands in the US, Europe and Japan; bag and shoe factories in Southeast Asia.",
+    "ja": "欧米と日本のバッグ・靴・ワーク・アウトドアブランド、東南アジアのバッグ・靴工場です。"
+   },
+   "how": {
+    "zh": "河北、山东帆布厂可以直接订坯布再染色；户外款问清涂层和防水指标（耐水压）。欧洲要 OEKO-TEX 100，含 PFAS 的防水整理在欧美越来越受限，尽量用无氟防水。",
+    "en": "Order greige from mills in Hebei and Shandong and dye it; for outdoor use confirm coating and water-pressure resistance. Europe expects OEKO-TEX 100, and PFAS water repellents are increasingly restricted in Europe and the US, so use PFAS-free finishes.",
+    "ja": "河北や山東の工場で生機を発注して染めます。アウトドア用はコーティングと耐水圧を確認します。欧州は OEKO-TEX 100、PFAS 系撥水は欧米で規制が進んでいるので、フッ素フリー撥水を使います。"
+   },
+   "japan": {
+    "zh": "日本用「号数」说厚度（8 号、9 号、11 号常用于衣服和包）。仓敷帆布有品牌价值，日本客户会问「何号」「パラフィン加工」（蜡）以及缩水率。",
+    "en": "Japanese buyers specify the number grade; Nos. 8, 9 and 11 are common for clothes and bags. Kurashiki canvas carries brand value, and buyers ask about the grade, paraffin finish and shrinkage.",
+    "ja": "日本では号数で厚さを言い、服やバッグには 8号、9号、11号がよく使われます。倉敷帆布にはブランド価値があり、何号か、パラフィン加工の有無、収縮率を聞かれます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "We need a number eight cotton canvas for tote bags.",
+    "ja": "トートバッグ用に 8 号の綿帆布が必要です。",
+    "zh": "我们做托特包，要 8 号纯棉帆布。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "The needle breaks at the handle, so we will flatten the seam first.",
+    "ja": "持ち手の部分で針が折れるので、先に縫い代をたたいて平らにします。",
+    "zh": "提手这里老断针，我们先把缝份敲平再车。"
+   }
+  ],
+  "pair": [
+   "denim",
+   "plain-weave",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Canvas",
+    "url": "https://en.wikipedia.org/wiki/Canvas"
+   },
+   {
+    "title": "Wikipedia（日本語）: 帆布",
+    "url": "https://ja.wikipedia.org/wiki/%E5%B8%86%E5%B8%83"
+   },
+   {
+    "title": "Wikipedia（日本語）: 倉敷帆布",
+    "url": "https://ja.wikipedia.org/wiki/%E5%80%89%E6%95%B7%E5%B8%86%E5%B8%83"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "jacquard-woven",
+  "kind": "structure",
+  "group": "woven",
+  "name": {
+   "zh": "梭织提花",
+   "en": "Woven jacquard",
+   "ja": "ジャカード織り"
+  },
+  "read": {
+   "zh": "suō zhī tí huā",
+   "en": "/ˈdʒæk.ɑːrd/",
+   "ja": "じゃかーどおり"
+  },
+  "aka": {
+   "zh": "大提花（提花机织）；小提花（多臂机织的小花纹，也叫 dobby/多臂）；织锦、锦缎、花呢",
+   "en": "Dobby weaves are small repeats made on a dobby loom; brocade and damask are jacquard types.",
+   "ja": "小柄はドビー織り。ブロケード（金襴）、ダマスク（緞子）もジャカードの仲間です。"
+  },
+  "one": {
+   "zh": "用提花机单独控制每根经纱，把图案直接织进布里。",
+   "en": "A fabric with the pattern woven in, made on a loom that lifts each warp end individually.",
+   "ja": "たて糸を一本ずつ制御できる織機で、柄を織りで表現した生地です。"
+  },
+  "source": {
+   "zh": "提花机（以前用纹板，现在是电子提花龙头）可以单独提起任意一根经纱，所以能把平纹、斜纹、缎纹组合成复杂图案。纹样设计好后要先做「意匠」（组织图），一个花回可以很大。常用色织纱，花纹靠组织和颜色变化显出来。",
+   "en": "A jacquard head, once driven by punched cards and now electronic, can lift any single warp end, so plain, twill and satin areas can be combined into complex designs. The artwork is first converted into a weave draft, and the repeat can be very large. Yarn-dyed yarns are common, and the pattern shows through changes in weave and colour.",
+   "ja": "ジャカード機（昔は紋紙、今は電子ジャカード）は、たて糸を一本ずつ上げられるので、平・綾・朱子を組み合わせて複雑な柄が織れます。デザインはまず意匠図（組織図）に起こし、柄のリピートを大きくできます。先染め糸を使うことが多く、柄は組織と色の変化で表れます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "浙江绍兴、杭州、湖州，江苏吴江盛泽、苏州是提花织物主产区；家纺提花在南通。",
+     "en": "Shaoxing, Hangzhou and Huzhou in Zhejiang and Shengze and Suzhou in Jiangsu are the main jacquard regions; home-textile jacquard is in Nantong.",
+     "ja": "浙江の紹興・杭州・湖州、江蘇の盛沢・蘇州がジャカードの中心で、ホームテキスタイルは南通です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "意大利",
+     "en": "Italy",
+     "ja": "イタリア"
+    },
+    "note": {
+     "zh": "科莫（真丝提花）、比耶拉（毛料提花）做高端。",
+     "en": "Como for silk jacquard and Biella for wool jacquard, both high-end.",
+     "ja": "コモ（絹ジャカード）とビエラ（ウールジャカード）が高級品の産地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "家纺和服装提花出口欧洲。",
+     "en": "Exports apparel and home-textile jacquard to Europe.",
+     "ja": "衣料とホームテキスタイルのジャカードを欧州へ輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "京都西阵、群马桐生、尾州（一宫）是传统提花产地。",
+     "en": "Nishijin in Kyoto, Kiryū in Gunma and Bishū (Ichinomiya) are traditional jacquard centres.",
+     "ja": "京都・西陣、群馬・桐生、尾州（一宮）が伝統的なジャカード産地です。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "比同重量素布厚实，花纹处有凹凸或浮线感。",
+    "en": "Fuller than plain cloth of the same weight, with raised areas or floats in the pattern.",
+    "ja": "同じ重さの無地より厚みがあり、柄の部分に凹凸や浮きを感じます。"
+   },
+   "look": {
+    "zh": "图案是织出来的，不是印上去的：反面能看到同一图案的「反色」或长浮线。",
+    "en": "The pattern is woven, not printed: the back shows the same motif in reverse colours or with long floats.",
+    "ja": "柄はプリントではなく織りです。裏に色が反転した同じ柄や長い浮き糸が見えます。"
+   },
+   "other": {
+    "zh": "看反面，印花反面颜色淡或白，提花反面有花纹；用照布镜看花纹边缘是不是由不同组织构成。",
+    "en": "Turn it over: a print is pale or white on the back, a jacquard shows the motif. Check with a pick glass that the motif edges are made by different weaves.",
+    "ja": "裏を見ます。プリントは裏が薄いか白、ジャカードは裏にも柄があります。ルーペで柄の境目が組織の違いでできているか確認します。"
+   }
+  },
+  "weave": {
+   "kind": "jacquard",
+   "note": {
+    "zh": "大提花用提花龙头单独控制经纱；小提花（dobby）用多臂机，花纹小、循环短。",
+    "en": "Jacquard controls each warp end; dobby uses a dobby loom for small, short-repeat patterns.",
+    "ja": "ジャカードはたて糸を一本ずつ制御、ドビーはドビー機で小さく短いリピートの柄を織ります。"
+   }
+  },
+  "gsm": "120–400",
+  "fibers": {
+   "zh": "涤纶、真丝、棉、毛、粘胶、金银丝都常见。",
+   "en": "Polyester, silk, cotton, wool, viscose and metallic yarns are all common.",
+   "ja": "ポリエステル、絹、綿、ウール、レーヨン、ラメ糸など。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 1,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 3,
+   "price": 4
+  },
+  "pros": [
+   {
+    "zh": "花纹立体、不会洗掉，显高级。",
+    "en": "The design is dimensional and cannot wash off; looks premium.",
+    "ja": "柄が立体的で洗っても落ちず、高級感があります。"
+   },
+   {
+    "zh": "可以做独家花型，品牌辨识度高。",
+    "en": "Exclusive designs give strong brand identity.",
+    "ja": "オリジナル柄でブランドらしさを出せます。"
+   },
+   {
+    "zh": "厚实有型，适合外套、裙子。",
+    "en": "Substantial and structured, good for jackets and skirts.",
+    "ja": "厚みとハリがあり、ジャケットやスカートに向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "开发周期长、起订量高，打样费贵。",
+    "en": "Long development time, high minimums and expensive sampling.",
+    "ja": "開発期間が長く、最小ロットが大きく、サンプル代も高いです。"
+   },
+   {
+    "zh": "长浮线容易勾丝、起毛。",
+    "en": "Long floats snag and fuzz.",
+    "ja": "長い浮きはスナッグや毛羽立ちが起きやすいです。"
+   },
+   {
+    "zh": "有花回和方向，排料用布多。",
+    "en": "Repeats and direction mean more fabric in the marker.",
+    "ja": "柄リピートと方向があるので用尺が増えます。"
+   }
+  ],
+  "care": {
+   "zh": "按纤维和品牌建议，多数建议手洗或干洗，反面低温熨烫。",
+   "en": "Follow the fibre and brand advice; most should be hand washed or dry cleaned and ironed on the back at low heat.",
+   "ja": "繊維とブランドの指示に従い、多くは手洗いかドライクリーニング、裏から低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "外套、套装、半裙、旗袍、领带、礼服、箱包。",
+   "en": "Jackets, suits, skirts, qipao, ties, eveningwear and bags.",
+   "ja": "ジャケット、セットアップ、スカート、チャイナドレス、ネクタイ、ドレス、バッグ。"
+  },
+  "factory": {
+   "zh": "大花型要对花：前片居中、左右对称，裁剪先定花位再排料，用料可能多 10–20%。浮线长的地方用锋利细针，避免勾丝；裁片边容易脱散，裁后尽快锁边。不同缸的提花色织纱颜色会有差，同一件衣服用同一匹。",
+   "en": "Large motifs must be placed: centre the front and balance left and right, fixing motif positions before making the marker, which can use 10 to 20 percent more fabric. Use sharp, fine needles where floats are long. Cut edges fray easily, so overlock soon after cutting. Yarn-dyed lots vary, so cut each garment from one roll.",
+   "ja": "大柄は柄合わせが必要で、前中心と左右対称を決めてからマーキングするので、用尺が 10〜20%増えることがあります。浮きの長い部分は細くてよく切れる針でスナッグを防ぎます。裁ち端がほつれやすいので、裁断後すぐにロックをかけます。先染め糸はロット差があるので、一着は同じ反から裁ちます。"
+  },
+  "hs": {
+   "code": "5407",
+   "note": {
+    "zh": "提花布按纤维归类，没有单独的「提花」品目：涤纶长丝提花 5407，棉提花 5208/5209（色织），毛提花 5112，真丝 5007。织锦缎类装饰织物可能归 58 章，要看具体。梭织布按主要纤维分章：棉 52（5208–5212）、丝 50（5007）、毛 51（5111–5113）、麻 53、化纤长丝 54（5407–5408）、化纤短纤 55（5512–5516）。用这种布做的成衣：梭织衣服归 62 章；如果是针织衣服才归 61 章。",
+    "en": "Jacquard is classified by fibre, with no separate jacquard heading: polyester filament 5407, cotton 5208 or 5209 (yarn-dyed), wool 5112, silk 5007. Some brocades or tapestries may fall in Chapter 58, so check case by case. Woven fabric is classified by its main fibre: cotton Ch.52 (5208-5212), silk Ch.50 (5007), wool Ch.51 (5111-5113), bast fibres Ch.53, man-made filament Ch.54 (5407-5408), man-made staple Ch.55 (5512-5516). Garments made from woven fabric fall in Ch.62; knitted garments in Ch.61.",
+    "ja": "ジャカードは繊維で分類され、専用の品目はありません。ポリエステル長繊維 5407、綿 5208・5209（先染め）、ウール 5112、絹 5007。ブロケードやタペストリーは 58類になる場合があるので個別に確認します。織物は主な繊維で章が分かれる：綿 52類（5208–5212）、絹 50類（5007）、毛 51類（5111–5113）、麻 53類、化繊長繊維 54類（5407–5408）、化繊短繊維 55類（5512–5516）。織物製の衣料は 62類、ニット製の衣料は 61類。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、意大利、土耳其、印度、日本。",
+    "en": "China, Italy, Turkey, India and Japan.",
+    "ja": "中国、イタリア、トルコ、インド、日本。"
+   },
+   "importers": {
+    "zh": "欧美日品牌（女装、正装、家纺）；中东礼服市场。",
+    "en": "Brands in the US, Europe and Japan for womenswear, tailoring and home textiles; eveningwear in the Middle East.",
+    "ja": "欧米と日本のブランド（レディース、フォーマル、ホームテキスタイル）、中東のドレス市場です。"
+   },
+   "how": {
+    "zh": "绍兴、盛泽提花厂可以接定制花型，先问起订量（常见每色几百米起）和打样周期。原创花型注意版权，客户提供的图稿要有授权。欧洲要 OEKO-TEX 100。",
+    "en": "Jacquard mills in Shaoxing and Shengze take custom designs; ask about minimums (often several hundred metres per colour) and sampling time. Respect design copyright and make sure buyer artwork is licensed. Europe expects OEKO-TEX 100.",
+    "ja": "紹興や盛沢のジャカード工場はオリジナル柄を受けます。最小ロット（一色数百メートルからが多い）とサンプル期間を確認します。柄の著作権に注意し、お客様のデザインは使用許諾を確認します。欧州は OEKO-TEX 100 です。"
+   },
+   "japan": {
+    "zh": "日本叫「ジャカード」，小花纹叫「ドビー」。日本客户常要「柄合わせ」（对花）说明、「スナッグ」测试；高端品牌会用西阵、尾州、桐生的国产提花，强调产地。",
+    "en": "In Japan it is jacquard, and small patterns are dobby. Buyers ask how motifs will be matched and for snag tests; premium brands use domestic jacquard from Nishijin, Bishū or Kiryū and promote the origin.",
+    "ja": "日本では「ジャカード」、小柄は「ドビー」と呼びます。柄合わせの方法とスナッグ試験を求められ、高級ブランドは西陣、尾州、桐生の国産ジャカードを使い、産地を打ち出します。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "开发",
+     "en": "Development",
+     "ja": "開発"
+    },
+    "who": "buyer",
+    "en": "What is the minimum order for a custom jacquard design?",
+    "ja": "オリジナルのジャカード柄は、最小ロットは何メートルですか。",
+    "zh": "定制提花花型，起订量是多少米？"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We will center the motif on the front, so we need ten percent more fabric.",
+    "ja": "前身頃の中心に柄を合わせるので、用尺が一割増えます。",
+    "zh": "前片要居中对花，所以要多用一成布料。"
+   }
+  ],
+  "pair": [
+   "satin",
+   "twill",
+   "polyester",
+   "mulberry-silk"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jacquard machine",
+    "url": "https://en.wikipedia.org/wiki/Jacquard_machine"
+   },
+   {
+    "title": "Wikipedia（日本語）: ジャカード織機",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B8%E3%83%A3%E3%82%AB%E3%83%BC%E3%83%89%E7%B9%94%E6%A9%9F"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "single-jersey",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "汗布（平针 / 天竺）",
+   "en": "Single jersey",
+   "ja": "天竺（てんじく）"
+  },
+  "read": {
+   "zh": "hàn bù / tiān zhú",
+   "en": "/ˈsɪŋ.ɡəl ˈdʒɜːr.zi/",
+   "ja": "てんじく"
+  },
+  "aka": {
+   "zh": "平纹针织、纬平针、单面布、汗布；加氨纶叫棉毛弹/汗布弹",
+   "en": "Plain knit, jersey; with spandex it is called stretch jersey or lycra jersey.",
+   "ja": "平編み、メリヤス編み、天竺編み。ポリウレタン入りはストレッチ天竺（ベア天竺）と呼びます。"
+  },
+  "one": {
+   "zh": "最基本的单面纬编针织布，T 恤最常用。",
+   "en": "The basic single-faced weft knit, used for most T-shirts.",
+   "ja": "いちばん基本の片面よこ編みで、T シャツの定番です。"
+  },
+  "source": {
+   "zh": "在单面圆机（单针筒）上，一根纱横向绕成一排线圈，每个线圈穿过上一排线圈，正面是竖直的 V 形线圈，反面是横向的弧线。用「针数（G，每英寸几针）」和「线圈长度（度目）」控制厚薄密度。",
+   "en": "It is knitted on a single-jersey circular machine with one needle cylinder. Yarn forms a row of loops, each pulled through the loop below. The face shows vertical V-shaped stitches, and the back shows horizontal arcs. Gauge (needles per inch) and loop length control weight and density.",
+   "ja": "シングル丸編み機（シリンダー一つ）で編みます。糸がよこにループを作り、各ループが前の段のループをくぐります。表はたての V 字、裏はよこの弧が並びます。ゲージ（一インチの針数）と度目（ループ長）で厚さと密度を決めます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东佛山（张槎）、汕头、浙江绍兴、萧山、江苏常熟等都是针织大圆机集群。",
+     "en": "Large circular-knitting clusters in Foshan (Zhangcha) and Shantou in Guangdong, Shaoxing and Xiaoshan in Zhejiang, and Changshu in Jiangsu.",
+     "ja": "広東の佛山（張槎）・汕頭、浙江の紹興・蕭山、江蘇の常熟などに丸編みの集積があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "针织成衣大国，有大量「织布 + 染整 + 缝制」一体化工厂。",
+     "en": "A major knitwear exporter with many vertical knit-dye-sew factories.",
+     "ja": "ニット製品の大国で、編み・染色・縫製の一貫工場が多くあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "泰米尔纳德邦蒂鲁普（Tirupur）是针织 T 恤之都。",
+     "en": "Tirupur in Tamil Nadu is the hub for knitted T-shirts.",
+     "ja": "タミル・ナードゥ州ティルップールがニット T シャツの中心地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "就近供应欧洲，质量稳定。",
+     "en": "Supplies Europe with consistent quality.",
+     "ja": "欧州に近く、品質が安定しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山是日本最大的圆机针织产地，有吊り編み天竺。",
+     "en": "Wakayama is Japan's main circular-knit region, including loopwheel jersey.",
+     "ja": "和歌山が国内最大の丸編み産地で、吊り編み天竺もあります。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "软、薄、有横向弹性，纵向弹性小。",
+    "en": "Soft, thin, stretchy across but much less lengthwise.",
+    "ja": "柔らかく薄く、よこには伸びますが、たてはあまり伸びません。"
+   },
+   "look": {
+    "zh": "正面细密的竖 V 纹，反面是横向小弧（像小鱼鳞）；正反面明显不同。剪开的布边会往正面卷。",
+    "en": "Fine vertical V stitches on the face and small horizontal arcs on the back; the two sides are clearly different. Cut edges curl toward the face.",
+    "ja": "表は細かいたての V 字、裏はよこの小さな弧で、表裏がはっきり違います。裁ち端は表側にくるりと丸まります。"
+   },
+   "other": {
+    "zh": "横向拉开边缘看卷边方向；拆一根纱能一直拉出来（脱散）。测克重用圆盘取样器。",
+    "en": "Stretch the edge across to see the curl. A yarn can be unravelled continuously from the cut edge. Measure weight with a circle cutter.",
+    "ja": "端をよこに引いてカールの向きを見ます。裁ち端から糸を引くとずっとほどけます。目付はサークルカッターで測ります。"
+   }
+  },
+  "weave": {
+   "kind": "jersey",
+   "note": {
+    "zh": "纬平针，单面；常用 24–32 针（G）圆机，T 恤常见 28G、30 支精梳棉。",
+    "en": "Plain weft knit, single-faced; common gauges are 24 to 32, and a typical T-shirt uses 28 gauge with 30s combed cotton.",
+    "ja": "よこ編みの平編み（片面）。ゲージは 24〜32G が一般的で、T シャツは 28G・30番コーマ糸が多いです。"
+   }
+  },
+  "gsm": "120–220",
+  "fibers": {
+   "zh": "棉最多，其次涤棉 CVC、莫代尔、粘胶、涤纶（运动），常加 5% 左右氨纶。",
+   "en": "Mostly cotton, then CVC, modal, viscose and polyester for sportswear, often with about 5 percent spandex.",
+   "ja": "綿が最も多く、CVC、モダール、レーヨン、スポーツ用ポリエステル。ポリウレタンを 5%前後入れることも多いです。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 2,
+   "stretch": 4,
+   "wrinkle": 2,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "柔软贴身、吸汗，舒服。",
+    "en": "Soft, close-fitting, absorbs sweat and is comfortable.",
+    "ja": "柔らかく肌なじみがよく、汗を吸って快適です。"
+   },
+   {
+    "zh": "便宜、产量大、交期快。",
+    "en": "Cheap, plentiful and fast to produce.",
+    "ja": "安く生産量が多く、納期が早いです。"
+   },
+   {
+    "zh": "印花、烫画、刺绣都好做。",
+    "en": "Easy to screen print, heat transfer and embroider.",
+    "ja": "プリント、転写、刺しゅうがしやすいです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "扭度（斜行）：洗后侧缝扭到前面，是 T 恤头号投诉。",
+    "en": "Spirality: side seams twist to the front after washing, the top T-shirt complaint.",
+    "ja": "斜行：洗うと脇線が前に回り、T シャツのクレーム一位です。"
+   },
+   {
+    "zh": "卷边、裁边脱散，裁剪难。",
+    "en": "Edges curl and run, making cutting harder.",
+    "ja": "端が丸まってほつれるので、裁断が難しいです。"
+   },
+   {
+    "zh": "缩水大（棉汗布常见 5% 以上），领口易变形。",
+    "en": "Shrinks a lot (cotton jersey often over 5 percent), and necklines stretch out.",
+    "ja": "縮みが大きく（綿天竺は 5%を超えることも多い）、衿ぐりが伸びやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "反面洗、30℃，平铺或衣架晾，少烘干；印花反面熨。",
+   "en": "Wash inside out at 30 degrees, dry flat or on a hanger, avoid the dryer; iron prints from the back.",
+   "ja": "裏返して 30℃で洗い、平干しかハンガー干し、乾燥機は避けます。プリントは裏からアイロンします。"
+  },
+  "uses": {
+   "zh": "T 恤、打底衫、内衣、睡衣、童装、连衣裙。",
+   "en": "T-shirts, base layers, underwear, pyjamas, kidswear and dresses.",
+   "ja": "T シャツ、インナー、肌着、パジャマ、子ども服、ワンピース。"
+  },
+  "factory": {
+   "zh": "开裁前松布（放置 12–24 小时让布回缩），否则裁片会缩。扭度要在布厂控制：要求开幅定型、做扭度测试。缝制用圆头针（ball point）防止破洞，包缝和绷缝差动送布调好，防止领口、下摆波浪。",
+   "en": "Relax the fabric for 12 to 24 hours before cutting or the pieces will shrink. Control spirality at the mill by asking for open-width setting and spirality tests. Use ball-point needles to avoid holes, and set the differential feed on overlock and coverstitch machines to prevent wavy necklines and hems.",
+   "ja": "裁断前に放反（12〜24時間寝かせる）しないと、裁ちパーツが縮みます。斜行は生地段階で管理し、開反セットと斜行試験を依頼します。穴あき防止にボールポイント針を使い、ロックと扁平の差動を調整して衿ぐりや裾の波打ちを防ぎます。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "幅宽 >30cm、不含 5% 以上弹性纱的汗布在 6006（棉 6006.2x，合成纤维 6006.3x）；含氨纶 ≥5% 在 6004。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Jersey wider than 30 cm without 5 percent elastomeric yarn is 6006 (cotton 6006.2x, synthetic 6006.3x); with 5 percent or more spandex it is 6004. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "幅 30cm 超で弾性糸 5%未満の天竺は 6006（綿 6006.2x、合繊 6006.3x）、ポリウレタン 5%以上は 6004 です。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "布：中国最大；成衣：中国、孟加拉、越南、印度、土耳其、柬埔寨。",
+    "en": "Fabric: China leads. Garments: China, Bangladesh, Vietnam, India, Turkey and Cambodia.",
+    "ja": "生地は中国が最大、製品は中国、バングラデシュ、ベトナム、インド、トルコ、カンボジアです。"
+   },
+   "importers": {
+    "zh": "欧美日是 T 恤最大消费市场；越南、柬埔寨等进口布缝制。",
+    "en": "The US, Europe and Japan are the biggest T-shirt markets; Vietnam and Cambodia import fabric to sew.",
+    "ja": "T シャツの最大市場は欧米と日本で、ベトナムやカンボジアが生地を輸入して縫製します。"
+   },
+   "how": {
+    "zh": "佛山张槎、绍兴、萧山的针织布厂可以按色做；起订量常按每色几百公斤。棉汗布出口美国注意 UFLPA；欧洲要 OEKO-TEX 100，有机棉要 GOTS/OCS。",
+    "en": "Knit mills in Zhangcha, Shaoxing and Xiaoshan dye to colour, with minimums often a few hundred kilograms per colour. Cotton jersey for the US needs UFLPA checks; Europe expects OEKO-TEX 100, and organic cotton needs GOTS or OCS.",
+    "ja": "張槎、紹興、蕭山のニット工場は色ごとに作れ、最小ロットは一色数百キロが多いです。米国向け綿は UFLPA、欧州は OEKO-TEX 100、オーガニックは GOTS・OCS が必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「天竺」，会说「30/-天竺」「16/-天竺」（纱支）和「度目」（线圈密度，度目越细越密）、「釜」（圆机）和「G」。高端客户指定和歌山「吊り編み天竺」。日本最在意「斜行」（扭度），一般要求 5% 以下（按 JIS L 1018 测），还有洗后「首伸び」（领口变形）。",
+    "en": "In Japan it is tenjiku, specified as 30-single or 16-single, with dodome (loop density), kama (the circular machine) and gauge. Premium buyers specify Wakayama loopwheel jersey. Japanese buyers care most about spirality, usually under 5 percent tested to JIS L 1018, and about necklines stretching after washing.",
+    "ja": "日本では「天竺」と呼び、「30/-天竺」「16/-天竺」のように番手で言い、度目、釜、ゲージで指定します。高級品は和歌山の吊り編み天竺を指定されます。最も気にされるのは斜行で、JIS L 1018 で 5%以下が一般的です。洗濯後の首伸びも見られます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "We want a 30-single combed cotton jersey at about 160 grams.",
+    "ja": "30/-のコーマ天竺で、目付 160 グラムくらいのものが欲しいです。",
+    "zh": "我们要 30 支精梳棉汗布，克重 160 左右。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The side seams twisted after one wash, so please check the spirality.",
+    "ja": "一回洗っただけで脇がねじれました。斜行を確認してください。",
+    "zh": "洗一次侧缝就扭了，请查一下扭度。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "supplier",
+    "en": "We can tighten the dodome to make it denser.",
+    "ja": "度目を詰めて、もっと密にできます。",
+    "zh": "我们可以把线圈调紧一点，让布更密。"
+   }
+  ],
+  "pair": [
+   "rib",
+   "interlock",
+   "cotton",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jersey (fabric)",
+    "url": "https://en.wikipedia.org/wiki/Jersey_%28fabric%29"
+   },
+   {
+    "title": "Wikipedia（日本語）: メリヤス",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%A1%E3%83%AA%E3%83%A4%E3%82%B9"
+   },
+   {
+    "title": "Wikipedia（日本語）: カットソー",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%83%88%E3%82%BD%E3%83%BC"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "rib",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "罗纹",
+   "en": "Rib knit",
+   "ja": "フライス・リブ"
+  },
+  "read": {
+   "zh": "luó wén",
+   "en": "/rɪb nɪt/",
+   "ja": "ふらいす / りぶ"
+  },
+  "aka": {
+   "zh": "1×1 罗纹（日文フライス）、2×2 罗纹；日文「テレコ」指 2×1、2×2 等宽条罗纹；做领口袖口的叫「螺纹领/袖口」",
+   "en": "1x1 rib, 2x2 rib; in Japan, 1x1 is called fraise and 2x1 or 2x2 is called tereko. Cuffs and collars are called ribbing.",
+   "ja": "1×1 リブはフライス、2×1・2×2 などはテレコ。衿や袖口に使うものはリブと呼びます。"
+  },
+  "one": {
+   "zh": "正反线圈纵向交替排列的双面针织布，横向弹性和回复都特别好。",
+   "en": "A double knit where face and back stitches alternate in columns, giving excellent crosswise stretch and recovery.",
+   "ja": "表目と裏目がたてに交互に並ぶ両面のニットで、よこの伸びと戻りがとてもよいです。"
+  },
+  "source": {
+   "zh": "在双面圆机（针筒 + 针盘两组针）上编织，两组针交错排列，一列正针一列反针，就成了 1×1 罗纹；抽掉部分针成为 2×2、2×1。做领口袖口的罗纹一般用专门的罗纹机按尺寸织成圆筒或领条。",
+   "en": "It is knitted on a double-knit machine with needles in both the cylinder and dial, arranged alternately so that one wale is face and the next is back, making 1x1 rib. Removing some needles gives 2x2 or 2x1. Trim ribs for collars and cuffs are made on dedicated rib machines as tubes or collar strips.",
+   "ja": "ダブル丸編み機（シリンダーとダイヤルの二組の針）で、針を交互に並べ、表目一列・裏目一列にすると 1×1（フライス）になります。針を抜くと 2×2 や 2×1（テレコ）になります。衿や袖口用のリブは専用機で筒状や衿形に編みます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "跟汗布同一批针织产区（广东、浙江、江苏），罗纹领袖口有专门的小厂。",
+     "en": "The same knit regions as jersey (Guangdong, Zhejiang, Jiangsu), plus small specialist trim factories for collars and cuffs.",
+     "ja": "天竺と同じニット産地（広東・浙江・江蘇）で、衿・袖口用のリブ専門工場もあります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "一体化针织厂自产罗纹。",
+     "en": "Vertical knit factories make their own rib.",
+     "ja": "一貫ニット工場がリブも自社で編みます。"
+    }
+   },
+   {
+    "country": {
+     "zh": "印度",
+     "en": "India",
+     "ja": "インド"
+    },
+    "note": {
+     "zh": "蒂鲁普针织集群。",
+     "en": "The Tirupur knit cluster.",
+     "ja": "ティルップールのニット集積地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山等圆机产地有高品质フライス、テレコ。",
+     "en": "Circular-knit regions such as Wakayama make quality fraise and tereko rib.",
+     "ja": "和歌山などの丸編み産地で高品質なフライスやテレコを作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "横向一拉很长、松手马上回弹；比汗布厚，正反面摸起来一样。",
+    "en": "Stretches far crosswise and snaps back immediately; thicker than jersey, both sides feel alike.",
+    "ja": "よこに大きく伸びて、離すとすぐ戻ります。天竺より厚く、表裏の手触りは同じです。"
+   },
+   "look": {
+    "zh": "竖向一条条凸起的条纹，正反面看起来一样（1×1、2×2）；不卷边。",
+    "en": "Vertical raised ribs that look the same on both sides (for 1x1 and 2x2); edges do not curl.",
+    "ja": "たての畝が並び、1×1・2×2 は表裏が同じに見えます。端は丸まりません。"
+   },
+   "other": {
+    "zh": "横向拉开数凸条和凹条的比例（1:1 还是 2:2）；剪开后边不卷，可和汗布区分。",
+    "en": "Stretch it across and count the ratio of raised to sunken ribs, 1 to 1 or 2 to 2. A cut edge does not curl, unlike jersey.",
+    "ja": "よこに広げて凸と凹の比（1:1 か 2:2 か）を数えます。裁ち端が丸まらないので天竺と区別できます。"
+   }
+  },
+  "weave": {
+   "kind": "rib",
+   "note": {
+    "zh": "双面纬编，1×1、2×2、2×1 最常见；领口袖口常用 1×1 或 2×2 加氨纶。",
+    "en": "Double weft knit; 1x1, 2x2 and 2x1 are most common. Collars and cuffs usually use 1x1 or 2x2 with spandex.",
+    "ja": "ダブルのよこ編み。1×1、2×2、2×1 が一般的で、衿・袖口は 1×1 か 2×2 にポリウレタンを入れることが多いです。"
+   }
+  },
+  "gsm": "180–350",
+  "fibers": {
+   "zh": "棉、棉氨、莫代尔、粘胶、涤纶；领口袖口常加 3–5% 氨纶。",
+   "en": "Cotton, cotton-spandex, modal, viscose and polyester; trims often add 3 to 5 percent spandex.",
+   "ja": "綿、綿ポリウレタン、モダール、レーヨン、ポリエステル。付属リブはポリウレタン 3〜5%入りが多いです。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 5,
+   "wrinkle": 3,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "横向弹性和回复最好，合身显身材。",
+    "en": "Best crosswise stretch and recovery, fitted and flattering.",
+    "ja": "よこの伸縮と回復が最もよく、体にフィットします。"
+   },
+   {
+    "zh": "不卷边、不容易脱散，好缝。",
+    "en": "Does not curl or run easily, so it is easy to sew.",
+    "ja": "端が丸まらずほつれにくいので、縫いやすいです。"
+   },
+   {
+    "zh": "做领口袖口下摆，收口好看。",
+    "en": "Neat as collars, cuffs and hems.",
+    "ja": "衿、袖口、裾に使うときれいに締まります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "纵向会缩，洗后变短变宽。",
+    "en": "Shrinks lengthwise and gets shorter and wider after washing.",
+    "ja": "たてに縮み、洗うと短く幅広になりやすいです。"
+   },
+   {
+    "zh": "领口罗纹用久会松，失去回弹。",
+    "en": "Collar rib can lose recovery and go slack over time.",
+    "ja": "衿のリブは使ううちに伸びて戻らなくなることがあります。"
+   },
+   {
+    "zh": "和大身布颜色不同缸，容易有色差。",
+    "en": "Dyed separately from the body fabric, so shade mismatch is common.",
+    "ja": "身頃と別に染めるので、色差が出やすいです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下洗，平铺晾干，别挂着晾领口。",
+   "en": "Wash below 30 degrees and dry flat; do not hang by the collar.",
+   "ja": "30℃以下で洗い、平干しにし、衿で吊るさないようにします。"
+  },
+  "uses": {
+   "zh": "紧身 T 恤、背心、打底、领口袖口下摆、卫衣罗纹、袜口。",
+   "en": "Fitted tees, tank tops, base layers, collars, cuffs and hems, sweatshirt trims and sock tops.",
+   "ja": "フィット T シャツ、タンクトップ、インナー、衿・袖口・裾、スウェットのリブ、靴下の口ゴム。"
+  },
+  "factory": {
+   "zh": "罗纹领口的长度要按领圈尺寸缩短（常为领圈的 85–90%，按回弹调整），缝好后套头测试能不能顺利穿过头。罗纹要和大身同缸染或打色对色，批量前做色差对比。缝罗纹用差动送布，避免拉长起波浪。",
+   "en": "Cut neck rib shorter than the neckline, often 85 to 90 percent of it depending on recovery, and test that the finished collar passes over a head. Dye the rib with the body or lab-dip to match, and check shade before bulk. Use differential feed when attaching rib to avoid stretching and waves.",
+   "ja": "衿リブは衿ぐり寸法より短く（回復力により衿ぐりの 85〜90%程度）裁ち、縫製後に頭が通るか確認します。リブは身頃と同じ染めロットにするかビーカーで色を合わせ、量産前に色差を確認します。差動送りで縫い、伸びや波打ちを防ぎます。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "幅宽 >30cm 的罗纹布在 6006，含氨纶 ≥5% 在 6004；幅宽 ≤30cm 的罗纹条（领条、袖口）在 6003，含弹性纱 ≥5% 在 6002。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Rib fabric wider than 30 cm is 6006, or 6004 with 5 percent or more spandex. Rib trims 30 cm or narrower are 6003, or 6002 with 5 percent or more elastomeric yarn. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "幅 30cm 超のリブは 6006、ポリウレタン 5%以上は 6004。幅 30cm 以下のリブ（衿・袖口用）は 6003、弾性糸 5%以上は 6002 です。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、印度、土耳其、越南（多以成衣形式出口）。",
+    "en": "China, Bangladesh, India, Turkey and Vietnam, mostly as finished garments.",
+    "ja": "中国、バングラデシュ、インド、トルコ、ベトナム（多くは製品で輸出）。"
+   },
+   "importers": {
+    "zh": "欧美日；成衣加工国进口罗纹辅料。",
+    "en": "The US, Europe and Japan; garment-making countries import rib trims.",
+    "ja": "欧米と日本。縫製国は付属のリブを輸入します。"
+   },
+   "how": {
+    "zh": "罗纹领袖口常由大身布厂配套织；单独采购找针织辅料厂，按条数或公斤报价。出口要求跟大身一样（OEKO-TEX、GOTS 需整件链条认证）。",
+    "en": "Body-fabric mills usually knit matching rib; for separate purchase use knit-trim suppliers, quoted per piece or per kilogram. Certifications follow the body fabric (OEKO-TEX; GOTS needs the full chain certified).",
+    "ja": "リブは身頃の工場で一緒に編むことが多く、別に買う場合はニット付属の工場で、本数かキロ単位の見積もりです。認証は身頃と同じ（OEKO-TEX、GOTS は全工程の認証が必要）です。"
+   },
+   "japan": {
+    "zh": "日本把 1×1 罗纹叫「フライス」（常做内衣、紧身 T），2×1、2×2 叫「テレコ」，领口袖口用的叫「リブ」。日本客户会检查「リブの伸び」（洗后是否松）、「首回りの寸法」和身布与リブの色差。",
+    "en": "In Japan, 1x1 rib is fraise (used for underwear and fitted tees), 2x1 and 2x2 are tereko, and trims are called rib. Buyers check rib recovery after washing, neck measurements and shade difference between body and rib.",
+    "ja": "日本では 1×1 をフライス（肌着やフィット T に多い）、2×1・2×2 をテレコ、衿や袖口用をリブと呼びます。洗濯後のリブの伸び、首回り寸法、身頃とリブの色差がチェックされます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Please use a 2 by 1 tereko rib for the body.",
+    "ja": "身頃は 2×1 のテレコでお願いします。",
+    "zh": "大身请用 2×1 的罗纹。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The neck rib is a little lighter than the body, so we will redye it.",
+    "ja": "衿リブが身頃より少し薄いので、染め直します。",
+    "zh": "领口罗纹比大身浅一点，我们回染。"
+   }
+  ],
+  "pair": [
+   "single-jersey",
+   "interlock",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Ribbing (knitting)",
+    "url": "https://en.wikipedia.org/wiki/Ribbing_%28knitting%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "interlock",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "双面布（棉毛布）",
+   "en": "Interlock",
+   "ja": "スムース"
+  },
+  "read": {
+   "zh": "shuāng miàn bù / mián máo bù",
+   "en": "/ˈɪn.tər.lɒk/",
+   "ja": "すむーす"
+  },
+  "aka": {
+   "zh": "棉毛布、双罗纹、安全布（台湾叫法）",
+   "en": "Double rib, interlock jersey.",
+   "ja": "両面編み、インターロック。"
+  },
+  "one": {
+   "zh": "两层 1×1 罗纹互相咬合的双面布，正反面都是平整的 V 形线圈。",
+   "en": "Two interlocked 1x1 ribs, so both sides show smooth V-shaped stitches.",
+   "ja": "二枚の 1×1 ゴム編みがかみ合った両面編みで、表裏とも平らな V 字の目です。"
+  },
+  "source": {
+   "zh": "在双面圆机上，针筒针和针盘针对齐排列，分两路编织，两组罗纹的线圈互相填满空隙，所以两面都像汗布的正面。比汗布厚、密、稳定，不卷边。",
+   "en": "On a double-knit machine the cylinder and dial needles are aligned and knit in two feeds, so two rib structures fill each other's gaps and both sides look like the face of jersey. It is thicker, denser and more stable than jersey and does not curl.",
+   "ja": "ダブル丸編み機でシリンダー針とダイヤル針を向かい合わせ、二つの給糸口で編むので、二つのゴム編みが互いのすき間を埋め、両面とも天竺の表のようになります。天竺より厚く密で安定し、端が丸まりません。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东、浙江、江苏针织产区普遍生产。",
+     "en": "Widely made in the Guangdong, Zhejiang and Jiangsu knit regions.",
+     "ja": "広東・浙江・江蘇のニット産地で広く作られています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "童装、打底衫出口。",
+     "en": "Exports kidswear and base layers.",
+     "ja": "子ども服やインナーを輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "供欧洲童装和基础款。",
+     "en": "Supplies European kidswear and basics.",
+     "ja": "欧州の子ども服やベーシック向けに供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山等产地，日本童装和高端 T 恤常用。",
+     "en": "Made in Wakayama and elsewhere; common in Japanese kidswear and premium tees.",
+     "ja": "和歌山などで作られ、日本の子ども服や上質な T シャツによく使われます。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "厚实、柔软、有弹性但比罗纹小，摸起来顺滑。",
+    "en": "Thick, soft and smooth, with some stretch but less than rib.",
+    "ja": "厚くて柔らかく滑らか。伸びはありますがリブより小さいです。"
+   },
+   "look": {
+    "zh": "正反面一模一样，都是细密的竖 V 纹；剪开不卷边。",
+    "en": "Both sides look identical, with fine vertical V stitches; cut edges stay flat.",
+    "ja": "表裏まったく同じで、細かいたての V 字です。裁ち端は丸まりません。"
+   },
+   "other": {
+    "zh": "翻过来看反面也是 V 纹就是双面布（汗布反面是弧线）；从边上只能朝一个方向拆。",
+    "en": "If the back also shows Vs, it is interlock (jersey shows arcs on the back). It unravels only from one end.",
+    "ja": "裏返しても V 字ならスムースです（天竺の裏は弧）。ほどけるのは一方向からだけです。"
+   }
+  },
+  "weave": {
+   "kind": "interlock",
+   "note": {
+    "zh": "双面纬编，两组 1×1 罗纹互锁；常用 18–24G 双面机。",
+    "en": "Double weft knit with two interlocked 1x1 ribs, typically on 18 to 24 gauge machines.",
+    "ja": "二組の 1×1 ゴム編みがかみ合ったダブルのよこ編みで、18〜24G のダブル機が一般的です。"
+   }
+  },
+  "gsm": "180–280",
+  "fibers": {
+   "zh": "精梳棉最多，也有棉氨、涤纶（运动）、莫代尔。",
+   "en": "Mostly combed cotton, also cotton-spandex, polyester for sport, and modal.",
+   "ja": "コーマ綿が最も多く、綿ポリウレタン、スポーツ用ポリエステル、モダールもあります。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 4,
+   "warmth": 3,
+   "stretch": 3,
+   "wrinkle": 3,
+   "pilling": 4,
+   "durable": 4,
+   "shrink": 3,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "两面都光滑，可以两面穿，做工干净。",
+    "en": "Smooth on both sides, reversible and neat inside.",
+    "ja": "両面なめらかで、裏も表のようにきれいです。"
+   },
+   {
+    "zh": "比汗布稳定，不卷边、扭度小。",
+    "en": "More stable than jersey, with no curling and less spirality.",
+    "ja": "天竺より安定し、端が丸まらず斜行も少ないです。"
+   },
+   {
+    "zh": "厚实保暖，有高级感。",
+    "en": "Substantial and warm, feels premium.",
+    "ja": "厚みと暖かさがあり、上質感があります。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "比汗布贵、重，用纱多。",
+    "en": "More expensive and heavier than jersey, using more yarn.",
+    "ja": "天竺より高くて重く、糸を多く使います。"
+   },
+   {
+    "zh": "透气比汗布差一点。",
+    "en": "Slightly less breathable than jersey.",
+    "ja": "通気性は天竺より少し劣ります。"
+   },
+   {
+    "zh": "断纱、漏针时修补难，会出现小洞。",
+    "en": "Dropped stitches are hard to repair and leave small holes.",
+    "ja": "糸切れや目落ちは直しにくく、小さな穴になります。"
+   }
+  ],
+  "care": {
+   "zh": "30–40℃ 洗，平铺晾干，低温熨烫。",
+   "en": "Wash at 30 to 40 degrees, dry flat, iron at low heat.",
+   "ja": "30〜40℃で洗い、平干しして、低温でアイロンします。"
+  },
+  "uses": {
+   "zh": "婴幼儿服、童装、高端 T 恤、Polo、打底、运动裤、半裙。",
+   "en": "Baby and kids clothes, premium tees, polos, base layers, track pants and skirts.",
+   "ja": "ベビー服、子ども服、上質な T シャツ、ポロシャツ、インナー、ジャージパンツ、スカート。"
+  },
+  "factory": {
+   "zh": "婴童服是主要用途，要控制甲醛、pH、色牢度，童装绳带和小部件要符合安全标准。缝制用圆头针；双面布较厚，绷缝下摆要调线迹防止起波浪。开裁前同样要松布。",
+   "en": "Baby and kidswear are the main uses, so control formaldehyde, pH and colour fastness, and make cords and small parts meet child-safety rules. Use ball-point needles; adjust coverstitch hems on this thicker fabric to prevent waves. Relax the fabric before cutting.",
+   "ja": "主な用途はベビー・子ども服なので、ホルムアルデヒド、pH、堅牢度を管理し、ひもや小さな部品は安全基準に合わせます。ボールポイント針を使い、厚みがあるので扁平の裾は波打たないよう調整します。裁断前に放反します。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "幅宽 >30cm 的双面布在 6006（棉 6006.2x）；含氨纶 ≥5% 在 6004。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Interlock wider than 30 cm is 6006 (cotton 6006.2x); with 5 percent or more spandex it is 6004. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "幅 30cm 超のスムースは 6006（綿 6006.2x）、ポリウレタン 5%以上は 6004 です。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、印度、土耳其（多以成衣形式）。",
+    "en": "China, Bangladesh, India and Turkey, mostly as garments.",
+    "ja": "中国、バングラデシュ、インド、トルコ（多くは製品で）。"
+   },
+   "importers": {
+    "zh": "欧美日童装、婴儿服市场。",
+    "en": "Baby and kidswear markets in the US, Europe and Japan.",
+    "ja": "欧米と日本のベビー・子ども服市場です。"
+   },
+   "how": {
+    "zh": "做婴童装要 OEKO-TEX 100 一类（婴儿级），有机棉要 GOTS。出口美国的童装还要 CPSIA（含铅、小部件等）测试和儿童产品证书（CPC）。",
+    "en": "For baby items get OEKO-TEX 100 Product Class I, and GOTS for organic cotton. Kidswear to the US also needs CPSIA testing (lead, small parts) and a Children's Product Certificate.",
+    "ja": "ベビー用は OEKO-TEX 100 の製品クラス I、オーガニックは GOTS が必要です。米国向け子ども服は CPSIA 試験（鉛、小部品など）と CPC 証明書も必要です。"
+   },
+   "japan": {
+    "zh": "日本叫「スムース」，常说「40/-スムース」「30/-スムース」。用于ベビー服时，24 个月以下婴儿用品的甲醛必须按法规几乎检不出；日本客户还会看「pH」和「ピリング」（起球，JIS L 1076）。",
+    "en": "In Japan it is called smooth, as in 40-single or 30-single smooth. For baby clothes, items for children up to 24 months must have practically no detectable formaldehyde by law; buyers also check pH and pilling (JIS L 1076).",
+    "ja": "日本では「スムース」と呼び、「40/-スムース」「30/-スムース」と言います。ベビー服の場合、生後 24 か月以下の乳幼児用品はホルムアルデヒドが法令上ほぼ検出されてはいけません。pH とピリング（JIS L 1076）も確認されます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Is this 40-single smooth suitable for baby clothes?",
+    "ja": "この 40/-スムースはベビー服に使えますか。",
+    "zh": "这个 40 支双面布能做婴儿服吗？"
+   },
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "supplier",
+    "en": "Yes, we have an OEKO-TEX certificate for baby articles.",
+    "ja": "はい、ベビー用の OEKO-TEX 認証を取っています。",
+    "zh": "可以，我们有婴儿级的 OEKO-TEX 证书。"
+   }
+  ],
+  "pair": [
+   "single-jersey",
+   "rib",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jersey (fabric)",
+    "url": "https://en.wikipedia.org/wiki/Jersey_%28fabric%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "french-terry",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "毛圈卫衣布",
+   "en": "French terry",
+   "ja": "裏毛（うらけ）"
+  },
+  "read": {
+   "zh": "máo quān wèi yī bù",
+   "en": "/frɛntʃ ˈtɛr.i/",
+   "ja": "うらけ"
+  },
+  "aka": {
+   "zh": "鱼鳞布、毛圈布、卫衣布（不刷毛）；刷毛后变成「抓绒卫衣布」（见摇粒绒/抓绒）",
+   "en": "Loopback, loop-back terry, sweatshirt terry; once brushed it becomes brushed fleece.",
+   "ja": "裏毛パイル、スウェット。起毛させたものは「裏起毛」です。"
+  },
+  "one": {
+   "zh": "正面像汗布、反面是一个个小毛圈的针织布，卫衣标准面料。",
+   "en": "A knit that looks like jersey on the face and has small loops on the back; the standard sweatshirt fabric.",
+   "ja": "表は天竺、裏に小さなループが並ぶニットで、スウェットの定番生地です。"
+  },
+  "source": {
+   "zh": "在单面圆机上用两根或三根纱：面纱织成平针，毛圈纱按间隔「集圈」挂在背面形成毛圈（两线 / 三线卫衣）。三线卫衣多一根衬纱，更厚更挺。日本的老式「吊り編み機」（吊机）编织很慢、张力小，布特别软、耐洗不变形。",
+   "en": "It is knitted on a single-jersey circular machine with two or three yarns: the face yarn makes plain jersey, and the loop yarn is tucked at intervals to form loops on the back, called two-thread or three-thread fleece. Three-thread has an extra binder yarn, so it is heavier and firmer. Japan's old loopwheel machines knit very slowly with little tension, making an unusually soft fabric that keeps its shape after washing.",
+   "ja": "シングル丸編み機で二本か三本の糸を使い、表糸で天竺を編み、パイル糸を間隔をあけてタックさせて裏にループを作ります（二本取り・三本取り裏毛）。三本取りはつなぎ糸が入るので、厚くハリがあります。日本の吊り編み機はゆっくり低張力で編むので、柔らかく、洗っても型崩れしにくい生地になります。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东佛山、东莞，浙江、江苏都大量生产，卫衣布是针织布大宗品种。",
+     "en": "Produced in large volume in Foshan and Dongguan in Guangdong, and in Zhejiang and Jiangsu.",
+     "ja": "広東の佛山・東莞、浙江、江蘇で大量に作られる、ニットの主力品種です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "卫衣、运动服成衣出口量大。",
+     "en": "Large exports of sweatshirts and activewear.",
+     "ja": "スウェットやスポーツウェアの輸出が多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "巴基斯坦",
+     "en": "Pakistan",
+     "ja": "パキスタン"
+    },
+    "note": {
+     "zh": "棉卫衣布和成衣出口。",
+     "en": "Exports cotton terry fabric and garments.",
+     "ja": "綿の裏毛生地と製品を輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "欧洲品牌就近采购。",
+     "en": "Nearshore source for European brands.",
+     "ja": "欧州ブランドの近場の調達先です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山保留吊り編み机，生产高端吊り編み裏毛。",
+     "en": "Wakayama still runs loopwheel machines for premium loopwheel terry.",
+     "ja": "和歌山では吊り編み機が残り、高級な吊り編み裏毛を作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "正面光滑像 T 恤，反面有颗粒状小毛圈，厚实不起毛。",
+    "en": "Smooth like a tee on the face, with small grainy loops on the back; thick but not fuzzy.",
+    "ja": "表は T シャツのようになめらか、裏は粒状のループで、厚いが毛羽はありません。"
+   },
+   "look": {
+    "zh": "反面一排排小毛圈，像鱼鳞；正面是平针 V 纹。",
+    "en": "Rows of small loops on the back like fish scales; jersey Vs on the face.",
+    "ja": "裏に小さなループが魚のうろこのように並び、表は天竺の V 字です。"
+   },
+   "other": {
+    "zh": "看反面：有毛圈没刷毛 = 毛圈卫衣布；毛圈被刷开成绒 = 抓绒卫衣布。吊り編み的布没有侧缝（圆筒）。",
+    "en": "Look at the back: loops intact means French terry; loops brushed into fluff means brushed fleece. Loopwheel fabric is tubular, so the garment has no side seams.",
+    "ja": "裏を見ます。ループのままなら裏毛、ループを起毛してあれば裏起毛です。吊り編みは筒編みなので、脇線のない服になります。"
+   }
+  },
+  "weave": {
+   "kind": "terry",
+   "note": {
+    "zh": "纬编衬垫毛圈（两线、三线）；也叫毛圈组织，不同于毛巾的经起毛圈。",
+    "en": "Weft-knit plated loop pile (two-thread or three-thread), different from woven towel terry.",
+    "ja": "よこ編みの裏毛（二本取り・三本取り）。タオルのたてパイル織物とは別物です。"
+   }
+  },
+  "gsm": "240–450",
+  "fibers": {
+   "zh": "棉、CVC 棉涤、涤纶；常见面棉底涤（正面棉、毛圈涤）。",
+   "en": "Cotton, CVC and polyester; often cotton on the face with polyester loops.",
+   "ja": "綿、CVC、ポリエステル。表綿・裏ポリエステルの組み合わせも多いです。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 4,
+   "warmth": 4,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 2,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "吸汗、保暖、四季都能穿。",
+    "en": "Absorbs sweat and keeps warm, wearable almost all year.",
+    "ja": "汗を吸い暖かく、ほぼ一年中着られます。"
+   },
+   {
+    "zh": "不刷毛所以不掉毛、比抓绒耐洗。",
+    "en": "Unbrushed, so it does not shed and washes better than brushed fleece.",
+    "ja": "起毛していないので毛が落ちにくく、裏起毛より洗濯に強いです。"
+   },
+   {
+    "zh": "挺括有型，适合印花刺绣。",
+    "en": "Holds its shape and takes prints and embroidery well.",
+    "ja": "ハリがあって形が出て、プリントや刺しゅうに向いています。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "缩水大，尤其纯棉，纵向能缩 5% 以上。",
+    "en": "Shrinks a lot, especially pure cotton, often more than 5 percent lengthwise.",
+    "ja": "特に綿 100%は縮みが大きく、たてに 5%以上縮むこともあります。"
+   },
+   {
+    "zh": "毛圈会被勾出（被首饰、魔术贴挂住）。",
+    "en": "Back loops snag on jewellery and Velcro.",
+    "ja": "裏のループがアクセサリーや面ファスナーに引っかかります。"
+   },
+   {
+    "zh": "重，运费和面料成本高。",
+    "en": "Heavy, raising freight and fabric costs.",
+    "ja": "重く、運賃と生地代が上がります。"
+   }
+  ],
+  "care": {
+   "zh": "反面洗、30℃，平铺晾，不要高温烘干。",
+   "en": "Wash inside out at 30 degrees, dry flat, avoid hot tumble drying.",
+   "ja": "裏返して 30℃で洗い、平干し。高温の乾燥機は避けます。"
+  },
+  "uses": {
+   "zh": "卫衣、连帽衫、运动裤、短裤、童装、家居服。",
+   "en": "Sweatshirts, hoodies, joggers, shorts, kidswear and loungewear.",
+   "ja": "スウェット、パーカー、スウェットパンツ、ショートパンツ、子ども服、ルームウェア。"
+  },
+  "factory": {
+   "zh": "大货前一定做水洗缩率（纵横向）并调纸样；最好要求布厂做预缩定型。罗纹和大身分别染，注意对色。三线卫衣厚，帽子、口袋多层处用粗针（14–16 号）、调绷缝和四线包缝的差动。",
+   "en": "Always test length and width shrinkage before bulk and adjust the pattern; ideally ask the mill to pre-shrink and heat-set. Rib and body are dyed separately, so match shades. Three-thread terry is thick, so use size 14 to 16 needles at hoods and pockets and adjust differential feed on coverstitch and four-thread overlock.",
+   "ja": "量産前に必ずたてよこの洗濯収縮を測って型紙を直し、できれば生地で防縮セットを依頼します。リブと身頃は別染めなので色を合わせます。三本取りは厚いので、フードやポケットの重なりは 14〜16番針を使い、扁平と四本ロックの差動を調整します。"
+  },
+  "hs": {
+   "code": "6001",
+   "note": {
+    "zh": "纬编毛圈布属于 60 章「起绒/毛圈针织物」6001（棉 6001.21，化纤 6001.22）。实务中个别情况会归 6006，按海关裁定为准。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Weft-knit loop terry is classified under 6001 as knitted pile and terry (cotton 6001.21, man-made fibre 6001.22). In practice some is ruled under 6006, so follow customs rulings. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "よこ編みの裏毛は 60類 6001 のパイル・ループ編物（綿 6001.21、化繊 6001.22）です。実務では 6006 とされる例もあるので、税関の判断に従います。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、巴基斯坦、土耳其、越南。",
+    "en": "China, Bangladesh, Pakistan, Turkey and Vietnam.",
+    "ja": "中国、バングラデシュ、パキスタン、トルコ、ベトナム。"
+   },
+   "importers": {
+    "zh": "欧美日是卫衣最大市场，街头、运动、休闲品牌需求大。",
+    "en": "The US, Europe and Japan are the biggest sweatshirt markets, driven by street, sport and casual brands.",
+    "ja": "スウェットの最大市場は欧米と日本で、ストリート、スポーツ、カジュアルブランドの需要が大きいです。"
+   },
+   "how": {
+    "zh": "国内针织布厂按色下单，起订量常按每色几百公斤；面棉底涤的成分要算准（影响 HS 和标签）。出口美国注意 UFLPA；欧洲要 OEKO-TEX 100，再生涤纶要 GRS。",
+    "en": "Order by colour from knit mills, often a few hundred kilograms per colour. Calculate the composition of cotton-face polyester-back fabrics exactly, because it affects HS codes and labels. For the US, check UFLPA; Europe expects OEKO-TEX 100, and recycled polyester needs GRS.",
+    "ja": "ニット工場に色ごとに発注し、最小ロットは一色数百キロが多いです。表綿裏ポリの混率は HS と表示に影響するので正確に計算します。米国向けは UFLPA、欧州は OEKO-TEX 100、再生ポリエステルは GRS です。"
+   },
+   "japan": {
+    "zh": "日本叫「裏毛」，刷毛的叫「裏起毛」。高端客户指定和歌山「吊り編み裏毛」，强调无侧缝、耐洗、手感软。日本客户会问「何本取り」（两线/三线）、「目付」和「洗い縮み」，还会注意领口「Vガゼット」等细节。",
+    "en": "In Japan it is called urake, and the brushed version urakimō. Premium buyers specify Wakayama loopwheel terry for its seamless body, durability and softness. They ask whether it is two- or three-thread, the weight, and wash shrinkage, and they notice details such as the V gusset at the neck.",
+    "ja": "日本では「裏毛」、起毛したものは「裏起毛」と呼びます。高級品は和歌山の吊り編み裏毛を指定し、脇線なし・洗濯に強い・柔らかさを打ち出します。何本取りか、目付、洗い縮みを聞かれ、衿の V ガゼットなどのディテールも見られます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Can you make a three-thread urake at around 350 grams?",
+    "ja": "目付 350 グラム前後の三本取り裏毛はできますか。",
+    "zh": "能做 350 克左右的三线毛圈卫衣布吗？"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The hoodie got six percent shorter after washing.",
+    "ja": "パーカーが洗濯後に丈が六パーセント縮みました。",
+    "zh": "这件连帽衫洗后衣长缩了 6%。"
+   },
+   {
+    "scene": {
+     "zh": "开发",
+     "en": "Development",
+     "ja": "開発"
+    },
+    "who": "buyer",
+    "en": "We want a loopwheel fabric from Wakayama for the premium line.",
+    "ja": "上位ラインには和歌山の吊り編み生地を使いたいです。",
+    "zh": "高端线我们想用和歌山的吊机布。"
+   }
+  ],
+  "pair": [
+   "fleece",
+   "single-jersey",
+   "rib",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Terrycloth",
+    "url": "https://en.wikipedia.org/wiki/Terrycloth"
+   },
+   {
+    "title": "Wikipedia: Sweatshirt",
+    "url": "https://en.wikipedia.org/wiki/Sweatshirt"
+   },
+   {
+    "title": "Wikipedia（日本語）: スウェット",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%B9%E3%82%A6%E3%82%A7%E3%83%83%E3%83%88"
+   },
+   {
+    "title": "Wikipedia（日本語）: カットソー",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AB%E3%83%83%E3%83%88%E3%82%BD%E3%83%BC"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "fleece",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "摇粒绒 / 抓绒",
+   "en": "Fleece (polar fleece, brushed fleece)",
+   "ja": "フリース・裏起毛"
+  },
+  "read": {
+   "zh": "yáo lì róng / zhuā róng",
+   "en": "/fliːs/",
+   "ja": "ふりーす / うらきもう"
+  },
+  "aka": {
+   "zh": "摇粒绒＝两面刷毛再摇粒的涤纶针织布（polar fleece）；抓绒卫衣布＝毛圈卫衣布反面刷毛（brushed fleece）；Polartec 是美国品牌名",
+   "en": "Polar fleece is polyester brushed and sheared on both sides; brushed fleece is French terry brushed on the back. Polartec is a brand name.",
+   "ja": "フリースは両面起毛したポリエステルニット、裏起毛は裏毛の裏側を起毛したものです。ポーラテックはブランド名です。"
+  },
+  "one": {
+   "zh": "把针织布表面的纱刷开成绒，保暖又轻；摇粒绒是涤纶的、两面毛。",
+   "en": "Knit fabric whose yarns are brushed into a soft pile; light and warm. Polar fleece is polyester and fuzzy on both sides.",
+   "ja": "ニットの表面を起毛して毛羽を立てた、軽くて暖かい生地です。フリースはポリエステルで両面起毛です。"
+  },
+  "source": {
+   "zh": "先织成毛圈针织布（多为涤纶），再用起毛机把毛圈刷开、剪毛修平；摇粒绒再经过「摇粒」让表面形成小绒球，两面都处理就是双面摇粒绒。抓绒卫衣布是棉或棉涤毛圈卫衣布，只刷反面。",
+   "en": "A loop-back knit, usually polyester, is first made; a raising machine brushes the loops open and a shearing machine evens them. For polar fleece the surface is then tumbled to form small pills, and doing both sides gives double-sided fleece. Brushed sweatshirt fleece is cotton or poly-cotton terry brushed only on the back.",
+   "ja": "まずポリエステルなどの裏毛を編み、起毛機でループをかき起こし、シャーリングで毛足をそろえます。フリースはさらに表面を玉状にし、両面に加工すれば両面フリースになります。スウェットの裏起毛は綿や綿ポリの裏毛の裏側だけを起毛したものです。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "江苏常熟及周边、浙江是摇粒绒主产区；抓绒卫衣布在广东、浙江。",
+     "en": "Changshu in Jiangsu and nearby areas and Zhejiang lead in polar fleece; brushed sweatshirt fleece is made in Guangdong and Zhejiang.",
+     "ja": "江蘇の常熟周辺と浙江がフリースの中心、裏起毛スウェットは広東と浙江です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "功能性涤纶针织布强，供运动户外品牌。",
+     "en": "Strong in functional polyester knits for sport and outdoor brands.",
+     "ja": "機能性ポリエステルニットが強く、スポーツ・アウトドアブランドに供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国",
+     "en": "USA",
+     "ja": "アメリカ"
+    },
+    "note": {
+     "zh": "摇粒绒的发源地（Malden Mills / Polartec），现在量小、偏高端。",
+     "en": "The birthplace of polar fleece (Malden Mills, Polartec); now small volume and high-end.",
+     "ja": "フリース発祥の地（モールデン・ミルズ、ポーラテック）で、今は少量・高級品です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南、孟加拉",
+     "en": "Vietnam and Bangladesh",
+     "ja": "ベトナム・バングラデシュ"
+    },
+    "note": {
+     "zh": "摇粒绒外套和抓绒卫衣的缝制出口大。",
+     "en": "Large exports of sewn fleece jackets and brushed sweatshirts.",
+     "ja": "フリースジャケットや裏起毛スウェットの縫製・輸出が多いです。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "非常蓬松、轻、暖，摇粒绒摸着有小绒粒；抓绒卫衣布外面光、里面绒。",
+    "en": "Very lofty, light and warm; polar fleece feels like tiny bobbles, brushed sweatshirt fleece is smooth outside and fuzzy inside.",
+    "ja": "ふんわり軽く暖かく、フリースは小さな粒々、裏起毛は外がなめらかで内側がふわふわです。"
+   },
+   "look": {
+    "zh": "表面一层绒，看不清线圈；摇粒绒常两面都是绒粒。",
+    "en": "A pile surface hides the stitches; polar fleece usually has bobbles on both sides.",
+    "ja": "表面が毛羽で覆われ、編み目が見えません。フリースは両面が粒状のことが多いです。"
+   },
+   "other": {
+    "zh": "摇粒绒基本是涤纶：容易起静电，靠近火会熔成硬珠（看成分最准）。抓绒卫衣布扒开绒能看到底下是毛圈结构。",
+    "en": "Polar fleece is almost always polyester: it builds static and melts near flame (check the label to be sure). On brushed sweatshirt fleece, part the pile and you can see the terry loops underneath.",
+    "ja": "フリースはほぼポリエステルで、静電気が起きやすく、火に近づけると溶けて硬い玉になります（組成表示が確実）。裏起毛は毛をかき分けると下にループ構造が見えます。"
+   }
+  },
+  "weave": {
+   "kind": "terry",
+   "note": {
+    "zh": "纬编毛圈布经起毛（刷毛）、剪毛、摇粒整理；可单面或双面。",
+    "en": "Weft-knit loop fabric that is raised, sheared and tumbled; one or both sides.",
+    "ja": "よこ編みのパイル地を起毛、シャーリング、玉加工したもので、片面・両面があります。"
+   }
+  },
+  "gsm": "150–400",
+  "fibers": {
+   "zh": "摇粒绒几乎全是涤纶（常用再生涤纶）；抓绒卫衣布是棉、CVC、涤纶。",
+   "en": "Polar fleece is almost all polyester, often recycled; brushed sweatshirt fleece is cotton, CVC or polyester.",
+   "ja": "フリースはほぼポリエステル（再生も多い）、裏起毛は綿、CVC、ポリエステルです。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 1,
+   "warmth": 5,
+   "stretch": 3,
+   "wrinkle": 5,
+   "pilling": 2,
+   "durable": 3,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "轻、暖、干得快（涤纶）。",
+    "en": "Light, warm and quick-drying (polyester).",
+    "ja": "軽くて暖かく、ポリエステルは乾きが早いです。"
+   },
+   {
+    "zh": "便宜、颜色多，再生涤纶好讲环保故事。",
+    "en": "Cheap, many colours, and recycled polyester supports a sustainability story.",
+    "ja": "安くて色が多く、再生ポリエステルで環境配慮を打ち出せます。"
+   },
+   {
+    "zh": "不皱、好打理。",
+    "en": "Does not wrinkle and is easy care.",
+    "ja": "シワにならず手入れが簡単です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "容易起球、掉毛（劣质摇粒绒尤其）。",
+    "en": "Pills and sheds, especially low-grade fleece.",
+    "ja": "毛玉や毛抜けが起きやすく、安いフリースは特にです。"
+   },
+   {
+    "zh": "静电大、吸灰；不吸湿，闷。",
+    "en": "Static and lint-attracting; does not absorb moisture, so it feels stuffy.",
+    "ja": "静電気が起きてホコリがつきやすく、吸湿しないのでムレます。"
+   },
+   {
+    "zh": "洗涤会脱落微塑料纤维，欧洲关注度高。",
+    "en": "Sheds microplastic fibres in the wash, which Europe is watching closely.",
+    "ja": "洗濯でマイクロプラスチック繊維が出るため、欧州で注目されています。"
+   }
+  ],
+  "care": {
+   "zh": "冷水或 30℃ 洗衣袋洗，不用柔顺剂（会塌），低温或不烘干，不熨烫。",
+   "en": "Wash cold or at 30 degrees in a net, skip fabric softener (it flattens the pile), low or no tumble dry, do not iron.",
+   "ja": "水か 30℃でネットに入れて洗い、柔軟剤は避け（毛がつぶれる）、乾燥機は低温かなし、アイロン不可です。"
+  },
+  "uses": {
+   "zh": "摇粒绒外套、背心、内胆、毯子；抓绒卫衣、连帽衫、运动裤。",
+   "en": "Fleece jackets, vests, liners and blankets; brushed sweatshirts, hoodies and joggers.",
+   "ja": "フリースジャケット、ベスト、ライナー、ブランケット、裏起毛のスウェット、パーカー、パンツ。"
+  },
+  "factory": {
+   "zh": "裁剪时绒毛飞扬，车间要吸尘，裁片边缘刷净；毛向要统一。缝制时绒厚，压脚压力调轻、针距放大，避免压出痕或起皱。防起球要求布厂做抗起球（剪毛 + 定型），大货前测起球等级。不能用高温熨烫或压烫，涤纶会发亮变硬。",
+   "en": "Cutting throws off lint, so extract dust and brush the cut edges; keep the pile direction the same. The pile is thick, so lighten presser pressure and lengthen stitches to avoid marks and puckering. Ask the mill for anti-pill finishing (shearing and heat setting) and test the pilling grade before bulk. Never press hot; polyester turns shiny and hard.",
+   "ja": "裁断時に毛羽が舞うので集じんし、裁ち端の毛を払います。毛並みの向きをそろえます。毛足が厚いので押さえ圧を下げ、運針を粗めにしてアタリやシワを防ぎます。抗ピル加工（シャーリング＋セット）を生地屋に依頼し、量産前にピリング等級を測ります。高温プレスはポリエステルがテカって硬くなるので禁止です。"
+  },
+  "hs": {
+   "code": "6001",
+   "note": {
+    "zh": "摇粒绒、抓绒这类针织起绒布一般归 6001（化纤多在 6001.92，棉在 6001.91）；也有被裁定为 6006 的情况（如只是轻刷毛的布），按海关裁定为准。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Knitted pile fabrics such as polar fleece and brushed fleece generally fall under 6001 (man-made fibre usually 6001.92, cotton 6001.91); lightly brushed fabrics have sometimes been ruled under 6006, so follow customs rulings. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "フリースや裏起毛などのパイル編物は通常 6001（化繊は 6001.92、綿は 6001.91）です。軽い起毛だけのものは 6006 とされた例もあるので、税関の判断に従います。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国占大头，其次台湾、越南、孟加拉。",
+    "en": "China dominates, followed by Taiwan, Vietnam and Bangladesh.",
+    "ja": "中国が大半で、台湾、ベトナム、バングラデシュが続きます。"
+   },
+   "importers": {
+    "zh": "欧美日的户外、休闲、快时尚品牌；寒冷地区需求大。",
+    "en": "Outdoor, casual and fast-fashion brands in the US, Europe and Japan; strong demand in cold regions.",
+    "ja": "欧米と日本のアウトドア、カジュアル、ファストファッションブランド。寒冷地で需要が大きいです。"
+   },
+   "how": {
+    "zh": "常熟一带摇粒绒现货多、起订量低；再生涤纶摇粒绒要 GRS 和每批 TC。欧洲客户越来越关注微纤维脱落测试；童装要注意绒毛和可燃性测试（美国 16 CFR 1610）。",
+    "en": "Changshu has plenty of stock fleece with low minimums. Recycled polyester fleece needs GRS and a transaction certificate per shipment. European buyers increasingly ask about microfibre shedding tests; for kidswear watch flammability testing (US 16 CFR 1610).",
+    "ja": "常熟周辺は在庫が多く最小ロットも小さいです。再生ポリエステルは GRS と出荷ごとの TC が必要です。欧州はマイクロファイバー脱落試験への関心が高まり、子ども服は可燃性試験（米国 16 CFR 1610）に注意します。"
+   },
+   "japan": {
+    "zh": "日本把摇粒绒叫「フリース」，抓绒卫衣叫「裏起毛」。日本 SPA 品牌（像做基础款的大品牌）大量用フリース，客户会看「ピリング」等级（JIS L 1076）、「静電気」（常要求制电加工）和「毛羽落ち」。",
+    "en": "In Japan, polar fleece is called fleece and brushed sweatshirt fleece is urakimō. Large Japanese SPA basics brands use a lot of fleece; buyers check pilling grade (JIS L 1076), static (often asking for antistatic finishing) and shedding.",
+    "ja": "日本では摇粒绒を「フリース」、抓绒スウェットを「裏起毛」と呼びます。ベーシック中心の大手 SPA がフリースを多く使い、ピリング等級（JIS L 1076）、静電気（制電加工を求められることが多い）、毛羽落ちが見られます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "We need an anti-pill fleece made from recycled polyester with GRS.",
+    "ja": "GRS 認証の再生ポリエステルで、抗ピルのフリースが必要です。",
+    "zh": "我们要 GRS 认证再生涤纶的抗起球摇粒绒。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The pilling test is grade three, but the customer needs grade four.",
+    "ja": "ピリング試験は 3 級ですが、お客様は 4 級を求めています。",
+    "zh": "起球测试是 3 级，客户要 4 级。"
+   }
+  ],
+  "pair": [
+   "french-terry",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Polar fleece",
+    "url": "https://en.wikipedia.org/wiki/Polar_fleece"
+   },
+   {
+    "title": "Wikipedia（日本語）: フリース",
+    "url": "https://ja.wikipedia.org/wiki/%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B9"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "pique",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "珠地",
+   "en": "Piqué (knit pique)",
+   "ja": "鹿の子（かのこ）"
+  },
+  "read": {
+   "zh": "zhū dì",
+   "en": "/ˈpiː.keɪ/",
+   "ja": "かのこ"
+  },
+  "aka": {
+   "zh": "珠地网眼、单珠地、双珠地；Polo 衫布；梭织的凸纹「piqué」是另一种布",
+   "en": "Lacoste pique, polo pique, single and double pique. Woven piqué is a different fabric.",
+   "ja": "鹿の子編み。表鹿の子・裏鹿の子、ポロシャツ地。織物のピケは別物です。"
+  },
+  "one": {
+   "zh": "在平针里加集圈形成蜂窝状小凹凸的单面针织布，Polo 衫标配。",
+   "en": "A single knit with tuck stitches that create a small honeycomb texture; the classic polo shirt fabric.",
+   "ja": "天竺にタック編みを入れて小さな凹凸（ハチの巣状）を出した片面ニットで、ポロシャツの定番です。"
+  },
+  "source": {
+   "zh": "在单面圆机上，部分针在某些路数只「集圈」不脱圈，线圈被拉长堆在一起，形成小网眼和颗粒感。4 路一循环的叫单珠地，6 路或 8 路的叫双珠地（更厚、颗粒更明显）。",
+   "en": "On a single-jersey machine, some needles tuck instead of knitting on certain feeds, so the loops stretch and gather to form small cells and a grainy texture. A four-feed repeat is single pique; a six- or eight-feed repeat is double pique, which is thicker and more textured.",
+   "ja": "シングル丸編み機で、ある給糸口だけ一部の針がタックし（ループを落とさない）、ループが引き伸ばされて集まり、小さなくぼみと粒感が出ます。四口一循環が鹿の子（単）、六口・八口がダブル鹿の子で、厚く凹凸がはっきりします。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东、浙江、江苏针织产区，Polo 衫和工作服大量生产。",
+     "en": "Knit regions in Guangdong, Zhejiang and Jiangsu make large volumes of polo and uniform fabric.",
+     "ja": "広東、浙江、江蘇のニット産地でポロシャツやユニフォーム用を大量に作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉",
+     "en": "Bangladesh",
+     "ja": "バングラデシュ"
+    },
+    "note": {
+     "zh": "Polo 衫成衣出口大国。",
+     "en": "A major exporter of polo shirts.",
+     "ja": "ポロシャツの輸出大国です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "秘鲁",
+     "en": "Peru",
+     "ja": "ペルー"
+    },
+    "note": {
+     "zh": "用比马棉做高端 Polo 布和成衣。",
+     "en": "Makes premium polo fabric and garments from Pima cotton.",
+     "ja": "ピマ綿で高級ポロ生地と製品を作っています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "供欧洲品牌。",
+     "en": "Supplies European brands.",
+     "ja": "欧州ブランドに供給しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山等产地有高品质鹿の子。",
+     "en": "Wakayama and other regions make high-quality kanoko.",
+     "ja": "和歌山などで高品質な鹿の子を作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "有颗粒感、比汗布硬挺、透气，摸起来不贴皮肤。",
+    "en": "Grainy, firmer than jersey and breathable; it does not cling to the skin.",
+    "ja": "粒感があり天竺よりハリがあり、通気性がよく、肌に張りつきません。"
+   },
+   "look": {
+    "zh": "正面（或反面）是一格一格的蜂窝/菱形小凹坑；另一面接近平针。",
+    "en": "One side shows a grid of small honeycomb or diamond dimples; the other side is close to plain jersey.",
+    "ja": "片面に小さなハチの巣・ひし形のくぼみが並び、反対面は天竺に近いです。"
+   },
+   "other": {
+    "zh": "数一个花纹循环里有几路（4 路单珠地、更多路是双珠地）；日本区分「表鹿の子」「裏鹿の子」，即用哪一面当正面。",
+    "en": "Count the feeds in one repeat: four for single pique, more for double. Japan distinguishes omote-kanoko and ura-kanoko depending on which side is used as the face.",
+    "ja": "一循環の口数を数えます（四口が単、多いとダブル）。どちらの面を表に使うかで「表鹿の子」「裏鹿の子」と呼び分けます。"
+   }
+  },
+  "weave": {
+   "kind": "pique",
+   "note": {
+    "zh": "单面纬编 + 集圈：单珠地（4 路）、双珠地（6–8 路）。",
+    "en": "Single weft knit with tuck stitches: single pique (four feeds), double pique (six to eight feeds).",
+    "ja": "片面よこ編み＋タック：単鹿の子（四口）、ダブル鹿の子（六〜八口）。"
+   }
+  },
+  "gsm": "180–260",
+  "fibers": {
+   "zh": "棉、CVC、涤纶（速干运动 Polo）、棉氨。",
+   "en": "Cotton, CVC, polyester for quick-dry sport polos, and cotton-spandex.",
+   "ja": "綿、CVC、ポリエステル（吸汗速乾ポロ）、綿ポリウレタン。"
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 4,
+   "warmth": 2,
+   "stretch": 3,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 3,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "透气不贴身，夏天穿舒服。",
+    "en": "Breathable and does not cling, comfortable in summer.",
+    "ja": "通気性がよく肌に張りつかず、夏に快適です。"
+   },
+   {
+    "zh": "比汗布挺括，领子、门襟有型。",
+    "en": "Firmer than jersey, so collars and plackets keep their shape.",
+    "ja": "天竺よりハリがあり、衿や前立てがきれいに出ます。"
+   },
+   {
+    "zh": "颗粒纹能遮小瑕疵，不显皱。",
+    "en": "The texture hides small flaws and wrinkles.",
+    "ja": "凹凸があるので小さなキズやシワが目立ちません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "缩水、变形（尤其纯棉），宽度方向变化大。",
+    "en": "Shrinks and distorts, especially pure cotton, with large width changes.",
+    "ja": "特に綿 100%は縮みや型崩れがあり、幅方向の変化が大きいです。"
+   },
+   {
+    "zh": "集圈处容易勾丝、出洞。",
+    "en": "Tuck areas snag and can develop holes.",
+    "ja": "タック部分は引っかけや穴あきが起きやすいです。"
+   },
+   {
+    "zh": "印花效果不如汗布细。",
+    "en": "Prints less crisply than jersey.",
+    "ja": "プリントは天竺ほどシャープに出ません。"
+   }
+  ],
+  "care": {
+   "zh": "30–40℃ 反面洗，平铺晾，领子整理好再晾。",
+   "en": "Wash inside out at 30 to 40 degrees, dry flat and shape the collar first.",
+   "ja": "裏返して 30〜40℃で洗い、衿を整えて平干しします。"
+  },
+  "uses": {
+   "zh": "Polo 衫、校服、工作服、运动 T、童装。",
+   "en": "Polo shirts, school and work uniforms, sport tees and kidswear.",
+   "ja": "ポロシャツ、スクール・ユニフォーム、作業服、スポーツ T シャツ、子ども服。"
+  },
+  "factory": {
+   "zh": "Polo 衫的横机领（罗纹领）要和大身对色，常有色差；领和袖口尺寸按回弹核对。门襟要贴衬，衬的缩率要和大身匹配，否则洗后门襟起皱。缩率测试看横向，必要时要求布厂定型控制门幅。",
+   "en": "Flat-knit collars on polos must match the body shade, which is a common problem, and their size should be checked against recovery. Interface the placket with a fusible whose shrinkage matches the body, or it will pucker after washing. Check width shrinkage and ask the mill to heat-set to control width if needed.",
+   "ja": "ポロの横編み衿は身頃と色差が出やすいので色合わせし、寸法は回復力を見て確認します。前立てには芯を貼りますが、芯の収縮率が身頃と合わないと洗濯後にシワが出ます。幅方向の収縮を確認し、必要なら生地でセットして幅を管理します。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "幅宽 >30cm 的珠地布在 6006（棉 6006.2x，涤纶 6006.3x）；含氨纶 ≥5% 在 6004。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Pique wider than 30 cm is 6006 (cotton 6006.2x, polyester 6006.3x); with 5 percent or more spandex it is 6004. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "幅 30cm 超の鹿の子は 6006（綿 6006.2x、ポリエステル 6006.3x）、ポリウレタン 5%以上は 6004 です。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、越南、秘鲁、土耳其。",
+    "en": "China, Bangladesh, Vietnam, Peru and Turkey.",
+    "ja": "中国、バングラデシュ、ベトナム、ペルー、トルコ。"
+   },
+   "importers": {
+    "zh": "欧美日：Polo 衫、校服、企业制服、高尔夫服装。",
+    "en": "The US, Europe and Japan, for polos, school and corporate uniforms, and golf wear.",
+    "ja": "欧米と日本：ポロシャツ、学校・企業ユニフォーム、ゴルフウェア。"
+   },
+   "how": {
+    "zh": "制服订单量大、复单多，常要做耐洗（50 次洗涤）和色牢度报告；运动 Polo 要吸湿速干测试。认证同汗布（OEKO-TEX、GOTS、GRS）。",
+    "en": "Uniform orders are large and repeat often, and usually need durability after many washes and colour fastness reports; sport polos need moisture-wicking tests. Certifications are the same as for jersey (OEKO-TEX, GOTS, GRS).",
+    "ja": "ユニフォームは数量が多くリピートも多いので、多回数洗濯の耐久性と堅牢度の報告が求められます。スポーツポロは吸汗速乾試験が必要です。認証は天竺と同じ（OEKO-TEX、GOTS、GRS）です。"
+   },
+   "japan": {
+    "zh": "日本叫「鹿の子」，有「表鹿の子」「裏鹿の子」「ダブル鹿の子」。日本的学校体育服、企业制服、高尔夫品牌需求大，客户看「スナッグ」「洗濯収縮」「衿の反り返り」（洗后领尖翘）。",
+    "en": "In Japan it is kanoko, with omote, ura and double kanoko. Demand comes from school PE wear, corporate uniforms and golf brands; buyers check snagging, wash shrinkage and collar curling after washing.",
+    "ja": "日本では「鹿の子」と呼び、表鹿の子、裏鹿の子、ダブル鹿の子があります。学校の体操服、企業ユニフォーム、ゴルフブランドで需要が大きく、スナッグ、洗濯収縮、衿の反り返りを見られます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Please use the textured side of the kanoko as the face.",
+    "ja": "鹿の子は凹凸のある面を表にしてください。",
+    "zh": "珠地请用有颗粒的那面做正面。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The collar tips curl up after washing.",
+    "ja": "洗濯後に衿先が反り返ります。",
+    "zh": "洗完以后领尖翘起来了。"
+   }
+  ],
+  "pair": [
+   "single-jersey",
+   "rib",
+   "cotton",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Piqué (weaving)",
+    "url": "https://en.wikipedia.org/wiki/Piqu%C3%A9_%28weaving%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "waffle",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "华夫格",
+   "en": "Waffle knit",
+   "ja": "ワッフル"
+  },
+  "read": {
+   "zh": "huá fū gé",
+   "en": "/ˈwɒf.əl nɪt/",
+   "ja": "わっふる"
+  },
+  "aka": {
+   "zh": "蜂巢格、热能布（thermal）；梭织也有华夫格（蜂巢组织，多做毛巾、浴袍）",
+   "en": "Thermal knit, honeycomb; there is also a woven waffle (honeycomb weave) used for towels and robes.",
+   "ja": "サーマル、ハニカム。織物のワッフル（蜂巣織り）はタオルやバスローブ用です。"
+  },
+  "one": {
+   "zh": "表面有一个个方格凹坑的针织布，像华夫饼，保暖透气。",
+   "en": "A knit with a grid of square pockets like a waffle; warm yet breathable.",
+   "ja": "ワッフルのような四角いくぼみが並ぶニットで、暖かく通気性もあります。"
+  },
+  "source": {
+   "zh": "在圆机上用集圈和浮线的组合，让线圈在某些位置堆起、某些位置凹下，形成立体方格。方格里能存住空气，所以保暖。常见是 1×1 或 2×2 的小格，也可以做大格。",
+   "en": "On a circular machine, a combination of tuck and float stitches makes loops pile up in some places and sink in others, building a three-dimensional grid. Air trapped in the cells provides warmth. Small 1x1 or 2x2 cells are common, but larger cells are possible.",
+   "ja": "丸編み機でタックと浮きを組み合わせ、ループを盛り上げる所とくぼませる所を作って、立体的な格子にします。くぼみに空気をためるので暖かいです。小さな格子が一般的ですが、大きな格子もできます。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "广东、浙江、江苏针织产区普遍生产。",
+     "en": "Widely made in the Guangdong, Zhejiang and Jiangsu knit regions.",
+     "ja": "広東・浙江・江蘇のニット産地で広く作られています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "孟加拉、越南",
+     "en": "Bangladesh and Vietnam",
+     "ja": "バングラデシュ・ベトナム"
+    },
+    "note": {
+     "zh": "华夫格长袖、家居服成衣出口。",
+     "en": "Export waffle long-sleeve tees and loungewear.",
+     "ja": "ワッフルのロンTやルームウェアを輸出しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "美国",
+     "en": "USA",
+     "ja": "アメリカ"
+    },
+    "note": {
+     "zh": "传统 thermal 内衣的发源市场。",
+     "en": "The traditional home market for thermal underwear.",
+     "ja": "サーマル肌着の伝統的な市場です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "和歌山等丸编产地做高品质ワッフル。",
+     "en": "Circular-knit regions such as Wakayama make quality waffle knits.",
+     "ja": "和歌山などの丸編み産地で高品質なワッフルを作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "厚、蓬松、有立体颗粒，横向弹性好。",
+    "en": "Thick, lofty and textured with good crosswise stretch.",
+    "ja": "厚くふっくらして立体感があり、よこによく伸びます。"
+   },
+   "look": {
+    "zh": "一格一格的方形凹坑，像华夫饼；反面格子较浅。",
+    "en": "Square pockets like a waffle; the back shows a fainter grid.",
+    "ja": "ワッフルのような四角いくぼみが並び、裏は格子が浅いです。"
+   },
+   "other": {
+    "zh": "和珠地区分：华夫格是规整的方格且更立体，珠地是细小的蜂窝。",
+    "en": "Unlike pique's tiny honeycomb, waffle has larger, regular, deeper squares.",
+    "ja": "鹿の子の細かいハチの巣と違い、ワッフルは大きくて規則的な深い四角です。"
+   }
+  },
+  "weave": {
+   "kind": "other",
+   "note": {
+    "zh": "集圈 + 浮线组合的纬编（单面或双面）；梭织华夫格是另一种蜂巢组织。",
+    "en": "A weft knit combining tuck and float stitches, single or double; woven waffle is a separate honeycomb weave.",
+    "ja": "タックと浮きを組み合わせたよこ編み（片面・両面）。織物のワッフルは別の蜂巣組織です。"
+   }
+  },
+  "gsm": "180–300",
+  "fibers": {
+   "zh": "棉、棉涤、粘胶，常加少量氨纶。",
+   "en": "Cotton, poly-cotton and viscose, often with a little spandex.",
+   "ja": "綿、綿ポリ、レーヨン。少量のポリウレタン入りも多いです。"
+  },
+  "score": {
+   "breath": 4,
+   "moisture": 4,
+   "warmth": 4,
+   "stretch": 4,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 3,
+   "shrink": 2,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "保暖又透气，适合秋冬打底和春秋单穿。",
+    "en": "Warm yet breathable, good for layering in winter and alone in spring and autumn.",
+    "ja": "暖かく通気性もあり、秋冬のインナーにも春秋の一枚着にもなります。"
+   },
+   {
+    "zh": "纹理有设计感，素色也不单调。",
+    "en": "The texture adds interest even in plain colours.",
+    "ja": "表情があるので無地でも単調になりません。"
+   },
+   {
+    "zh": "不显皱。",
+    "en": "Wrinkles do not show.",
+    "ja": "シワが目立ちません。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "缩水大，洗后格子变形、尺寸变化大。",
+    "en": "Shrinks a lot, and the grid and size change after washing.",
+    "ja": "縮みが大きく、洗濯後に格子や寸法が変わります。"
+   },
+   {
+    "zh": "浮线容易勾丝。",
+    "en": "Floats snag easily.",
+    "ja": "浮き糸が引っかかりやすいです。"
+   },
+   {
+    "zh": "蓬松，缝制时不易控制尺寸。",
+    "en": "The loft makes it hard to control measurements in sewing.",
+    "ja": "ふくらみがあるので、縫製で寸法を管理しにくいです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 以下反面洗，平铺晾干，避免高温烘干。",
+   "en": "Wash inside out below 30 degrees, dry flat, avoid hot tumble drying.",
+   "ja": "裏返して 30℃以下で洗い、平干しし、高温の乾燥機は避けます。"
+  },
+  "uses": {
+   "zh": "长袖 T、打底衫、家居服、睡衣、亨利领衫。",
+   "en": "Long-sleeve tees, base layers, loungewear, pyjamas and henleys.",
+   "ja": "ロンT、インナー、ルームウェア、パジャマ、ヘンリーネック。"
+  },
+  "factory": {
+   "zh": "缩率大且不稳定，大货前做 3 次洗涤的缩率测试再定纸样。缝制时用差动送布，防止拉伸变形；裁片放置后再缝（松布），避免缝后回缩。勾丝问题要在包装前全检。",
+   "en": "Shrinkage is high and unstable, so set the pattern after a three-wash shrinkage test. Use differential feed to avoid stretching, and let cut pieces relax before sewing so they do not shrink afterwards. Inspect every piece for snags before packing.",
+   "ja": "収縮が大きく不安定なので、三回洗いの収縮試験をしてから型紙を決めます。差動送りで伸びを防ぎ、裁ちパーツを寝かせてから縫って縫製後の縮みを防ぎます。包装前にスナッグを全数検品します。"
+  },
+  "hs": {
+   "code": "6006",
+   "note": {
+    "zh": "幅宽 >30cm 的华夫格针织布在 6006；含氨纶 ≥5% 在 6004。梭织华夫格按纤维归 52、55 等章。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Waffle knit wider than 30 cm is 6006, or 6004 with 5 percent or more spandex. Woven waffle is classified by fibre in Chapter 52, 55 and so on. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "幅 30cm 超のワッフルニットは 6006、ポリウレタン 5%以上は 6004。織物のワッフルは繊維により 52類・55類などです。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、孟加拉、越南、印度。",
+    "en": "China, Bangladesh, Vietnam and India.",
+    "ja": "中国、バングラデシュ、ベトナム、インド。"
+   },
+   "importers": {
+    "zh": "欧美日的休闲、家居服品牌；秋冬季节需求高。",
+    "en": "Casual and loungewear brands in the US, Europe and Japan, with demand peaking in autumn and winter.",
+    "ja": "欧米と日本のカジュアル、ルームウェアブランドで、秋冬に需要が高まります。"
+   },
+   "how": {
+    "zh": "跟普通针织布一样找圆机厂，按色起订；认证要求同汗布。",
+    "en": "Source from circular-knit mills by colour; certifications are the same as for jersey.",
+    "ja": "一般のニットと同じく丸編み工場に色ごとに発注し、認証は天竺と同じです。"
+   },
+   "japan": {
+    "zh": "日本叫「ワッフル」或「サーマル」，常用在秋冬的ロンT和ルームウェア。日本客户会问「凹凸の大きさ」（格子大小）、「洗濯収縮」和「スナッグ」。",
+    "en": "In Japan it is called waffle or thermal, used for autumn-winter long-sleeve tees and loungewear. Buyers ask about cell size, wash shrinkage and snagging.",
+    "ja": "日本では「ワッフル」「サーマル」と呼び、秋冬のロンTやルームウェアに使われます。凹凸の大きさ、洗濯収縮、スナッグを聞かれます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Can you make the waffle cells a little bigger?",
+    "ja": "ワッフルの凹凸をもう少し大きくできますか。",
+    "zh": "华夫格的格子能做大一点吗？"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We will set the pattern after three test washes.",
+    "ja": "三回洗いの試験をしてから型紙を決めます。",
+    "zh": "我们洗三次测完缩率再定纸样。"
+   }
+  ],
+  "pair": [
+   "pique",
+   "single-jersey",
+   "cotton"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Waffle fabric",
+    "url": "https://en.wikipedia.org/wiki/Waffle_fabric"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "ponte",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "罗马布",
+   "en": "Ponte (Ponte di Roma)",
+   "ja": "ポンチ（ポンチローマ）"
+  },
+  "read": {
+   "zh": "luó mǎ bù",
+   "en": "/ˈpɒn.teɪ/",
+   "ja": "ぽんち"
+  },
+  "aka": {
+   "zh": "潘地（ponte 音译）、四面弹罗马布、双面针织布（double knit）的一种",
+   "en": "Ponte di Roma, a type of double knit.",
+   "ja": "ポンチローマ、ダブルニットの一種です。"
+  },
+  "one": {
+   "zh": "厚实挺括、两面平整的双面针织布，有弹又有型，适合做裤子、外套。",
+   "en": "A thick, stable double knit with smooth faces that stretches yet holds its shape; good for trousers and jackets.",
+   "ja": "厚くてハリがあり、両面が平らなダブルニット。伸びるのに形が崩れにくく、パンツやジャケットに向いています。"
+  },
+  "source": {
+   "zh": "在双面圆机上用 4 路一循环的变化双罗纹组织编织，正面平整、反面有细小横纹。纱多用粘胶/涤纶加氨纶（常见 R/N/SP、T/R/SP）。比双面布更厚、更稳定。",
+   "en": "It is knitted on a double-knit circular machine in a modified interlock with a four-feed repeat, giving a flat face and a back with fine horizontal lines. Yarns are usually rayon or polyester with spandex, such as rayon-nylon-spandex or poly-rayon-spandex. It is thicker and more stable than interlock.",
+   "ja": "ダブル丸編み機で四口一循環の変化両面編みで編み、表は平ら、裏に細いよこ筋が出ます。糸はレーヨンやポリエステルにポリウレタンを加えたもの（R/N/PU、T/R/PU）が多く、スムースより厚く安定しています。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "浙江绍兴柯桥、萧山，江苏，广东是罗马布主产区。",
+     "en": "Keqiao and Xiaoshan in Zhejiang, Jiangsu and Guangdong lead in ponte.",
+     "ja": "浙江の柯橋・蕭山、江蘇、広東がポンチの中心です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "化纤针织布出口，品质稳定。",
+     "en": "Exports synthetic knits with consistent quality.",
+     "ja": "化繊ニットを輸出し、品質が安定しています。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "功能性弹力针织布。",
+     "en": "Functional stretch knits.",
+     "ja": "機能性ストレッチニット。"
+    }
+   },
+   {
+    "country": {
+     "zh": "土耳其",
+     "en": "Turkey",
+     "ja": "トルコ"
+    },
+    "note": {
+     "zh": "供欧洲女装。",
+     "en": "Supplies European womenswear.",
+     "ja": "欧州のレディースに供給しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "厚实、有弹、有身骨，摸起来像薄毛呢但更软。",
+    "en": "Thick, stretchy and with body; feels like light wool cloth but softer.",
+    "ja": "厚く伸びがあり、コシがあります。薄いウール地のようで、もっと柔らかいです。"
+   },
+   "look": {
+    "zh": "正面平整无纹，反面有细小横向条纹；剪开不卷边。",
+    "en": "The face is plain and smooth, the back shows fine horizontal lines; cut edges do not curl.",
+    "ja": "表は平らで無地、裏に細いよこ筋があり、裁ち端は丸まりません。"
+   },
+   "other": {
+    "zh": "四面拉都有弹性（含氨纶）；看成分标签有没有氨纶、粘胶或涤纶比例。",
+    "en": "It stretches in all directions when it contains spandex; check the label for spandex and the rayon or polyester ratio.",
+    "ja": "ポリウレタン入りはたてよこに伸びます。表示でポリウレタンとレーヨン・ポリエステルの比率を確認します。"
+   }
+  },
+  "weave": {
+   "kind": "interlock",
+   "note": {
+    "zh": "变化双罗纹（4 路一循环）；比普通双面布多一层「打底」路，所以更厚更稳。",
+    "en": "Modified interlock with a four-feed repeat; the extra feeds make it thicker and more stable than regular interlock.",
+    "ja": "四口一循環の変化両面編みで、普通のスムースより口数が多く、厚く安定しています。"
+   }
+  },
+  "gsm": "250–380",
+  "fibers": {
+   "zh": "粘胶/尼龙/氨纶（R/N/SP）、涤/粘/氨（T/R/SP）、涤氨；氨纶通常 5% 左右或以上。",
+   "en": "Rayon-nylon-spandex, poly-rayon-spandex or poly-spandex; spandex is usually around 5 percent or more.",
+   "ja": "レーヨン・ナイロン・ポリウレタン、ポリエステル・レーヨン・ポリウレタン、ポリエステル・ポリウレタン。ポリウレタンは 5%前後以上が多いです。"
+  },
+  "score": {
+   "breath": 3,
+   "moisture": 3,
+   "warmth": 3,
+   "stretch": 4,
+   "wrinkle": 5,
+   "pilling": 3,
+   "durable": 4,
+   "shrink": 4,
+   "price": 3
+  },
+  "pros": [
+   {
+    "zh": "有弹力又不变形，穿着舒服显身材。",
+    "en": "Stretchy without bagging out, comfortable and flattering.",
+    "ja": "伸びるのに型崩れしにくく、着心地がよくスタイルよく見えます。"
+   },
+   {
+    "zh": "不皱，出差旅行友好，可机洗。",
+    "en": "Wrinkle-resistant, travel-friendly and machine washable.",
+    "ja": "シワになりにくく、出張や旅行に向き、洗濯機で洗えます。"
+   },
+   {
+    "zh": "能做梭织款式（裤子、西装），工序比梭织简单。",
+    "en": "Can be used for woven-style garments such as trousers and blazers, with simpler sewing.",
+    "ja": "パンツやジャケットなど布帛のようなデザインに使え、縫製も簡単です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "粘胶款会起球（大腿内侧、腋下）。",
+    "en": "Rayon versions pill at the inner thighs and underarms.",
+    "ja": "レーヨン系は内ももや脇に毛玉ができます。"
+   },
+   {
+    "zh": "厚、闷，夏天不合适。",
+    "en": "Thick and warm, not for summer.",
+    "ja": "厚くて暑く、夏には向きません。"
+   },
+   {
+    "zh": "含氨纶，高温会损伤弹性、熨烫起亮。",
+    "en": "The spandex is damaged by high heat, and ironing can leave shine.",
+    "ja": "ポリウレタン入りなので、高温で伸縮性が落ち、アイロンでテカリが出ます。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 洗衣袋洗，平铺晾干，中低温熨反面；不用漂白。",
+   "en": "Wash at 30 degrees in a net, dry flat, iron on the back at low to medium heat; no bleach.",
+   "ja": "30℃でネットに入れて洗い、平干し、裏から中低温でアイロン。漂白剤は使いません。"
+  },
+  "uses": {
+   "zh": "女裤、打底裤、连衣裙、针织西装、半裙、校服裤、通勤服。",
+   "en": "Women's trousers, leggings, dresses, knit blazers, skirts, school trousers and office wear.",
+   "ja": "レディースパンツ、レギンス、ワンピース、ニットジャケット、スカート、制服パンツ、通勤服。"
+  },
+  "factory": {
+   "zh": "含氨纶的布要在布厂充分定型，裁前松布；不然裁片会回缩。缝制用圆头针、弹力线迹（包缝、绷缝或锯齿），裤子受力部位防爆线。起球是头号投诉，大货前测起球（马丁代尔或 ICI 箱式）。",
+   "en": "Fabrics with spandex must be fully heat-set at the mill and relaxed before cutting, or pieces will shrink. Use ball-point needles and stretch stitches (overlock, coverstitch or zigzag), and prevent seam bursting at stress points on trousers. Pilling is the top complaint, so test it before bulk with Martindale or an ICI pilling box.",
+   "ja": "ポリウレタン入りは生地段階でしっかりセットし、裁断前に放反しないとパーツが縮みます。ボールポイント針と伸縮する縫い目（ロック、扁平、千鳥）を使い、パンツの負荷部分は縫い目の破れを防ぎます。毛玉がクレームの第一位なので、量産前にマーチンデールや ICI 形でピリング試験をします。"
+  },
+  "hs": {
+   "code": "6004",
+   "note": {
+    "zh": "罗马布大多含氨纶 ≥5%、幅宽 >30cm，归 6004；氨纶不足 5% 的归 6006。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Most ponte contains 5 percent or more spandex and is wider than 30 cm, so it is 6004; with less than 5 percent spandex it is 6006. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "ポンチは多くがポリウレタン 5%以上・幅 30cm 超なので 6004、5%未満なら 6006 です。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、韩国、台湾、土耳其。",
+    "en": "China, South Korea, Taiwan and Turkey.",
+    "ja": "中国、韓国、台湾、トルコ。"
+   },
+   "importers": {
+    "zh": "欧美日的女装、通勤、校服品牌；越南、孟加拉的成衣厂。",
+    "en": "Womenswear, office-wear and school-uniform brands in the US, Europe and Japan; garment factories in Vietnam and Bangladesh.",
+    "ja": "欧米と日本のレディース、通勤服、制服ブランド、ベトナムやバングラデシュの縫製工場です。"
+   },
+   "how": {
+    "zh": "柯桥、萧山找现货和开发；粘胶类要求 FSC 来源或 LENZING ECOVERO 等品牌纤维时需要证书。欧洲要 OEKO-TEX 100。",
+    "en": "Find stock and development in Keqiao and Xiaoshan. If the buyer specifies responsibly sourced viscose such as FSC-sourced or LENZING ECOVERO, you need the certificates. Europe expects OEKO-TEX 100.",
+    "ja": "柯橋や蕭山で在庫と開発を探します。FSC 由来や LENZING ECOVERO などのレーヨンを指定された場合は証明書が必要です。欧州は OEKO-TEX 100 です。"
+   },
+   "japan": {
+    "zh": "日本叫「ポンチ」「ポンチローマ」，常做「イージーケア」通勤裤和ワンピース。日本客户看「ピリング」（多要求 3–4 级以上）、「ストレッチ性」和「透け」，含氨纶时组成标签写「ポリウレタン」。",
+    "en": "In Japan it is ponchi or ponchi-roma, used for easy-care office trousers and dresses. Buyers check pilling (often grade 3 to 4 or better), stretch and sheerness, and spandex is labelled polyurethane on the composition label.",
+    "ja": "日本では「ポンチ」「ポンチローマ」と呼び、イージーケアの通勤パンツやワンピースに使われます。ピリング（3〜4級以上を求められることが多い）、ストレッチ性、透けを見られ、組成表示ではポリウレタンと書きます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "询价",
+     "en": "Price inquiry",
+     "ja": "見積もり依頼"
+    },
+    "who": "buyer",
+    "en": "Do you have a ponte with less pilling for office trousers?",
+    "ja": "通勤パンツ用に、毛玉になりにくいポンチはありますか。",
+    "zh": "有没有不容易起球、能做通勤裤的罗马布？"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The pilling grade is three to four after testing.",
+    "ja": "試験の結果、ピリングは 3〜4 級でした。",
+    "zh": "测下来起球是 3–4 级。"
+   }
+  ],
+  "pair": [
+   "interlock",
+   "viscose-rayon",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Jersey (fabric)",
+    "url": "https://en.wikipedia.org/wiki/Jersey_%28fabric%29"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "weave"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "mesh",
+  "kind": "structure",
+  "group": "knit",
+  "name": {
+   "zh": "网眼布",
+   "en": "Mesh",
+   "ja": "メッシュ"
+  },
+  "read": {
+   "zh": "wǎng yǎn bù",
+   "en": "/mɛʃ/",
+   "ja": "めっしゅ"
+  },
+  "aka": {
+   "zh": "经编网眼（鸟眼布、蜂窝网、六角网、三明治网布）、纬编网眼；梭织的纱罗（leno）也有网眼效果",
+   "en": "Warp-knit mesh (bird's eye, hexagon, honeycomb, 3D spacer mesh), weft-knit mesh; leno is a woven mesh.",
+   "ja": "たて編みメッシュ（鳥目、ハニカム、六角、ダブルラッセル）、よこ編みメッシュ。織物では絡み織り（レノ）があります。"
+  },
+  "one": {
+   "zh": "线圈或纱线之间留出规则孔洞的针织布，主打透气。",
+   "en": "A knit with regular open holes between loops, made for ventilation.",
+   "ja": "ループや糸の間に規則的な穴をあけたニットで、通気性が売りです。"
+  },
+  "source": {
+   "zh": "运动网眼大多是经编（特里科、拉舍尔机）：一组经纱沿纵向成圈，通过梳栉横移的规律让某些位置不连接，留出孔。纬编网眼在圆机上用集圈、移圈做小孔。三明治网布是双针床经编，两层面布中间用单丝撑起。",
+   "en": "Most sports mesh is warp knit on tricot or raschel machines: a set of warp yarns form loops lengthwise, and the guide-bar lapping leaves certain points unconnected to create holes. Weft-knit mesh uses tuck or transfer stitches on circular machines. Spacer mesh is a double-bar warp knit with two face layers held apart by monofilament.",
+   "ja": "スポーツ用メッシュの多くはたて編み（トリコット機、ラッセル機）で、たて糸がたて方向にループを作り、筬（おさ）の振り方で一部をつながないようにして穴を作ります。よこ編みメッシュは丸編み機でタックや目移しで小さな穴を作ります。ダブルラッセルは二枚の表地の間をモノフィラメントで支えた立体構造です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "福建长乐、晋江，浙江海宁（经编）、广东是经编网布主要集群。",
+     "en": "Changle and Jinjiang in Fujian, Haining in Zhejiang (warp knitting) and Guangdong are the main warp-knit mesh clusters.",
+     "ja": "福建の長楽・晋江、浙江の海寧（たて編み）、広東がたて編みメッシュの主な集積地です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "台湾",
+     "en": "Taiwan",
+     "ja": "台湾"
+    },
+    "note": {
+     "zh": "运动品牌的功能性网布主力供应。",
+     "en": "A key supplier of functional mesh to sports brands.",
+     "ja": "スポーツブランド向け機能性メッシュの主要供給元です。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "化纤经编布。",
+     "en": "Synthetic warp knits.",
+     "ja": "化繊のたて編み生地。"
+    }
+   },
+   {
+    "country": {
+     "zh": "越南",
+     "en": "Vietnam",
+     "ja": "ベトナム"
+    },
+    "note": {
+     "zh": "运动服、鞋的缝制和部分面料生产。",
+     "en": "Sews sportswear and shoes, with some fabric production.",
+     "ja": "スポーツウェアと靴の縫製、一部の生地生産があります。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "北陆和福井有高端经编（如运动、内衣用）。",
+     "en": "Hokuriku and Fukui make premium warp knits for sport and lingerie.",
+     "ja": "北陸・福井でスポーツやインナー用の高級たて編みを作っています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "轻、透气，孔眼明显；经编网偏挺、纬编网偏软。",
+    "en": "Light and airy with visible holes; warp-knit mesh is firmer, weft-knit softer.",
+    "ja": "軽く通気性があり、穴がはっきり見えます。たて編みはハリがあり、よこ編みは柔らかめです。"
+   },
+   "look": {
+    "zh": "对着光看能看到规则的孔洞（圆形、六角、菱形）。",
+    "en": "Held to the light, regular holes show: round, hexagonal or diamond.",
+    "ja": "光に透かすと、丸・六角・ひし形などの規則的な穴が見えます。"
+   },
+   "other": {
+    "zh": "经编网剪开后不容易拆散、不卷边；纬编网能从边上拆出一根纱。纵向、横向分别拉，看弹性差异。",
+    "en": "Warp-knit mesh does not unravel or curl when cut; weft-knit mesh can be unravelled from the edge. Stretch both ways to compare.",
+    "ja": "たて編みは切っても糸がほどけず丸まりません。よこ編みは端から糸を抜けます。たてよこ両方に引いて伸びを比べます。"
+   }
+  },
+  "weave": {
+   "kind": "mesh",
+   "note": {
+    "zh": "经编（特里科 / 拉舍尔）为主，也有纬编网眼；三明治网布是双针床经编。",
+    "en": "Mainly warp knit (tricot or raschel), also weft-knit mesh; spacer mesh is double-needle-bar warp knit.",
+    "ja": "主にたて編み（トリコット・ラッセル）、よこ編みメッシュもあります。ダブルラッセルは二重針床のたて編みです。"
+   }
+  },
+  "gsm": "60–250",
+  "fibers": {
+   "zh": "涤纶最多，其次尼龙（更软更贵）、氨纶混纺。",
+   "en": "Mostly polyester, then nylon (softer, pricier) and spandex blends.",
+   "ja": "ポリエステルが最も多く、ナイロン（柔らかく高価）、ポリウレタン混もあります。"
+  },
+  "score": {
+   "breath": 5,
+   "moisture": 2,
+   "warmth": 1,
+   "stretch": 3,
+   "wrinkle": 5,
+   "pilling": 4,
+   "durable": 3,
+   "shrink": 4,
+   "price": 2
+  },
+  "pros": [
+   {
+    "zh": "非常透气、轻、干得快。",
+    "en": "Very breathable, light and quick-drying.",
+    "ja": "通気性が非常によく、軽くて乾きが早いです。"
+   },
+   {
+    "zh": "不皱、耐洗，价格便宜。",
+    "en": "Wrinkle-free, durable in the wash and inexpensive.",
+    "ja": "シワにならず洗濯に強く、安価です。"
+   },
+   {
+    "zh": "做内衬、拼接位置功能性强。",
+    "en": "Useful as linings and ventilation panels.",
+    "ja": "裏地や切り替えの通気パーツとして機能的です。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "透，单穿需要考虑透视。",
+    "en": "See-through, so consider transparency when worn alone.",
+    "ja": "透けるので、一枚で着る場合は注意が必要です。"
+   },
+   {
+    "zh": "孔洞容易被勾破、扩大。",
+    "en": "Holes can snag and tear larger.",
+    "ja": "穴が引っかかって破れ、広がることがあります。"
+   },
+   {
+    "zh": "涤纶网吸湿差、容易有汗味。",
+    "en": "Polyester mesh absorbs little and can hold odour.",
+    "ja": "ポリエステルは吸湿性が低く、汗のにおいが残りやすいです。"
+   }
+  ],
+  "care": {
+   "zh": "30℃ 洗衣袋洗，避开带钩扣的衣物，不烘或低温烘，不熨烫。",
+   "en": "Wash at 30 degrees in a net, away from garments with hooks; low or no tumble dry; do not iron.",
+   "ja": "30℃でネットに入れ、ホック付きの服と分けて洗います。乾燥機は低温かなし、アイロン不可です。"
+  },
+  "uses": {
+   "zh": "运动服、球衣、背心、外套里网、鞋面、包里衬、内衣。",
+   "en": "Sportswear, team jerseys, vests, jacket linings, shoe uppers, bag linings and lingerie.",
+   "ja": "スポーツウェア、ユニフォーム、ベスト、ジャケットの裏メッシュ、靴のアッパー、バッグの内張り、インナー。"
+  },
+  "factory": {
+   "zh": "网布裁剪滑、易变形，铺布不要拉伸。缝份处孔洞容易脱散，用包缝或绷缝固定，压脚用防勾压脚。印花（球衣号码、Logo）要测附着牢度和升华迁移（深色涤纶易渗色）。",
+   "en": "Mesh slides and distorts in cutting, so do not stretch it when spreading. Holes at seam allowances can fray, so secure with overlock or coverstitch and use a snag-free presser foot. Test print adhesion and dye migration on numbers and logos, as dark polyester tends to bleed.",
+   "ja": "メッシュは裁断時に滑って変形しやすいので、延反で引っ張らないようにします。縫い代の穴がほつれやすいので、ロックや扁平で押さえ、引っかからない押さえ金を使います。番号やロゴのプリントは密着度と昇華移行（濃色ポリエステルは色がにじみやすい）を試験します。"
+  },
+  "hs": {
+   "code": "6005",
+   "note": {
+    "zh": "经编网眼布在 6005（合成纤维 6005.3x 或 6005.4x）；纬编网眼在 6006；含氨纶 ≥5% 的在 6004（幅宽 >30cm）。梭织纱罗网按纤维归章。针织布都在 60 章：6001 起绒/毛圈布（卫衣布、摇粒绒）；6002、6004 是含氨纶等弹性纱 ≥5% 的（幅宽 ≤30cm / >30cm）；6003、6006 是其它纬编布（幅宽 ≤30cm / >30cm）；6005 是经编布。用针织布做的衣服归 61 章。",
+    "en": "Warp-knit mesh is 6005 (synthetic 6005.3x or 6005.4x); weft-knit mesh 6006; with 5 percent or more spandex and over 30 cm wide it is 6004. Woven leno follows its fibre. Knitted fabric is in Chapter 60: 6001 pile and terry knits (sweatshirt fleece, polar fleece); 6002 and 6004 contain 5% or more elastomeric yarn (width up to 30 cm / over 30 cm); 6003 and 6006 are other weft knits (up to 30 cm / over 30 cm); 6005 is warp knit. Garments made of knit fabric go to Chapter 61.",
+    "ja": "たて編みメッシュは 6005（合繊は 6005.3x・6005.4x）、よこ編みメッシュは 6006、ポリウレタン 5%以上・幅 30cm 超は 6004。織物の絡み織りは繊維で分類します。ニット生地は 60類：6001 はパイル・起毛（裏毛、フリース）、6002・6004 はポリウレタンなど弾性糸 5%以上（幅 30cm 以下／超）、6003・6006 はその他のよこ編み（幅 30cm 以下／超）、6005 はたて編み。ニット製の衣料は 61類です。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、台湾、韩国、越南。",
+    "en": "China, Taiwan, South Korea and Vietnam.",
+    "ja": "中国、台湾、韓国、ベトナム。"
+   },
+   "importers": {
+    "zh": "越南、印尼、柬埔寨的运动服和鞋厂（给国际运动品牌代工）进口大量网布；欧美日是运动服消费市场。",
+    "en": "Sportswear and shoe factories in Vietnam, Indonesia and Cambodia that make for global brands import large volumes; the US, Europe and Japan are the end markets.",
+    "ja": "国際スポーツブランドを生産するベトナム、インドネシア、カンボジアのウェア・靴工場が大量に輸入し、消費市場は欧米と日本です。"
+   },
+   "how": {
+    "zh": "福建长乐、晋江经编厂多，开发快；运动品牌通常有指定面料供应商名单，要先进名单。再生涤纶网布要 GRS；欧洲要 OEKO-TEX 100，且越来越多品牌要求 bluesign。",
+    "en": "Changle and Jinjiang have many warp-knit mills and fast development. Sports brands usually have nominated fabric supplier lists, so you need to get on them first. Recycled polyester mesh needs GRS; Europe expects OEKO-TEX 100, and many brands ask for bluesign.",
+    "ja": "福建の長楽・晋江はたて編み工場が多く開発が早いです。スポーツブランドは指定生地サプライヤーのリストがあるので、まず登録が必要です。再生ポリエステルは GRS、欧州は OEKO-TEX 100、bluesign を求めるブランドも増えています。"
+   },
+   "japan": {
+    "zh": "日本叫「メッシュ」，经编叫「トリコット」「ラッセル」，三明治网叫「ダブルラッセル」。学校体育服、运动和高尔夫服装用得多。日本客户关注「吸汗速乾」测试、「透け」和「スナッグ」；运动号码印花要测「昇華」（升华迁移）。",
+    "en": "In Japan it is called mesh; warp knits are tricot or raschel, and spacer mesh is double raschel. It is used a lot in school PE wear, sportswear and golf wear. Buyers focus on moisture-wicking tests, transparency and snagging, and on dye sublimation migration for printed numbers.",
+    "ja": "日本では「メッシュ」と呼び、たて編みは「トリコット」「ラッセル」、立体メッシュは「ダブルラッセル」です。体操服、スポーツ、ゴルフウェアで多く使われ、吸汗速乾試験、透け、スナッグ、番号プリントの昇華移行が見られます。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "开发",
+     "en": "Development",
+     "ja": "開発"
+    },
+    "who": "buyer",
+    "en": "We need a warp-knit mesh with a moisture-wicking finish for the back panel.",
+    "ja": "背中の切り替えに、吸汗速乾加工のたて編みメッシュが必要です。",
+    "zh": "后背拼接要用经编网眼布，带吸湿速干整理。"
+   },
+   {
+    "scene": {
+     "zh": "验货",
+     "en": "Inspection",
+     "ja": "検品"
+    },
+    "who": "factory",
+    "en": "The red number bled into the white mesh after heat pressing.",
+    "ja": "熱プレスの後、赤い番号の色が白いメッシュににじみました。",
+    "zh": "烫完以后红色号码渗到白色网布上了。"
+   }
+  ],
+  "pair": [
+   "pique",
+   "polyester",
+   "nylon"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Mesh",
+    "url": "https://en.wikipedia.org/wiki/Mesh"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   }
+  ],
+  "unverified": [
+   "producers"
+  ],
+  "checked": "2026-12-22"
+ },
+ {
+  "id": "nonwoven",
+  "kind": "structure",
+  "group": "nonwoven",
+  "name": {
+   "zh": "无纺布 / 衬布",
+   "en": "Nonwoven / interlining",
+   "ja": "不織布・接着芯"
+  },
+  "read": {
+   "zh": "wú fǎng bù / chèn bù",
+   "en": "/nɒnˈwoʊ.vən/",
+   "ja": "ふしょくふ / せっちゃくしん"
+  },
+  "aka": {
+   "zh": "非织造布、粘合衬（热熔衬）、纸衬；Vilene 是日本 Japan Vilene / 德国 Freudenberg 的衬布品牌",
+   "en": "Nonwoven fabric, fusible interfacing; Vilene is an interlining brand of Freudenberg and Japan Vilene.",
+   "ja": "芯地、接着芯（ヒュージング）、バイリーン（日本バイリーン／フロイデンベルグのブランド）。"
+  },
+  "one": {
+   "zh": "不经过纺纱织造、直接把纤维粘合或缠结成片的布；服装里主要做衬。",
+   "en": "Fabric made by bonding or entangling fibres directly into a sheet without spinning or weaving; in apparel mostly used as interlining.",
+   "ja": "糸にせず、繊維を直接接着・からみ合わせてシートにした布で、衣料では主に芯地に使います。"
+  },
+  "source": {
+   "zh": "把纤维铺成纤维网，然后用热轧、化学粘合、针刺或水刺让纤维固定成布，也有纺粘、熔喷（直接从聚合物纺成网）。做衬布时再在一面涂上热熔胶点（PA、PES、LDPE 等），用压烫机加热加压粘到面料上。梭织衬、针织衬是另外用布做底布的粘合衬。",
+   "en": "Fibres are laid into a web and fixed by thermal calendering, chemical bonding, needle punching or hydroentanglement; spunbond and meltblown webs are spun directly from polymer. For interlining, one side is coated with adhesive dots (polyamide, polyester, LDPE and others) and fused to the shell with heat and pressure. Woven and knitted fusibles use a woven or knit base instead.",
+   "ja": "繊維をウェブ状に並べ、熱ロール、ケミカルボンド、ニードルパンチ、水流交絡で固定します。スパンボンドやメルトブローは樹脂から直接ウェブを作ります。芯地にする場合は、片面にポリアミドやポリエステル、LDPE などの接着樹脂をドット状に付け、プレス機で熱と圧力をかけて表地に接着します。織物芯・ニット芯は基布が織物・ニットの接着芯です。"
+  },
+  "producers": [
+   {
+    "country": {
+     "zh": "中国",
+     "en": "China",
+     "ja": "中国"
+    },
+    "note": {
+     "zh": "无纺布总产量最大；服装衬布厂多在江苏、浙江、广东。",
+     "en": "The largest nonwoven producer overall; interlining makers are concentrated in Jiangsu, Zhejiang and Guangdong.",
+     "ja": "不織布の生産量は最大で、芯地メーカーは江蘇・浙江・広東に多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "德国",
+     "en": "Germany",
+     "ja": "ドイツ"
+    },
+    "note": {
+     "zh": "Freudenberg（科德宝）是全球大型衬布和无纺布企业。",
+     "en": "Freudenberg is a major global interlining and nonwoven company.",
+     "ja": "フロイデンベルグは世界的な芯地・不織布メーカーです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "日本",
+     "en": "Japan",
+     "ja": "日本"
+    },
+    "note": {
+     "zh": "日本バイリーン等，日本品牌常指定国产芯地。",
+     "en": "Japan Vilene and others; Japanese brands often specify domestic interlining.",
+     "ja": "日本バイリーンなど。日本のブランドは国産芯地を指定することが多いです。"
+    }
+   },
+   {
+    "country": {
+     "zh": "韩国",
+     "en": "South Korea",
+     "ja": "韓国"
+    },
+    "note": {
+     "zh": "衬布出口，供东南亚成衣厂。",
+     "en": "Exports interlining to Southeast Asian garment factories.",
+     "ja": "芯地を輸出し、東南アジアの縫製工場に供給しています。"
+    }
+   }
+  ],
+  "identify": {
+   "hand": {
+    "zh": "像纸或毡，没有织纹，撕开是乱纤维；粘合衬一面有颗粒感（胶点）。",
+    "en": "Feels like paper or felt with no weave; tearing shows random fibres. Fusibles have a grainy adhesive side.",
+    "ja": "紙やフェルトのようで織り目がなく、裂くと繊維がばらばらに出ます。接着芯は片面に樹脂の粒があります。"
+   },
+   "look": {
+    "zh": "纤维随机排列，没有经纬或线圈；粘合衬的胶面有亮点。",
+    "en": "Fibres lie randomly with no warp, weft or loops; the adhesive side of fusibles shows shiny dots.",
+    "ja": "繊維がランダムで、たてよこもループもありません。接着芯の接着面には光る点があります。"
+   },
+   "other": {
+    "zh": "撕：无纺布各方向撕法差不多；织衬沿经纬撕成直线。粘合衬用手指摸，胶面发涩，用小块试烫能粘上。",
+    "en": "Tear it: a nonwoven tears about the same in every direction, while a woven interlining tears straight along the grain. The adhesive side feels rough and sticks when test-fused.",
+    "ja": "裂いてみると、不織布はどの方向も同じように裂け、織物芯はたてよこにまっすぐ裂けます。接着面はざらつき、小片で試し貼りすると接着します。"
+   }
+  },
+  "weave": {
+   "kind": "nonwoven",
+   "note": {
+    "zh": "纤维网经热粘合、化学粘合、针刺、水刺或纺粘/熔喷成布；衬布另涂胶点。",
+    "en": "A fibre web bonded thermally, chemically, by needling, hydroentangling, or spunbond/meltblown; interlining adds adhesive dots.",
+    "ja": "繊維ウェブを熱接着、ケミカルボンド、ニードルパンチ、水流交絡、スパンボンド・メルトブローで布にし、芯地は接着ドットを付けます。"
+   }
+  },
+  "gsm": "15–80",
+  "fibers": {
+   "zh": "涤纶、尼龙、粘胶、涤/尼混合；胶粒为 PA、PES、LDPE 等。",
+   "en": "Polyester, nylon, viscose or blends; adhesives are PA, PES, LDPE and similar.",
+   "ja": "ポリエステル、ナイロン、レーヨンなど。接着剤は PA、PES、LDPE などです。"
+  },
+  "score": {
+   "breath": 2,
+   "moisture": 2,
+   "warmth": 2,
+   "stretch": 1,
+   "wrinkle": 4,
+   "pilling": 3,
+   "durable": 2,
+   "shrink": 4,
+   "price": 1
+  },
+  "pros": [
+   {
+    "zh": "便宜、轻、没有纱向，裁剪省料。",
+    "en": "Cheap, light and grainless, so cutting is economical.",
+    "ja": "安く軽く、地の目がないので裁断の無駄が少ないです。"
+   },
+   {
+    "zh": "让领、门襟、袋口挺括有型。",
+    "en": "Gives collars, plackets and pocket openings shape and body.",
+    "ja": "衿、前立て、ポケット口にハリと形を与えます。"
+   },
+   {
+    "zh": "压烫粘合效率高，适合大货。",
+    "en": "Fusing is fast, suitable for bulk production.",
+    "ja": "プレス接着で効率がよく、量産向きです。"
+   }
+  ],
+  "cons": [
+   {
+    "zh": "粘合不好会起泡、脱胶，洗后特别明显。",
+    "en": "Poor fusing causes bubbling and delamination, most visible after washing.",
+    "ja": "接着不良で浮きや剥離が起き、洗濯後に特に目立ちます。"
+   },
+   {
+    "zh": "胶会渗到面料正面（渗胶），薄面料尤其。",
+    "en": "Adhesive can strike through to the face, especially on thin fabrics.",
+    "ja": "薄地は接着剤が表にしみ出すことがあります（裏抜け）。"
+   },
+   {
+    "zh": "衬与面料缩率不同会让衣服起皱、变形。",
+    "en": "Different shrinkage between interlining and shell causes puckering and distortion.",
+    "ja": "芯地と表地の収縮率が違うと、シワや型崩れの原因になります。"
+   }
+  ],
+  "care": {
+   "zh": "跟随面料的洗护；一般避免高温洗和烘干，干洗前确认衬布耐干洗。",
+   "en": "Follow the shell fabric's care; avoid hot washing and drying, and check the interlining is dry-clean resistant before dry cleaning.",
+   "ja": "表地の取り扱いに合わせます。高温の洗濯や乾燥は避け、ドライクリーニングの場合は芯地の耐ドライ性を確認します。"
+  },
+  "uses": {
+   "zh": "衬衫领、门襟、袖口、西装前片、腰头、口袋口、包；无纺布也做一次性防护服、口罩。",
+   "en": "Shirt collars, plackets, cuffs, jacket fronts, waistbands, pocket openings and bags; nonwovens also make disposable protective wear and masks.",
+   "ja": "シャツの衿・前立て・カフス、ジャケットの前身頃、ウエスト、ポケット口、バッグ。不織布は使い捨ての防護服やマスクにも使います。"
+  },
+  "factory": {
+   "zh": "按面料选衬：衬布厂会给出温度、压力、时间（例如 120–140℃、几秒），先做压烫测试和剥离强度测试、洗后再看起泡。粘合机温度要每天点检，用测温纸确认实际温度。薄色面料先试烫看渗胶和色变。",
+   "en": "Choose the interlining to suit the shell. The supplier specifies temperature, pressure and time (for example 120 to 140 degrees for several seconds); run fusing trials, peel-strength tests and a wash test for bubbling first. Check the fusing press every day with temperature strips. On light-coloured shells, test for strike-through and colour change.",
+   "ja": "表地に合わせて芯地を選びます。芯地メーカーが温度・圧力・時間（例：120〜140℃で数秒）を指定するので、まず接着テスト、剥離強度試験、洗濯後の浮き確認をします。プレス機は毎日サーモテープで実温度を点検します。淡色の表地は裏抜けと変色を試し貼りで確認します。"
+  },
+  "hs": {
+   "code": "5603",
+   "note": {
+    "zh": "无纺布（含涂了热熔胶的无纺衬）在 5603，按克重分子目（≤25、25–70、70–150、>150 g/m²）。梭织粘合衬多按涂层织物归 5903 或按纤维归织物章，要按海关裁定。",
+    "en": "Nonwovens, including fusible nonwoven interlining, are 5603, with subheadings by weight (up to 25, 25 to 70, 70 to 150, over 150 g/m²). Woven fusible interlining is often 5903 as a coated fabric or follows its fibre chapter; check customs rulings.",
+    "ja": "不織布（接着剤付きの不織布芯を含む）は 5603 で、目付（25 以下、25〜70、70〜150、150 超）で細分されます。織物の接着芯は塗布織物として 5903、または繊維の章になるので、税関の判断を確認します。"
+   }
+  },
+  "trade": {
+   "exporters": {
+    "zh": "中国、德国、日本、韩国、台湾。",
+    "en": "China, Germany, Japan, South Korea and Taiwan.",
+    "ja": "中国、ドイツ、日本、韓国、台湾。"
+   },
+   "importers": {
+    "zh": "所有成衣加工国（越南、孟加拉、柬埔寨、印尼）都要进口或本地采购衬布。",
+    "en": "Every garment-making country (Vietnam, Bangladesh, Cambodia, Indonesia) imports or buys interlining locally.",
+    "ja": "ベトナム、バングラデシュ、カンボジア、インドネシアなど、すべての縫製国が芯地を輸入または現地調達します。"
+   },
+   "how": {
+    "zh": "品牌常指定衬布品牌和型号（Freudenberg / Vilene 等），按型号直接向代理商买；国内衬布厂报价按米。衬布也要符合 OEKO-TEX 100，否则整件衣服过不了认证。",
+    "en": "Brands often nominate the interlining brand and article number (Freudenberg, Vilene and others), bought through agents; domestic makers quote per metre. Interlining must also meet OEKO-TEX 100, or the whole garment cannot be certified.",
+    "ja": "ブランドが芯地のメーカーと品番（フロイデンベルグ、バイリーンなど）を指定することが多く、代理店から購入します。国内メーカーはメートル単位の見積もりです。芯地も OEKO-TEX 100 に適合しないと製品全体が認証を取れません。"
+   },
+   "japan": {
+    "zh": "日本叫「芯地」「接着芯」，无纺衬叫「不織布芯」。日本客户常指定「日本バイリーン」等国产芯地和品番，检查「剥離」「浮き」「裏抜け」和「熱収縮」（压烫后面料缩）。日本组成标签上芯地一般不写纤维成分（按日本标示规则，芯地、衬料、装饰部分可省略），但要跟客户确认。",
+    "en": "In Japan it is shinji or setchakushin, and nonwoven interlining is fushokufu-shin. Buyers often nominate Japan Vilene or other domestic products by article number and check peeling, bubbling, strike-through and heat shrinkage. Under Japanese labelling rules interlining fibre content is usually not shown on the composition label, but confirm with the buyer.",
+    "ja": "日本では「芯地」「接着芯」、不織布の芯は「不織布芯」と呼びます。日本バイリーンなどの国産芯地を品番で指定されることが多く、剥離、浮き、裏抜け、熱収縮をチェックされます。日本の品質表示では芯地の組成は通常表示しなくてよいとされていますが、お客様に確認してください。"
+   }
+  },
+  "talk": [
+   {
+    "scene": {
+     "zh": "打样",
+     "en": "Sampling",
+     "ja": "サンプル作成"
+    },
+    "who": "buyer",
+    "en": "Please use the Vilene interlining we specified for the collar.",
+    "ja": "衿には指定のバイリーンの芯地を使ってください。",
+    "zh": "领子请用我们指定的 Vilene 衬。"
+   },
+   {
+    "scene": {
+     "zh": "客户投诉",
+     "en": "Customer complaint",
+     "ja": "クレーム"
+    },
+    "who": "buyer",
+    "en": "The front placket is bubbling after the first wash.",
+    "ja": "一回目の洗濯で前立てに浮きが出ています。",
+    "zh": "第一次洗完门襟就起泡了。"
+   },
+   {
+    "scene": {
+     "zh": "生产",
+     "en": "Production",
+     "ja": "生産"
+    },
+    "who": "factory",
+    "en": "We checked the press with temperature strips, and it is running ten degrees low.",
+    "ja": "サーモテープでプレス機を確認したら、十度低くなっていました。",
+    "zh": "我们用测温纸查了粘合机，温度低了 10 度。"
+   }
+  ],
+  "pair": [
+   "poplin",
+   "oxford",
+   "polyester"
+  ],
+  "sources": [
+   {
+    "title": "Wikipedia: Nonwoven fabric",
+    "url": "https://en.wikipedia.org/wiki/Nonwoven_fabric"
+   },
+   {
+    "title": "Wikipedia: Interfacing",
+    "url": "https://en.wikipedia.org/wiki/Interfacing"
+   },
+   {
+    "title": "Wikipedia（日本語）: 不織布",
+    "url": "https://ja.wikipedia.org/wiki/%E4%B8%8D%E7%B9%94%E5%B8%83"
+   },
+   {
+    "title": "WCO HS Nomenclature 2022 edition (Section XI, Chapters 50-63)",
+    "url": "https://www.wcoomd.org/en/topics/nomenclature/instrument-and-tools/hs-nomenclature-2022-edition/hs-nomenclature-2022-edition.aspx"
+   },
+   {
+    "title": "消費者庁 家庭用品品質表示法 繊維製品品質表示規程",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/laws/quality_labelling_rule/fiber/"
+   }
+  ],
+  "unverified": [
+   "producers",
+   "hs",
+   "trade"
+  ],
+  "checked": "2026-12-22"
+ }
+]
