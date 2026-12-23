@@ -15,10 +15,10 @@ const UI = {
   home: { zh: '全部 app', en: 'All apps', ja: 'すべてのアプリ' },
   ready: { zh: '已上线', en: 'Live', ja: '公開中' },
   planned: { zh: '计划中', en: 'Planned', ja: '予定' },
-  dayN: { zh: '第 {n} 天 · {d}', en: 'Day {n} · {d}', ja: '{n}日目・{d}' },
-  homeHelp: { zh: '26 个 app 按用途分 7 组。灰色的是还没做的，卡片上写着计划哪天做。\n左下角切换 中 / EN / 日 / 三语对照。', en: '26 apps in 7 groups. Greyed ones are planned, with their build day.\nSwitch language at bottom-left.', ja: '26個のアプリを7グループに分けています。灰色は未完成で、予定日を表示。\n左下で言語切替。' },
+  dayN: { zh: '{d} 凌晨', en: 'Night of {d}', ja: '{d} 深夜' },
+  homeHelp: { zh: '26 个 app 按用途分 7 组。灰色的是还没做的，每晚做一个，卡片上写着排在哪天。\n左下角切换 中 / EN / 日 / 三语对照。', en: '26 apps in 7 groups. Greyed ones are planned — one is built each night.\nSwitch language at bottom-left.', ja: '26個のアプリを7グループに分けています。灰色は未完成で、毎晩1つずつ作ります。\n左下で言語切替。' },
   notyet: { zh: '这个 app 还没做', en: 'Not built yet', ja: 'まだ作っていません' },
-  notyetSub: { zh: '计划在 {d} 做（第 {n} 天）。内容见 PLAN.md。', en: 'Planned for {d} (day {n}).', ja: '{d}（{n}日目）に作る予定です。' },
+  notyetSub: { zh: '排在 {d} 凌晨做（第 {n} 个）。', en: 'Scheduled for the night of {d} (#{n}).', ja: '{d} の深夜に作る予定です（{n}番目）。' },
   loadfail: { zh: '加载失败，刷新再试', en: 'Failed to load — refresh to retry', ja: '読み込み失敗。再読み込みしてください' },
   listen: { zh: '朗读', en: 'Listen', ja: '読み上げ' },
 };
