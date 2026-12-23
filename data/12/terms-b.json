@@ -1,0 +1,736 @@
+[
+ {
+  "id": "lockstitch",
+  "group": "sewing",
+  "zh": "平车 / 平缝",
+  "en": "Lockstitch",
+  "ja": "本縫い",
+  "kana": "ほんぬい",
+  "where": {
+   "zh": "缝制仕様栏、各部位缝法说明",
+   "en": "Sewing spec column, per-part stitch notes",
+   "ja": "縫製仕様欄・各部位の縫い方指示"
+  },
+  "when": {
+   "zh": "梭织衬衫、裤子主缝多用平车；仕様书写「本縫い」就是单针平车，不能改成拷边链缝",
+   "en": "Main seams on wovens are usually lockstitch; '本縫い' means single-needle lockstitch, don't swap to chainstitch",
+   "ja": "布帛のシャツ・パンツの地縫いは本縫いが一般的。環縫いに変えないこと"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问能不能把肩缝改成链缝",
+    "en": "Factory asks to change the shoulder seam to chainstitch",
+    "ja": "工場が肩線を環縫いに変えたいと相談"
+   },
+   "who": "buyer",
+   "en": "The spec says lockstitch for the shoulder seam. Please don't change it to chainstitch.",
+   "ja": "肩線は仕様書どおり本縫いでお願いします。環縫いには変えないでください。",
+   "zh": "肩缝请按仕様书用平车，不要改成链缝。"
+  }
+ },
+ {
+  "id": "overlock",
+  "group": "sewing",
+  "zh": "拷边 / 锁边",
+  "en": "Overlock (serging)",
+  "ja": "オーバーロック（ロック）",
+  "kana": "おーばーろっく",
+  "where": {
+   "zh": "缝制仕様里缝份处理一栏，常写「3本ロック」「4本ロック」",
+   "en": "Seam-finish column; often '3-thread' or '4-thread overlock'",
+   "ja": "縫い代始末欄。「3本ロック」「4本ロック」などと記載"
+  },
+  "when": {
+   "zh": "针织合缝常用4线拷边，梭织缝份锁边常用3线；5线（安全缝）是平车+拷边一次完成",
+   "en": "Knit joining seams commonly 4-thread; woven edge finish commonly 3-thread; 5-thread = safety stitch",
+   "ja": "ニットの地縫いは4本ロック、布帛の端始末は3本ロックが多い。5本は安全縫い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户看样衣，发现拷边线数不对",
+    "en": "Buyer checks sample and finds the wrong overlock",
+    "ja": "客先がサンプルのロック本数違いを指摘"
+   },
+   "who": "buyer",
+   "en": "The side seams should be 4-thread overlock, but this sample is 3-thread. Please correct it on the next sample.",
+   "ja": "脇は4本ロックの指示ですが、このサンプルは3本ロックになっています。次のサンプルで修正してください。",
+   "zh": "侧缝要求4线拷边，这件样衣是3线的，下一版请改过来。"
+  }
+ },
+ {
+  "id": "coverstitch",
+  "group": "sewing",
+  "zh": "双针 / 三针（绷缝、冚车）",
+  "en": "Twin-needle / triple-needle coverstitch",
+  "ja": "二本針・三本針（カバーステッチ）",
+  "kana": "にほんばり・さんぼんばり",
+  "where": {
+   "zh": "缝制仕様：下摆、袖口、领圈的压线方法",
+   "en": "Sewing spec: hem, cuff and neckline topstitch",
+   "ja": "縫製仕様：裾・袖口・衿ぐりの押さえ方"
+  },
+  "when": {
+   "zh": "T恤下摆、袖口多用双针绷缝；针距常见 6.4mm 左右，以仕様书写的为准",
+   "en": "T-shirt hems and cuffs usually twin-needle; gauge often around 6.4mm, follow the spec",
+   "ja": "Tシャツの裾・袖口は二本針が一般的。針幅は6.4mm前後が多いが仕様書に従う"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认下摆用几针",
+    "en": "Factory confirms needles for the hem",
+    "ja": "工場が裾の針本数を確認"
+   },
+   "who": "factory",
+   "en": "For the hem, is it twin-needle coverstitch? And what gauge do you want?",
+   "ja": "裾は二本針のカバーステッチでよろしいですか？針幅は何ミリにしますか？",
+   "zh": "下摆是用双针绷缝吗？针距要几毫米？"
+  },
+  "unverified": [
+   "6.4mm（1/4 英寸）为常见针距，属行业惯例，未查到统一标准"
+  ]
+ },
+ {
+  "id": "edge-stitch",
+  "group": "sewing",
+  "zh": "压边线 / 0.1 明线",
+  "en": "Edge stitch",
+  "ja": "端ミシン・コバステッチ",
+  "kana": "はしみしん・こばすてっち",
+  "where": {
+   "zh": "缝制仕様：领、门襟、袋口的明线说明",
+   "en": "Sewing spec: collar, placket and pocket topstitch",
+   "ja": "縫製仕様：衿・前立て・ポケット口のステッチ指示"
+  },
+  "when": {
+   "zh": "コバ一般指离边 1〜2mm 的明线；端ミシン在日本工厂也常指布边折光压线，看图确认",
+   "en": "'コバ' is usually 1-2mm from the edge; '端ミシン' can also mean turn-and-stitch edge finish, check the drawing",
+   "ja": "コバは端から1〜2mm程度が一般的。端ミシンは端始末を指す場合もあり、図で確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户指出领子明线太宽",
+    "en": "Buyer says the collar topstitch is too far from the edge",
+    "ja": "客先が衿のステッチ幅が広いと指摘"
+   },
+   "who": "buyer",
+   "en": "The collar should have an edge stitch at about 1mm. This one is almost 3mm, please fix it.",
+   "ja": "衿はコバステッチ1mmの指示です。こちらは3mm近くあるので修正してください。",
+   "zh": "领子要求压 1mm 边线，这件快 3mm 了，请改。"
+  }
+ },
+ {
+  "id": "bartack",
+  "group": "sewing",
+  "zh": "打枣 / 套结",
+  "en": "Bartack",
+  "ja": "閂止め（かんぬき止め）",
+  "kana": "かんぬきどめ",
+  "where": {
+   "zh": "缝制仕様：袋口、裤襻、开衩止点的加固",
+   "en": "Sewing spec: reinforcement at pocket corners, belt loops, slit ends",
+   "ja": "縫製仕様：ポケット口・ベルトループ・スリット止まりの補強"
+  },
+  "when": {
+   "zh": "受力点都要打枣；仕様书常写位置和长度，例：袋口两端各一个，长约 1cm",
+   "en": "Every stress point gets a bartack; spec gives position and length, e.g. both pocket ends, about 1cm",
+   "ja": "力のかかる所に入れる。位置と長さを指示、例：ポケット口両端に各1cm程度"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂漏打枣，客户验货时发现",
+    "en": "Inspector finds missing bartacks",
+    "ja": "検品で閂止め漏れが見つかる"
+   },
+   "who": "buyer",
+   "en": "The bartacks are missing on both ends of the back pocket. Please check all the pieces in this lot.",
+   "ja": "後ろポケット口の両端に閂止めが入っていません。このロット全数確認してください。",
+   "zh": "后袋口两头没打枣，这一批请全数检查。"
+  }
+ },
+ {
+  "id": "stitch-density",
+  "group": "sewing",
+  "zh": "针距 / 针数（3cm 内几针）",
+  "en": "Stitch density (SPI / stitches per 3cm)",
+  "ja": "運針数（3cm間の針目数）",
+  "kana": "うんしんすう",
+  "where": {
+   "zh": "缝制仕様书开头的通用要求栏",
+   "en": "General requirements at the top of the sewing spec",
+   "ja": "縫製仕様書冒頭の共通指示欄"
+  },
+  "when": {
+   "zh": "日本客户常按 3cm 内针数写；平车一般 13〜15 针/3cm，薄料偏密、厚料偏疏，以客户指示为准",
+   "en": "Japanese buyers usually state stitches per 3cm; lockstitch commonly 13-15, finer for thin fabric",
+   "ja": "3cm間の針数で指示することが多い。本縫いは13〜15針が一般的、薄地は細かめ"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户量了针距说太稀",
+    "en": "Buyer counts stitches and finds them too sparse",
+    "ja": "客先が運針を数えて粗いと指摘"
+   },
+   "who": "buyer",
+   "en": "The spec is 14 stitches per 3cm, but I counted only 11 on the side seam. Please adjust the machine setting.",
+   "ja": "運針は3cm間14針の指示ですが、脇で数えたら11針しかありません。ミシンの設定を直してください。",
+   "zh": "要求 3cm 14 针，侧缝我数了只有 11 针，请把车调一下。"
+  },
+  "unverified": [
+   "13〜15 针/3cm 为常见行业惯例，各客户基准书不同，未查到统一公开标准"
+  ]
+ },
+ {
+  "id": "seam-allowance",
+  "group": "sewing",
+  "zh": "缝份 / 止口",
+  "en": "Seam allowance",
+  "ja": "縫い代",
+  "kana": "ぬいしろ",
+  "where": {
+   "zh": "纸样、缝制仕様的部位说明",
+   "en": "Pattern and sewing spec part notes",
+   "ja": "パターン・縫製仕様の各部指示"
+  },
+  "when": {
+   "zh": "一般合缝 1cm 左右，拷边件常 0.7〜1cm，下摆折边另写（例 2.5cm 三折）；改缝份会影响成品尺寸",
+   "en": "Commonly about 1cm; overlocked seams 0.7-1cm; hem turn stated separately (e.g. 2.5cm); changing it shifts finished size",
+   "ja": "地縫いは1cm前後が一般的、裾の折り代は別記（例：2.5cm三つ折り）。変えると仕上がり寸法が変わる"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂想把缝份缩小省布",
+    "en": "Factory wants to narrow the allowance to save fabric",
+    "ja": "工場が用尺節約のため縫い代を減らしたい"
+   },
+   "who": "factory",
+   "en": "Can we reduce the seam allowance on the side seams from 1.5cm to 1cm? It saves fabric and the finished size stays the same.",
+   "ja": "脇の縫い代を1.5cmから1cmに減らしてもいいですか？用尺が減って、仕上がり寸法は変わりません。",
+   "zh": "侧缝缝份能不能从 1.5cm 改成 1cm？省布，成品尺寸不变。"
+  }
+ },
+ {
+  "id": "facing",
+  "group": "sewing",
+  "zh": "贴边 / 挂面",
+  "en": "Facing",
+  "ja": "見返し",
+  "kana": "みかえし",
+  "where": {
+   "zh": "缝制仕様、裁片明细（パーツ表）",
+   "en": "Sewing spec and cut-piece list",
+   "ja": "縫製仕様・パーツ表"
+  },
+  "when": {
+   "zh": "前门襟、领圈、袖窿内侧用贴边收口；裁片表要写贴边要不要粘衬、宽度多少（例 5cm）",
+   "en": "Used inside front edge, neckline, armhole; spec states width (e.g. 5cm) and whether it's fused",
+   "ja": "前端・衿ぐり・袖ぐりの裏始末。幅（例：5cm）と芯の有無を指示"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要求加宽前贴边",
+    "en": "Buyer asks for a wider front facing",
+    "ja": "客先が前見返しを広くしたい"
+   },
+   "who": "buyer",
+   "en": "Please make the front facing 1cm wider. It is showing from the front when the jacket is open.",
+   "ja": "前見返しを1cm広くしてください。前を開けた時に裏が見えてしまいます。",
+   "zh": "前挂面请加宽 1cm，外套敞开时里面露出来了。"
+  }
+ },
+ {
+  "id": "interlining",
+  "group": "sewing",
+  "zh": "衬 / 粘合衬",
+  "en": "Interlining / fusible interlining",
+  "ja": "芯地・接着芯",
+  "kana": "しんじ・せっちゃくしん",
+  "where": {
+   "zh": "BOM/资材表的副料栏；缝制仕様写粘衬部位",
+   "en": "BOM trim section; sewing spec marks fused parts",
+   "ja": "資材表の副資材欄。縫製仕様に芯貼り箇所を記載"
+  },
+  "when": {
+   "zh": "领、门襟、袋盖、腰头常粘衬；粘合温度、压力、时间按衬布厂家条件，量产前要做剥离和水洗起泡测试",
+   "en": "Collars, plackets, flaps, waistbands; fuse per supplier's temp/pressure/time and test peel and bubbling after wash",
+   "ja": "衿・前立て・フラップ・ウエストに貼る。メーカー条件で接着し、洗濯後の剥離・あわを事前確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "洗后领子起泡，工厂向客户说明",
+    "en": "Collar bubbles after washing; factory explains",
+    "ja": "洗濯後に衿があわ立ち、工場が説明"
+   },
+   "who": "factory",
+   "en": "The bubbling on the collar came from the fusing temperature. We changed the setting and will retest after three washes.",
+   "ja": "衿のあわは接着温度が原因でした。設定を直して、3回洗濯後にもう一度テストします。",
+   "zh": "领子起泡是粘衬温度的问题，已调好设定，洗三次后再测一次。"
+  }
+ },
+ {
+  "id": "binding",
+  "group": "sewing",
+  "zh": "包边 / 滚边（拉筒）",
+  "en": "Binding / piping",
+  "ja": "パイピング・バインダー",
+  "kana": "ぱいぴんぐ・ばいんだー",
+  "where": {
+   "zh": "缝制仕様：领圈、袖窿、缝份的收口方法",
+   "en": "Sewing spec: finishing of neckline, armhole, seams",
+   "ja": "縫製仕様：衿ぐり・袖ぐり・縫い代の始末"
+  },
+  "when": {
+   "zh": "用拉筒（バインダー）把斜条或罗纹条包住布边；仕様书写成品宽度，例「パイピング巾 8mm」，并写用本布还是配布",
+   "en": "A folder (binder) wraps bias or rib tape; spec gives finished width, e.g. 8mm, and self or contrast fabric",
+   "ja": "バインダーでバイアス・テープを巻く。仕上がり巾（例：8mm）と共布か別布かを指示"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认包边宽度和布料",
+    "en": "Factory confirms binding width and fabric",
+    "ja": "工場がパイピング巾と生地を確認"
+   },
+   "who": "factory",
+   "en": "Is the neck binding 8mm finished, in self fabric? We need to order the folder for that width.",
+   "ja": "衿ぐりのパイピングは仕上がり8mm、共布でいいですか？その巾のバインダーを手配します。",
+   "zh": "领圈包边是成品 8mm、用本布吗？我们要按这个宽度订拉筒。"
+  }
+ },
+ {
+  "id": "stitch-width",
+  "group": "sewing",
+  "zh": "明线宽度 / 压线距离",
+  "en": "Stitch width (topstitch distance)",
+  "ja": "ステッチ幅",
+  "kana": "すてっちはば",
+  "where": {
+   "zh": "缝制仕様的局部放大图，常标「0.1cm」「0.6cm」",
+   "en": "Detail callouts in the sewing spec, e.g. 0.1cm, 0.6cm",
+   "ja": "縫製仕様の部分拡大図。「0.1cm」「0.6cm」などと表記"
+  },
+  "when": {
+   "zh": "从缝线到布边（或到另一条线）的距离；双明线要写两条线各离边多少，例「0.1+0.6」",
+   "en": "Distance from seam or edge to stitch line; double topstitch written like '0.1 + 0.6'",
+   "ja": "縫い目・端からの距離。ダブルステッチは「0.1＋0.6」のように書く"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户发现裤子明线宽度不一致",
+    "en": "Buyer finds uneven topstitch width on trousers",
+    "ja": "客先がパンツのステッチ幅のばらつきを指摘"
+   },
+   "who": "buyer",
+   "en": "The topstitch on the front rise should be 0.1 and 0.6cm. On this sample the second line goes from 0.5 to 0.8. Please keep it even.",
+   "ja": "前股上のステッチ幅は0.1と0.6cmの指示ですが、このサンプルは2本目が0.5〜0.8でばらついています。均一にしてください。",
+   "zh": "前裆明线要求 0.1 和 0.6cm，这件第二条在 0.5 到 0.8 之间晃，请保持一致。"
+  }
+ },
+ {
+  "id": "fiber-composition",
+  "group": "material",
+  "zh": "成分 / 混纺比例（品质标示）",
+  "en": "Fiber composition (for quality labeling)",
+  "ja": "混率（品質表示）",
+  "kana": "こんりつ",
+  "where": {
+   "zh": "仕様书表头或资材表的「素材」栏，最后印在洗标上",
+   "en": "Material field in header/BOM; ends up on the care label",
+   "ja": "仕様書ヘッダー・資材表の素材欄。最終的に洗濯ネームに印字"
+  },
+  "when": {
+   "zh": "日本按家庭用品品質表示法和繊維製品品質表示規程标示，用百分比写（例「綿 60% ポリエステル 40%」）；要以面料厂的检测或成分证明为依据",
+   "en": "In Japan labeled under the Household Goods Quality Labeling Act and textile rules, in percent (e.g. cotton 60% polyester 40%); base it on mill test or composition certificate",
+   "ja": "家庭用品品質表示法・繊維製品品質表示規程に従い%で表示（例：綿60% ポリエステル40%）。生地メーカーの試験結果等を根拠にする"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要成分证明",
+    "en": "Buyer asks for composition proof",
+    "ja": "客先が混率の根拠を求める"
+   },
+   "who": "buyer",
+   "en": "Before we print the care labels, please send the mill's test report for the composition. We can't label 60/40 without it.",
+   "ja": "洗濯ネームを作る前に、混率の試験成績書を生地メーカーから送ってください。根拠がないと60/40とは表示できません。",
+   "zh": "做洗标之前，请把面料厂的成分检测报告发过来，没有依据不能标 60/40。"
+  },
+  "sources": [
+   {
+    "title": "家庭用品品質表示法 | 消費者庁",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/"
+   },
+   {
+    "title": "繊維製品品質表示規程 | 消費者庁",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/law/law_04.html"
+   }
+  ],
+  "unverified": [
+   "混率允许误差的具体数值未在此核对，按规程原文确认"
+  ]
+ },
+ {
+  "id": "yarn-count",
+  "group": "material",
+  "zh": "纱支",
+  "en": "Yarn count",
+  "ja": "糸番手",
+  "kana": "いとばんて",
+  "where": {
+   "zh": "面料规格栏、资材表的生地说明",
+   "en": "Fabric spec field, fabric line of the BOM",
+   "ja": "生地スペック欄・資材表の生地欄"
+  },
+  "when": {
+   "zh": "棉纱一般用英式支数，数字越大纱越细，例「天竺 30/1」「40/2」；化纤长丝常用旦尼尔(D)或dtex，换纱要先问客户",
+   "en": "Cotton usually in English count (higher = finer), e.g. jersey 30/1, 40/2; filament in denier/dtex; ask before changing",
+   "ja": "綿は英式番手が一般的で数字が大きいほど細い（例：天竺30/1）。フィラメントはデニール・dtex。変更は事前相談"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂想换纱支",
+    "en": "Factory proposes a different yarn count",
+    "ja": "工場が番手変更を相談"
+   },
+   "who": "factory",
+   "en": "The 40/1 yarn is out of stock. Can we use 30/1 instead? The fabric will be a little thicker.",
+   "ja": "40/1の糸が欠品しています。30/1に変えてもいいですか？生地が少し厚くなります。",
+   "zh": "40 支纱缺货，能换成 30 支吗？布会稍微厚一点。"
+  }
+ },
+ {
+  "id": "fabric-weight",
+  "group": "material",
+  "zh": "克重",
+  "en": "Fabric weight (GSM)",
+  "ja": "目付",
+  "kana": "めつけ",
+  "where": {
+   "zh": "面料规格栏，常写「g/m²」",
+   "en": "Fabric spec field, written in g/m²",
+   "ja": "生地スペック欄。g/m²で表記"
+  },
+  "when": {
+   "zh": "每平方米布的重量；针织 T 恤常见 150〜200g/m² 一带，客户一般给 ±5% 左右的范围，大货布到了要称",
+   "en": "Weight per m²; T-shirt jersey often around 150-200g/m²; buyers commonly allow about ±5%; check bulk on arrival",
+   "ja": "1㎡あたりの重さ。Tシャツ天竺は150〜200g/m²前後が多い。許容は±5%程度が一般的、原反入荷時に計る"
+  },
+  "talk": {
+   "scene": {
+    "zh": "大货布克重偏轻",
+    "en": "Bulk fabric comes in light",
+    "ja": "原反の目付が軽い"
+   },
+   "who": "factory",
+   "en": "The bulk fabric is 172g/m², but the spec is 185. That's about 7% light. Can we still use it?",
+   "ja": "原反の目付が172g/m²で、指示は185です。7%くらい軽いですが、使ってもいいですか？",
+   "zh": "大货布克重 172，要求 185，轻了约 7%，还能用吗？"
+  },
+  "unverified": [
+   "±5% 为常见客户要求，非统一标准"
+  ]
+ },
+ {
+  "id": "trims",
+  "group": "material",
+  "zh": "辅料",
+  "en": "Trims / accessories",
+  "ja": "副資材・付属",
+  "kana": "ふくしざい・ふぞく",
+  "where": {
+   "zh": "资材表（BOM）的付属栏",
+   "en": "Trims section of the BOM",
+   "ja": "資材表の付属欄"
+  },
+  "when": {
+   "zh": "纽扣、拉链、衬、线、织标、洗标、吊牌、胶袋都算；每样要写品番、颜色、尺寸、用量，客户指定品要从指定厂家买",
+   "en": "Buttons, zips, interlining, thread, labels, tags, polybags; list item no., color, size, qty; nominated items from nominated suppliers",
+   "ja": "ボタン・ファスナー・芯・糸・ネーム・下げ札・袋など。品番・色・サイズ・用量を書く。指定品は指定先から"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认指定辅料",
+    "en": "Factory checks nominated trims",
+    "ja": "工場が指定付属を確認"
+   },
+   "who": "factory",
+   "en": "Are the buttons and zipper nominated items? If so, please give us the supplier contact so we can order.",
+   "ja": "ボタンとファスナーは指定付属ですか？指定ならメーカーの連絡先を教えてください。発注します。",
+   "zh": "纽扣和拉链是客户指定的吗？是的话请给我们厂家联系方式，我们去订。"
+  }
+ },
+ {
+  "id": "bom",
+  "group": "material",
+  "zh": "物料清单 / 用料表",
+  "en": "Bill of materials (BOM)",
+  "ja": "資材表（BOM）",
+  "kana": "しざいひょう",
+  "where": {
+   "zh": "仕様书附页，一个品番一张",
+   "en": "Attached sheet of the spec, one per style",
+   "ja": "仕様書の別紙、品番ごとに1枚"
+  },
+  "when": {
+   "zh": "列出面料、里布、衬、全部辅料的品番、颜色、位置、单件用量；有改版就改版本号和日期，旧版作废",
+   "en": "Lists fabric, lining, interlining, every trim with item no., color, position, consumption; update revision and date on change",
+   "ja": "生地・裏地・芯・付属の品番・色・使用箇所・用尺を記載。変更時は版と日付を更新"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂发现资材表和样衣不一致",
+    "en": "Factory finds BOM doesn't match the sample",
+    "ja": "工場が資材表とサンプルの違いに気づく"
+   },
+   "who": "factory",
+   "en": "The BOM says 4 buttons, but the approved sample has 5. Which one is correct? Please send an updated BOM.",
+   "ja": "資材表ではボタン4個ですが、承認サンプルは5個です。どちらが正しいですか？最新の資材表を送ってください。",
+   "zh": "资材表写 4 粒扣，确认样是 5 粒，哪个对？请发最新的资材表。"
+  }
+ },
+ {
+  "id": "colorway",
+  "group": "material",
+  "zh": "配色 / 颜色组合",
+  "en": "Colorway",
+  "ja": "カラーリング・配色",
+  "kana": "からーりんぐ・はいしょく",
+  "where": {
+   "zh": "资材表的颜色对照表（色番 × 部位）",
+   "en": "Color matrix in the BOM (color no. × part)",
+   "ja": "資材表のカラー展開表（色番×部位）"
+  },
+  "when": {
+   "zh": "每个颜色（例 BLK/NVY/GRY）各部位用什么色的布、线、扣都要分开写；线色一般配本布，配色件写清色号",
+   "en": "For each color (e.g. BLK/NVY/GRY) state fabric, thread and button colors per part; thread usually matches self fabric",
+   "ja": "色ごと（例：BLK/NVY/GRY）に部位別の生地・糸・ボタン色を書く。糸は共色が一般的"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认配色线色",
+    "en": "Factory confirms thread color for a colorway",
+    "ja": "工場が配色の糸色を確認"
+   },
+   "who": "factory",
+   "en": "For the navy colorway, is the topstitch thread self color, or the contrast white like the sample?",
+   "ja": "ネイビーのカラーリングで、ステッチ糸は共色ですか？それともサンプルと同じ白の配色ですか？",
+   "zh": "藏青色这一配色，明线用本色线，还是像样衣一样用白色撞色？"
+  }
+ },
+ {
+  "id": "lab-dip",
+  "group": "material",
+  "zh": "打色 / 色样（Lab dip）",
+  "en": "Lab dip",
+  "ja": "ラボディップ（ビーカー）",
+  "kana": "らぼでぃっぷ",
+  "where": {
+   "zh": "打样进度表、颜色确认记录",
+   "en": "Sampling schedule and color approval log",
+   "ja": "サンプル進行表・色承認記録"
+  },
+  "when": {
+   "zh": "染厂按客户色卡小样染色，常交 A/B/C 三个方案供选；对色要在指定光源下看（很多客户用 D65），批准后才染大货",
+   "en": "Dye house submits small swatches, often A/B/C options; judge under the specified light (many buyers use D65); bulk dyeing only after approval",
+   "ja": "染工場が色見本に合わせて小さく染め、A/B/C案で提出。指定光源（D65が多い）で判定、承認後に本染め"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户回复打色结果",
+    "en": "Buyer replies on lab dips",
+    "ja": "客先がラボディップを回答"
+   },
+   "who": "buyer",
+   "en": "We approve option B for navy. Option A is too red under D65. Please go ahead with bulk dyeing.",
+   "ja": "ネイビーはB案で承認します。A案はD65で赤みが強いです。本染めに進んでください。",
+   "zh": "藏青确认 B 方案，A 在 D65 下偏红，请开始染大货。"
+  },
+  "unverified": [
+   "D65 为常见对色光源，具体以客户指定为准"
+  ]
+ },
+ {
+  "id": "garment-wash",
+  "group": "finish",
+  "zh": "成衣洗水",
+  "en": "Garment wash",
+  "ja": "製品洗い",
+  "kana": "せいひんあらい",
+  "where": {
+   "zh": "加工栏，写洗法和缩率要求",
+   "en": "Finishing field with wash method and shrinkage",
+   "ja": "加工欄。洗い方と縮率を記載"
+  },
+  "when": {
+   "zh": "缝好后整件洗，会缩水，纸样要先放缩率（例长度放 3%）；量产前先洗一件确认尺寸再开裁",
+   "en": "Washed after sewing so it shrinks; patterns get a shrink allowance (e.g. 3% in length); wash a test piece before bulk cutting",
+   "ja": "縫製後に洗うので縮む。パターンに縮率を入れる（例：丈3%）。量産前に1枚洗って寸法確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "洗水后衣长缩多了",
+    "en": "Body length shrinks too much after wash",
+    "ja": "製品洗い後に着丈が縮みすぎた"
+   },
+   "who": "factory",
+   "en": "After the garment wash, the body length shrank 4.5%. We only allowed 3%, so we'll add 1.5% to the pattern and test again.",
+   "ja": "製品洗い後、着丈が4.5%縮みました。縮率は3%しか見ていなかったので、パターンに1.5%足して再テストします。",
+   "zh": "洗水后衣长缩了 4.5%，我们只放了 3%，纸样再加 1.5% 重新测。"
+  }
+ },
+ {
+  "id": "grain-line",
+  "group": "finish",
+  "zh": "布纹 / 丝缕方向",
+  "en": "Grain line",
+  "ja": "地の目",
+  "kana": "じのめ",
+  "where": {
+   "zh": "纸样上的箭头、裁剪指示、验货基准",
+   "en": "Arrow on the pattern, cutting notes, inspection criteria",
+   "ja": "パターンの矢印・裁断指示・検品基準"
+  },
+  "when": {
+   "zh": "裁片要顺着经向箭头排；地の目歪了洗后会扭腿、侧缝跑前，针织 T 恤尤其要查扭度",
+   "en": "Lay pieces along the warp arrow; off-grain causes leg twist or side seams swinging forward after wash, check knits for twist",
+   "ja": "経糸方向の矢印に合わせて裁断。地の目が曲がると洗濯後にねじれる、特にニットは斜行を確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户投诉洗后侧缝扭",
+    "en": "Buyer complains side seam twists after washing",
+    "ja": "洗濯後に脇がねじれるとクレーム"
+   },
+   "who": "buyer",
+   "en": "After one wash, the side seam moves about 3cm to the front. Please check the grain line at cutting.",
+   "ja": "1回洗濯したら脇線が前に3cmくらい振れました。裁断時の地の目を確認してください。",
+   "zh": "洗一次侧缝往前跑了大约 3cm，请查裁剪时的布纹。"
+  }
+ },
+ {
+  "id": "labels",
+  "group": "finish",
+  "zh": "织唛 / 洗唛（洗标）",
+  "en": "Brand label / care label",
+  "ja": "ネーム・洗濯ネーム",
+  "kana": "ねーむ・せんたくねーむ",
+  "where": {
+   "zh": "资材表的付属栏，加上缝制仕様的缝唛位置图",
+   "en": "Trims section of BOM plus label position drawing",
+   "ja": "資材表の付属欄と縫製仕様の付け位置図"
+  },
+  "when": {
+   "zh": "ネーム=品牌织唛，洗濯ネーム=成分和洗涤记号；日本 2016 年 12 月起洗涤记号按 JIS L 0001，位置一般在后中领下或左侧缝",
+   "en": "ネーム = brand label, 洗濯ネーム = composition and care symbols; Japan uses JIS L 0001 symbols since Dec 2016; usually at back neck or left side seam",
+   "ja": "ネームはブランド、洗濯ネームは組成と取扱い表示。2016年12月からJIS L 0001の記号。後ろ衿下や左脇が多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户确认洗标位置",
+    "en": "Buyer confirms care label position",
+    "ja": "客先が洗濯ネームの付け位置を確認"
+   },
+   "who": "buyer",
+   "en": "Please sew the care label on the left side seam, 8cm up from the hem. The brand label stays at center back neck.",
+   "ja": "洗濯ネームは左脇、裾から8cm上に付けてください。ネームは後ろ衿ぐり中心のままです。",
+   "zh": "洗标缝在左侧缝、离下摆 8cm 处，品牌唛还是在后领中。"
+  },
+  "sources": [
+   {
+    "title": "新しい洗濯表示 | 消費者庁",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/laundry_symbols.html"
+   },
+   {
+    "title": "洗濯表示(令和6年8月20日以降) | 消費者庁",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/wash_02.html"
+   }
+  ],
+  "unverified": [
+   "「2016 年 12 月起」生效日期在所引消费者厅页面上未直接核到；该页另提到令和6年8月20日规程改正"
+  ]
+ },
+ {
+  "id": "hang-tag",
+  "group": "finish",
+  "zh": "吊牌",
+  "en": "Hang tag",
+  "ja": "下げ札（タグ）",
+  "kana": "さげふだ",
+  "where": {
+   "zh": "资材表付属栏、包装仕様的挂牌位置",
+   "en": "Trims in BOM, tag position in packing spec",
+   "ja": "資材表の付属欄・梱包仕様の付け位置"
+  },
+  "when": {
+   "zh": "印品番、颜色、尺码、价格或 JAN 条码；一般用枪针或吊粒挂在洗标或左腋下，打价/条码数据客户给，出货前要逐件对",
+   "en": "Shows style, color, size, price or JAN barcode; attached with a tag pin at care label or left underarm; check each piece against buyer data",
+   "ja": "品番・色・サイズ・上代やJANを印字。タグピンで洗濯ネームか左脇に付ける。出荷前に全数照合"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户发现吊牌尺码贴错",
+    "en": "Buyer finds wrong size on hang tags",
+    "ja": "客先が下げ札のサイズ違いを発見"
+   },
+   "who": "buyer",
+   "en": "Some M-size pieces have L hang tags. Please recheck every carton and replace the wrong tags before shipping.",
+   "ja": "Mサイズに L の下げ札が付いているものがあります。出荷前に全箱確認して、間違ったタグを付け替えてください。",
+   "zh": "有些 M 码挂了 L 的吊牌，出货前请每箱都查一遍，把错的换掉。"
+  }
+ },
+ {
+  "id": "polybag",
+  "group": "finish",
+  "zh": "单件装袋",
+  "en": "Individual polybag packing",
+  "ja": "個装・袋入れ",
+  "kana": "こそう・ふくろいれ",
+  "where": {
+   "zh": "包装仕様（梱包指示書）",
+   "en": "Packing spec / packing instructions",
+   "ja": "梱包仕様・梱包指示書"
+  },
+  "when": {
+   "zh": "一件一袋，写袋子尺寸、有无警示语和贴纸位置；袋入れ后一般再全数检针才封箱",
+   "en": "One piece per bag; spec gives bag size, warning print and sticker position; normally needle-detect every piece after bagging, then pack",
+   "ja": "1枚1袋。袋サイズ・注意書き・シール位置を指示。袋入れ後に全数検針してから箱詰めが一般的"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认胶袋规格",
+    "en": "Factory confirms polybag spec",
+    "ja": "工場が袋の仕様を確認"
+   },
+   "who": "factory",
+   "en": "Is the polybag 30 by 40cm with the suffocation warning printed? And where should the size sticker go?",
+   "ja": "袋は30×40cmで、窒息注意の印刷入りでよろしいですか？サイズシールはどこに貼りますか？",
+   "zh": "胶袋是 30×40cm、印窒息警告的吗？尺码贴纸贴在哪？"
+  }
+ },
+ {
+  "id": "folding-size",
+  "group": "finish",
+  "zh": "折叠尺寸",
+  "en": "Folded size",
+  "ja": "たたみ寸法",
+  "kana": "たたみすんぽう",
+  "where": {
+   "zh": "包装仕様，常附折叠示意图",
+   "en": "Packing spec, often with a folding diagram",
+   "ja": "梱包仕様。たたみ方の図を添付することが多い"
+  },
+  "when": {
+   "zh": "决定袋子和纸箱大小；例 T 恤折成 25×30cm，衬衫插纸板、领撑；客户会按店铺陈列要求定，折法要和图一致",
+   "en": "Sets bag and carton size; e.g. T-shirt folded to 25×30cm, shirts with board and collar stay; follow the diagram",
+   "ja": "袋・箱のサイズが決まる。例：Tシャツ25×30cm、シャツは台紙・カラーキーパー入り。図どおりにたたむ"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户说折叠尺寸太大装不进店铺货架",
+    "en": "Buyer says folded size is too big for store shelves",
+    "ja": "たたみ寸法が大きく店頭棚に入らない"
+   },
+   "who": "buyer",
+   "en": "The folded size should be 25 by 30cm, but these are 28 by 33. They won't fit the shelves in store. Please refold following the diagram.",
+   "ja": "たたみ寸法は25×30cmの指示ですが、28×33になっています。店頭の棚に入らないので、図どおりにたたみ直してください。",
+   "zh": "折叠尺寸要求 25×30cm，这些是 28×33，放不进店铺货架，请按图重新折。"
+  }
+ }
+]

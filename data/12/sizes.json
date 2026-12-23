@@ -1,0 +1,56 @@
+{
+  "checked": "2026-12-23",
+  "systems": [
+    {"id": "cn", "name": {"zh": "中国 服装号型", "en": "China garment size (hao-xing)", "ja": "中国 号型"}, "std": "GB/T 1335.1-2008（男）/ GB/T 1335.2-2008（女）",
+     "how": {"zh": "写成「号/型+体型」，例 170/88A：号 = 身高 170cm，型 = 净胸围 88cm（下装是腰围），字母 = 体型（胸围减腰围的差）。", "en": "Written height/girth+body type, e.g. 170/88A: height 170 cm, chest 88 cm (waist for bottoms), letter = chest–waist drop.", "ja": "「号/型＋体型」。例 170/88A：身長170cm・胸囲88cm（ボトムはウエスト）・体型記号＝胸囲−ウエスト差。"},
+     "facts": [{"zh": "男子体型（胸减腰）：Y 17–22cm · A 12–16cm · B 7–11cm · C 2–6cm", "en": "Men's drop (chest − waist): Y 17–22 · A 12–16 · B 7–11 · C 2–6 cm", "ja": "男子体型（胸囲−ウエスト）：Y 17〜22・A 12〜16・B 7〜11・C 2〜6cm"},
+               {"zh": "身高按 5cm 分档，胸围 4cm、腰围 4 或 2cm 分档（5·4 / 5·2 系列）", "en": "Height steps 5 cm; chest 4 cm; waist 4 or 2 cm (5·4 / 5·2 series)", "ja": "身長5cm・胸囲4cm・ウエスト4または2cm刻み（5·4／5·2系列）"}],
+     "sources": [{"title": "GB/T 1335.1-2008（英文转载）", "url": "https://www.chinesestandard.net/PDF/English.aspx/GBT1335.1-2008"}, {"title": "国家标准全文公开系统", "url": "https://openstd.samr.gov.cn/"}],
+     "unverified": ["女子体型胸腰差范围（GB/T 1335.2）未逐条核对", "5·4/5·2 的写法是从条文分档推出来的，系列表原文没看到", "中间体 160/84A（女）、170/88A（男）是行业常说，原文未核"]},
+    {"id": "jp", "name": {"zh": "日本 JIS 尺码", "en": "Japan JIS sizes", "ja": "日本 JISサイズ"}, "std": "JIS L 4005（女）/ JIS L 4004（男），2023-03-20 改正",
+     "how": {"zh": "女装常见写法「9AR」：9 = 胸围号数，A = 体型，R = 身高（普通）；男装常见「A5」：A = 体型，5 = 身高号。客户还常直接写 S/M/L/LL。", "en": "Women: e.g. 9AR = bust number, body type A, height R (regular). Men: e.g. A5 = body type + height number. Clients also just use S/M/L/LL.", "ja": "婦人「9AR」＝バスト号数・体型A・身長R。紳士「A5」＝体型＋身長号。S/M/L/LL 表記も多い。"},
+     "facts": [{"zh": "JIS L 4005 在 2023-03-20 改正，取代 2001 版，目录里新增「男女兼用サイズ」一节", "en": "JIS L 4005 revised 2023-03-20 (replaces 2001); adds a unisex size section", "ja": "JIS L 4005 は2023-03-20改正（2001年版を置換）、「男女兼用サイズ」の章を新設"}],
+     "sources": [{"title": "JSA 预览 JIS L 4005:2023", "url": "https://webdesk.jsa.or.jp/preview/pre_jis_l_04005_000_000_2023_j_ed10_ch.pdf"}, {"title": "JISC 日本产业标准调查会", "url": "https://www.jisc.go.jp/"}],
+     "unverified": ["各号的胸围/臀围/身高数值（常说 9AR ≈ 胸 83 / 臀 91 / 身高 158）没能对上原文", "2023 版加了哪些码（SS、4L 等）只见媒体转述", "JIS L 4004 男子体型的胸腰差定义"]},
+    {"id": "us", "name": {"zh": "美国 女装数字码 / 男装英寸", "en": "US misses numeric / men's inch sizes", "ja": "米国 数字サイズ・インチ"}, "std": "ASTM D5585（女装 Misses 体型参考）",
+     "how": {"zh": "女装 0、2、4…数字码，品牌之间差很多（虚荣尺码）；男装上衣按胸围英寸（38、40），裤子写腰围×内长（32×30）。", "en": "Women's 0/2/4… vary a lot by brand (vanity sizing); men's tops by chest inches, pants waist × inseam (32×30).", "ja": "婦人 0・2・4… はブランド差が大きい。紳士はチェストのインチ、パンツはウエスト×股下（32×30）。"},
+     "facts": [{"zh": "1 英寸 = 2.54cm（换算时一律用这个）", "en": "1 inch = 2.54 cm exactly", "ja": "1インチ＝2.54cm"}],
+     "sources": [{"title": "ASTM D5585", "url": "https://www.astm.org/d5585-21.html"}],
+     "unverified": ["ASTM D5585 各码数值未核"]},
+    {"id": "eu", "name": {"zh": "欧洲 EN 13402 / 德法数字码", "en": "Europe EN 13402 / DE-FR numeric", "ja": "欧州 EN 13402・独仏数字サイズ"}, "std": "EN 13402（欧洲服装尺码标示）",
+     "how": {"zh": "EN 13402 主张用身体尺寸（cm）加人形图标示；店里常见的 36/38/40 是德国、法国的传统数字码，法码一般比德码大一号。", "en": "EN 13402 labels by body measurements in cm with a pictogram; the familiar 36/38/40 are German/French traditions (French runs one size up).", "ja": "EN 13402 は身体寸法（cm）とピクトグラムで表示。36/38/40 は独仏の慣習サイズ（仏は独より1つ大きい）。"},
+     "facts": [],
+     "sources": [{"title": "CEN 标准目录（搜索 EN 13402）", "url": "https://standards.cencenelec.eu/"}],
+     "unverified": ["EN 13402 各部分的现行版本号", "法码比德码大一号是行业常说，未核"]}
+  ],
+  "charts": [
+    {"id": "women-top", "name": {"zh": "女装上衣", "en": "Women's tops", "ja": "レディース トップス"},
+     "cols": ["intl", "cn", "jp", "us", "eu"],
+     "rows": [
+       {"intl": "XS", "cn": "155/76A", "jp": "5 (SS)", "us": "0–2", "eu": "32–34", "bust": "76–80"},
+       {"intl": "S",  "cn": "155/80A", "jp": "7 (S)",  "us": "2–4", "eu": "34–36", "bust": "80–84"},
+       {"intl": "M",  "cn": "160/84A", "jp": "9 (M)",  "us": "6–8", "eu": "38",    "bust": "84–88"},
+       {"intl": "L",  "cn": "165/88A", "jp": "11 (L)", "us": "10",  "eu": "40",    "bust": "88–92"},
+       {"intl": "XL", "cn": "170/92A", "jp": "13 (LL)","us": "12",  "eu": "42",    "bust": "92–96"},
+       {"intl": "XXL","cn": "175/96A", "jp": "15 (3L)","us": "14",  "eu": "44",    "bust": "96–100"}
+     ]},
+    {"id": "men-top", "name": {"zh": "男装上衣", "en": "Men's tops", "ja": "メンズ トップス"},
+     "cols": ["intl", "cn", "jp", "us", "eu"],
+     "rows": [
+       {"intl": "S",  "cn": "165/84A", "jp": "S",  "us": "34–36", "eu": "44–46", "bust": "84–88"},
+       {"intl": "M",  "cn": "170/88A", "jp": "M",  "us": "38",    "eu": "48",    "bust": "88–92"},
+       {"intl": "L",  "cn": "175/92A", "jp": "L",  "us": "40–42", "eu": "50–52", "bust": "92–100"},
+       {"intl": "XL", "cn": "180/96A", "jp": "LL", "us": "44",    "eu": "54",    "bust": "100–104"},
+       {"intl": "XXL","cn": "185/100A","jp": "3L", "us": "46",    "eu": "56",    "bust": "104–108"}
+     ]},
+    {"id": "pants", "name": {"zh": "裤子（腰围）", "en": "Pants (waist)", "ja": "パンツ（ウエスト）"},
+     "cols": ["intl", "cn", "jp", "us", "eu"],
+     "rows": [
+       {"intl": "S",  "cn": "165/72A", "jp": "S / W70",  "us": "28", "eu": "44", "bust": "W 70–73"},
+       {"intl": "M",  "cn": "170/76A", "jp": "M / W76",  "us": "30", "eu": "46", "bust": "W 76–79"},
+       {"intl": "L",  "cn": "175/80A", "jp": "L / W82",  "us": "32", "eu": "48", "bust": "W 81–84"},
+       {"intl": "XL", "cn": "180/84A", "jp": "LL / W88", "us": "34", "eu": "50", "bust": "W 86–89"}
+     ]}
+  ],
+  "chartNote": {"zh": "这几张是外贸里常用的大致对照（行业惯例，未逐条核实），各品牌差很多。接单一律以客户给的尺寸表（成衣尺寸）为准，不要拿这张表去改客户的数字。", "en": "Rough conversions commonly used in trade (industry practice, not verified line by line); brands differ a lot. Always follow the client's garment spec, never this table.", "ja": "貿易でよく使う目安の対照表（業界慣習、未検証）。ブランド差が大きいので、必ず取引先の仕様書の寸法に従うこと。"}
+}

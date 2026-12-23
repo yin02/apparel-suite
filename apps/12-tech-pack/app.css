@@ -1,0 +1,89 @@
+.tp-tabs{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tp-acts{gap:6px;flex-wrap:wrap;margin:0 0 10px;align-items:center}
+.tp-small{font-size:12px}
+.tp-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px;margin-bottom:10px}
+.tp-pack{display:flex;flex-direction:column;gap:3px;padding:12px 14px;color:var(--ink);border-left:3px solid var(--ok);font-size:13.5px}
+.tp-pack.tp-late,.tp-round.tp-late{border-left:3px solid var(--bad)}
+.tp-empty{padding:16px}
+.tp-imp{cursor:pointer}
+.tp-sec{padding:12px 16px;margin-bottom:10px}
+.tp-sec h3{margin:0 0 8px;font-size:15px}
+.tp-info{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px;margin-bottom:8px}
+.tp-info label,.tp-rgrid label,.tp-full{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--muted)}
+.tp-app input,.tp-app select,.tp-app textarea{font:inherit;font-size:14px;padding:5px 7px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink);width:100%;box-sizing:border-box}
+.tp-app input:disabled{background:#f4f5f8}
+.tp-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tp-app table{border-collapse:collapse;font-size:13px}
+.tp-app th,.tp-app td{border-bottom:1px solid var(--line);padding:4px 5px;text-align:left;white-space:nowrap}
+.tp-spec input,.tp-meas input{width:64px}
+.tp-spec select{width:150px}
+.tp-spec .tp-base{background:var(--acc-soft)}
+.tp-spec .tp-over input{background:#fff6d6}
+.tp-specwrap{display:grid;grid-template-columns:200px 1fr;gap:12px;align-items:start}
+.tp-figbox{position:sticky;top:8px}
+.tp-fig{width:100%;max-width:200px;height:auto;display:block}
+.tp-how{font-size:12px;margin:4px 0 0}
+.tp-bom input{width:110px}.tp-bom select{min-width:76px}.tp-bom input[type=number],.tp-bom .tp-unit{width:62px}
+.tp-bc{font-family:ui-monospace,Menlo,monospace}
+.tp-note{display:flex;gap:6px;align-items:center;margin-bottom:5px}
+.tp-phr{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.tp-phr .chip{font-size:12px}
+.tp-round{padding:10px 14px;margin-bottom:8px;border-left:3px solid var(--line)}
+.tp-round summary{display:flex;gap:8px;align-items:center;flex-wrap:wrap;cursor:pointer}
+.tp-rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin:10px 0}
+.tp-pill{font-size:11px;border-radius:10px;padding:1px 8px;background:#eef0f4}
+.tp-st-sent{background:#e3eefc}.tp-st-comment{background:#fff1d6}.tp-st-approved{background:#dcf3e3}.tp-st-late{background:#fde2e2;color:var(--bad)}
+.tp-d,.tp-j{font-family:ui-monospace,Menlo,monospace}
+.tp-j .ok{color:var(--ok)}.tp-j .bad{color:var(--bad);font-weight:700}
+.tp-sure{background:var(--bad)!important;color:#fff!important}
+/* 读懂仕様書 */
+.tp-read{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:12px;align-items:start}
+.tp-sheet{padding:10px;font-size:12px;position:sticky;top:8px}
+.tp-sh-h{display:flex;gap:8px;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--line);padding-bottom:6px}
+.tp-sh-b{display:grid;grid-template-columns:1fr 1.2fr;gap:6px;padding:6px 0;border-bottom:1px solid var(--line)}
+.tp-sh-d,.tp-sh-t{position:relative}
+.tp-sh-t table{font-size:11px}.tp-sh-t th,.tp-sh-t td{padding:2px 3px}
+.tp-sh-f{display:flex;flex-direction:column;gap:6px;padding-top:6px}
+.tp-call{width:24px;height:24px;border-radius:50%;border:2px solid var(--acc);background:#fff;color:var(--acc);font-weight:700;cursor:pointer;margin-right:4px;flex:none}
+.tp-call.on{background:var(--acc);color:#fff}
+.tp-terms h3{margin:0 0 8px}
+.tp-term,.tp-type{padding:10px 14px;margin-bottom:8px}
+.tp-term summary,.tp-type summary{cursor:pointer}
+.tp-n{font-weight:700}.tp-en{color:#335}.tp-ja{color:#533}.tp-kana{font-size:12px}
+.tp-tbody h4{margin:10px 0 3px;font-size:12px;color:var(--muted)}.tp-tbody p{margin:0}
+.tp-tfig{display:flex;gap:10px;align-items:center}.tp-tfig .tp-fig{width:110px}
+.tp-talk{background:#f6f7fa;border-radius:8px;padding:8px 10px}
+.tp-scene{font-size:12px;margin-bottom:3px}
+.tp-line{display:flex;gap:6px;align-items:baseline;margin:2px 0}.tp-line b{font-size:11px;color:var(--muted);min-width:18px}
+.tp-src{font-size:12px;margin-top:8px}
+/* 尺码 */
+.tp-dec,.tp-chart,.tp-sys section{padding:12px 16px;margin-bottom:10px}
+.tp-dec h3,.tp-chart h3,.tp-sys h3{margin:0 0 6px;font-size:15px}
+.tp-in{max-width:260px;font-size:17px!important}
+.tp-decout{font-weight:600;margin:8px 0 0}
+.tp-sys{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.tp-sys ul{margin:6px 0;padding-left:18px}
+/* 打样 */
+.tp-need{padding:10px 14px;margin-bottom:10px}
+.tp-need h4{margin:0 0 8px;font-size:13px;color:var(--muted)}
+.tp-act{display:grid;grid-template-columns:minmax(110px,1fr) 1fr 1.4fr;gap:8px;padding:6px 8px;border-radius:7px;color:var(--ink);border-left:3px solid var(--line);margin-bottom:4px;font-size:13px}
+.tp-act.tp-late{border-left-color:var(--bad)}.tp-act.tp-late span:last-child{color:var(--bad)}
+.tp-act.tp-soon{border-left-color:var(--warn)}
+.tp-sg{margin:14px 0 6px;font-size:14px;color:var(--muted)}
+.tp-types{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px;align-items:start}
+.tp-print{display:none}
+@media (max-width:760px){
+  .tp-read,.tp-specwrap{grid-template-columns:1fr}
+  .tp-sheet,.tp-figbox{position:static}
+  .tp-figbox{display:flex;gap:10px;align-items:center}.tp-figbox .tp-fig{width:120px}
+  .tp-act{grid-template-columns:1fr 1fr}.tp-act span:last-child{grid-column:1/-1}
+}
+@media print{
+  body.tp-printing #side,body.tp-printing #top,body.tp-printing #scrim,body.tp-printing .tp-app>*:not(.tp-print){display:none!important}
+  body.tp-printing #view{padding:0;max-width:none}
+  body.tp-printing .tp-print{display:block;font-size:10.5pt;color:#000}
+  .tp-print h1{font-size:17pt;margin:0 0 8pt}.tp-print h2{font-size:12pt;margin:12pt 0 4pt;border-bottom:1px solid #000}
+  .tp-print .ja{margin-left:5pt;color:#444;font-size:.9em}
+  .tp-print .pt{border-collapse:collapse;width:100%}.tp-print .pt th,.tp-print .pt td{border:1px solid #888;padding:3pt 5pt;text-align:left}
+  .tp-print .swatch{margin-top:12pt;border:1px dashed #000;height:110pt;padding:6pt}
+}

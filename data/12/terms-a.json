@@ -1,0 +1,766 @@
+[
+ {
+  "id": "style-number",
+  "group": "header",
+  "zh": "款号",
+  "en": "Style number",
+  "ja": "品番",
+  "kana": "ひんばん",
+  "where": {
+   "zh": "仕様書表头左上，每页都有",
+   "en": "Top-left of the spec sheet header, on every page",
+   "ja": "仕様書ヘッダー左上・全ページ"
+  },
+  "when": {
+   "zh": "打样、报价、发货、开箱单都用品番对账；一个颜色一个尺码码段不改品番，改款就换新品番",
+   "en": "Every sample, quote, shipment and carton mark is matched by style no.; a new design gets a new number",
+   "ja": "サンプル・見積・出荷・ケースマークすべて品番で照合。デザイン変更なら新品番"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂发样时确认品番",
+    "en": "Factory confirms the style no. when sending a sample",
+    "ja": "工場がサンプル発送時に品番を確認"
+   },
+   "who": "factory",
+   "en": "We sent the first sample of style 24AW-KN105 today. Please check the hang tag for the style number.",
+   "ja": "品番24AW-KN105のファーストサンプルを本日発送しました。下げ札の品番をご確認ください。",
+   "zh": "24AW-KN105 的头样今天寄出了，请对一下吊牌上的款号。"
+  }
+ },
+ {
+  "id": "item-name",
+  "group": "header",
+  "zh": "品名",
+  "en": "Item name / description",
+  "ja": "品名",
+  "kana": "ひんめい",
+  "where": {
+   "zh": "表头品番旁边，写款式名，如「天竺VネックT」",
+   "en": "Next to style no. in the header, e.g. 'Jersey V-neck tee'",
+   "ja": "ヘッダーの品番の横（例：天竺VネックT）"
+  },
+  "when": {
+   "zh": "写成「面料+领型+款式」，报关和洗标品名要跟它一致；看不懂就先问客户别自己改",
+   "en": "Usually 'fabric + neckline + garment'; keep it the same on invoices and labels",
+   "ja": "「素材＋衿型＋アイテム」が多い。インボイスや表示と揃える"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问品名的写法",
+    "en": "Factory asks about the item name wording",
+    "ja": "工場が品名の表記を確認"
+   },
+   "who": "factory",
+   "en": "The item name says 'Milano rib cardigan'. Should we use the same name on the invoice?",
+   "ja": "品名が「ミラノリブカーディガン」となっていますが、インボイスも同じ品名でよろしいですか？",
+   "zh": "品名写的是「罗马布开衫」，发票上也用这个名字可以吗？"
+  }
+ },
+ {
+  "id": "season-code",
+  "group": "header",
+  "zh": "季节（季度代码）",
+  "en": "Season",
+  "ja": "シーズン",
+  "kana": "シーズン",
+  "where": {
+   "zh": "表头，常写 25SS / 25AW 这类代码",
+   "en": "Header field, usually a code like 25SS or 25AW",
+   "ja": "ヘッダー。25SS・25AWなどの略号が多い"
+  },
+  "when": {
+   "zh": "SS=春夏、AW=秋冬；对日一般提前半年到一年打样，排产按季节交期倒推",
+   "en": "SS = spring/summer, AW = autumn/winter; sampling usually starts 6-12 months ahead",
+   "ja": "SS＝春夏、AW＝秋冬。サンプルは半年〜1年前が一般的"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户确认季节和交期",
+    "en": "Buyer confirms season and delivery",
+    "ja": "客先がシーズンと納期を確認"
+   },
+   "who": "buyer",
+   "en": "This is for 26SS, so we need the bulk in our warehouse by the end of January.",
+   "ja": "こちらは26SS品番なので、本生産は1月末までに倉庫着でお願いします。",
+   "zh": "这是 26 春夏的款，大货要在 1 月底前到我们仓库。"
+  }
+ },
+ {
+  "id": "designer",
+  "group": "header",
+  "zh": "设计师",
+  "en": "Designer",
+  "ja": "デザイナー",
+  "kana": "デザイナー",
+  "where": {
+   "zh": "表头签名/担当栏，常和「担当MD」并列",
+   "en": "Header person-in-charge box, often next to the MD",
+   "ja": "ヘッダーの担当欄（担当MDと並ぶことが多い）"
+  },
+  "when": {
+   "zh": "款式、花型、配色的问题找设计师；价格、交期找 MD 或商社跟单，别问错人",
+   "en": "Ask the designer about shape, artwork and colors; ask the MD about price and delivery",
+   "ja": "形・柄・配色はデザイナー、価格・納期はMDや商社担当へ"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂请商社转问设计师",
+    "en": "Factory asks the trading house to check with the designer",
+    "ja": "工場が商社経由でデザイナーに確認"
+   },
+   "who": "factory",
+   "en": "Could you ask the designer whether the pocket should be on the left or the right?",
+   "ja": "ポケットの位置は左右どちらか、デザイナーさんに確認していただけますか？",
+   "zh": "能帮忙问一下设计师，口袋是开在左边还是右边吗？"
+  }
+ },
+ {
+  "id": "revision",
+  "group": "header",
+  "zh": "改版日期 / 版次",
+  "en": "Revision date / version",
+  "ja": "改訂日・版",
+  "kana": "かいていび・はん",
+  "where": {
+   "zh": "表头右上，如「改訂日 2025/3/10 第3版」",
+   "en": "Header top-right, e.g. 'Rev. 3, 2025/3/10'",
+   "ja": "ヘッダー右上（例：改訂日2025/3/10 第3版）"
+  },
+  "when": {
+   "zh": "每次收到新仕様書先看版次，按最新版做；改动处一般用红字或云线圈出，旧版收回别混用",
+   "en": "Always work from the latest version; changes are usually marked in red or clouded",
+   "ja": "最新版で作業。変更箇所は赤字や雲マークが一般的。旧版は回収"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认最新版",
+    "en": "Factory checks it has the latest version",
+    "ja": "工場が最新版を確認"
+   },
+   "who": "factory",
+   "en": "We are working from version 2 dated March 3. Is there anything newer?",
+   "ja": "3月3日付の第2版で進めていますが、それ以降の改訂はありますか？",
+   "zh": "我们现在按 3 月 3 日的第 2 版在做，之后还有更新的版本吗？"
+  }
+ },
+ {
+  "id": "sample-request",
+  "group": "header",
+  "zh": "打样通知单",
+  "en": "Sample request form",
+  "ja": "サンプル依頼書",
+  "kana": "サンプルいらいしょ",
+  "where": {
+   "zh": "仕様書之外单独一张，写样衣种类、件数、尺码、交期",
+   "en": "A separate sheet listing sample type, qty, size and due date",
+   "ja": "仕様書とは別紙。種類・枚数・サイズ・納期を記載"
+  },
+  "when": {
+   "zh": "收到就确认：是头样、修正样还是产前样，要几件、什么码、哪天寄到；面料没到要马上说",
+   "en": "Confirm type (1st / revised / PP), qty, size and ship date right away",
+   "ja": "ファースト・修正・量産前のどれか、枚数・サイズ・到着日をすぐ確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂回复打样通知",
+    "en": "Factory replies to a sample request",
+    "ja": "工場がサンプル依頼に返信"
+   },
+   "who": "factory",
+   "en": "We received the sample request: two pieces in size M. We can ship them on the 15th.",
+   "ja": "サンプル依頼書を受け取りました。Mサイズ2枚、15日に発送できます。",
+   "zh": "打样通知收到了，M 码 2 件，15 号可以寄出。"
+  }
+ },
+ {
+  "id": "body-length",
+  "group": "measure",
+  "zh": "衣长",
+  "en": "Body length",
+  "ja": "着丈",
+  "kana": "きたけ",
+  "where": {
+   "zh": "尺寸表第一行，图上标在后身或前身",
+   "en": "First row of the size spec; marked on the back or front sketch",
+   "ja": "寸法表の1行目。図では後身頃か前身頃"
+  },
+  "when": {
+   "zh": "一般从肩颈点(HPS)垂直量到下摆；也有客户从后领中量，先看图上标注；公差常见 ±1cm",
+   "en": "Usually HPS straight down to hem; some buyers use center back neck. Tolerance commonly ±1cm",
+   "ja": "一般に肩頸点から裾まで。後ろ衿ぐり中心からの客先もあり。公差は±1cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户检样指出衣长超差",
+    "en": "Buyer points out body length is out of tolerance",
+    "ja": "客先がサンプルの着丈オーバーを指摘"
+   },
+   "who": "buyer",
+   "en": "The body length is 1.5cm longer than the spec. The tolerance is ±1cm, so please correct it.",
+   "ja": "着丈が仕様書より1.5cm長いです。公差は±1cmなので修正してください。",
+   "zh": "衣长比工艺单长了 1.5cm，公差是 ±1cm，请改过来。"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "chest-width",
+  "group": "measure",
+  "zh": "胸宽（半胸围）",
+  "en": "Chest width (1/2 chest)",
+  "ja": "身幅",
+  "kana": "みはば",
+  "where": {
+   "zh": "尺寸表前几行，平铺量的半围",
+   "en": "Near the top of the size spec; a flat half measurement",
+   "ja": "寸法表の上部。平置きの片面寸法"
+  },
+  "when": {
+   "zh": "一般平铺在袖窿底下约 2.5cm 处左右量；日本表多写半围，别和全围搞混；公差常见 ±1cm",
+   "en": "Usually laid flat, measured side to side about 2.5cm below armhole; Japanese specs are often half chest",
+   "ja": "一般に脇下約2.5cmで脇から脇。日本の寸法表は片面が多い。公差±1cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认身幅是半围还是全围",
+    "en": "Factory checks if chest is half or full",
+    "ja": "工場が身幅の片面・周寸を確認"
+   },
+   "who": "factory",
+   "en": "Is the chest width 52cm a flat half measurement or the full circumference?",
+   "ja": "身幅52cmは平置きの片面寸法ですか、それとも周寸ですか？",
+   "zh": "身幅 52cm 是平铺的半围，还是一圈的全围？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "shoulder-width",
+  "group": "measure",
+  "zh": "肩宽",
+  "en": "Shoulder width",
+  "ja": "肩幅",
+  "kana": "かたはば",
+  "where": {
+   "zh": "尺寸表，图上标在后身两肩点之间",
+   "en": "Size spec; marked between the two shoulder points on the back",
+   "ja": "寸法表。図では後ろの左右肩先間"
+  },
+  "when": {
+   "zh": "一般从左肩点量到右肩点(过后领下)；落肩款肩点不明显，先跟客户确认量法；公差常见 ±0.5~1cm",
+   "en": "Usually shoulder point to shoulder point across the back; confirm on drop-shoulder styles",
+   "ja": "一般に肩先から肩先。ドロップショルダーは測り方を先に確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "落肩款确认量法",
+    "en": "Confirming method on a drop-shoulder style",
+    "ja": "ドロップショルダーの採寸方法を確認"
+   },
+   "who": "factory",
+   "en": "This is a drop-shoulder style. Should we measure the shoulder width at the seam?",
+   "ja": "ドロップショルダーなので、肩幅は袖付け線で測ればよいですか？",
+   "zh": "这款是落肩，肩宽按绱袖缝的位置量可以吗？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "sleeve-length",
+  "group": "measure",
+  "zh": "袖长",
+  "en": "Sleeve length",
+  "ja": "袖丈",
+  "kana": "そでたけ",
+  "where": {
+   "zh": "尺寸表，图上从肩点沿袖子标到袖口",
+   "en": "Size spec; drawn from shoulder point along the sleeve to cuff",
+   "ja": "寸法表。図では肩先から袖口まで"
+  },
+  "when": {
+   "zh": "一般从肩点沿袖中线量到袖口边(含罗纹)；拉克兰袖没有肩点就改用裄丈；公差常见 ±1cm",
+   "en": "Usually shoulder point to cuff edge incl. rib; raglans use CB sleeve length instead",
+   "ja": "一般に肩先から袖口端（リブ込み）。ラグランは裄丈で指示"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户问袖长含不含罗纹",
+    "en": "Buyer asks whether sleeve length includes the rib",
+    "ja": "客先が袖丈のリブ込みを確認"
+   },
+   "who": "buyer",
+   "en": "The sleeve is 2cm short. Did you measure it including the cuff rib?",
+   "ja": "袖丈が2cm短いです。袖口リブ込みで測っていますか？",
+   "zh": "袖长短了 2cm，你们是连袖口罗纹一起量的吗？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "cuff-width",
+  "group": "measure",
+  "zh": "袖口宽",
+  "en": "Cuff width / Sleeve opening",
+  "ja": "袖口幅",
+  "kana": "そでぐちはば",
+  "where": {
+   "zh": "尺寸表袖子部分，平铺半围",
+   "en": "Sleeve section of the size spec; flat half width",
+   "ja": "寸法表の袖まわり。平置き片面"
+  },
+  "when": {
+   "zh": "一般平铺量袖口边的宽度；罗纹袖口分「放松」和「拉开」两个尺寸时都要量；小部位公差常见 ±0.5cm",
+   "en": "Measured flat at the cuff edge; rib cuffs may list relaxed and extended; small parts often ±0.5cm",
+   "ja": "袖口端を平置きで測る。リブは自然時・伸長時の両方指定あり。小パーツは±0.5cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认罗纹袖口的量法",
+    "en": "Factory confirms how to measure a rib cuff",
+    "ja": "工場がリブ袖口の測り方を確認"
+   },
+   "who": "factory",
+   "en": "Is the cuff width 9cm measured relaxed or stretched?",
+   "ja": "袖口幅9cmは自然状態ですか、それとも伸ばした状態ですか？",
+   "zh": "袖口宽 9cm 是自然状态量，还是拉开量？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "cb-sleeve-length",
+  "group": "measure",
+  "zh": "后中袖长（连肩袖长）",
+  "en": "Center back sleeve length",
+  "ja": "裄丈",
+  "kana": "ゆきたけ",
+  "where": {
+   "zh": "尺寸表，拉克兰袖、落肩款常用",
+   "en": "Size spec; common on raglan and drop-shoulder styles",
+   "ja": "寸法表。ラグラン・ドロップショルダーでよく使う"
+  },
+  "when": {
+   "zh": "一般从后领中经过肩点量到袖口；很多中国工厂不熟这个词，一看到要换算别直接按袖长做",
+   "en": "Usually CB neck over the shoulder to cuff; don't confuse it with sleeve length",
+   "ja": "一般に後ろ衿中心から肩を通り袖口まで。袖丈と混同しない"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户提醒用裄丈",
+    "en": "Buyer reminds the factory to use CB sleeve length",
+    "ja": "客先が裄丈での確認を指示"
+   },
+   "who": "buyer",
+   "en": "For raglan sleeves please check the center back sleeve length, not the sleeve length.",
+   "ja": "ラグラン袖なので、袖丈ではなく裄丈で確認してください。",
+   "zh": "这是插肩袖，请按后中袖长核对，不是按袖长。"
+  }
+ },
+ {
+  "id": "neck-width-drop",
+  "group": "measure",
+  "zh": "领宽 / 前领深",
+  "en": "Neck width / Front neck drop",
+  "ja": "衿ぐり幅・前下がり",
+  "kana": "えりぐりはば・まえさがり",
+  "where": {
+   "zh": "尺寸表领子部分，图上画在前领口",
+   "en": "Neck section of the size spec; drawn on the front neckline",
+   "ja": "寸法表の衿まわり。図では前衿ぐり"
+  },
+  "when": {
+   "zh": "领宽一般量两侧肩颈点之间；前领深从肩颈点连线垂直量到前领口最低点；小部位公差常见 ±0.5cm",
+   "en": "Width: between side neck points. Front drop: from the HPS line down to the front neck. Often ±0.5cm",
+   "ja": "衿ぐり幅は左右頸側点間、前下がりは頸側点の線から前衿ぐりまで。±0.5cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户说领口太深",
+    "en": "Buyer says the neckline is too deep",
+    "ja": "客先が衿ぐりが深いと指摘"
+   },
+   "who": "buyer",
+   "en": "The front neck drop is 1cm too deep. Please keep it at 9cm as on the spec.",
+   "ja": "前下がりが1cm深いです。仕様書どおり9cmにしてください。",
+   "zh": "前领深深了 1cm，请按工艺单做到 9cm。"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "hem-width",
+  "group": "measure",
+  "zh": "下摆宽",
+  "en": "Hem width / Sweep",
+  "ja": "裾幅",
+  "kana": "すそはば",
+  "where": {
+   "zh": "上衣尺寸表，平铺下摆边",
+   "en": "Top's size spec; flat at the hem edge",
+   "ja": "トップスの寸法表。裾端を平置き"
+  },
+  "when": {
+   "zh": "一般平铺量下摆边两侧之间；下摆有罗纹或开衩时，要写清量罗纹上沿还是下边",
+   "en": "Measured flat edge to edge at hem; with rib or slits, state which line you measured",
+   "ja": "裾端の脇から脇。リブやスリットがある時は測った位置を明記"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报下摆尺寸",
+    "en": "Factory reports hem measurement",
+    "ja": "工場が裾幅を報告"
+   },
+   "who": "factory",
+   "en": "The hem width is 50cm measured at the bottom edge of the rib.",
+   "ja": "裾幅はリブの下端で測って50cmです。",
+   "zh": "下摆宽在罗纹下边量是 50cm。"
+  }
+ },
+ {
+  "id": "waist",
+  "group": "measure",
+  "zh": "腰围",
+  "en": "Waist",
+  "ja": "ウエスト",
+  "kana": "ウエスト",
+  "where": {
+   "zh": "裤子/裙子尺寸表第一行",
+   "en": "First row of a pants/skirt size spec",
+   "ja": "ボトムス寸法表の1行目"
+  },
+  "when": {
+   "zh": "一般沿腰头上沿量；松紧腰要分「放松」和「拉开」两个数；日本表有写全围也有写半围，先确认；公差常见 ±1cm",
+   "en": "Measured along the waistband top; elastic waists list relaxed and extended; check if full or half",
+   "ja": "ウエスト上端で測る。ゴムは自然・伸長の両方。周寸か片面かを確認。±1cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认松紧腰尺寸",
+    "en": "Factory checks an elastic waist",
+    "ja": "工場がゴムウエストを確認"
+   },
+   "who": "factory",
+   "en": "For the elastic waist, is 68cm the relaxed size? What is the extended size?",
+   "ja": "ゴムウエストの68cmは自然時の寸法ですか？伸長時は何cmですか？",
+   "zh": "松紧腰 68cm 是放松尺寸吗？拉开要做到多少？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "hip",
+  "group": "measure",
+  "zh": "臀围",
+  "en": "Hip",
+  "ja": "ヒップ",
+  "kana": "ヒップ",
+  "where": {
+   "zh": "下装尺寸表，腰围下一行",
+   "en": "Bottoms size spec, under waist",
+   "ja": "ボトムス寸法表、ウエストの次"
+  },
+  "when": {
+   "zh": "量的位置各家不同，常见是腰头下若干 cm 或裆底上若干 cm，看仕様書的注释照做；公差常见 ±1cm",
+   "en": "Position varies by buyer, e.g. X cm below waist or above crotch; follow the spec note",
+   "ja": "位置は客先により異なる（ウエスト下○cm等）。仕様書の注記どおりに"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问臀围量的位置",
+    "en": "Factory asks where to measure hip",
+    "ja": "工場がヒップの採寸位置を確認"
+   },
+   "who": "factory",
+   "en": "Where should we measure the hip? How many centimeters below the waistband?",
+   "ja": "ヒップはどの位置で測りますか？ウエストベルトから何cm下ですか？",
+   "zh": "臀围在哪里量？腰头往下几厘米？"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "front-rise",
+  "group": "measure",
+  "zh": "前裆长（直裆）",
+  "en": "Front rise",
+  "ja": "股上",
+  "kana": "またがみ",
+  "where": {
+   "zh": "下装尺寸表，常分「前股上」「後股上」",
+   "en": "Bottoms spec; often split into front and back rise",
+   "ja": "ボトムス寸法表。前股上・後股上に分かれる"
+  },
+  "when": {
+   "zh": "一般沿裆缝从腰头上沿量到裆底十字缝；股上深浅直接影响穿着，改动要同步改纸样",
+   "en": "Usually along the crotch seam from waist top to the crotch point",
+   "ja": "一般に股ぐり線に沿ってウエスト上端から股下交点まで"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要求改浅裆",
+    "en": "Buyer asks to lower the rise",
+    "ja": "客先が股上を浅くする指示"
+   },
+   "who": "buyer",
+   "en": "Please make the front rise 1cm shorter. The fit is too high at the waist.",
+   "ja": "前股上を1cm浅くしてください。ウエスト位置が高すぎます。",
+   "zh": "前裆请改浅 1cm，腰的位置太高了。"
+  }
+ },
+ {
+  "id": "inseam",
+  "group": "measure",
+  "zh": "内长（下裆长）",
+  "en": "Inseam",
+  "ja": "股下",
+  "kana": "またした",
+  "where": {
+   "zh": "裤子尺寸表，图上沿内侧缝标出",
+   "en": "Pants spec; drawn along the inside leg seam",
+   "ja": "パンツ寸法表。図では内股線に沿う"
+  },
+  "when": {
+   "zh": "一般从裆底十字缝沿内侧缝量到裤脚边；日本客户有时要「股下フリー」(裤脚不收边，店里再改)，要看清；公差常见 ±1cm",
+   "en": "Usually crotch point to hem along the inseam; Japanese buyers sometimes order unfinished hems",
+   "ja": "一般に股下交点から裾端まで。裾上げ未処理（股下フリー）の指示もある"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报股下尺寸",
+    "en": "Factory reports inseam",
+    "ja": "工場が股下寸法を報告"
+   },
+   "who": "factory",
+   "en": "The inseam of the M sample is 76cm, within the spec.",
+   "ja": "Mサイズサンプルの股下は76cmで、規格内です。",
+   "zh": "M 码样衣内长 76cm，在公差范围内。"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "thigh-width",
+  "group": "measure",
+  "zh": "横裆宽（大腿宽）",
+  "en": "Thigh width",
+  "ja": "ワタリ幅",
+  "kana": "ワタリはば",
+  "where": {
+   "zh": "裤子尺寸表，平铺半围",
+   "en": "Pants spec; flat half measurement",
+   "ja": "パンツ寸法表。平置き片面"
+  },
+  "when": {
+   "zh": "一般在裆底往下约 2.5cm 处，垂直裤中线平铺量；改小要连带看前后裆和臀围",
+   "en": "Usually about 2.5cm below the crotch, perpendicular to the leg",
+   "ja": "一般に股下交点から約2.5cm下で、脚に直角に測る"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要改瘦腿型",
+    "en": "Buyer wants a slimmer leg",
+    "ja": "客先が細身にする指示"
+   },
+   "who": "buyer",
+   "en": "Please reduce the thigh width by 1cm and grade the leg opening down as well.",
+   "ja": "ワタリ幅を1cm詰めて、裾口幅もそれに合わせて細くしてください。",
+   "zh": "横裆请收 1cm，裤脚口也跟着收小。"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "leg-opening",
+  "group": "measure",
+  "zh": "裤脚口宽",
+  "en": "Leg opening",
+  "ja": "裾口幅",
+  "kana": "すそぐちはば",
+  "where": {
+   "zh": "裤子尺寸表最后几行，平铺半围",
+   "en": "Last rows of the pants spec; flat half width",
+   "ja": "パンツ寸法表の下部。平置き片面"
+  },
+  "when": {
+   "zh": "一般平铺量裤脚边；罗纹裤脚分放松/拉开；小部位公差常见 ±0.5cm",
+   "en": "Measured flat at the hem; rib cuffs list relaxed and extended; often ±0.5cm",
+   "ja": "裾端を平置きで測る。リブは自然・伸長。±0.5cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报裤脚口偏大",
+    "en": "Factory flags a wide leg opening",
+    "ja": "工場が裾口幅の誤差を報告"
+   },
+   "who": "factory",
+   "en": "The leg opening came out 0.8cm wider. We will adjust the pattern for the next sample.",
+   "ja": "裾口幅が0.8cm大きく出ました。次のサンプルでパターンを修正します。",
+   "zh": "裤脚口大了 0.8cm，下一版样我们改纸样。"
+  },
+  "unverified": [
+   "公差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "size-spec",
+  "group": "spec",
+  "zh": "尺寸表",
+  "en": "Size spec / Measurement chart",
+  "ja": "寸法表・サイズスペック",
+  "kana": "すんぽうひょう・サイズスペック",
+  "where": {
+   "zh": "仕様書第二页前后，部位 × 尺码的表",
+   "en": "Usually page 2: point of measure × size grid",
+   "ja": "仕様書2ページ目あたり。部位×サイズの表"
+  },
+  "when": {
+   "zh": "打样后逐部位量一遍，把实测值填进「サンプル実寸」栏，和规格差多少一起回给客户",
+   "en": "After each sample, fill actual measurements and the difference next to spec",
+   "ja": "サンプルごとに実寸と差を記入して返送"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂发回实测尺寸",
+    "en": "Factory sends back actual measurements",
+    "ja": "工場がサンプル実寸を返送"
+   },
+   "who": "factory",
+   "en": "I've attached the size spec with the sample measurements filled in. Two points are out of tolerance.",
+   "ja": "サンプル実寸を記入した寸法表を添付します。2か所が公差外です。",
+   "zh": "附上填了实测值的尺寸表，有两个部位超差。"
+  }
+ },
+ {
+  "id": "tolerance",
+  "group": "spec",
+  "zh": "公差（允许误差）",
+  "en": "Tolerance",
+  "ja": "許容差・公差",
+  "kana": "きょようさ・こうさ",
+  "where": {
+   "zh": "尺寸表最右一列，写 ±1 / ±0.5",
+   "en": "Right-most column of the size spec, e.g. ±1 / ±0.5",
+   "ja": "寸法表の右端列（±1・±0.5など）"
+  },
+  "when": {
+   "zh": "一般大部位(衣长、胸宽)±1cm 左右，小部位(领、袖口)±0.5cm 左右；没写公差先问，别默认",
+   "en": "Commonly about ±1cm for big points and ±0.5cm for small ones; if missing, ask",
+   "ja": "大きい部位±1cm、小さい部位±0.5cm程度が多い。記載がなければ確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问没写的公差",
+    "en": "Factory asks about missing tolerance",
+    "ja": "工場が未記載の公差を確認"
+   },
+   "who": "factory",
+   "en": "The spec doesn't show a tolerance for the neck width. Is ±0.5cm OK?",
+   "ja": "衿ぐり幅の公差が記載されていませんが、±0.5cmでよろしいですか？",
+   "zh": "领宽没写公差，按 ±0.5cm 可以吗？"
+  },
+  "unverified": [
+   "公差/档差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "grading",
+  "group": "spec",
+  "zh": "放码 / 档差",
+  "en": "Grading / Grade rule",
+  "ja": "グレーディング・ピッチ",
+  "kana": "グレーディング・ピッチ",
+  "where": {
+   "zh": "尺寸表各尺码之间，或单独一列「ピッチ」",
+   "en": "Between size columns, or a separate 'pitch' column",
+   "ja": "寸法表のサイズ間、または「ピッチ」列"
+  },
+  "when": {
+   "zh": "先按基码(多为 M)打样，确认后按档差放其他码；如身幅常见每档 2~3cm，以客户表为准",
+   "en": "Sample in the base size (often M), then grade by the pitch, e.g. chest often 2-3cm per size",
+   "ja": "基本サイズ（M）で確定後、ピッチで展開。身幅は1サイズ2〜3cmが多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认放码档差",
+    "en": "Factory confirms grade rule",
+    "ja": "工場がピッチを確認"
+   },
+   "who": "factory",
+   "en": "The M sample is approved. Shall we grade S and L with a 2cm pitch on the chest width?",
+   "ja": "Mサンプルが承認されました。S・Lは身幅ピッチ2cmでグレーディングしてよいですか？",
+   "zh": "M 码样确认了，S 和 L 按胸宽档差 2cm 放码可以吗？"
+  },
+  "unverified": [
+   "公差/档差数值为行业惯例，未核对具体标准，以客户仕様書为准"
+  ]
+ },
+ {
+  "id": "finished-vs-body-measurement",
+  "group": "spec",
+  "zh": "成品尺寸 vs 净体尺寸",
+  "en": "Garment measurement vs body measurement",
+  "ja": "仕上がり寸法・ヌード寸法",
+  "kana": "しあがりすんぽう・ヌードすんぽう",
+  "where": {
+   "zh": "尺寸表抬头或备注，写明是哪一种",
+   "en": "Spec header or note says which one it is",
+   "ja": "寸法表の見出しや備考に明記"
+  },
+  "when": {
+   "zh": "仕様書里写的一般是成品尺寸(衣服本身)；吊牌上的「胸囲 88」这类常是净体尺寸(人体)，两个别混",
+   "en": "Specs usually give garment sizes; tags often show body sizes (e.g. chest 88). Don't mix them",
+   "ja": "仕様書は仕上がり寸法、下げ札の「胸囲88」等はヌード寸法が多い"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问吊牌上的尺寸",
+    "en": "Factory asks about the size on the tag",
+    "ja": "工場が下げ札のサイズ表記を確認"
+   },
+   "who": "factory",
+   "en": "Should the tag show the body measurements, not the finished garment measurements?",
+   "ja": "下げ札には仕上がり寸法ではなく、ヌード寸法を記載すればよいですか？",
+   "zh": "吊牌上写的是净体尺寸，不是成品尺寸，对吗？"
+  }
+ },
+ {
+  "id": "flat-measurement",
+  "group": "spec",
+  "zh": "平铺测量",
+  "en": "Flat measurement",
+  "ja": "平置き採寸",
+  "kana": "ひらおきさいすん",
+  "where": {
+   "zh": "尺寸表备注，如「平置き採寸」「片面」",
+   "en": "Spec note, e.g. 'measured flat, half'",
+   "ja": "寸法表の備考（平置き採寸・片面など）"
+  },
+  "when": {
+   "zh": "衣服摊平在桌上、不拉伸、扣好扣子再量；针织件量前先放平静置一会儿，拉着量会偏大",
+   "en": "Lay flat, buttons done, no stretching; let knits relax first or numbers run large",
+   "ja": "ボタンを留め、伸ばさず平置き。ニットは少し置いてから測る"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户和工厂实测对不上",
+    "en": "Buyer's and factory's measurements differ",
+    "ja": "客先と工場の実寸が合わない"
+   },
+   "who": "buyer",
+   "en": "Our numbers are 1cm smaller than yours. Did you measure it flat without stretching?",
+   "ja": "こちらの実寸はそちらより1cm小さいです。伸ばさずに平置きで測りましたか？",
+   "zh": "我们量的比你们小 1cm，你们是平铺不拉着量的吗？"
+  }
+ }
+]
