@@ -1,0 +1,538 @@
+[
+ {
+  "id": "phone-opening",
+  "title": {
+   "zh": "电话开头与转接",
+   "en": "Opening a call and asking for someone",
+   "ja": "電話のかけ方・取り次ぎ"
+  },
+  "who": {
+   "zh": "工厂跟单 ↔ 商社前台、担当",
+   "en": "Factory merchandiser ↔ trading house reception and contact",
+   "ja": "工場の担当者 ↔ 商社の受付・担当者"
+  },
+  "lines": [
+   {
+    "zh": "您好，我是上海 ABC 制衣的王，一直承蒙关照。",
+    "en": "Hello, this is Wang from ABC Garment in Shanghai. Thank you for your continued support.",
+    "ja": "お世話になっております。上海ABC縫製の王と申します。",
+    "kana": "おせわになっております",
+    "me": true
+   },
+   {
+    "zh": "一直承蒙关照。",
+    "en": "Thank you for your support as always.",
+    "ja": "いつもお世話になっております。",
+    "me": false
+   },
+   {
+    "zh": "请问营业一部的佐藤先生在吗？",
+    "en": "May I speak to Mr. Sato in Sales Department 1?",
+    "ja": "営業一部の佐藤様はいらっしゃいますか。",
+    "kana": "えいぎょういちぶ",
+    "me": true
+   },
+   {
+    "zh": "佐藤现在正在开会，我让他回您电话吧？",
+    "en": "Sato is in a meeting right now. Shall I have him call you back?",
+    "ja": "佐藤はただいま会議中です。折り返しお電話させましょうか。",
+    "kana": "おりかえし",
+    "me": false
+   },
+   {
+    "zh": "好的，麻烦了。我的电话是 86-21-1234-5678。",
+    "en": "Yes, please. My number is 86-21-1234-5678.",
+    "ja": "はい、お願いいたします。番号は86-21-1234-5678です。",
+    "me": true
+   },
+   {
+    "zh": "是关于 24AW-KN105 交期的事。",
+    "en": "It's about the delivery date for 24AW-KN105.",
+    "ja": "24AW-KN105の納期の件でございます。",
+    "me": true
+   },
+   {
+    "zh": "明白了，我会转告佐藤。",
+    "en": "Understood. I'll pass that on to Sato.",
+    "ja": "承知いたしました。佐藤に申し伝えます。",
+    "kana": "もうしつたえます",
+    "me": false
+   },
+   {
+    "zh": "谢谢，那就拜托了，失礼了。",
+    "en": "Thank you. Goodbye.",
+    "ja": "よろしくお願いいたします。失礼いたします。",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "factory-visit",
+  "title": {
+   "zh": "日本客户来厂参观（迎接 / 带看车间）",
+   "en": "Japanese client visiting the factory",
+   "ja": "取引先の工場見学（お出迎え・工場案内）"
+  },
+  "who": {
+   "zh": "工厂老板/跟单 ↔ 商社担当、品牌设计师",
+   "en": "Factory owner/merchandiser ↔ trading house and brand designer",
+   "ja": "工場の社長・担当者 ↔ 商社担当者・デザイナー"
+  },
+  "lines": [
+   {
+    "zh": "远道而来，辛苦了。欢迎光临。",
+    "en": "Thank you for coming all this way. Welcome.",
+    "ja": "遠いところ、ようこそお越しくださいました。",
+    "kana": "とおいところ、ようこそおこしくださいました",
+    "me": true
+   },
+   {
+    "zh": "今天请多关照。",
+    "en": "Thank you for having us today.",
+    "ja": "本日はよろしくお願いいたします。",
+    "me": false
+   },
+   {
+    "zh": "先在会议室简单介绍一下工厂，然后去车间。",
+    "en": "First a short introduction in the meeting room, then we'll go to the floor.",
+    "ja": "まず会議室で簡単に工場をご紹介して、その後工場をご案内します。",
+    "me": true
+   },
+   {
+    "zh": "这里是裁床，一天大约能裁 3,000 件。",
+    "en": "This is the cutting section. We cut about 3,000 pieces a day.",
+    "ja": "こちらが裁断場で、1日約3,000枚裁断できます。",
+    "kana": "さいだんじょう",
+    "me": true
+   },
+   {
+    "zh": "缝制有 4 条线，每条 25 人。",
+    "en": "We have four sewing lines with 25 people each.",
+    "ja": "縫製ラインは4ラインで、1ライン25名です。",
+    "kana": "ほうせい",
+    "me": true
+   },
+   {
+    "zh": "可以拍照吗？",
+    "en": "May we take photos?",
+    "ja": "写真を撮ってもよろしいですか。",
+    "me": false
+   },
+   {
+    "zh": "可以的，不过其他客户的产品请不要拍。",
+    "en": "Yes, but please don't photograph other clients' products.",
+    "ja": "はい、ただ他のお客様の商品は撮影をご遠慮ください。",
+    "kana": "ごえんりょ",
+    "me": true
+   },
+   {
+    "zh": "脚下有台阶，请小心。",
+    "en": "Please watch your step.",
+    "ja": "足元にお気をつけください。",
+    "kana": "あしもと",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "explain-issue",
+  "title": {
+   "zh": "车间里跟客户解释问题",
+   "en": "Explaining a problem on the factory floor",
+   "ja": "現場で問題を説明する"
+  },
+  "who": {
+   "zh": "工厂跟单/车间主任 ↔ 商社担当",
+   "en": "Factory merchandiser/floor manager ↔ trading house contact",
+   "ja": "工場の担当者・現場責任者 ↔ 商社担当者"
+  },
+  "lines": [
+   {
+    "zh": "这个是怎么回事？线迹不太整齐。",
+    "en": "What happened here? The stitching looks uneven.",
+    "ja": "これはどうしたんですか。ステッチが少し乱れていますね。",
+    "me": false
+   },
+   {
+    "zh": "非常抱歉。是这台机器的压脚调得不对。",
+    "en": "We're very sorry. The presser foot on this machine was set wrong.",
+    "ja": "申し訳ございません。こちらのミシンの押さえの調整が不十分でした。",
+    "kana": "おさえ",
+    "me": true
+   },
+   {
+    "zh": "是昨天下午这条线做的，大概 120 件。",
+    "en": "This line made them yesterday afternoon, about 120 pieces.",
+    "ja": "昨日の午後にこのラインで縫ったもので、約120枚です。",
+    "me": true
+   },
+   {
+    "zh": "这 120 件我们全部检查，不良的拆了重缝。",
+    "en": "We'll check all 120 pieces and resew the defective ones.",
+    "ja": "その120枚は全数検品し、不良品はほどいて縫い直します。",
+    "kana": "ぜんすうけんぴん",
+    "me": true
+   },
+   {
+    "zh": "交期会受影响吗？",
+    "en": "Will this affect the delivery date?",
+    "ja": "納期に影響はありますか。",
+    "me": false
+   },
+   {
+    "zh": "周六加班处理，交期不受影响。",
+    "en": "We'll work overtime on Saturday, so the delivery date won't change.",
+    "ja": "土曜日に残業で対応しますので、納期には影響ありません。",
+    "kana": "ざんぎょう",
+    "me": true
+   },
+   {
+    "zh": "以后每 2 小时抽检一次线迹。",
+    "en": "From now on, we'll check the stitching every two hours.",
+    "ja": "今後は2時間ごとにステッチを抜き取り検査します。",
+    "kana": "ぬきとりけんさ",
+    "me": true
+   },
+   {
+    "zh": "明白了，处理好之后请把照片发给我。",
+    "en": "I see. Please send me photos once it's fixed.",
+    "ja": "わかりました。対応後に写真を送ってください。",
+    "me": false
+   }
+  ]
+ },
+ {
+  "id": "inspection-escort",
+  "title": {
+   "zh": "验货时陪同",
+   "en": "Accompanying the inspector",
+   "ja": "検品の立ち会い"
+  },
+  "who": {
+   "zh": "工厂跟单 ↔ 商社/客户检品担当",
+   "en": "Factory merchandiser ↔ buyer's inspector",
+   "ja": "工場の担当者 ↔ 商社・取引先の検品担当"
+  },
+  "lines": [
+   {
+    "zh": "今天要验的是 PO 2405，一共 3,000 件，已经全部装箱。",
+    "en": "Today's inspection is PO 2405, 3,000 pieces, all packed.",
+    "ja": "本日の検品はPO2405、計3,000枚で、すべて梱包済みです。",
+    "kana": "こんぽうずみ",
+    "me": true
+   },
+   {
+    "zh": "箱子请随机打开 10 箱。",
+    "en": "Please open 10 cartons at random.",
+    "ja": "カートンを無作為に10箱開けてください。",
+    "me": false
+   },
+   {
+    "zh": "好的，马上开箱。尺寸表和产前样在这边。",
+    "en": "Sure, right away. The size chart and pre-production sample are here.",
+    "ja": "かしこまりました。サイズ表と量産前サンプルはこちらです。",
+    "kana": "りょうさんまえサンプル",
+    "me": true
+   },
+   {
+    "zh": "这件袖长短了 1.5 厘米。",
+    "en": "The sleeve on this one is 1.5 cm short.",
+    "ja": "これ、袖丈が1.5センチ短いですね。",
+    "kana": "そでたけ",
+    "me": false
+   },
+   {
+    "zh": "允许误差是正负 1 厘米，对吧？我们再量几件确认一下。",
+    "en": "The tolerance is plus or minus 1 cm, right? Let's measure a few more.",
+    "ja": "許容差はプラスマイナス1センチですよね。もう何枚か測って確認します。",
+    "kana": "きょようさ",
+    "me": true
+   },
+   {
+    "zh": "另外 5 件都在误差内，只有这一件超了。",
+    "en": "The other five are within tolerance; only this one is over.",
+    "ja": "他の5枚は許容範囲内で、こちらの1枚だけが外れています。",
+    "me": true
+   },
+   {
+    "zh": "那这件挑出来，其他的可以出货。",
+    "en": "Then pull this one out. The rest can ship.",
+    "ja": "では、これは抜いて、他は出荷して大丈夫です。",
+    "me": false
+   },
+   {
+    "zh": "谢谢。验货报告请发一份给我们。",
+    "en": "Thank you. Please send us a copy of the inspection report.",
+    "ja": "ありがとうございます。検品レポートを一部いただけますでしょうか。",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "video-sample-review",
+  "title": {
+   "zh": "视频会议确认样衣",
+   "en": "Reviewing a sample on a video call",
+   "ja": "オンラインでサンプル確認"
+  },
+  "who": {
+   "zh": "工厂跟单/版师 ↔ 品牌设计师、商社担当",
+   "en": "Factory merchandiser/pattern maker ↔ brand designer and trading house",
+   "ja": "工場の担当者・パタンナー ↔ デザイナー・商社担当者"
+  },
+  "lines": [
+   {
+    "zh": "能听到吗？画面看得清楚吗？",
+    "en": "Can you hear me? Is the picture clear?",
+    "ja": "聞こえますでしょうか。画面は見えますか。",
+    "me": true
+   },
+   {
+    "zh": "听得到，看得很清楚。",
+    "en": "Yes, I can hear you and see clearly.",
+    "ja": "はい、よく聞こえますし、きれいに見えています。",
+    "me": false
+   },
+   {
+    "zh": "这是改过的二样，按上次意见把衣长加长了 2 厘米。",
+    "en": "This is the revised second sample. We added 2 cm to the body length as you asked.",
+    "ja": "こちらが修正後のセカンドサンプルです。ご指摘どおり着丈を2センチ長くしました。",
+    "kana": "きたけ",
+    "me": true
+   },
+   {
+    "zh": "请把领子拉近一点给我看看。",
+    "en": "Could you show the collar up close?",
+    "ja": "衿をもう少しアップで見せていただけますか。",
+    "kana": "えり",
+    "me": false
+   },
+   {
+    "zh": "好的。领口的宽度现在是 18 厘米。",
+    "en": "Sure. The neck width is now 18 cm.",
+    "ja": "はい。衿ぐりの幅は現在18センチです。",
+    "kana": "えりぐり",
+    "me": true
+   },
+   {
+    "zh": "领口再收 5 毫米吧，其他都 OK。",
+    "en": "Please make the neck 5 mm narrower. Everything else is OK.",
+    "ja": "衿ぐりをあと5ミリ詰めてください。それ以外はOKです。",
+    "kana": "つめて",
+    "me": false
+   },
+   {
+    "zh": "我确认一下：领口收 5 毫米，其他不变，就可以进大货对吧？",
+    "en": "Let me confirm: neck 5 mm narrower, nothing else, then we go to bulk?",
+    "ja": "確認させてください。衿ぐりを5ミリ詰めて、他は変更なしで量産に進めてよろしいですか。",
+    "kana": "りょうさん",
+    "me": true
+   },
+   {
+    "zh": "会后我把修改内容用邮件发给您。",
+    "en": "I'll email you the changes after the call.",
+    "ja": "打ち合わせ後、修正内容をメールでお送りいたします。",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "price-negotiation",
+  "title": {
+   "zh": "谈价格（当面）",
+   "en": "Negotiating price face to face",
+   "ja": "対面での価格交渉"
+  },
+  "who": {
+   "zh": "工厂老板 ↔ 商社担当",
+   "en": "Factory owner ↔ trading house contact",
+   "ja": "工場の社長 ↔ 商社担当者"
+  },
+  "lines": [
+   {
+    "zh": "这款 6.80 美元的话，有点难。能做到 6.30 吗？",
+    "en": "6.80 dollars is a bit hard for this style. Can you do 6.30?",
+    "ja": "この品番、6.80ドルだとちょっと厳しいです。6.30ドルでできませんか。",
+    "me": false
+   },
+   {
+    "zh": "面料最近涨了价，6.30 实在做不了。",
+    "en": "Fabric prices have gone up recently, so 6.30 really isn't possible.",
+    "ja": "最近生地が値上がりしておりまして、6.30ドルはさすがに難しいです。",
+    "kana": "ねあがり",
+    "me": true
+   },
+   {
+    "zh": "如果数量能加到 2,000 件，可以做 6.50。",
+    "en": "If you can raise the quantity to 2,000 pieces, we can do 6.50.",
+    "ja": "数量を2,000枚に増やしていただければ、6.50ドルで対応できます。",
+    "me": true
+   },
+   {
+    "zh": "数量不好加，还有别的办法吗？",
+    "en": "It's hard to increase the quantity. Is there another way?",
+    "ja": "数量はちょっと増やせないんですよ。他に方法はありますか。",
+    "me": false
+   },
+   {
+    "zh": "把面料换成同等手感的国产面料，可以做到 6.40。",
+    "en": "If we switch to a local fabric with the same hand feel, we can do 6.40.",
+    "ja": "同等の風合いの国内生地に変更すれば、6.40ドルまで下げられます。",
+    "kana": "ふうあい",
+    "me": true
+   },
+   {
+    "zh": "交期能放宽一周的话，也能再省一点。",
+    "en": "If you can give us one more week, we can save a little more.",
+    "ja": "納期を1週間延ばしていただければ、もう少しコストを抑えられます。",
+    "me": true
+   },
+   {
+    "zh": "那请先寄一块面料小样过来。",
+    "en": "Then please send us a swatch of that fabric first.",
+    "ja": "では、まずその生地のスワッチを送ってください。",
+    "me": false
+   },
+   {
+    "zh": "好的，明天就寄出。",
+    "en": "Sure, we'll send it out tomorrow.",
+    "ja": "かしこまりました。明日発送いたします。",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "dinner-hosting",
+  "title": {
+   "zh": "晚饭 / 接待寒暄",
+   "en": "Dinner and small talk with clients",
+   "ja": "会食・接待での会話"
+  },
+  "who": {
+   "zh": "工厂老板 ↔ 来访的日本客户",
+   "en": "Factory owner ↔ visiting Japanese clients",
+   "ja": "工場の社長 ↔ 来訪した日本の取引先"
+  },
+  "lines": [
+   {
+    "zh": "今天辛苦了。这家是本地有名的菜馆。",
+    "en": "Thank you for today. This is a well-known local restaurant.",
+    "ja": "本日はお疲れさまでした。こちらは地元で有名なお店です。",
+    "me": true
+   },
+   {
+    "zh": "有没有不能吃的东西？",
+    "en": "Is there anything you can't eat?",
+    "ja": "苦手な食べ物はございますか。",
+    "kana": "にがて",
+    "me": true
+   },
+   {
+    "zh": "没有，什么都能吃。",
+    "en": "No, I can eat anything.",
+    "ja": "いえ、何でも大丈夫です。",
+    "me": false
+   },
+   {
+    "zh": "那我们先干杯吧。祝合作顺利！",
+    "en": "Then let's start with a toast. To our good business!",
+    "ja": "では、まず乾杯しましょう。今後ともよろしくお願いします。乾杯！",
+    "kana": "かんぱい",
+    "me": true
+   },
+   {
+    "zh": "中国菜真好吃，量好大啊。",
+    "en": "Chinese food is delicious. The portions are huge!",
+    "ja": "中華料理、本当においしいですね。量もすごいです。",
+    "me": false
+   },
+   {
+    "zh": "请多吃一点，不用客气。",
+    "en": "Please help yourself. Don't be shy.",
+    "ja": "どうぞ遠慮なく召し上がってください。",
+    "kana": "めしあがって",
+    "me": true
+   },
+   {
+    "zh": "这次在上海待几天？",
+    "en": "How many days are you staying in Shanghai this time?",
+    "ja": "今回は上海に何日ご滞在ですか。",
+    "kana": "ごたいざい",
+    "me": true
+   },
+   {
+    "zh": "明天早上 8 点我们去酒店接您。",
+    "en": "We'll pick you up at the hotel at 8 tomorrow morning.",
+    "ja": "明日の朝は8時にホテルまでお迎えに上がります。",
+    "kana": "おむかえにあがります",
+    "me": true
+   }
+  ]
+ },
+ {
+  "id": "rescue-when-lost",
+  "title": {
+   "zh": "听不懂时怎么救场",
+   "en": "What to say when you don't understand",
+   "ja": "聞き取れないときの切り返し"
+  },
+  "who": {
+   "zh": "工厂跟单 ↔ 商社担当（电话或会议中）",
+   "en": "Factory merchandiser ↔ trading house contact (on a call or in a meeting)",
+   "ja": "工場の担当者 ↔ 商社担当者（電話・会議中）"
+  },
+  "lines": [
+   {
+    "zh": "不好意思，能请您再说一遍吗？",
+    "en": "Sorry, could you say that again?",
+    "ja": "恐れ入りますが、もう一度おっしゃっていただけますか。",
+    "kana": "おそれいりますが",
+    "me": true
+   },
+   {
+    "zh": "能说得稍微慢一点吗？",
+    "en": "Could you speak a little more slowly?",
+    "ja": "もう少しゆっくり話していただけますか。",
+    "me": true
+   },
+   {
+    "zh": "对不起，我日语还不太好。",
+    "en": "I'm sorry, my Japanese is still not very good.",
+    "ja": "すみません、日本語がまだ不慣れでして。",
+    "kana": "ふなれ",
+    "me": true
+   },
+   {
+    "zh": "那个词能写在聊天框里吗？",
+    "en": "Could you type that word in the chat?",
+    "ja": "その言葉をチャットに書いていただけますか。",
+    "me": true
+   },
+   {
+    "zh": "我确认一下，是 5 月 10 日出货，对吗？",
+    "en": "Let me confirm: shipping on May 10, correct?",
+    "ja": "確認ですが、5月10日出荷ということでよろしいでしょうか。",
+    "me": true
+   },
+   {
+    "zh": "对，没错。",
+    "en": "Yes, that's right.",
+    "ja": "はい、その通りです。",
+    "me": false
+   },
+   {
+    "zh": "这个我现在答复不了，确认后今天之内回复您。",
+    "en": "I can't answer that right now. I'll check and get back to you today.",
+    "ja": "こちらは今すぐお答えできないので、確認して本日中にご連絡いたします。",
+    "me": true
+   },
+   {
+    "zh": "为了不出错，我把今天的内容用邮件整理发给您。",
+    "en": "To avoid mistakes, I'll summarize today's points by email.",
+    "ja": "念のため、本日の内容をメールにまとめてお送りいたします。",
+    "kana": "ねんのため",
+    "me": true
+   }
+  ]
+ }
+]

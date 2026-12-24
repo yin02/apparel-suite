@@ -1,0 +1,2292 @@
+[
+  {
+    "id": "inquiry-in",
+    "cat": "inquiry",
+    "channel": "email",
+    "dir": "in",
+    "title": {
+      "zh": "客户发来询价（读懂用）",
+      "en": "Incoming inquiry from a buyer",
+      "ja": "お客様からの見積依頼（読解用）"
+    },
+    "when": {
+      "zh": "日本商社第一次发款式要报价时，先看懂要什么、几号前回",
+      "en": "When a trading company first sends a style for pricing",
+      "ja": "商社から初めて見積依頼が届いたとき"
+    },
+    "vars": [
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "qty",
+        "label": {
+          "zh": "预计数量",
+          "en": "Estimated quantity",
+          "ja": "予定数量"
+        },
+        "ex": "1,500"
+      },
+      {
+        "key": "due",
+        "label": {
+          "zh": "回复期限",
+          "en": "Reply deadline",
+          "ja": "回答期限"
+        },
+        "ex": "5/20"
+      }
+    ],
+    "subject": {
+      "zh": "【询价】{style} 报价请求",
+      "en": "RFQ: {style}",
+      "ja": "【お見積りのお願い】{style}"
+    },
+    "body": {
+      "zh": "{my_company}\n{my_name}先生/女士：\n\n一直承蒙关照。我是{client_company}的{client_name}。\n\n附件是 {style} 的设计图和尺寸表，想请贵司报价。\n预计数量：{qty} 件（3 色）\n希望交期：9 月上旬到日本仓库\n\n请在 {due} 前回复 FOB 单价、起订量（MOQ）和交期。\n如有不清楚的地方，请随时联系。\n\n请多关照。\n{client_name}",
+      "en": "Dear {my_name},\n\nThis is {client_name} from {client_company}.\n\nPlease find attached the sketch and measurement chart for {style}. We would like to request a quotation from {my_company}.\nEstimated quantity: {qty} pcs (3 colors)\nTarget delivery: early September, to our warehouse in Japan\n\nCould you send us your FOB unit price, MOQ and lead time by {due}?\nPlease feel free to contact me if anything is unclear.\n\nBest regards,\n{client_name}\n{client_company}",
+      "ja": "{my_company}\n{my_name}様\n\nいつもお世話になっております。\n{client_company}の{client_name}でございます。\n\n添付の{style}のデザイン画および寸法表にて、お見積りをお願いしたくご連絡いたしました。\n予定数量：{qty}枚（3色）\n希望納期：9月上旬 日本倉庫着\n\nFOB単価、最低ロット、納期につきまして、{due}までにご回答いただけますと幸いです。\nご不明点がございましたら、お気軽にお問い合わせください。\n\n何卒よろしくお願いいたします。\n{client_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "想请贵司报价。",
+        "en": "We would like to request a quotation.",
+        "ja": "お見積りをお願いいたします。",
+        "kana": "おみつもり"
+      },
+      {
+        "zh": "请在 5/20 前回复。",
+        "en": "Please reply by May 20.",
+        "ja": "5月20日までにご回答いただけますと幸いです。",
+        "kana": "ごかいとう"
+      },
+      {
+        "zh": "希望交期是 9 月上旬到仓。",
+        "en": "Target delivery is early September.",
+        "ja": "希望納期は9月上旬着です。",
+        "kana": "きぼうのうき"
+      },
+      {
+        "zh": "最低起订量是多少？",
+        "en": "What is your MOQ?",
+        "ja": "最低ロットはいかがでしょうか。",
+        "kana": "さいていろっと"
+      }
+    ],
+    "tips": {
+      "zh": "「〜いただけますと幸いです」是礼貌的要求，不是可有可无；回复期限一定要遵守，来不及就提前一天说。",
+      "en": "\"Itadakemasu to saiwai desu\" is a polite request, not optional. Meet the deadline or warn them a day early.",
+      "ja": "「〜いただけますと幸いです」は丁寧な依頼で、実質的には必須です。期限に間に合わない場合は前日までに連絡しましょう。"
+    }
+  },
+  {
+    "id": "inquiry-ask-info",
+    "cat": "inquiry",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "回复询价，先要齐资料",
+      "en": "Reply to inquiry and request details",
+      "ja": "見積依頼への返信・資料のお願い"
+    },
+    "when": {
+      "zh": "收到询价当天回，缺面料成分/数量/尺码配比时先问清",
+      "en": "Same day you get an RFQ with missing specs",
+      "ja": "見積依頼を受けた当日、情報が不足しているとき"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "reply_date",
+        "label": {
+          "zh": "我方报价日",
+          "en": "Our quote date",
+          "ja": "回答予定日"
+        },
+        "ex": "5/16"
+      }
+    ],
+    "subject": {
+      "zh": "Re: {style} 报价｜请补充几项资料",
+      "en": "Re: RFQ {style} - a few questions",
+      "ja": "Re:【お見積りのお願い】{style}／確認事項のお願い"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n感谢您发来 {style} 的询价。\n\n为了报出准确的价格，想跟您确认以下几点：\n1. 面料成分和克重（是否有指定面料）\n2. 各颜色的数量和尺码配比\n3. 吊牌、洗标、包装是否由贵司提供\n\n收到以上信息后，我们会在 {reply_date} 前给您正式报价。\n给您添麻烦了，请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nThank you for your inquiry on {style}.\n\nTo give you an accurate price, could you please confirm the following?\n1. Fabric composition and weight (or any nominated fabric)\n2. Quantity per color and size ratio\n3. Whether hangtags, care labels and packaging will be supplied by you\n\nOnce we have these details, we will send our quotation by {reply_date}.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\nこの度は{style}のお見積りのご依頼をいただき、誠にありがとうございます。\n\n正確なお見積りをお出しするため、下記についてご教示いただけますでしょうか。\n1. 生地の組成・目付（指定生地の有無）\n2. 色別の数量およびサイズアソート\n3. 下げ札・洗濯ネーム・副資材のご支給の有無\n\n上記を頂戴でき次第、{reply_date}までに正式にお見積りをお送りいたします。\nお手数をおかけいたしますが、何卒よろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "感谢您的询价。",
+        "en": "Thank you for your inquiry.",
+        "ja": "お見積りのご依頼をいただき、ありがとうございます。"
+      },
+      {
+        "zh": "想跟您确认以下几点。",
+        "en": "Could you please confirm the following?",
+        "ja": "下記についてご教示いただけますでしょうか。",
+        "kana": "ごきょうじ"
+      },
+      {
+        "zh": "收到后我们会在 5/16 前报价。",
+        "en": "We will quote by May 16 once we have them.",
+        "ja": "頂戴でき次第、5月16日までにお送りいたします。",
+        "kana": "ちょうだい"
+      },
+      {
+        "zh": "给您添麻烦了。",
+        "en": "Sorry for the trouble.",
+        "ja": "お手数をおかけいたします。",
+        "kana": "おてすう"
+      }
+    ],
+    "tips": {
+      "zh": "日本客户喜欢一次问完：把问题编号列出来，别分三封邮件来回问。",
+      "en": "Ask all questions at once in a numbered list; avoid back-and-forth emails.",
+      "ja": "質問は番号を付けて一度にまとめましょう。小出しの往復は嫌われます。"
+    }
+  },
+  {
+    "id": "quote-reply",
+    "cat": "quote",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "回复询价并报价",
+      "en": "Send quotation",
+      "ja": "お見積りの送付"
+    },
+    "when": {
+      "zh": "资料齐了之后，在答应的日期前发；写明单价、MOQ、交期、有效期",
+      "en": "Once specs are clear, by the date you promised",
+      "ja": "仕様確定後、約束した期日までに"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "price",
+        "label": {
+          "zh": "FOB 单价",
+          "en": "FOB unit price",
+          "ja": "FOB単価"
+        },
+        "ex": "USD 8.50"
+      },
+      {
+        "key": "port",
+        "label": {
+          "zh": "装运港",
+          "en": "Port of loading",
+          "ja": "積出港"
+        },
+        "ex": "上海"
+      },
+      {
+        "key": "moq",
+        "label": {
+          "zh": "起订量",
+          "en": "MOQ",
+          "ja": "最低ロット"
+        },
+        "ex": "300"
+      },
+      {
+        "key": "lead_time",
+        "label": {
+          "zh": "交期（天）",
+          "en": "Lead time (days)",
+          "ja": "納期（日数）"
+        },
+        "ex": "60"
+      },
+      {
+        "key": "valid_until",
+        "label": {
+          "zh": "报价有效期",
+          "en": "Valid until",
+          "ja": "有効期限"
+        },
+        "ex": "6/30"
+      }
+    ],
+    "subject": {
+      "zh": "{style} 报价单",
+      "en": "Quotation: {style}",
+      "ja": "【お見積り】{style}"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n{style} 的报价如下，请查收。\n\n・FOB {port} 单价：{price}／件\n・起订量：每色 {moq} 件\n・交期：确认产前样后 {lead_time} 天\n・报价有效期：{valid_until}\n\n详细报价单见附件。\n如面料或数量有变动，价格可能调整，请谅解。\n请您研究后回复，谢谢。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nPlease find our quotation for {style} below.\n\n- Unit price: {price}/pc, FOB {port}\n- MOQ: {moq} pcs per color\n- Lead time: {lead_time} days after PP sample approval\n- Validity: until {valid_until}\n\nThe detailed quotation sheet is attached.\nPlease note that prices may change if the fabric or quantity changes.\nWe look forward to your feedback.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{style}のお見積りをお送りいたしますので、ご査収のほどよろしくお願いいたします。\n\n・単価：{price}／枚（FOB {port}）\n・最低ロット：1色あたり{moq}枚\n・納期：量産前サンプル承認後{lead_time}日\n・有効期限：{valid_until}\n\n詳細は添付の見積書をご確認ください。\nなお、生地や数量に変更がある場合は、単価が変動する可能性がございます。あらかじめご了承ください。\n\nご検討のほど、よろしくお願い申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "报价如下，请查收。",
+        "en": "Please find our quotation below.",
+        "ja": "お見積りをお送りいたしますので、ご査収ください。",
+        "kana": "ごさしゅう"
+      },
+      {
+        "zh": "交期是确认产前样后 60 天。",
+        "en": "Lead time is 60 days after PP approval.",
+        "ja": "納期は量産前サンプル承認後60日です。",
+        "kana": "のうき"
+      },
+      {
+        "zh": "报价有效期到 6 月 30 日。",
+        "en": "This quote is valid until June 30.",
+        "ja": "有効期限は6月30日までとなります。",
+        "kana": "ゆうこうきげん"
+      },
+      {
+        "zh": "数量变动时价格可能调整。",
+        "en": "Prices may change with quantity.",
+        "ja": "数量により単価が変動する可能性がございます。",
+        "kana": "へんどう"
+      },
+      {
+        "zh": "请您研究一下。",
+        "en": "We look forward to your feedback.",
+        "ja": "ご検討のほどよろしくお願い申し上げます。",
+        "kana": "ごけんとう"
+      }
+    ],
+    "tips": {
+      "zh": "一定写有效期和价格前提（面料、数量），以后客户返单时才能按新成本重报。",
+      "en": "Always state validity and price conditions so you can requote later.",
+      "ja": "有効期限と単価の前提条件（生地・数量）は必ず明記しましょう。"
+    }
+  },
+  {
+    "id": "quote-counter",
+    "cat": "quote",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "客户压价后回价",
+      "en": "Counter-offer after price request",
+      "ja": "値下げ要請への回答"
+    },
+    "when": {
+      "zh": "客户要求降价时，1–2 天内回；给小幅让步或换条件",
+      "en": "Within 1–2 days after a buyer asks for a lower price",
+      "ja": "値下げのご要望を受けてから1〜2日以内"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "target",
+        "label": {
+          "zh": "客户目标价",
+          "en": "Buyer target price",
+          "ja": "ご希望単価"
+        },
+        "ex": "USD 7.80"
+      },
+      {
+        "key": "new_price",
+        "label": {
+          "zh": "我方新价",
+          "en": "Our revised price",
+          "ja": "再提示単価"
+        },
+        "ex": "USD 8.20"
+      },
+      {
+        "key": "qty",
+        "label": {
+          "zh": "条件数量",
+          "en": "Required quantity",
+          "ja": "条件数量"
+        },
+        "ex": "2,000"
+      }
+    ],
+    "subject": {
+      "zh": "Re: {style} 价格｜再次报价",
+      "en": "Re: {style} - revised offer",
+      "ja": "Re:【お見積り】{style}／再見積りのご提示"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n关于 {style} 希望单价 {target} 的事，我们内部认真讨论过了。\n\n很抱歉，按现在的面料和数量，{target} 很难做到。\n不过如果总数量达到 {qty} 件，我们可以做到 {new_price}。\n另外，把面料换成同等级的国产料，也还有调整空间。\n\n很遗憾没能完全满足您的要求，请您再研究一下。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nThank you for your feedback on {style}. We have carefully reviewed your target price of {target}.\n\nUnfortunately, {target} is difficult to achieve with the current fabric and quantity.\nHowever, if the total order reaches {qty} pcs, we can offer {new_price}.\nWe could also adjust further if a comparable local fabric is acceptable.\n\nWe hope this works for you, and we look forward to your reply.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{style}のご希望単価{target}につきまして、社内で慎重に検討いたしました。\n\n誠に恐縮ではございますが、現行の生地・数量では{target}でのお受けは難しい状況でございます。\nただし、総数量を{qty}枚にしていただける場合は、{new_price}にてお受けいたします。\nまた、生地を同等品の中国産に変更いただければ、さらに調整の余地がございます。\n\nご期待に沿えず大変申し訳ございませんが、ご検討いただけますと幸いです。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "我们内部认真讨论过了。",
+        "en": "We have carefully reviewed it.",
+        "ja": "社内で慎重に検討いたしました。",
+        "kana": "しんちょう"
+      },
+      {
+        "zh": "这个价格很难做到。",
+        "en": "That price is difficult to achieve.",
+        "ja": "その単価でのお受けは難しい状況でございます。"
+      },
+      {
+        "zh": "如果做到 2000 件，可以做这个价。",
+        "en": "With 2,000 pcs, we can offer this price.",
+        "ja": "2,000枚でしたら、この単価でお受けいたします。"
+      },
+      {
+        "zh": "很抱歉没能完全满足您的要求。",
+        "en": "Sorry we couldn't fully meet your request.",
+        "ja": "ご期待に沿えず申し訳ございません。",
+        "kana": "ごきたいにそえず"
+      }
+    ],
+    "tips": {
+      "zh": "不要直接说「不行」：先说「认真讨论过」，再给一个带条件的替代方案（加量、换料、改交期）。",
+      "en": "Never just say no: show you considered it, then offer a conditional alternative.",
+      "ja": "「できません」で終わらせず、検討した姿勢を示したうえで条件付きの代替案を出しましょう。"
+    }
+  },
+  {
+    "id": "sample-sent",
+    "cat": "sample",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "头样寄出通知",
+      "en": "First sample shipped",
+      "ja": "ファーストサンプル発送のご連絡"
+    },
+    "when": {
+      "zh": "快递一发出当天就发，附运单号和样衣说明",
+      "en": "On the day the courier picks up the sample",
+      "ja": "サンプルを発送した当日"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "courier",
+        "label": {
+          "zh": "快递公司",
+          "en": "Courier",
+          "ja": "配送業者"
+        },
+        "ex": "DHL"
+      },
+      {
+        "key": "tracking",
+        "label": {
+          "zh": "运单号",
+          "en": "Tracking No.",
+          "ja": "追跡番号"
+        },
+        "ex": "1234567890"
+      },
+      {
+        "key": "eta",
+        "label": {
+          "zh": "预计到达",
+          "en": "ETA",
+          "ja": "到着予定"
+        },
+        "ex": "5/23"
+      }
+    ],
+    "subject": {
+      "zh": "{style} 头样已寄出（{courier} {tracking}）",
+      "en": "{style} first sample sent - {courier} {tracking}",
+      "ja": "【サンプル発送のご連絡】{style}（{courier} {tracking}）"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n{style} 的头样今天已寄出。\n\n快递：{courier}\n运单号：{tracking}\n预计到达：{eta}\n\n内容：M 码 1 件（替代面料）\n面料是替代料，正式面料正在打色，请谅解。\n尺寸实测表放在附件里。\n\n收到后请确认，有修改意见请告诉我们。\n请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nWe have sent the first sample of {style} today.\n\nCourier: {courier}\nTracking No.: {tracking}\nETA: {eta}\n\nContents: 1 pc, size M (substitute fabric)\nPlease note the fabric is a substitute, as the actual fabric is still in lab dip.\nThe measurement sheet is attached.\n\nPlease let us know your comments once you have checked it.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n本日、{style}のファーストサンプルを発送いたしました。\n\n配送業者：{courier}\n追跡番号：{tracking}\n到着予定：{eta}\n\n内容：Mサイズ 1枚（代替生地使用）\n本生地はラボディップ中のため、代替生地にて作成しております。何卒ご了承ください。\n実寸表を添付いたしますので、あわせてご確認ください。\n\nお手元に届きましたらご確認のうえ、コメントをいただけますと幸いです。\n引き続きよろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "今天已寄出头样。",
+        "en": "We sent the first sample today.",
+        "ja": "本日、ファーストサンプルを発送いたしました。",
+        "kana": "はっそう"
+      },
+      {
+        "zh": "面料是替代料，请谅解。",
+        "en": "Please note it uses substitute fabric.",
+        "ja": "代替生地にて作成しております。ご了承ください。",
+        "kana": "だいたいきじ"
+      },
+      {
+        "zh": "实测尺寸表在附件里。",
+        "en": "The measurement sheet is attached.",
+        "ja": "実寸表を添付いたします。",
+        "kana": "じっすんひょう"
+      },
+      {
+        "zh": "收到后请给我们意见。",
+        "en": "Please send us your comments.",
+        "ja": "ご確認のうえ、コメントをいただけますと幸いです。"
+      }
+    ],
+    "tips": {
+      "zh": "样衣和要求不一样的地方（替代面料、辅料没到）要在邮件里先说清，别让客户收到后自己发现。",
+      "en": "Flag any differences (substitute fabric, missing trims) before the buyer finds them.",
+      "ja": "代替生地や副資材未着など、指示と違う点は事前に必ず伝えましょう。"
+    }
+  },
+  {
+    "id": "sample-comments-confirm",
+    "cat": "sample",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "收到样衣修改意见并确认",
+      "en": "Confirm sample comments",
+      "ja": "サンプルコメントの確認・反映のご連絡"
+    },
+    "when": {
+      "zh": "收到客户样衣意见后当天回，逐条复述确认，给二样日期",
+      "en": "Same day you receive sample comments",
+      "ja": "サンプルコメントを受け取った当日"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "send_date",
+        "label": {
+          "zh": "二样寄出日",
+          "en": "2nd sample send date",
+          "ja": "セカンドサンプル発送日"
+        },
+        "ex": "6/3"
+      }
+    ],
+    "subject": {
+      "zh": "Re: {style} 样衣意见｜确认修改内容",
+      "en": "Re: {style} sample comments - confirmation",
+      "ja": "Re:{style} サンプルコメントの件／修正内容のご確認"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n收到 {style} 的样衣意见，谢谢。\n\n我们理解的修改内容如下，请确认有没有理解错：\n1. 衣长加长 2cm（M 码 64cm → 66cm）\n2. 领口罗纹宽度 2.5cm → 2cm\n3. 袖口改成更紧一些\n\n以上修改会反映到二样上，预计 {send_date} 寄出。\n如有不对的地方，请告诉我们。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nThank you for your comments on the {style} sample.\n\nPlease confirm that we have understood the changes correctly:\n1. Body length +2cm (size M: 64cm to 66cm)\n2. Neck rib width from 2.5cm to 2cm\n3. Tighter cuffs\n\nWe will apply these changes to the 2nd sample and plan to send it on {send_date}.\nPlease let us know if anything is incorrect.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{style}のサンプルコメントをいただき、ありがとうございます。\n\n修正内容を下記のとおり理解しておりますが、相違がないかご確認いただけますでしょうか。\n1. 着丈＋2cm（Mサイズ 64cm→66cm）\n2. 衿リブ幅 2.5cm→2cm\n3. 袖口をきつめに変更\n\n上記をセカンドサンプルに反映し、{send_date}に発送予定でございます。\n認識違いがございましたら、ご指摘いただけますと幸いです。\n\n引き続きよろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "谢谢您的样衣意见。",
+        "en": "Thank you for your sample comments.",
+        "ja": "サンプルコメントをいただき、ありがとうございます。"
+      },
+      {
+        "zh": "请确认我们理解得对不对。",
+        "en": "Please confirm we understood correctly.",
+        "ja": "相違がないかご確認いただけますでしょうか。",
+        "kana": "そうい"
+      },
+      {
+        "zh": "会反映到二样上。",
+        "en": "We will apply this to the 2nd sample.",
+        "ja": "セカンドサンプルに反映いたします。",
+        "kana": "はんえい"
+      },
+      {
+        "zh": "如有理解错误请指出。",
+        "en": "Please point out any misunderstanding.",
+        "ja": "認識違いがございましたら、ご指摘ください。",
+        "kana": "にんしきちがい"
+      }
+    ],
+    "tips": {
+      "zh": "把意见按编号复述一遍再动手，数字写成「原→新」，避免二样又改错。",
+      "en": "Restate each comment with numbers (old to new) before you start.",
+      "ja": "修正点は番号と「旧→新」の数値で復唱してから着手しましょう。"
+    }
+  },
+  {
+    "id": "order-confirm",
+    "cat": "order",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "收到订单 / PO 确认",
+      "en": "Order (PO) acknowledgement",
+      "ja": "受注確認のご連絡"
+    },
+    "when": {
+      "zh": "收到 PO 当天回，核对款号、数量、单价、交期",
+      "en": "Same day you receive a purchase order",
+      "ja": "発注書を受け取った当日"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "po_no",
+        "label": {
+          "zh": "订单号",
+          "en": "PO No.",
+          "ja": "発注番号"
+        },
+        "ex": "PO-24-0815"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "qty",
+        "label": {
+          "zh": "数量",
+          "en": "Quantity",
+          "ja": "数量"
+        },
+        "ex": "2,000"
+      },
+      {
+        "key": "price",
+        "label": {
+          "zh": "单价",
+          "en": "Unit price",
+          "ja": "単価"
+        },
+        "ex": "USD 8.20"
+      },
+      {
+        "key": "ship_date",
+        "label": {
+          "zh": "出货日",
+          "en": "Ship date",
+          "ja": "出荷日"
+        },
+        "ex": "8/25"
+      }
+    ],
+    "subject": {
+      "zh": "订单确认：{po_no}（{style}）",
+      "en": "Order confirmation: {po_no} ({style})",
+      "ja": "【受注確認】{po_no}（{style}）"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n订单 {po_no} 已收到，非常感谢您的下单。\n\n确认内容如下：\n・款号：{style}\n・数量：{qty} 件\n・单价：{price}\n・出货日：{ship_date}\n\n签字盖章的确认书放在附件。\n生产日程表会在下周内发给您。\n今后也请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nThank you very much for your order. We acknowledge receipt of {po_no}.\n\nPlease find the order details below:\n- Style: {style}\n- Quantity: {qty} pcs\n- Unit price: {price}\n- Ship date: {ship_date}\n\nThe signed order confirmation is attached.\nWe will send you the production schedule within next week.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\nこの度は発注書{po_no}をお送りいただき、誠にありがとうございます。\n下記内容にて確かに受注いたしました。\n\n・品番：{style}\n・数量：{qty}枚\n・単価：{price}\n・出荷日：{ship_date}\n\n署名済みの注文請書を添付いたしますので、ご査収ください。\n生産スケジュールは来週中にお送りいたします。\n\n今後ともよろしくお願い申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "非常感谢您的下单。",
+        "en": "Thank you very much for your order.",
+        "ja": "この度はご発注いただき、誠にありがとうございます。",
+        "kana": "ごはっちゅう"
+      },
+      {
+        "zh": "按以下内容确认接单。",
+        "en": "We confirm the order as below.",
+        "ja": "下記内容にて確かに受注いたしました。",
+        "kana": "じゅちゅう"
+      },
+      {
+        "zh": "确认书在附件，请查收。",
+        "en": "The signed confirmation is attached.",
+        "ja": "注文請書を添付いたしますので、ご査収ください。",
+        "kana": "ちゅうもんうけしょ"
+      },
+      {
+        "zh": "下周内发生产日程表。",
+        "en": "We'll send the schedule next week.",
+        "ja": "生産スケジュールは来週中にお送りいたします。"
+      }
+    ],
+    "tips": {
+      "zh": "PO 上的数字一定逐项抄回去核对；发现和报价不一致，当场在这封邮件里提出，别等生产后再说。",
+      "en": "Repeat every key number from the PO; raise any mismatch now, not later.",
+      "ja": "発注書の数値は必ず復唱し、見積りとの相違はこの時点で指摘しましょう。"
+    }
+  },
+  {
+    "id": "labdip-sent",
+    "cat": "order",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "面料打色（ラボディップ）寄出请确认",
+      "en": "Lab dips sent for approval",
+      "ja": "ラボディップ送付のご連絡"
+    },
+    "when": {
+      "zh": "下单后打好色样寄出当天，请客户在期限内选色",
+      "en": "When you send lab dips after the order",
+      "ja": "受注後、ラボディップを発送した当日"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "tracking",
+        "label": {
+          "zh": "运单号",
+          "en": "Tracking No.",
+          "ja": "追跡番号"
+        },
+        "ex": "1234567890"
+      },
+      {
+        "key": "reply_by",
+        "label": {
+          "zh": "请回复日",
+          "en": "Reply by",
+          "ja": "ご回答期限"
+        },
+        "ex": "6/12"
+      }
+    ],
+    "subject": {
+      "zh": "{style} 打色样已寄出，请确认",
+      "en": "{style} lab dips sent for approval",
+      "ja": "【ラボディップ送付】{style}／ご確認のお願い"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n{style} 的打色样今天已寄出（运单号：{tracking}）。\n\n每个颜色有 A、B、C 三个色样。\n请在 D65 灯光下对照色卡，选出最接近的一个。\n\n为了不影响交期，请在 {reply_by} 前回复。\n如果三个都不行，也请告诉我们方向（偏红/偏黄等），我们马上重打。\n\n请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nWe have sent the lab dips for {style} today (Tracking No.: {tracking}).\n\nThere are three options (A, B, C) for each color.\nPlease compare them with the standard under D65 light and choose the closest one.\n\nTo keep the delivery on schedule, we would appreciate your approval by {reply_by}.\nIf none are acceptable, please tell us the direction (redder, yellower, etc.) and we will redo them right away.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n本日、{style}のラボディップを発送いたしました（追跡番号：{tracking}）。\n\n各色A・B・Cの3案をご用意しております。\nD65光源下で色見本とお見比べのうえ、最も近いものをお選びください。\n\n納期に影響が出ないよう、{reply_by}までにご回答いただけますと幸いです。\nいずれも合わない場合は、方向性（赤み・黄みなど）をお知らせいただければ、すぐに再出しいたします。\n\nお忙しいところ恐れ入りますが、よろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "今天已寄出打色样。",
+        "en": "We sent the lab dips today.",
+        "ja": "本日、ラボディップを発送いたしました。"
+      },
+      {
+        "zh": "请在 D65 灯光下对色。",
+        "en": "Please check them under D65 light.",
+        "ja": "D65光源下でご確認ください。",
+        "kana": "こうげん"
+      },
+      {
+        "zh": "为了不影响交期，请在 6/12 前回复。",
+        "en": "Please approve by June 12 to keep the schedule.",
+        "ja": "納期に影響が出ないよう、6月12日までにご回答ください。"
+      },
+      {
+        "zh": "我们马上重打。",
+        "en": "We will redo them right away.",
+        "ja": "すぐに再出しいたします。",
+        "kana": "さいだし"
+      }
+    ],
+    "tips": {
+      "zh": "回复期限要说明「为了交期」，客户就知道晚回会推迟出货，责任也清楚。",
+      "en": "Link the reply deadline to delivery so delays are clearly on record.",
+      "ja": "回答期限は「納期のため」と理由を添えると、遅れた場合の責任範囲も明確になります。"
+    }
+  },
+  {
+    "id": "production-update-line",
+    "cat": "production",
+    "channel": "line",
+    "dir": "out",
+    "title": {
+      "zh": "生产进度汇报（LINE）",
+      "en": "Production status update (LINE)",
+      "ja": "生産進捗のご報告（LINE）"
+    },
+    "when": {
+      "zh": "大货生产中每周一次，或客户问进度时，附车间照片",
+      "en": "Weekly during bulk production, with photos",
+      "ja": "量産中に週1回、写真を添えて"
+    },
+    "vars": [
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "cut_pct",
+        "label": {
+          "zh": "裁剪完成率",
+          "en": "Cutting progress",
+          "ja": "裁断進捗"
+        },
+        "ex": "100%"
+      },
+      {
+        "key": "sew_pct",
+        "label": {
+          "zh": "缝制完成率",
+          "en": "Sewing progress",
+          "ja": "縫製進捗"
+        },
+        "ex": "60%"
+      },
+      {
+        "key": "ship_date",
+        "label": {
+          "zh": "出货日",
+          "en": "Ship date",
+          "ja": "出荷日"
+        },
+        "ex": "8/25"
+      }
+    ],
+    "subject": null,
+    "body": {
+      "zh": "{client_name}先生/女士，您好，我是{my_name}。\n报告一下 {style} 的进度。\n裁剪：{cut_pct}\n缝制：{sew_pct}\n目前很顺利，可以按 {ship_date} 出货。\n车间照片发给您。",
+      "en": "Hi {client_name}, this is {my_name}.\nHere is the status of {style}.\nCutting: {cut_pct}\nSewing: {sew_pct}\nEverything is on track for shipment on {ship_date}.\nI'll send some photos from the line.",
+      "ja": "{client_name}様\nお疲れさまです。{my_name}です。\n{style}の進捗をご報告します。\n裁断：{cut_pct}\n縫製：{sew_pct}\n順調に進んでおり、{ship_date}出荷の予定どおりです。\nラインの写真をお送りします。"
+    },
+    "keyphrases": [
+      {
+        "zh": "报告一下进度。",
+        "en": "Here is the status update.",
+        "ja": "進捗をご報告します。",
+        "kana": "しんちょく"
+      },
+      {
+        "zh": "缝制完成了 60%。",
+        "en": "Sewing is 60% done.",
+        "ja": "縫製は60％完了しています。",
+        "kana": "ほうせい"
+      },
+      {
+        "zh": "可以按计划出货。",
+        "en": "We're on track to ship as planned.",
+        "ja": "予定どおり出荷できる見込みです。",
+        "kana": "みこみ"
+      },
+      {
+        "zh": "照片发给您。",
+        "en": "I'll send you some photos.",
+        "ja": "写真をお送りします。"
+      }
+    ],
+    "tips": {
+      "zh": "LINE 用「お疲れさまです」开头就够，不用写「いつもお世話になっております」那一大段；有问题也要在 LINE 先报，再补邮件。",
+      "en": "On LINE, a short greeting is enough; report problems early, then follow up by email.",
+      "ja": "LINEは「お疲れさまです」程度で十分です。問題があればまずLINEで速報し、メールで正式に補足しましょう。"
+    }
+  },
+  {
+    "id": "delay-apology",
+    "cat": "delay",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "交期延误道歉 + 对策 + 新交期",
+      "en": "Delivery delay: apology, actions, new date",
+      "ja": "納期遅延のお詫びと対策・新納期のご連絡"
+    },
+    "when": {
+      "zh": "一确定会晚就发（越早越好），先道歉，再写原因、对策、新日期",
+      "en": "As soon as a delay is confirmed",
+      "ja": "遅延が確定した時点ですぐに"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "po_no",
+        "label": {
+          "zh": "订单号",
+          "en": "PO No.",
+          "ja": "発注番号"
+        },
+        "ex": "PO-24-0815"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "old_date",
+        "label": {
+          "zh": "原出货日",
+          "en": "Original ship date",
+          "ja": "当初出荷日"
+        },
+        "ex": "8/25"
+      },
+      {
+        "key": "new_date",
+        "label": {
+          "zh": "新出货日",
+          "en": "New ship date",
+          "ja": "新出荷日"
+        },
+        "ex": "8/30"
+      },
+      {
+        "key": "split_qty",
+        "label": {
+          "zh": "可先出数量",
+          "en": "Qty for first shipment",
+          "ja": "先行出荷数量"
+        },
+        "ex": "1,200"
+      }
+    ],
+    "subject": {
+      "zh": "【致歉】{po_no} {style} 交期延误及新交期",
+      "en": "Apology: delay on {po_no} ({style}) and revised ship date",
+      "ja": "【お詫び】{po_no}（{style}）納期遅延および新納期のご連絡"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n关于 {style}（{po_no}），原定 {old_date} 出货，现在会延误，非常抱歉。\n\n■原因\n染厂设备故障，面料晚到 5 天。\n\n■对策\n・缝制线从 2 条增加到 3 条，并安排周末加班\n・可以先在原定日期出 {split_qty} 件（分批出货）\n\n■新出货日\n剩余部分在 {new_date} 出货。\n\n给贵司添了很大麻烦，再次深表歉意。\n分批出货是否可以，请您指示。\n今后会每天汇报进度。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nWe sincerely apologize that {style} ({po_no}) cannot be shipped on the original date of {old_date}.\n\nReason:\nA breakdown at the dye house delayed the fabric by 5 days.\n\nActions taken:\n- Increased sewing lines from 2 to 3, with weekend overtime\n- We can ship {split_qty} pcs on the original date as a partial shipment\n\nRevised ship date:\nThe balance will be shipped on {new_date}.\n\nWe are very sorry for the inconvenience this causes.\nPlease let us know if the partial shipment is acceptable.\nWe will update you on progress daily.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{style}（{po_no}）につきまして、当初{old_date}出荷のお約束に間に合わない見込みとなりました。\n多大なるご迷惑をおかけし、誠に申し訳ございません。\n\n■原因\n染工場の設備故障により、生地の入荷が5日遅れました。\n\n■対策\n・縫製ラインを2ラインから3ラインに増設し、週末も稼働いたします\n・{split_qty}枚は当初の{old_date}に先行出荷が可能です（分納）\n\n■新納期\n残数は{new_date}に出荷いたします。\n\n分納での対応でよろしいか、ご指示いただけますでしょうか。\n今後は毎日進捗をご報告いたします。\n重ねてお詫び申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "多有打扰，非常抱歉。",
+        "en": "We sincerely apologize for the inconvenience.",
+        "ja": "多大なるご迷惑をおかけし、誠に申し訳ございません。",
+        "kana": "ためいわく"
+      },
+      {
+        "zh": "面料晚到了 5 天。",
+        "en": "The fabric arrived 5 days late.",
+        "ja": "生地の入荷が5日遅れました。",
+        "kana": "にゅうか"
+      },
+      {
+        "zh": "1200 件可以先出货。",
+        "en": "We can ship 1,200 pcs first.",
+        "ja": "1,200枚は先行出荷が可能です。",
+        "kana": "せんこうしゅっか"
+      },
+      {
+        "zh": "分批出货可以吗？请指示。",
+        "en": "Is a partial shipment acceptable?",
+        "ja": "分納での対応でよろしいでしょうか。",
+        "kana": "ぶんのう"
+      },
+      {
+        "zh": "今后每天汇报进度。",
+        "en": "We will update you daily.",
+        "ja": "今後は毎日進捗をご報告いたします。"
+      }
+    ],
+    "tips": {
+      "zh": "顺序固定：道歉 → 原因 → 对策 → 新日期 → 再道歉。新日期只写有把握的，第二次延误比第一次严重得多。",
+      "en": "Order: apology, cause, actions, new date, apology again. Only promise a date you are sure of.",
+      "ja": "お詫び→原因→対策→新納期→再度のお詫び、の順が基本です。二度目の遅延は致命的なので、確実な日付だけを伝えましょう。"
+    }
+  },
+  {
+    "id": "fabric-late-line",
+    "cat": "delay",
+    "channel": "line",
+    "dir": "out",
+    "title": {
+      "zh": "面料到货晚（LINE 快报）",
+      "en": "Fabric arriving late (LINE quick alert)",
+      "ja": "生地入荷遅れの速報（LINE）"
+    },
+    "when": {
+      "zh": "刚知道面料会晚到时立刻发，正式邮件随后补",
+      "en": "The moment you learn fabric will be late",
+      "ja": "生地遅れが分かった時点ですぐに"
+    },
+    "vars": [
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "days",
+        "label": {
+          "zh": "晚几天",
+          "en": "Days late",
+          "ja": "遅れ日数"
+        },
+        "ex": "3"
+      },
+      {
+        "key": "report_time",
+        "label": {
+          "zh": "再汇报时间",
+          "en": "Next update time",
+          "ja": "次回報告時刻"
+        },
+        "ex": "明天中午 / tomorrow noon / 明日の昼"
+      }
+    ],
+    "subject": null,
+    "body": {
+      "zh": "{client_name}先生/女士，您好，我是{my_name}。\n先跟您快速汇报一下。\n{style} 的面料大概会晚 {days} 天到。\n我们正在和面料厂确认，看能不能提前。\n对出货的影响，{report_time}前再详细汇报。\n非常抱歉。",
+      "en": "Hi {client_name}, this is {my_name}.\nA quick heads-up.\nThe fabric for {style} will be about {days} days late.\nWe're checking with the mill to see if they can speed it up.\nI'll update you on the impact to shipment by {report_time}.\nSo sorry about this.",
+      "ja": "{client_name}様\nお疲れさまです。{my_name}です。\n取り急ぎご報告です。\n{style}の生地が{days}日ほど遅れる見込みです。\n現在、生地メーカーに前倒しできないか確認中です。\n出荷への影響は{report_time}までに改めてご報告します。\nご迷惑をおかけして申し訳ありません。"
+    },
+    "keyphrases": [
+      {
+        "zh": "先快速汇报一下。",
+        "en": "A quick heads-up.",
+        "ja": "取り急ぎご報告です。",
+        "kana": "とりいそぎ"
+      },
+      {
+        "zh": "面料会晚 3 天左右。",
+        "en": "The fabric will be about 3 days late.",
+        "ja": "生地が3日ほど遅れる見込みです。"
+      },
+      {
+        "zh": "正在确认能不能提前。",
+        "en": "We're checking if it can be sped up.",
+        "ja": "前倒しできないか確認中です。",
+        "kana": "まえだおし"
+      },
+      {
+        "zh": "明天中午前再详细汇报。",
+        "en": "I'll update you by tomorrow noon.",
+        "ja": "明日の昼までに改めてご報告します。",
+        "kana": "あらためて"
+      }
+    ],
+    "tips": {
+      "zh": "「取り急ぎ」表示这是快报、详细的后补；一定要写下次汇报的具体时间，并按时补正式邮件。",
+      "en": "\"Toriisogi\" signals a quick alert; always give a time for the next update and keep it.",
+      "ja": "「取り急ぎ」は速報の意味です。次回報告の時刻を必ず明示し、期限どおりにメールで正式報告しましょう。"
+    }
+  },
+  {
+    "id": "shipping-notice",
+    "cat": "shipping",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "出货通知（船期、箱数、单证）",
+      "en": "Shipment advice",
+      "ja": "出荷のご案内（船積み・箱数・書類）"
+    },
+    "when": {
+      "zh": "装船后 1–2 天内，订舱、箱数和单证都定了再发",
+      "en": "Within 1–2 days after loading",
+      "ja": "船積み後1〜2日以内"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "po_no",
+        "label": {
+          "zh": "订单号",
+          "en": "PO No.",
+          "ja": "発注番号"
+        },
+        "ex": "PO-24-0815"
+      },
+      {
+        "key": "vessel",
+        "label": {
+          "zh": "船名航次",
+          "en": "Vessel / Voyage",
+          "ja": "本船名・航海番号"
+        },
+        "ex": "（示例）OCEAN STAR V.123E"
+      },
+      {
+        "key": "etd",
+        "label": {
+          "zh": "开船日",
+          "en": "ETD",
+          "ja": "出港予定日"
+        },
+        "ex": "8/30"
+      },
+      {
+        "key": "eta",
+        "label": {
+          "zh": "到港日",
+          "en": "ETA",
+          "ja": "入港予定日"
+        },
+        "ex": "9/3"
+      },
+      {
+        "key": "cartons",
+        "label": {
+          "zh": "箱数",
+          "en": "Cartons",
+          "ja": "箱数"
+        },
+        "ex": "84"
+      },
+      {
+        "key": "qty",
+        "label": {
+          "zh": "件数",
+          "en": "Quantity",
+          "ja": "数量"
+        },
+        "ex": "2,000"
+      }
+    ],
+    "subject": {
+      "zh": "出货通知：{po_no}（ETD {etd} / ETA {eta}）",
+      "en": "Shipment advice: {po_no} (ETD {etd} / ETA {eta})",
+      "ja": "【出荷のご案内】{po_no}（ETD {etd}／ETA {eta}）"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n{po_no} 已按以下安排装船，特此通知。\n\n・船名航次：{vessel}\n・开船日（ETD）：{etd}\n・到港日（ETA）：{eta}\n・箱数／件数：{cartons} 箱／{qty} 件\n\n附件是发票、装箱单和提单副本。\n原产地证正本会另行快递寄出。\n请查收，谢谢。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nWe are pleased to advise that {po_no} has been shipped as follows:\n\n- Vessel/Voyage: {vessel}\n- ETD: {etd}\n- ETA: {eta}\n- Cartons/Qty: {cartons} ctns / {qty} pcs\n\nAttached are the commercial invoice, packing list and a copy of the B/L.\nThe original certificate of origin will follow by courier.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{po_no}につきまして、下記のとおり船積みいたしましたのでご案内申し上げます。\n\n・本船名：{vessel}\n・出港予定日（ETD）：{etd}\n・入港予定日（ETA）：{eta}\n・箱数／数量：{cartons}箱／{qty}枚\n\nインボイス、パッキングリスト、B/Lのコピーを添付いたします。\n原産地証明書の原本は、別途クーリエにてお送りいたします。\nご査収のほどよろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "已按以下安排装船。",
+        "en": "The goods have been shipped as follows.",
+        "ja": "下記のとおり船積みいたしました。",
+        "kana": "ふなづみ"
+      },
+      {
+        "zh": "预计 9 月 3 日到港。",
+        "en": "ETA is September 3.",
+        "ja": "入港予定日は9月3日です。",
+        "kana": "にゅうこう"
+      },
+      {
+        "zh": "附件是发票和装箱单。",
+        "en": "The invoice and packing list are attached.",
+        "ja": "インボイスとパッキングリストを添付いたします。"
+      },
+      {
+        "zh": "原件另行快递寄出。",
+        "en": "The originals will follow by courier.",
+        "ja": "原本は別途クーリエにてお送りいたします。",
+        "kana": "べっと"
+      }
+    ],
+    "tips": {
+      "zh": "标题里写 ETD/ETA，客户不用打开邮件就能排仓库；箱数和件数要和装箱单一致。",
+      "en": "Put ETD/ETA in the subject; make sure carton and piece counts match the packing list.",
+      "ja": "件名にETD/ETAを入れると親切です。箱数・枚数はパッキングリストと必ず一致させましょう。"
+    }
+  },
+  {
+    "id": "payment-reminder",
+    "cat": "payment",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "付款提醒（礼貌）",
+      "en": "Friendly payment reminder",
+      "ja": "お支払いのご確認（ご案内）"
+    },
+    "when": {
+      "zh": "到期后 3–5 天还没到账时发，语气按「可能是我们漏看」写",
+      "en": "3–5 days after the due date with no payment",
+      "ja": "支払期日を3〜5日過ぎても入金が確認できないとき"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "inv_no",
+        "label": {
+          "zh": "发票号",
+          "en": "Invoice No.",
+          "ja": "請求書番号"
+        },
+        "ex": "INV-2408-031"
+      },
+      {
+        "key": "amount",
+        "label": {
+          "zh": "金额",
+          "en": "Amount",
+          "ja": "金額"
+        },
+        "ex": "USD 16,400"
+      },
+      {
+        "key": "due_date",
+        "label": {
+          "zh": "付款期限",
+          "en": "Due date",
+          "ja": "支払期日"
+        },
+        "ex": "9/30"
+      }
+    ],
+    "subject": {
+      "zh": "关于发票 {inv_no} 的付款确认",
+      "en": "Payment reminder: Invoice {inv_no}",
+      "ja": "【ご確認】請求書{inv_no}のお支払いについて"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n\n发票 {inv_no}（金额 {amount}，付款期限 {due_date}），截至今天我们还没有确认到款项。\n\n可能是我们这边漏看了，也可能已经在付款流程中，麻烦您帮忙确认一下。\n如果已经付款，请忽略本邮件，并告知付款日期，谢谢。\n\n给您添麻烦了，请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nI hope you are well.\n\nAccording to our records, payment for Invoice {inv_no} ({amount}, due {due_date}) has not yet been received.\n\nIt may simply be in process, or we may have missed it on our side. Could you kindly check?\nIf payment has already been made, please disregard this email and let us know the payment date.\n\nThank you for your help.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n請求書{inv_no}（ご請求額 {amount}、お支払期日 {due_date}）につきまして、本日時点でご入金の確認が取れておりません。\n\n行き違いや当方の確認漏れの可能性もございますので、お手数ですがご確認いただけますでしょうか。\nすでにお手続き済みの場合は、本メールにつきご容赦いただくとともに、お振込日をお知らせいただけますと幸いです。\n\nお忙しいところ恐れ入りますが、何卒よろしくお願いいたします。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "还没有确认到款项。",
+        "en": "Payment has not yet been received.",
+        "ja": "ご入金の確認が取れておりません。",
+        "kana": "ごにゅうきん"
+      },
+      {
+        "zh": "可能是我们这边漏看了。",
+        "en": "We may have missed it on our side.",
+        "ja": "当方の確認漏れの可能性もございます。",
+        "kana": "かくにんもれ"
+      },
+      {
+        "zh": "麻烦您帮忙确认一下。",
+        "en": "Could you kindly check?",
+        "ja": "お手数ですがご確認いただけますでしょうか。"
+      },
+      {
+        "zh": "如已付款，请忽略本邮件。",
+        "en": "If already paid, please disregard this.",
+        "ja": "行き違いの場合はご容赦ください。",
+        "kana": "いきちがい"
+      }
+    ],
+    "tips": {
+      "zh": "第一次催款不要用「催促」二字，用「ご確認」；加一句「行き違いの場合はご容赦ください」给对方台阶。",
+      "en": "First reminder: frame it as a check, and give them an easy way out.",
+      "ja": "初回は「督促」ではなく「ご確認」とし、「行き違いの場合はご容赦ください」と逃げ道を用意しましょう。"
+    }
+  },
+  {
+    "id": "payment-overdue-2nd",
+    "cat": "payment",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "逾期催款（第二次，坚定但礼貌）",
+      "en": "Second overdue notice (firm but polite)",
+      "ja": "お支払いの再度のお願い（2回目）"
+    },
+    "when": {
+      "zh": "第一次提醒后 7–10 天仍未付款；要求给出明确付款日",
+      "en": "7–10 days after the first reminder with no payment",
+      "ja": "初回連絡から7〜10日経っても入金がないとき"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "inv_no",
+        "label": {
+          "zh": "发票号",
+          "en": "Invoice No.",
+          "ja": "請求書番号"
+        },
+        "ex": "INV-2408-031"
+      },
+      {
+        "key": "amount",
+        "label": {
+          "zh": "金额",
+          "en": "Amount",
+          "ja": "金額"
+        },
+        "ex": "USD 16,400"
+      },
+      {
+        "key": "due_date",
+        "label": {
+          "zh": "原付款期限",
+          "en": "Original due date",
+          "ja": "当初支払期日"
+        },
+        "ex": "9/30"
+      },
+      {
+        "key": "first_date",
+        "label": {
+          "zh": "第一次提醒日",
+          "en": "First reminder date",
+          "ja": "初回連絡日"
+        },
+        "ex": "10/4"
+      },
+      {
+        "key": "reply_by",
+        "label": {
+          "zh": "请回复日",
+          "en": "Reply by",
+          "ja": "ご回答期限"
+        },
+        "ex": "10/18"
+      }
+    ],
+    "subject": {
+      "zh": "【再次确认】发票 {inv_no} 尚未付款",
+      "en": "Second notice: overdue payment, Invoice {inv_no}",
+      "ja": "【再度のお願い】請求書{inv_no}のお支払いについて"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n\n{first_date} 曾联系过您的发票 {inv_no}（金额 {amount}，原付款期限 {due_date}），到今天仍未确认到款项。\n\n这笔款项关系到我们的面料采购和工资发放，希望尽快处理。\n请在 {reply_by} 前告诉我们具体的付款日期。\n如有特殊情况，也请先跟我们说明，我们愿意一起商量。\n\n给您添麻烦了，请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nFurther to our email of {first_date}, we have still not received payment for Invoice {inv_no} ({amount}, originally due {due_date}).\n\nAs this payment affects our fabric purchasing and payroll, we would appreciate your prompt attention.\nPlease let us know the exact payment date by {reply_by}.\nIf there are any issues on your side, please tell us and we will be happy to discuss them.\n\nThank you for your understanding.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n{first_date}にご連絡いたしました請求書{inv_no}（ご請求額 {amount}、お支払期日 {due_date}）につきまして、本日時点でもご入金の確認ができておりません。\n\n当社の生地仕入れや給与支払いにも関わるため、早急にご対応いただけますと大変助かります。\n恐れ入りますが、{reply_by}までにお支払予定日をご教示いただけますでしょうか。\nなお、何らかのご事情がございましたら、ご相談いただければ幸いです。\n\nご多忙のところ誠に恐縮ですが、何卒よろしくお願い申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "到今天仍未确认到款项。",
+        "en": "We have still not received payment.",
+        "ja": "本日時点でもご入金の確認ができておりません。"
+      },
+      {
+        "zh": "希望尽快处理。",
+        "en": "We'd appreciate your prompt attention.",
+        "ja": "早急にご対応いただけますと助かります。",
+        "kana": "さっきゅう"
+      },
+      {
+        "zh": "请告诉我们具体付款日。",
+        "en": "Please tell us the exact payment date.",
+        "ja": "お支払予定日をご教示いただけますでしょうか。",
+        "kana": "しはらいよていび"
+      },
+      {
+        "zh": "有特殊情况也请先商量。",
+        "en": "If there are issues, let's discuss them.",
+        "ja": "ご事情がございましたら、ご相談ください。",
+        "kana": "ごじじょう"
+      }
+    ],
+    "tips": {
+      "zh": "第二次要写清「第一次联系的日期」和「回复期限」，但仍然留商量余地；第三次再由老板打电话或走正式文书。",
+      "en": "State the first reminder date and a reply deadline; escalate by phone on the third round.",
+      "ja": "初回連絡日と回答期限を明記しつつ、相談の余地は残します。3回目は責任者から電話を。"
+    }
+  },
+  {
+    "id": "complaint-in",
+    "cat": "complaint",
+    "channel": "email",
+    "dir": "in",
+    "title": {
+      "zh": "客户发来投诉（读懂用）",
+      "en": "Incoming quality complaint",
+      "ja": "お客様からのクレーム（読解用）"
+    },
+    "when": {
+      "zh": "日本仓库检品发现问题时会这样写；看懂要什么、几号前回",
+      "en": "When the buyer's warehouse finds defects",
+      "ja": "日本側の検品で不具合が見つかったとき"
+    },
+    "vars": [
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "po_no",
+        "label": {
+          "zh": "订单号",
+          "en": "PO No.",
+          "ja": "発注番号"
+        },
+        "ex": "PO-24-0815"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "defect_qty",
+        "label": {
+          "zh": "不良数",
+          "en": "Defect qty",
+          "ja": "不良数"
+        },
+        "ex": "86"
+      },
+      {
+        "key": "reply_by",
+        "label": {
+          "zh": "回复期限",
+          "en": "Reply by",
+          "ja": "回答期限"
+        },
+        "ex": "9/12"
+      }
+    ],
+    "subject": {
+      "zh": "【重要】{po_no} {style} 品质问题",
+      "en": "URGENT: quality issue on {po_no} ({style})",
+      "ja": "【至急】{po_no}（{style}）品質不良の件"
+    },
+    "body": {
+      "zh": "{my_company}\n{my_name}先生/女士：\n\n一直承蒙关照，我是{client_company}的{client_name}。\n\n{po_no}（{style}）到仓后检品，发现以下问题：\n・同一颜色内有明显色差（深浅不一）\n・不良数：{defect_qty} 件（照片见附件）\n\n这批货原定下周上店铺，影响很大。\n请在 {reply_by} 前提交原因调查和对策，并提出处理方案（返修、补货或扣款）。\n\n请尽快处理。\n{client_name}",
+      "en": "Attn: {my_name}, {my_company}\n\nDear {my_name},\n\nThis is {client_name} from {client_company}.\n\nDuring inspection at our warehouse, we found the following problem with {po_no} ({style}):\n- Noticeable shade variation within the same color\n- Defective quantity: {defect_qty} pcs (photos attached)\n\nThese goods were scheduled to go into stores next week, so the impact is serious.\nPlease send us your root cause analysis, corrective actions and proposed solution (repair, replacement or discount) by {reply_by}.\n\nWe look forward to your prompt response.\n{client_name}",
+      "ja": "{my_company}\n{my_name}様\n\nいつもお世話になっております。\n{client_company}の{client_name}です。\n\n{po_no}（{style}）につきまして、倉庫での検品の結果、下記の不具合が見つかりました。\n・同色内での色ブレ（濃淡差）\n・不良数：{defect_qty}枚（写真添付）\n\n来週店頭投入予定の商品であり、影響は大きいと考えております。\n{reply_by}までに原因究明と再発防止策、ならびに対応案（手直し・代替品・値引き）をご提出ください。\n\n至急ご対応のほど、よろしくお願いいたします。\n{client_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "检品发现了不良。",
+        "en": "We found defects during inspection.",
+        "ja": "検品の結果、不具合が見つかりました。",
+        "kana": "けんぴん"
+      },
+      {
+        "zh": "同色内有色差。",
+        "en": "There is shade variation within one color.",
+        "ja": "同色内で色ブレがあります。",
+        "kana": "いろぶれ"
+      },
+      {
+        "zh": "请提交原因调查和防止再发对策。",
+        "en": "Please send the root cause and corrective actions.",
+        "ja": "原因究明と再発防止策をご提出ください。",
+        "kana": "げんいんきゅうめい"
+      },
+      {
+        "zh": "请尽快处理。",
+        "en": "Please respond promptly.",
+        "ja": "至急ご対応のほどよろしくお願いいたします。",
+        "kana": "しきゅう"
+      }
+    ],
+    "tips": {
+      "zh": "看到「至急」「原因究明」「再発防止策」就是正式索赔：当天先回一封「已收到、正在调查」，再在期限内交报告。",
+      "en": "\"Shikyu\" plus root-cause wording means a formal claim: acknowledge the same day, report by the deadline.",
+      "ja": "「至急」「原因究明」「再発防止策」が並んだら正式なクレームです。当日中に受領連絡をし、期限内に報告書を出しましょう。"
+    }
+  },
+  {
+    "id": "complaint-reply",
+    "cat": "complaint",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "回复客诉：道歉 + 调查 + 对策",
+      "en": "Reply to complaint: apology, investigation, actions",
+      "ja": "クレームへのご回答（お詫び・原因・対策）"
+    },
+    "when": {
+      "zh": "在客户给的期限内，查清原因后发；当天先回「已收到」",
+      "en": "By the buyer's deadline, after investigating",
+      "ja": "調査完了後、お客様の指定期限内に"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "po_no",
+        "label": {
+          "zh": "订单号",
+          "en": "PO No.",
+          "ja": "発注番号"
+        },
+        "ex": "PO-24-0815"
+      },
+      {
+        "key": "style",
+        "label": {
+          "zh": "款号",
+          "en": "Style No.",
+          "ja": "品番"
+        },
+        "ex": "24AW-KN105"
+      },
+      {
+        "key": "defect_qty",
+        "label": {
+          "zh": "不良数",
+          "en": "Defect qty",
+          "ja": "不良数"
+        },
+        "ex": "86"
+      },
+      {
+        "key": "replace_date",
+        "label": {
+          "zh": "补货出货日",
+          "en": "Replacement ship date",
+          "ja": "代替品出荷日"
+        },
+        "ex": "9/20"
+      }
+    ],
+    "subject": {
+      "zh": "【致歉】{po_no} {style} 色差问题的原因与对策",
+      "en": "Apology and corrective action: shade variation on {po_no} ({style})",
+      "ja": "【お詫び】{po_no}（{style}）色ブレの原因および対策について"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n\n这次 {po_no}（{style}）出现色差不良，给贵司添了很大麻烦，深表歉意。\n\n■原因\n面料分两个缸染色，裁剪时没有按缸号分开，导致同一件衣服、同一色内混用。\n\n■对策（防止再发）\n・裁剪前按缸号分开，每批挂缸号标签\n・出货前检验增加「对色」项目，在 D65 灯光下抽检\n\n■处理方案\n不良 {defect_qty} 件，我们会重新生产补货，{replace_date} 出货，运费由我方承担。\n\n详细调查报告见附件。\n再次深表歉意，今后会彻底做好品质管理。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nWe sincerely apologize for the shade variation found on {po_no} ({style}) and the trouble it has caused you.\n\nRoot cause:\nThe fabric was dyed in two lots, and the lots were not separated at cutting, so they were mixed within the same color.\n\nCorrective actions:\n- Separate fabric by dye lot before cutting and tag each bundle with the lot number\n- Add a shade check under D65 light to our final inspection\n\nProposed solution:\nWe will remake the {defect_qty} defective pcs and ship the replacements on {replace_date}, at our cost.\n\nThe full investigation report is attached.\nOnce again, we apologize, and we will strengthen our quality control to prevent this from happening again.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\nこの度は{po_no}（{style}）におきまして色ブレの不良が発生し、多大なるご迷惑をおかけいたしましたこと、心よりお詫び申し上げます。\n\n■原因\n生地が2ロットに分かれて染色されていたにもかかわらず、裁断時にロット分けを行わなかったため、同色内でロットが混在いたしました。\n\n■再発防止策\n・裁断前に染めロットごとに仕分けし、ロット番号の札を付けて管理いたします\n・出荷前検品に、D65光源下での色合わせ確認を追加いたします\n\n■ご対応案\n不良品{defect_qty}枚につきましては再生産のうえ、{replace_date}に代替品を出荷いたします。送料は当社にて負担いたします。\n\n詳細な調査報告書を添付いたしますので、ご確認いただけますと幸いです。\n今後このようなことがないよう、品質管理を徹底してまいります。\n重ねてお詫び申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "给贵司添了很大麻烦，深表歉意。",
+        "en": "We sincerely apologize for the trouble caused.",
+        "ja": "多大なるご迷惑をおかけし、心よりお詫び申し上げます。"
+      },
+      {
+        "zh": "裁剪时没有按缸号分开。",
+        "en": "Dye lots were not separated at cutting.",
+        "ja": "裁断時にロット分けを行いませんでした。",
+        "kana": "さいだん"
+      },
+      {
+        "zh": "防止再发对策如下。",
+        "en": "Our corrective actions are as follows.",
+        "ja": "再発防止策は下記のとおりです。",
+        "kana": "さいはつぼうしさく"
+      },
+      {
+        "zh": "运费由我方承担。",
+        "en": "We will cover the shipping cost.",
+        "ja": "送料は当社にて負担いたします。",
+        "kana": "ふたん"
+      },
+      {
+        "zh": "今后会彻底做好品质管理。",
+        "en": "We will strengthen our quality control.",
+        "ja": "品質管理を徹底してまいります。",
+        "kana": "てってい"
+      }
+    ],
+    "tips": {
+      "zh": "原因要写到「哪个工序、为什么没发现」，不要写「工人不小心」；对策要具体到动作，日本客户会拿去给他们的上司看。",
+      "en": "Name the exact process and why it was missed; never blame \"careless workers\". Actions must be concrete.",
+      "ja": "原因は工程と見逃した理由まで書き、「作業員の不注意」で済ませないこと。先方は社内報告に使うので、対策は具体的に。"
+    }
+  },
+  {
+    "id": "year-end-greeting",
+    "cat": "relation",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "年末寒暄 + 放假通知",
+      "en": "Year-end greeting and holiday notice",
+      "ja": "年末のご挨拶と年末年始休業のお知らせ"
+    },
+    "when": {
+      "zh": "12 月中下旬发，写清放假和复工日期（春节前也可照此改）",
+      "en": "Mid to late December, with holiday dates",
+      "ja": "12月中旬〜下旬に、休業期間を添えて"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "山田商事"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "佐藤"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "off_from",
+        "label": {
+          "zh": "放假开始",
+          "en": "Closed from",
+          "ja": "休業開始日"
+        },
+        "ex": "12/30"
+      },
+      {
+        "key": "off_to",
+        "label": {
+          "zh": "放假结束",
+          "en": "Closed until",
+          "ja": "休業終了日"
+        },
+        "ex": "1/3"
+      },
+      {
+        "key": "back_date",
+        "label": {
+          "zh": "复工日",
+          "en": "Back in office",
+          "ja": "営業再開日"
+        },
+        "ex": "1/4"
+      }
+    ],
+    "subject": {
+      "zh": "年末问候及年末年初放假通知",
+      "en": "Season's greetings and holiday schedule",
+      "ja": "年末のご挨拶と年末年始休業のお知らせ"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n一直承蒙关照，我是{my_company}的{my_name}。\n\n今年一年承蒙贵司多方关照，衷心感谢。\n托您的福，今年我们顺利完成了多个新款的生产。\n\n年末年初放假安排如下：\n放假期间：{off_from} ～ {off_to}\n复工日：{back_date}\n\n放假期间收到的邮件，会在 {back_date} 以后依次回复。\n明年也请继续多多关照。\n祝您新年快乐。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nAs the year comes to a close, I would like to thank you for your continued support.\nThanks to you, we were able to successfully produce many new styles this year.\n\nPlease note our holiday schedule:\nClosed: {off_from} to {off_to}\nBack in office: {back_date}\n\nAny emails received during the holiday will be answered from {back_date}.\nWe look forward to working with you again next year.\n\nWishing you a happy holiday season and a wonderful New Year.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\nいつもお世話になっております。\n{my_company}の{my_name}でございます。\n\n本年も格別のご愛顧を賜り、誠にありがとうございました。\nおかげさまで、今年は多くの新規品番を無事に生産することができました。\n\nさて、誠に勝手ながら、年末年始の休業期間を下記のとおりとさせていただきます。\n休業期間：{off_from}～{off_to}\n営業再開：{back_date}\n\n休業期間中にいただいたメールにつきましては、{back_date}以降、順次ご回答いたします。\n来年も変わらぬお引き立てのほど、よろしくお願い申し上げます。\n\n皆様どうぞ良いお年をお迎えください。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "今年承蒙多方关照，衷心感谢。",
+        "en": "Thank you for your support this year.",
+        "ja": "本年も格別のご愛顧を賜り、誠にありがとうございました。",
+        "kana": "ごあいこをたまわり"
+      },
+      {
+        "zh": "放假期间如下。",
+        "en": "Our holiday schedule is as follows.",
+        "ja": "誠に勝手ながら、休業期間を下記のとおりとさせていただきます。",
+        "kana": "まことにかってながら"
+      },
+      {
+        "zh": "复工后依次回复。",
+        "en": "We will reply after we return.",
+        "ja": "営業再開後、順次ご回答いたします。",
+        "kana": "じゅんじ"
+      },
+      {
+        "zh": "明年也请多关照。",
+        "en": "We look forward to working with you next year.",
+        "ja": "来年も変わらぬお引き立てのほどよろしくお願いいたします。",
+        "kana": "おひきたて"
+      },
+      {
+        "zh": "祝您新年快乐。",
+        "en": "Wishing you a wonderful New Year.",
+        "ja": "良いお年をお迎えください。"
+      }
+    ],
+    "tips": {
+      "zh": "年内说「良いお年を」，1 月才说「明けましておめでとうございます」，别弄反；放假通知要提前至少 2 周发。",
+      "en": "Say \"yoi otoshi wo\" before New Year, \"akemashite omedetou\" only after. Send the notice 2+ weeks ahead.",
+      "ja": "年内は「良いお年を」、年明けに「明けましておめでとうございます」。休業案内は2週間前までに送りましょう。"
+    }
+  },
+  {
+    "id": "cold-intro",
+    "cat": "relation",
+    "channel": "email",
+    "dir": "out",
+    "title": {
+      "zh": "新客户开发首封（只起草，不群发）",
+      "en": "First introduction to a new prospect (draft only)",
+      "ja": "新規お取引先への初回ご挨拶（下書き用）"
+    },
+    "when": {
+      "zh": "展会交换名片后 3 天内，或经人介绍后；一封一封改着发",
+      "en": "Within 3 days of meeting at a trade show; send one by one",
+      "ja": "展示会で名刺交換した後3日以内に、個別に"
+    },
+    "vars": [
+      {
+        "key": "client_company",
+        "label": {
+          "zh": "客户公司名",
+          "en": "Client company",
+          "ja": "お客様社名"
+        },
+        "ex": "ABC Trading"
+      },
+      {
+        "key": "client_name",
+        "label": {
+          "zh": "客户担当",
+          "en": "Client contact",
+          "ja": "お客様担当者"
+        },
+        "ex": "鈴木"
+      },
+      {
+        "key": "my_company",
+        "label": {
+          "zh": "我方公司名",
+          "en": "Our company",
+          "ja": "当社名"
+        },
+        "ex": "（示例）华美针织"
+      },
+      {
+        "key": "my_name",
+        "label": {
+          "zh": "我方联系人",
+          "en": "Our contact",
+          "ja": "当社担当者"
+        },
+        "ex": "王"
+      },
+      {
+        "key": "event",
+        "label": {
+          "zh": "认识的场合",
+          "en": "Where we met",
+          "ja": "お会いした場"
+        },
+        "ex": "（示例）东京面辅料展"
+      },
+      {
+        "key": "capacity",
+        "label": {
+          "zh": "月产能",
+          "en": "Monthly capacity",
+          "ja": "月産能力"
+        },
+        "ex": "30,000"
+      }
+    ],
+    "subject": {
+      "zh": "{event}上交换名片的{my_company}（针织 OEM）",
+      "en": "Great to meet you at {event} - {my_company} (knit OEM)",
+      "ja": "{event}にてご挨拶させていただいた{my_company}です（ニットOEM）"
+    },
+    "body": {
+      "zh": "{client_company}\n{client_name}先生/女士：\n\n初次邮件联系，冒昧打扰。\n我是在{event}上和您交换过名片的{my_company}的{my_name}。\n那天百忙之中抽空和我们交流，非常感谢。\n\n我们是做针织和梭织成衣 OEM 的工厂，主要客户是日本的商社和品牌。\n・月产能：约 {capacity} 件\n・小单可做：每色 300 件起\n・有日语对应人员，打样约 7–10 天\n\n附上公司介绍和代表款照片，请您有空时看一下。\n如果有合适的款式，哪怕先打一件样也非常欢迎。\n今后请多关照。\n\n{my_name}\n{my_company}",
+      "en": "Attn: {client_name}, {client_company}\n\nDear {client_name},\n\nIt was a pleasure meeting you at {event}, and thank you for taking the time to talk with us.\n\nI'm {my_name} from {my_company}, a knit and woven garment OEM factory working mainly with Japanese trading companies and brands.\n- Monthly capacity: about {capacity} pcs\n- Small orders welcome: from 300 pcs per color\n- Japanese-speaking staff; samples in about 7–10 days\n\nI've attached our company profile and photos of some key styles.\nIf you have a style in mind, we'd be happy to start with just one sample.\n\nI look forward to hearing from you.\n\nBest regards,\n{my_name}\n{my_company}",
+      "ja": "{client_company}\n{client_name}様\n\n突然のご連絡失礼いたします。\n先日の{event}にて名刺交換をさせていただきました、{my_company}の{my_name}と申します。\nその節はお忙しいところお時間をいただき、誠にありがとうございました。\n\n当社はカットソー・布帛製品のOEM工場で、主に日本の商社様・ブランド様とお取引しております。\n・月産能力：約{capacity}枚\n・小ロット対応：1色300枚から\n・日本語対応スタッフ在籍、サンプルは約7〜10日でお出しできます\n\n会社案内と代表的な製品の写真を添付いたしましたので、お手すきの際にご覧いただけますと幸いです。\nご検討中のアイテムがございましたら、まずはサンプル1点からでもお気軽にご相談ください。\n\n今後ともどうぞよろしくお願い申し上げます。\n\n{my_company}\n{my_name}"
+    },
+    "keyphrases": [
+      {
+        "zh": "初次联系，冒昧打扰。",
+        "en": "Please excuse this sudden email.",
+        "ja": "突然のご連絡失礼いたします。"
+      },
+      {
+        "zh": "在展会上和您交换过名片。",
+        "en": "We exchanged cards at the trade show.",
+        "ja": "展示会にて名刺交換をさせていただきました。",
+        "kana": "めいしこうかん"
+      },
+      {
+        "zh": "每色 300 件起可以做。",
+        "en": "We accept orders from 300 pcs per color.",
+        "ja": "1色300枚から対応可能です。",
+        "kana": "たいおう"
+      },
+      {
+        "zh": "有空时请看一下。",
+        "en": "Please take a look when you have time.",
+        "ja": "お手すきの際にご覧いただけますと幸いです。",
+        "kana": "おてすき"
+      },
+      {
+        "zh": "先打一件样也欢迎。",
+        "en": "We're happy to start with one sample.",
+        "ja": "まずはサンプル1点からでもご相談ください。"
+      }
+    ],
+    "tips": {
+      "zh": "第一句就说在哪见过面，让对方想起你；日本客户反感群发，名字和场合每封都要改对，不要一次 BCC 一大串。",
+      "en": "Open with where you met. Never mass-mail; personalize each one.",
+      "ja": "冒頭でどこでお会いしたかを書きましょう。一斉送信は嫌われるので、宛名と場面は一通ずつ正確に。"
+    }
+  }
+]

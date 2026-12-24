@@ -1,0 +1,1046 @@
+[
+ {
+  "id": "quotation",
+  "group": "price",
+  "zh": "报价（单）",
+  "en": "Quotation",
+  "ja": "見積もり",
+  "kana": "みつもり",
+  "where": {
+   "zh": "邮件标题「お見積もりの件」、报价单抬头「御見積書」",
+   "en": "Email subject lines and the header of the quote sheet",
+   "ja": "メール件名「お見積もりの件」、見積書の表題"
+  },
+  "when": {
+   "zh": "客户发来规格书后 2–3 个工作日内回报价；先给概算，打样后再给正式报价",
+   "en": "Reply within 2–3 working days of receiving specs; give a rough quote first, the final one after the sample",
+   "ja": "仕様書受領後2〜3営業日以内に回答。まず概算、サンプル後に正式見積もり"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户催报价",
+    "en": "Buyer chasing a quote",
+    "ja": "見積もりの催促"
+   },
+   "who": "buyer",
+   "en": "Could you send us the quotation by Friday?",
+   "ja": "金曜日までにお見積もりをいただけますか。",
+   "zh": "周五前能把报价发过来吗？"
+  }
+ },
+ {
+  "id": "unit-price",
+  "group": "price",
+  "zh": "单价",
+  "en": "Unit price",
+  "ja": "単価",
+  "kana": "たんか",
+  "where": {
+   "zh": "报价单、PO 的「単価」栏，按件计，写明 FOB 或 CIF",
+   "en": "The unit price column on quotes and POs, per piece, with FOB or CIF stated",
+   "ja": "見積書・発注書の単価欄。1枚あたり、FOB/CIFを明記"
+  },
+  "when": {
+   "zh": "数量变了单价就要重算：例如 500 件 USD 6.80，1,000 件 USD 6.20",
+   "en": "Recalculate when quantity changes, e.g. USD 6.80 at 500 pcs, USD 6.20 at 1,000 pcs",
+   "ja": "数量が変われば再計算。例：500枚でUSD6.80、1,000枚でUSD6.20"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂按数量报两档单价",
+    "en": "Factory quoting two price tiers",
+    "ja": "数量別に単価を提示"
+   },
+   "who": "factory",
+   "en": "The unit price is 6.80 dollars for 500 pieces.",
+   "ja": "500枚の場合、単価は6.80ドルになります。",
+   "zh": "500 件的话，单价是 6.80 美元。"
+  }
+ },
+ {
+  "id": "price-reduction",
+  "group": "price",
+  "zh": "降价 / 让价",
+  "en": "Price reduction",
+  "ja": "値下げ",
+  "kana": "ねさげ",
+  "where": {
+   "zh": "客户回复报价的邮件里「もう少しお値下げいただけないでしょうか」",
+   "en": "In the buyer's reply to a quote asking for a lower price",
+   "ja": "見積もり返信メールの「もう少しお値下げいただけないでしょうか」"
+  },
+  "when": {
+   "zh": "客户压价时不要直接降，换条件：加量、改面料、放宽交期，最多让 3%",
+   "en": "Don't just cut; trade it for more quantity, a fabric change or a longer lead time; cap at 3%",
+   "ja": "即値下げせず、数量増・素材変更・納期延長と交換。上限3%目安"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户请求降价",
+    "en": "Buyer asks for a lower price",
+    "ja": "値下げの依頼"
+   },
+   "who": "buyer",
+   "en": "Is there any room for a price reduction?",
+   "ja": "もう少しお値下げいただくことは可能でしょうか。",
+   "zh": "价格还能再降一点吗？"
+  }
+ },
+ {
+  "id": "retail-price",
+  "group": "price",
+  "zh": "零售价（吊牌价）",
+  "en": "Retail price",
+  "ja": "上代",
+  "kana": "じょうだい",
+  "where": {
+   "zh": "客户的企划表、吊牌上的价格；客户用它倒推我们的出厂价",
+   "en": "In the buyer's line plan and on the price tag; they work back from it to our price",
+   "ja": "企画書・プライスタグの価格。ここから工場価格を逆算される"
+  },
+  "when": {
+   "zh": "客户说「上代 3,900 円」时，大致能算出他们能接受的 FOB 价，报价前先问上代",
+   "en": "Ask the retail price before quoting; it tells you roughly what FOB they can accept",
+   "ja": "見積もり前に上代を確認。許容されるFOBの目安になる"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报价前打听零售价",
+    "en": "Factory asks retail price before quoting",
+    "ja": "見積もり前に上代を確認"
+   },
+   "who": "factory",
+   "en": "What retail price are you planning for this style?",
+   "ja": "こちらの品番の上代はおいくらの予定でしょうか。",
+   "zh": "这款计划卖多少零售价？"
+  }
+ },
+ {
+  "id": "wholesale-price",
+  "group": "price",
+  "zh": "批发价（进货价）",
+  "en": "Wholesale price",
+  "ja": "下代",
+  "kana": "げだい",
+  "where": {
+   "zh": "批发商、品牌和商社之间的价格表；与上代成对出现",
+   "en": "Price lists between wholesalers, brands and trading houses; paired with retail price",
+   "ja": "卸・ブランド・商社間の価格表。上代とセットで使う"
+  },
+  "when": {
+   "zh": "听到「下代」就是对方的进货价，不是我们的 FOB；我们的价还要再低一层",
+   "en": "It is the buyer's buying price, not our FOB; ours sits one level lower",
+   "ja": "相手の仕入れ値であり当社FOBではない。当社価格はさらに下"
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社解释价格结构",
+    "en": "Trading house explains pricing",
+    "ja": "商社が価格構成を説明"
+   },
+   "who": "buyer",
+   "en": "The wholesale price is 1,950 yen, so the cost is tight.",
+   "ja": "下代が1,950円なので、コストはかなり厳しいです。",
+   "zh": "批发价是 1,950 日元，所以成本很紧。"
+  }
+ },
+ {
+  "id": "wholesale-rate",
+  "group": "price",
+  "zh": "批发折扣率（掛率）",
+  "en": "Wholesale rate (% of retail)",
+  "ja": "掛け率",
+  "kana": "かけりつ",
+  "where": {
+   "zh": "日本服装行业价格谈判、批发合同；如「上代の 50 掛け」",
+   "en": "Japanese apparel price talks and wholesale contracts, e.g. 'at 50% of retail'",
+   "ja": "アパレルの価格交渉・取引条件。例「上代の50掛け」"
+  },
+  "when": {
+   "zh": "「5 掛け」= 零售价 × 50%；上代 3,900 円 5 掛け = 下代 1,950 円",
+   "en": "'5-kake' means 50% of retail: 3,900 yen × 0.5 = 1,950 yen",
+   "ja": "「5掛け」＝上代×50%。上代3,900円なら下代1,950円"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户说明折扣率",
+    "en": "Buyer explains the rate",
+    "ja": "掛け率の説明"
+   },
+   "who": "buyer",
+   "en": "We sell to stores at 50 percent of retail.",
+   "ja": "店舗への卸は上代の5掛けです。",
+   "zh": "我们给门店的批发价是零售价的五折。"
+  }
+ },
+ {
+  "id": "purchase-order",
+  "group": "order",
+  "zh": "下单 / 订单（PO）",
+  "en": "Purchase order (PO)",
+  "ja": "発注書",
+  "kana": "はっちゅうしょ",
+  "where": {
+   "zh": "客户发来的 PDF 订单，写着品番、颜色、尺码配比、单价、交期",
+   "en": "The PDF the buyer sends listing style, colors, size ratio, price and delivery date",
+   "ja": "品番・色・サイズ比率・単価・納期が記載されたPDF"
+  },
+  "when": {
+   "zh": "收到当天核对 5 项：品番、数量、单价、交期、出货方式；有出入 24 小时内回邮件",
+   "en": "Check 5 items the same day: style, qty, price, date, shipping; flag gaps within 24 hours",
+   "ja": "受領当日に品番・数量・単価・納期・出荷方法を確認。相違は24時間以内に連絡"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户通知已发订单",
+    "en": "Buyer says the PO is sent",
+    "ja": "発注書送付の連絡"
+   },
+   "who": "buyer",
+   "en": "We've just sent the purchase order. Please check it.",
+   "ja": "先ほど発注書をお送りしましたので、ご確認ください。",
+   "zh": "刚把订单发过去了，请确认一下。"
+  }
+ },
+ {
+  "id": "order-received",
+  "group": "order",
+  "zh": "接单 / 订单确认",
+  "en": "Order acknowledgment",
+  "ja": "受注",
+  "kana": "じゅちゅう",
+  "where": {
+   "zh": "我方回复「ご注文を受注いたしました」的确认邮件、内部接单表",
+   "en": "Our confirmation email and the internal order log",
+   "ja": "「ご注文、確かに承りました」の確認メール、社内受注表"
+  },
+  "when": {
+   "zh": "PO 核对无误后 1 个工作日内回复确认，附签字盖章的订单回传",
+   "en": "Confirm within 1 working day after checking, returning the signed PO",
+   "ja": "確認後1営業日以内に、署名・押印した発注書を返送"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂回复接单",
+    "en": "Factory confirms the order",
+    "ja": "受注の確認返信"
+   },
+   "who": "factory",
+   "en": "We have received your order. Thank you very much.",
+   "ja": "ご注文、確かに承りました。誠にありがとうございます。",
+   "zh": "订单我们收到了，非常感谢。"
+  }
+ },
+ {
+  "id": "forecast",
+  "group": "order",
+  "zh": "预告订单（内示）",
+  "en": "Order forecast",
+  "ja": "内示",
+  "kana": "ないじ",
+  "where": {
+   "zh": "正式下单前客户口头或邮件告知的大致款数和数量",
+   "en": "An informal heads-up on styles and quantities before the official PO",
+   "ja": "正式発注前に伝えられる品番・数量の目安"
+  },
+  "when": {
+   "zh": "拿到内示可以先订面料、排产位，但要确认面料损失谁承担",
+   "en": "You can book fabric and line time, but confirm who bears the fabric risk",
+   "ja": "生地手配・ライン確保は可能。ただし生地リスクの負担を確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社提前透露订单量",
+    "en": "Trading house gives an early forecast",
+    "ja": "商社からの内示"
+   },
+   "who": "buyer",
+   "en": "As a forecast, we expect about 3,000 pieces.",
+   "ja": "内示ですが、3,000枚くらいを予定しています。",
+   "zh": "先跟你说一下，预计 3,000 件左右。"
+  }
+ },
+ {
+  "id": "minimum-lot",
+  "group": "order",
+  "zh": "起订量（MOQ）",
+  "en": "Minimum order quantity (MOQ)",
+  "ja": "最低ロット",
+  "kana": "さいていロット",
+  "where": {
+   "zh": "报价单备注栏「最低ロット：1色 300 枚」",
+   "en": "Quote remarks, e.g. 'MOQ: 300 pcs per color'",
+   "ja": "見積書の備考欄「最低ロット：1色300枚」"
+  },
+  "when": {
+   "zh": "按每款每色写清；量不够可以加小单费（如每件 +USD 0.50）代替拒单",
+   "en": "State per style per color; below MOQ, add a surcharge (e.g. +USD 0.50/pc) rather than refuse",
+   "ja": "品番・色ごとに明記。未満ならアップチャージ（例：1枚+0.50ドル）で対応"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户问起订量",
+    "en": "Buyer asks about MOQ",
+    "ja": "最低ロットの確認"
+   },
+   "who": "buyer",
+   "en": "What is your minimum order quantity per color?",
+   "ja": "1色あたりの最低ロットは何枚ですか。",
+   "zh": "每个颜色最少要下多少件？"
+  }
+ },
+ {
+  "id": "repeat-order",
+  "group": "order",
+  "zh": "返单 / 追加订单",
+  "en": "Repeat order",
+  "ja": "追加発注",
+  "kana": "ついかはっちゅう",
+  "where": {
+   "zh": "卖得好时客户的邮件「リピートをお願いしたい」，订单上标「追加」",
+   "en": "Buyer emails asking for a repeat when a style sells well",
+   "ja": "売れ筋の「リピートをお願いしたい」メール、発注書の「追加」表記"
+  },
+  "when": {
+   "zh": "先确认面料库存和原交期；同面料同色返单通常 30 天内能交",
+   "en": "Check fabric stock first; a same-fabric, same-color repeat usually ships within 30 days",
+   "ja": "まず生地在庫を確認。同素材同色なら30日以内が目安"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户追加订单",
+    "en": "Buyer places a repeat",
+    "ja": "リピートの依頼"
+   },
+   "who": "buyer",
+   "en": "This style sold well, so we'd like a repeat order.",
+   "ja": "こちらの品番が好調なので、追加発注をお願いしたいです。",
+   "zh": "这款卖得好，想返个单。"
+  }
+ },
+ {
+  "id": "cancellation",
+  "group": "order",
+  "zh": "取消（订单）",
+  "en": "Cancellation",
+  "ja": "キャンセル",
+  "kana": "キャンセル",
+  "where": {
+   "zh": "客户邮件「誠に申し訳ないのですが、キャンセルさせてください」",
+   "en": "Buyer email apologising and cancelling all or part of an order",
+   "ja": "「誠に申し訳ございませんが、キャンセルさせてください」のメール"
+  },
+  "when": {
+   "zh": "立刻核算已投入的面料、辅料、加工费，书面要求客户承担，附清单",
+   "en": "Tally fabric, trims and labor already spent and request compensation in writing with a list",
+   "ja": "投入済みの生地・付属・工賃を算出し、明細付きで書面請求"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂回应取消",
+    "en": "Factory responds to a cancellation",
+    "ja": "キャンセルへの返答"
+   },
+   "who": "factory",
+   "en": "The fabric is already cut. Could you cover that cost?",
+   "ja": "生地はすでに裁断済みですので、その費用をご負担いただけますか。",
+   "zh": "面料已经裁了，这部分费用能由贵司承担吗？"
+  }
+ },
+ {
+  "id": "delivery-date",
+  "group": "delivery",
+  "zh": "交期",
+  "en": "Delivery date",
+  "ja": "納期",
+  "kana": "のうき",
+  "where": {
+   "zh": "PO 的「納期」栏、每封进度邮件的结尾",
+   "en": "The delivery date field on the PO and the end of every progress email",
+   "ja": "発注書の納期欄、進捗メールの末尾"
+  },
+  "when": {
+   "zh": "先问清是「出厂日」还是「到日本仓日」，两者差 7–10 天",
+   "en": "Ask whether it means ex-factory or arrival in Japan; they differ by 7–10 days",
+   "ja": "工場出荷日か日本着日かを確認。7〜10日の差がある"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认交期定义",
+    "en": "Factory clarifies the date",
+    "ja": "納期の定義を確認"
+   },
+   "who": "factory",
+   "en": "Is the delivery date the ex-factory date or arrival in Japan?",
+   "ja": "納期は工場出荷日でしょうか、それとも日本着でしょうか。",
+   "zh": "交期是指出厂日，还是到日本的日期？"
+  }
+ },
+ {
+  "id": "move-up",
+  "group": "delivery",
+  "zh": "提前（交期）",
+  "en": "Move up / bring forward",
+  "ja": "前倒し",
+  "kana": "まえだおし",
+  "where": {
+   "zh": "客户邮件「納期を1週間前倒しできますか」",
+   "en": "Buyer email asking to bring delivery forward by a week",
+   "ja": "「納期を1週間前倒しできますか」というメール"
+  },
+  "when": {
+   "zh": "先查面料到厂日和产线；能提前就给新日期，不能就提议先出一部分",
+   "en": "Check fabric arrival and line load; give a new date, or offer a partial early shipment",
+   "ja": "生地入荷日とラインを確認。無理なら一部先行出荷を提案"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要求提前",
+    "en": "Buyer wants it sooner",
+    "ja": "前倒しの依頼"
+   },
+   "who": "buyer",
+   "en": "Could you move the delivery up by one week?",
+   "ja": "納期を1週間前倒しすることは可能でしょうか。",
+   "zh": "交期能提前一周吗？"
+  }
+ },
+ {
+  "id": "delay",
+  "group": "delivery",
+  "zh": "延误",
+  "en": "Delay",
+  "ja": "遅延",
+  "kana": "ちえん",
+  "where": {
+   "zh": "延误道歉邮件标题「納期遅延のお詫び」",
+   "en": "Subject line of the delay apology email",
+   "ja": "件名「納期遅延のお詫び」"
+  },
+  "when": {
+   "zh": "一发现可能晚就报，别等到交期当天；邮件顺序：道歉→原因→对策→新日期",
+   "en": "Report as soon as you see it, not on the due date; order: apology, cause, fix, new date",
+   "ja": "判明次第すぐ連絡。お詫び→原因→対策→新納期の順"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报告延误",
+    "en": "Factory reports a delay",
+    "ja": "遅延の報告"
+   },
+   "who": "factory",
+   "en": "We are very sorry, but delivery will be delayed by five days.",
+   "ja": "大変申し訳ございませんが、納期が5日遅延する見込みです。",
+   "zh": "非常抱歉，交期预计要晚 5 天。"
+  }
+ },
+ {
+  "id": "split-delivery",
+  "group": "delivery",
+  "zh": "分批交货",
+  "en": "Split delivery",
+  "ja": "分納",
+  "kana": "ぶんのう",
+  "where": {
+   "zh": "延误或大单时的邮件、出货计划表",
+   "en": "Delay emails and shipment plans for large orders",
+   "ja": "遅延時のメール、大口の出荷計画表"
+  },
+  "when": {
+   "zh": "赶不上时提议先出 60%（畅销色），余下 40% 晚一周；海运分两票要确认运费谁出",
+   "en": "Offer 60% (best colors) first and 40% a week later; agree who pays the extra freight",
+   "ja": "売れ筋色60%を先行、残り40%を1週間後。追加運賃の負担を確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提议分批",
+    "en": "Factory proposes split shipment",
+    "ja": "分納の提案"
+   },
+   "who": "factory",
+   "en": "Could we ship in two lots, starting with the main colors?",
+   "ja": "メインカラーから先に、2回に分けて分納させていただけますか。",
+   "zh": "能不能先出主色，分两批交货？"
+  }
+ },
+ {
+  "id": "production-schedule",
+  "group": "delivery",
+  "zh": "生产日程表",
+  "en": "Production schedule",
+  "ja": "生産スケジュール",
+  "kana": "せいさんスケジュール",
+  "where": {
+   "zh": "接单后发给客户的 Excel：面料到厂、裁剪、缝制、检品、出货各日期",
+   "en": "The Excel sent after the order: fabric in, cutting, sewing, inspection, shipping",
+   "ja": "受注後に送るExcel：生地入荷・裁断・縫製・検品・出荷日"
+  },
+  "when": {
+   "zh": "接单 3 天内发第一版，之后每周一更新一次，有变化标红",
+   "en": "Send within 3 days of the order, update every Monday, mark changes in red",
+   "ja": "受注後3日以内に初版、以降毎週月曜更新、変更は赤字"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要日程表",
+    "en": "Buyer asks for the schedule",
+    "ja": "スケジュールの依頼"
+   },
+   "who": "buyer",
+   "en": "Please send us the production schedule for this order.",
+   "ja": "本オーダーの生産スケジュールをお送りいただけますか。",
+   "zh": "请把这个订单的生产日程表发过来。"
+  }
+ },
+ {
+  "id": "delivery-reply",
+  "group": "delivery",
+  "zh": "交期回复",
+  "en": "Delivery date confirmation",
+  "ja": "納期回答",
+  "kana": "のうきかいとう",
+  "where": {
+   "zh": "客户问「納期回答をお願いします」，我们回复能交货的具体日期",
+   "en": "When the buyer asks us to confirm the date we can deliver",
+   "ja": "「納期回答をお願いします」への返信"
+  },
+  "when": {
+   "zh": "面料到厂日确定后再回答，给一个确切日期，比如「4 月 15 日出厂」，不说「4 月中旬」",
+   "en": "Answer once fabric arrival is fixed, with an exact date like 'ex-factory April 15'",
+   "ja": "生地入荷確定後に回答。「4月中旬」でなく「4月15日出荷」と明確に"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户催交期回复",
+    "en": "Buyer chases the date",
+    "ja": "納期回答の催促"
+   },
+   "who": "buyer",
+   "en": "Please give us your confirmed delivery date by tomorrow.",
+   "ja": "明日までに納期回答をお願いいたします。",
+   "zh": "请明天之前回复确切交期。"
+  }
+ },
+ {
+  "id": "payment-received",
+  "group": "payment",
+  "zh": "到账 / 收款",
+  "en": "Payment received",
+  "ja": "入金",
+  "kana": "にゅうきん",
+  "where": {
+   "zh": "财务确认邮件「ご入金を確認いたしました」、银行水单",
+   "en": "Our email confirming receipt, and the bank slip",
+   "ja": "「ご入金を確認いたしました」のメール、銀行の入金明細"
+  },
+  "when": {
+   "zh": "到账当天回邮件致谢；金额少了（多是银行手续费）要写明差额",
+   "en": "Thank the buyer the same day; if short (often bank fees), state the difference",
+   "ja": "入金当日にお礼。不足額（銀行手数料など）があれば明記"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认收到货款",
+    "en": "Factory confirms payment",
+    "ja": "入金確認の連絡"
+   },
+   "who": "factory",
+   "en": "We have confirmed your payment today. Thank you.",
+   "ja": "本日ご入金を確認いたしました。ありがとうございました。",
+   "zh": "今天已确认收到货款，谢谢。"
+  }
+ },
+ {
+  "id": "advance-payment",
+  "group": "payment",
+  "zh": "预付款 / 定金",
+  "en": "Advance payment / deposit",
+  "ja": "前金",
+  "kana": "まえきん",
+  "where": {
+   "zh": "新客户报价条件「前金 30％、残金は船積み前」",
+   "en": "Terms for new buyers, e.g. '30% deposit, balance before shipment'",
+   "ja": "新規取引の条件「前金30%、残金は船積み前」"
+  },
+  "when": {
+   "zh": "新客户或面料需要先垫钱时要 30% 定金，到账后才订面料",
+   "en": "Ask 30% for new buyers or costly fabric; order fabric only after it arrives",
+   "ja": "新規先や生地代が大きい場合は30%。入金後に生地手配"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提出定金条件",
+    "en": "Factory states deposit terms",
+    "ja": "前金条件の提示"
+   },
+   "who": "factory",
+   "en": "For the first order, we ask for a 30 percent deposit.",
+   "ja": "初回のお取引につきましては、30%の前金をお願いしております。",
+   "zh": "首次合作，我们需要 30% 的定金。"
+  }
+ },
+ {
+  "id": "balance",
+  "group": "payment",
+  "zh": "尾款",
+  "en": "Balance",
+  "ja": "残金",
+  "kana": "ざんきん",
+  "where": {
+   "zh": "出货前的请款邮件、发票上的 Balance due",
+   "en": "Pre-shipment payment request and 'balance due' on the invoice",
+   "ja": "出荷前の請求メール、請求書の残金欄"
+  },
+  "when": {
+   "zh": "出货前 3 天发尾款通知，写清金额和截止日；超期 7 天第一次提醒",
+   "en": "Send the notice 3 days before shipping with amount and deadline; first reminder at 7 days late",
+   "ja": "出荷3日前に金額と期日を通知。7日超過で1回目の督促"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂请款",
+    "en": "Factory requests the balance",
+    "ja": "残金の請求"
+   },
+   "who": "factory",
+   "en": "Please pay the remaining balance before shipment.",
+   "ja": "船積み前に残金のお支払いをお願いいたします。",
+   "zh": "请在出货前付清尾款。"
+  }
+ },
+ {
+  "id": "payment-terms",
+  "group": "payment",
+  "zh": "账期（付款期限）",
+  "en": "Payment terms",
+  "ja": "支払サイト",
+  "kana": "しはらいサイト",
+  "where": {
+   "zh": "交易条件书、日本客户常说「月末締め翌月末払い」",
+   "en": "Trading terms; Japanese buyers often say 'close month-end, pay end of next month'",
+   "ja": "取引条件書。「月末締め翌月末払い」など"
+  },
+  "when": {
+   "zh": "账期越长资金压力越大；30 天以内可接受，60 天以上要谈价格或要定金",
+   "en": "Up to 30 days is fine; for 60+ days, negotiate price or ask for a deposit",
+   "ja": "30日以内は許容、60日超なら価格か前金で調整"
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社说明账期",
+    "en": "Buyer explains terms",
+    "ja": "支払条件の説明"
+   },
+   "who": "buyer",
+   "en": "Our payment terms are 60 days after receipt of goods.",
+   "ja": "弊社の支払サイトは、納品後60日となっております。",
+   "zh": "我们的账期是到货后 60 天。"
+  }
+ },
+ {
+  "id": "invoice",
+  "group": "payment",
+  "zh": "发票 / 请款单",
+  "en": "Invoice",
+  "ja": "請求書",
+  "kana": "せいきゅうしょ",
+  "where": {
+   "zh": "出货后发给客户的 PDF，写品番、数量、单价、总额、收款账户",
+   "en": "PDF sent after shipment with style, qty, price, total and bank details",
+   "ja": "出荷後に送るPDF：品番・数量・単価・合計・振込先"
+  },
+  "when": {
+   "zh": "出货当天就发，标题写「請求書送付のご案内」+ 订单号，方便对方财务查",
+   "en": "Send on shipping day; put the PO number in the subject so their accounts can find it",
+   "ja": "出荷当日に送付。件名に発注番号を入れて経理が探しやすく"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂发出发票",
+    "en": "Factory sends the invoice",
+    "ja": "請求書の送付"
+   },
+   "who": "factory",
+   "en": "Please find attached the invoice for PO 2405.",
+   "ja": "PO2405の請求書を添付いたしましたので、ご査収ください。",
+   "zh": "附件是 PO2405 的发票，请查收。"
+  }
+ },
+ {
+  "id": "closing-date",
+  "group": "payment",
+  "zh": "结算截止日",
+  "en": "Billing cutoff date",
+  "ja": "締め日",
+  "kana": "しめび",
+  "where": {
+   "zh": "日本客户的付款规则「20 日締め、翌月 10 日払い」",
+   "en": "Japanese billing rules like 'cutoff on the 20th, pay the 10th of next month'",
+   "ja": "「20日締め翌月10日払い」などの支払規定"
+  },
+  "when": {
+   "zh": "发票赶在截止日前到客户手上，晚一天就要多等一个月收款",
+   "en": "Get the invoice in before the cutoff; one day late means waiting another month",
+   "ja": "締め日前に請求書を届ける。1日遅れると入金が1か月延びる"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认截止日",
+    "en": "Factory checks the cutoff",
+    "ja": "締め日の確認"
+   },
+   "who": "factory",
+   "en": "When is your billing cutoff date each month?",
+   "ja": "御社の締め日は毎月何日でしょうか。",
+   "zh": "贵司每月的结算截止日是几号？"
+  }
+ },
+ {
+  "id": "complaint",
+  "group": "quality",
+  "zh": "客诉 / 索赔",
+  "en": "Complaint / claim",
+  "ja": "クレーム",
+  "kana": "クレーム",
+  "where": {
+   "zh": "客户邮件「お客様からクレームが入りました」，附照片",
+   "en": "Buyer email saying an end customer complained, with photos",
+   "ja": "「お客様からクレームが入りました」というメール（写真付き）"
+  },
+  "when": {
+   "zh": "当天回复：先道歉、要照片和数量、承诺几日内给调查结果（一般 3 个工作日）",
+   "en": "Reply the same day: apologise, ask photos and qty, promise findings in about 3 working days",
+   "ja": "当日返信：お詫び、写真と数量の確認、3営業日以内に調査報告を約束"
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社通知客诉",
+    "en": "Trading house reports a complaint",
+    "ja": "クレームの連絡"
+   },
+   "who": "buyer",
+   "en": "We received a complaint about seams coming apart.",
+   "ja": "縫い目がほつれているというクレームが入りました。",
+   "zh": "收到了客诉，说缝线开了。"
+  }
+ },
+ {
+  "id": "return",
+  "group": "quality",
+  "zh": "退货",
+  "en": "Return",
+  "ja": "返品",
+  "kana": "へんぴん",
+  "where": {
+   "zh": "客诉邮件、退货单、扣款通知",
+   "en": "Complaint emails, return slips, debit notes",
+   "ja": "クレームメール、返品伝票、相殺通知"
+  },
+  "when": {
+   "zh": "先问退回件数和退回地址；能返修就提议返修，比全退损失小",
+   "en": "Ask how many and where to; offer repair, which costs less than a full return",
+   "ja": "返品数と返送先を確認。修理可能なら手直しを提案"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂问退货数量",
+    "en": "Factory asks about returns",
+    "ja": "返品数の確認"
+   },
+   "who": "factory",
+   "en": "How many pieces will be returned?",
+   "ja": "返品は何枚になりますでしょうか。",
+   "zh": "要退回多少件？"
+  }
+ },
+ {
+  "id": "discount-compensation",
+  "group": "quality",
+  "zh": "折价赔偿",
+  "en": "Discount as compensation",
+  "ja": "値引き対応",
+  "kana": "ねびきたいおう",
+  "where": {
+   "zh": "客诉谈判后的邮件「今回は値引き対応とさせていただきます」",
+   "en": "After a claim: 'we will handle this with a price discount'",
+   "ja": "クレーム後の「今回は値引き対応とさせていただきます」"
+  },
+  "when": {
+   "zh": "小瑕疵不退货时用；按不良件数 × 单价 × 比例（如 30%）计，在下次货款里扣",
+   "en": "For minor defects: defect qty × price × a rate (e.g. 30%), deducted from the next payment",
+   "ja": "軽微な不良時。不良数×単価×率（例30%）を次回請求で相殺"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提出折价",
+    "en": "Factory offers a discount",
+    "ja": "値引きの提案"
+   },
+   "who": "factory",
+   "en": "We would like to offer a 30 percent discount on the affected pieces.",
+   "ja": "該当品については、30%の値引きにて対応させていただけますか。",
+   "zh": "有问题的这批，我们想按 30% 折价处理，可以吗？"
+  }
+ },
+ {
+  "id": "root-cause",
+  "group": "quality",
+  "zh": "查明原因",
+  "en": "Root cause investigation",
+  "ja": "原因究明",
+  "kana": "げんいんきゅうめい",
+  "where": {
+   "zh": "客诉回复邮件和改善报告的第一段",
+   "en": "First section of the complaint reply and the improvement report",
+   "ja": "クレーム回答・改善報告書の冒頭"
+  },
+  "when": {
+   "zh": "写清哪道工序、哪台机、哪个日期出的问题，不写「工人不小心」这种空话",
+   "en": "Name the process, machine and date; avoid vague lines like 'worker carelessness'",
+   "ja": "工程・機械・日付を特定。「作業者の不注意」だけで済ませない"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂承诺调查",
+    "en": "Factory promises to investigate",
+    "ja": "原因調査の約束"
+   },
+   "who": "factory",
+   "en": "We will investigate the root cause and report within three days.",
+   "ja": "原因を究明のうえ、3日以内にご報告いたします。",
+   "zh": "我们会查明原因，3 天内向您报告。"
+  }
+ },
+ {
+  "id": "prevention",
+  "group": "quality",
+  "zh": "防止再发措施",
+  "en": "Corrective / preventive action",
+  "ja": "再発防止策",
+  "kana": "さいはつぼうしさく",
+  "where": {
+   "zh": "改善报告最后一段，日本客户一定会问",
+   "en": "The last section of the report; Japanese buyers always ask for it",
+   "ja": "改善報告書の最終項目。日本の取引先は必ず求める"
+  },
+  "when": {
+   "zh": "写成能检查的动作：如「每 2 小时抽检 5 件缝线强度，记录签字」",
+   "en": "Make it checkable, e.g. 'test seams on 5 pcs every 2 hours, signed log'",
+   "ja": "確認可能な行動で書く。例「2時間ごとに5枚の縫い強度を検査し記録」"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要防再发对策",
+    "en": "Buyer asks for prevention",
+    "ja": "再発防止策の要求"
+   },
+   "who": "buyer",
+   "en": "Please also submit your preventive measures in writing.",
+   "ja": "再発防止策も書面でご提出ください。",
+   "zh": "请把防止再发的措施也书面提交。"
+  }
+ },
+ {
+  "id": "defective",
+  "group": "quality",
+  "zh": "不良品",
+  "en": "Defective goods",
+  "ja": "不良品",
+  "kana": "ふりょうひん",
+  "where": {
+   "zh": "客诉邮件、扣款明细里的「不良品○枚」",
+   "en": "Claim emails and debit notes listing the defect count",
+   "ja": "クレームメール、相殺明細の「不良品○枚」"
+  },
+  "when": {
+   "zh": "先确认不良件数和比例（如 3,000 件中 45 件 = 1.5%），再谈赔偿方式",
+   "en": "Confirm count and rate first (e.g. 45 of 3,000 = 1.5%), then discuss compensation",
+   "ja": "不良数と率（例：3,000枚中45枚＝1.5%）を確認してから補償を協議"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认不良数量",
+    "en": "Factory confirms defect count",
+    "ja": "不良数の確認"
+   },
+   "who": "factory",
+   "en": "Could you tell us how many defective pieces there were?",
+   "ja": "不良品は何枚ございましたでしょうか。",
+   "zh": "请问不良品一共有多少件？"
+  }
+ },
+ {
+  "id": "please-check-attached",
+  "group": "relation",
+  "zh": "请查收",
+  "en": "Please find attached",
+  "ja": "ご査収",
+  "kana": "ごさしゅう",
+  "where": {
+   "zh": "带附件邮件的结尾「ご査収のほどよろしくお願いいたします」",
+   "en": "Closing line of any email with attachments",
+   "ja": "添付付きメールの結び「ご査収のほどよろしくお願いいたします」"
+  },
+  "when": {
+   "zh": "发报价单、发票、日程表等文件时用；没有附件时不用",
+   "en": "Use when sending quotes, invoices or schedules; not when nothing is attached",
+   "ja": "見積書・請求書・スケジュールなど書類送付時に使う。添付なしでは使わない"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂发送报价单",
+    "en": "Factory sends a quote",
+    "ja": "見積書の送付"
+   },
+   "who": "factory",
+   "en": "I've attached the quotation. Please review it.",
+   "ja": "お見積書を添付いたしましたので、ご査収のほどよろしくお願いいたします。",
+   "zh": "报价单已附上，请查收。"
+  }
+ },
+ {
+  "id": "consideration",
+  "group": "relation",
+  "zh": "请考虑 / 研究",
+  "en": "Consideration",
+  "ja": "ご検討",
+  "kana": "ごけんとう",
+  "where": {
+   "zh": "提方案、报价、改条件的邮件结尾「ご検討いただけますと幸いです」",
+   "en": "End of emails proposing terms: 'we'd appreciate your consideration'",
+   "ja": "提案・見積メールの結び「ご検討いただけますと幸いです」"
+  },
+  "when": {
+   "zh": "客户说「検討します」常常是委婉拒绝，过 1 周礼貌跟进一次",
+   "en": "A buyer's 'we'll consider it' is often a soft no; follow up politely after a week",
+   "ja": "相手の「検討します」は婉曲な断りの場合も。1週間後に一度フォロー"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提出替代方案",
+    "en": "Factory proposes an alternative",
+    "ja": "代替案の提案"
+   },
+   "who": "factory",
+   "en": "If you change the fabric, we can keep the price. Please consider it.",
+   "ja": "素材を変更いただければ価格は維持できますので、ご検討ください。",
+   "zh": "如果换面料，价格可以不变，请考虑一下。"
+  }
+ },
+ {
+  "id": "understood",
+  "group": "relation",
+  "zh": "明白了 / 知道了",
+  "en": "Understood / noted",
+  "ja": "承知しました",
+  "kana": "しょうちしました",
+  "where": {
+   "zh": "回复客户指示的第一句，邮件和 LINE 都用",
+   "en": "The first line when replying to instructions, by email or LINE",
+   "ja": "指示への返信の第一声。メール・LINE共通"
+  },
+  "when": {
+   "zh": "对客户不要说「了解です」，用「承知しました」或更正式的「承知いたしました」",
+   "en": "Avoid 'ryōkai desu' to clients; use 'shōchi shimashita' or 'shōchi itashimashita'",
+   "ja": "取引先に「了解です」は避け、「承知しました／承知いたしました」を使う"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户改尺码配比",
+    "en": "Buyer changes the size ratio",
+    "ja": "サイズ比率の変更"
+   },
+   "who": "factory",
+   "en": "Understood. We will update the size ratio.",
+   "ja": "承知いたしました。サイズ比率を修正いたします。",
+   "zh": "明白了，我们修改尺码配比。"
+  }
+ },
+ {
+  "id": "sorry-to-trouble",
+  "group": "relation",
+  "zh": "不好意思（麻烦您）",
+  "en": "Sorry to trouble you, but…",
+  "ja": "恐れ入りますが",
+  "kana": "おそれいりますが",
+  "where": {
+   "zh": "提请求、催款、催回复之前的缓冲语",
+   "en": "A softener before requests, payment reminders or chasing replies",
+   "ja": "依頼・督促・返信催促の前に置くクッション言葉"
+  },
+  "when": {
+   "zh": "催客户确认或付款时先说这句，语气礼貌但不道歉",
+   "en": "Use before chasing approval or payment; polite without apologising",
+   "ja": "確認や支払いの催促前に。謝罪ではなく丁寧な前置き"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂催确认",
+    "en": "Factory chases approval",
+    "ja": "確認の催促"
+   },
+   "who": "factory",
+   "en": "Sorry to trouble you, but could you confirm the color today?",
+   "ja": "恐れ入りますが、本日中に色のご確認をいただけますでしょうか。",
+   "zh": "不好意思，今天之内能确认颜色吗？"
+  }
+ },
+ {
+  "id": "quick-note",
+  "group": "relation",
+  "zh": "先简单报一下",
+  "en": "Just a quick note",
+  "ja": "取り急ぎ",
+  "kana": "とりいそぎ",
+  "where": {
+   "zh": "急事快报的开头或结尾「取り急ぎご報告まで」",
+   "en": "Start or end of a quick update: 'just a quick report for now'",
+   "ja": "速報メールの冒頭・結び「取り急ぎご報告まで」"
+  },
+  "when": {
+   "zh": "先报事实，详细原因稍后补；对很重要的客户要补一句「詳細は改めてご連絡いたします」",
+   "en": "State facts now, details later; add 'I'll follow up with details' for key clients",
+   "ja": "事実を先に、詳細は後で。重要先には「詳細は改めてご連絡いたします」を添える"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂快报面料到厂",
+    "en": "Factory sends a quick update",
+    "ja": "生地入荷の速報"
+   },
+   "who": "factory",
+   "en": "Just a quick note: the fabric arrived this morning.",
+   "ja": "取り急ぎ、本日午前に生地が入荷しましたのでご報告いたします。",
+   "zh": "先简单报一下：面料今天上午到了。"
+  }
+ },
+ {
+  "id": "meeting",
+  "group": "relation",
+  "zh": "开会 / 碰头商量",
+  "en": "Meeting",
+  "ja": "打ち合わせ",
+  "kana": "うちあわせ",
+  "where": {
+   "zh": "约视频会、来厂拜访的邮件「お打ち合わせのお時間をいただけますか」",
+   "en": "Emails setting up a video call or visit",
+   "ja": "「お打ち合わせのお時間をいただけますか」というメール"
+  },
+  "when": {
+   "zh": "约时给 2–3 个时间选项，写清日本时间（比中国快 1 小时）",
+   "en": "Offer 2–3 time slots in Japan time (1 hour ahead of China)",
+   "ja": "候補日時を2〜3つ、日本時間で提示（中国より1時間早い）"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂约视频会",
+    "en": "Factory sets up a call",
+    "ja": "打ち合わせの日程調整"
+   },
+   "who": "factory",
+   "en": "Could we have a meeting on Tuesday at 10 a.m. Japan time?",
+   "ja": "火曜日の日本時間10時にお打ち合わせのお時間をいただけますか。",
+   "zh": "周二日本时间上午 10 点能开个会吗？"
+  }
+ }
+]

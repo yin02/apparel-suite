@@ -1,0 +1,644 @@
+[
+  {
+    "id": "call-delay",
+    "title": {
+      "zh": "打电话告诉日本客户交期要晚 5 天",
+      "en": "Call a Japanese client: delivery will be 5 days late",
+      "ja": "日本のお客様に納期が5日遅れることを電話で伝える"
+    },
+    "lang": "ja",
+    "ai_role": {
+      "zh": "商社担当 佐藤，礼貌但很在意交期，会追问原因、对策和费用",
+      "en": "Mr. Sato, trading-company rep. Polite but very focused on delivery; asks about cause, fixes and cost.",
+      "ja": "商社担当の佐藤さん。丁寧だが納期をとても気にしており、原因・対策・費用を追及してくる。"
+    },
+    "goal": {
+      "zh": "先道歉，说清原因，给对策和新日期，争取客户同意分批出货",
+      "en": "Apologize first, explain the cause, give fixes and a new date, and get approval for a split shipment.",
+      "ja": "まず謝罪し、原因を説明、対策と新しい日程を伝え、分納の了承を得る。"
+    },
+    "setup": {
+      "zh": "款号 24AW-KN105 针织开衫，3,000 件。原定 11/20 出货，因染厂色差返工、面料晚到 5 天，新出货日 11/25。对策：缝制线 2 条加到 3 条、每天加班 2 小时；提议 11/20 先出 1,800 件（黑色、藏青全尺码），余下 1,200 件 11/25 出，第二次出货的额外运费我方承担。",
+      "en": "Style 24AW-KN105 knit cardigan, 3,000 pcs. Original ship date Nov 20; the dye house had to re-dye for shade issues, so fabric arrived 5 days late. New ship date Nov 25. Fix: sewing lines from 2 to 3, plus 2 hours overtime daily. Proposal: ship 1,800 pcs (black and navy, all sizes) on Nov 20 and the remaining 1,200 pcs on Nov 25; we pay the extra freight for the second shipment.",
+      "ja": "品番24AW-KN105ニットカーディガン、3,000枚。当初出荷11月20日。染工場で色ブレが出て再染色となり、生地入荷が5日遅れ、新出荷日は11月25日。対策：縫製ラインを2本から3本に増やし、毎日2時間残業。提案：11月20日に1,800枚（ブラック・ネイビー全サイズ）を先行出荷、残り1,200枚を11月25日に出荷。2回目の追加運賃は弊社負担。"
+    },
+    "opener": {
+      "text": "お電話ありがとうございます。山田商事の佐藤でございます。",
+      "zh": "感谢来电，我是山田商事的佐藤。"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "お電話ありがとうございます。山田商事の佐藤でございます。",
+        "zh": "感谢来电，我是山田商事的佐藤。"
+      },
+      {
+        "who": "me",
+        "text": "いつもお世話になっております。（示例）華盛ニットの王でございます。24AW-KN105の納期の件でお電話いたしました。今、少々よろしいでしょうか。",
+        "zh": "一直承蒙关照。我是（示例）华盛针织的王。我是为 24AW-KN105 交期的事打电话来的，现在方便说几句吗？"
+      },
+      {
+        "who": "ai",
+        "text": "はい、大丈夫です。何かございましたか。",
+        "zh": "可以的。出什么事了吗？"
+      },
+      {
+        "who": "me",
+        "text": "大変申し訳ございません。染工場で色ブレが出て再染色となり、生地の入荷が5日遅れました。そのため、11月20日の出荷が11月25日になる見込みです。",
+        "zh": "非常抱歉。染厂出现色差需要重新染色，面料晚到了 5 天。因此原定 11 月 20 日的出货预计要推到 11 月 25 日。"
+      },
+      {
+        "who": "ai",
+        "text": "5日ですか…。店頭投入の日が決まっているので、正直かなり厳しいですね。対策はどうなっていますか。",
+        "zh": "5 天啊……上柜日期已经定了，说实话很难办。你们有什么对策？"
+      },
+      {
+        "who": "me",
+        "text": "縫製ラインを2本から3本に増やし、毎日2時間の残業で対応いたします。また、11月20日に1,800枚を先に出荷し、残りの1,200枚を11月25日に出荷する分納はいかがでしょうか。",
+        "zh": "我们把缝制线从 2 条加到 3 条，每天加班 2 小时。另外想提议分批：11 月 20 日先出 1,800 件，剩下 1,200 件 11 月 25 日出，您看可以吗？"
+      },
+      {
+        "who": "ai",
+        "text": "分納ですか。先に出す1,800枚の色とサイズの内訳はどうなりますか。",
+        "zh": "分批啊。先出的 1,800 件，颜色和尺码怎么分？"
+      },
+      {
+        "who": "me",
+        "text": "売れ筋のブラックとネイビーの全サイズを優先いたします。内訳表は本日17時までにメールでお送りいたします。",
+        "zh": "优先畅销的黑色和藏青色全尺码。明细表今天 17 点前用邮件发给您。"
+      },
+      {
+        "who": "ai",
+        "text": "わかりました。内訳表を見て、ブランドさんに確認します。分納で増える運賃はどうなりますか。",
+        "zh": "好的，我看了明细表再跟品牌方确认。分批多出来的运费怎么算？"
+      },
+      {
+        "who": "me",
+        "text": "2回目の出荷の追加運賃は弊社で負担いたします。今後は生地の入荷を毎日確認し、遅れそうな場合は3日前までにご連絡いたします。このたびはご迷惑をおかけし、誠に申し訳ございません。",
+        "zh": "第二次出货的额外运费由我们承担。今后我们每天跟进面料到货，如果可能延误，至少提前 3 天通知您。这次给您添麻烦了，实在抱歉。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先道歉，再说原因（一句话说清）",
+        "en": "Apologize first, then give the cause in one sentence",
+        "ja": "まず謝罪し、原因は一文で簡潔に伝える"
+      },
+      {
+        "zh": "给出具体新日期（11/25），不说「尽快」",
+        "en": "Give a concrete new date (Nov 25), not \"ASAP\"",
+        "ja": "「なるべく早く」ではなく具体的な新日程（11月25日）を伝える"
+      },
+      {
+        "zh": "对策带数字：加线、加班、分批 1,800 + 1,200",
+        "en": "Fixes with numbers: extra line, overtime, split 1,800 + 1,200",
+        "ja": "対策を数字で示す：ライン増設・残業・1,800枚＋1,200枚の分納"
+      },
+      {
+        "zh": "主动说明追加费用由我方承担",
+        "en": "Offer to cover the extra cost yourself",
+        "ja": "追加費用は弊社負担と自分から伝える"
+      },
+      {
+        "zh": "约定下一步：几点前发什么 + 再发防止",
+        "en": "Set the next step (what, by when) and how to prevent it again",
+        "ja": "次の連絡（何を何時までに）と再発防止を約束する"
+      }
+    ]
+  },
+  {
+    "id": "price-cut-8",
+    "title": {
+      "zh": "日本买家要求降价 8%，守住价格或换条件",
+      "en": "Japanese buyer asks for 8% off: hold the price or trade terms",
+      "ja": "日本のバイヤーから8%値下げの要望：価格を守るか条件を変える"
+    },
+    "lang": "ja",
+    "ai_role": {
+      "zh": "商社担当 田中，语气客气但会拿「别家更便宜」「上代对不上」施压",
+      "en": "Mr. Tanaka, trading-company rep. Polite but pushes with \"others are cheaper\" and \"it doesn't fit the retail price\".",
+      "ja": "商社担当の田中さん。口調は丁寧だが「他社の方が安い」「上代に合わない」と圧力をかけてくる。"
+    },
+    "goal": {
+      "zh": "不直接降 8%；每让一步都换条件（加量/改面料/改交期），最后谈成并重新报价",
+      "en": "Don't simply cut 8%. Trade every concession for something (quantity, fabric, lead time), then close and re-quote.",
+      "ja": "8%をそのまま下げない。譲るたびに条件（数量・生地・納期）と交換し、合意して見積を再提出する。"
+    },
+    "setup": {
+      "zh": "款号 26SS-WV210 全棉府绸衬衫，2,000 件，交期 60 天，报价 FOB 上海 US$8.50/件。客户要降 8%（=US$7.82）。我方底牌：加到 3,000 件 → $8.20；改 T/C 65/35 面料（2,000 件）→ $7.90；交期放宽到 75 天 → $8.25；3,000 件 + 75 天 → $8.00。报价有效期到 1/15。",
+      "en": "Style 26SS-WV210 100% cotton broadcloth shirt, 2,000 pcs, 60-day lead time, quoted FOB Shanghai US$8.50/pc. Buyer wants 8% off (= US$7.82). Our options: 3,000 pcs → $8.20; T/C 65/35 fabric (2,000 pcs) → $7.90; 75-day lead time → $8.25; 3,000 pcs + 75 days → $8.00. Quote valid until Jan 15.",
+      "ja": "品番26SS-WV210綿100%ブロードシャツ、2,000枚、納期60日、見積FOB上海8.50ドル/枚。お客様の要望は8%値下げ（＝7.82ドル）。弊社の手札：3,000枚なら8.20ドル／T/C65/35生地（2,000枚）なら7.90ドル／納期75日なら8.25ドル／3,000枚＋75日なら8.00ドル。見積有効期限は1月15日。"
+    },
+    "opener": {
+      "text": "先日のお見積もりの件ですが、他社さんと比べるとやはり高くて、8%ほどお値下げいただけないでしょうか。",
+      "zh": "关于前几天的报价，跟别家比还是偏高，能不能降 8% 左右？"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "先日のお見積もりの件ですが、他社さんと比べるとやはり高くて、8%ほどお値下げいただけないでしょうか。",
+        "zh": "关于前几天的报价，跟别家比还是偏高，能不能降 8% 左右？"
+      },
+      {
+        "who": "me",
+        "text": "ご検討いただきありがとうございます。ご事情は承知しております。ただ、8.50ドルは生地代が上がった中でのぎりぎりの価格でして、同じ条件で8%は正直難しいです。",
+        "zh": "感谢您认真考虑。您的情况我理解。不过 8.50 美元是在面料涨价的情况下压到底的价格，同样条件下降 8% 说实话很难。"
+      },
+      {
+        "who": "ai",
+        "text": "そうですか。でも7.82ドルくらいでないと、ブランドさんの上代に合わないんですよ。",
+        "zh": "这样啊。可是不到 7.82 美元左右，就对不上品牌的零售价。"
+      },
+      {
+        "who": "me",
+        "text": "承知しました。では、条件を変えてご提案させてください。数量を2,000枚から3,000枚に増やしていただければ、8.20ドルまで下げられます。",
+        "zh": "明白了。那请允许我换个条件来提方案：如果数量从 2,000 件加到 3,000 件，可以降到 8.20 美元。"
+      },
+      {
+        "who": "ai",
+        "text": "3,000枚はちょっと多いですね。ほかに方法はありますか。",
+        "zh": "3,000 件有点多啊。还有别的办法吗？"
+      },
+      {
+        "who": "me",
+        "text": "生地を綿100%からT/C65/35に変えていただければ、2,000枚のままで7.90ドルが可能です。風合いの近い生地見本を明日お送りできます。",
+        "zh": "如果面料从全棉改成 T/C 65/35，2,000 件不变也能做到 7.90 美元。手感接近的面料样明天就能寄给您。"
+      },
+      {
+        "who": "ai",
+        "text": "綿100%はブランドさんのこだわりなので、生地は変えられないですね。",
+        "zh": "全棉是品牌方坚持的，面料不能改。"
+      },
+      {
+        "who": "me",
+        "text": "では、納期を60日から75日にしていただければ、閑散期に生産を回せるので8.25ドルにできます。数量増と組み合わせて、3,000枚・75日なら8.00ドルで対応いたします。",
+        "zh": "那如果交期从 60 天放到 75 天，我们能排到淡季生产，可以做 8.25 美元。再加上加量，3,000 件、75 天的话，我们可以做到 8.00 美元。"
+      },
+      {
+        "who": "ai",
+        "text": "8.00ドルなら上代に合いそうです。3,000枚・75日で社内に確認してみます。",
+        "zh": "8.00 美元的话应该对得上零售价。我按 3,000 件、75 天在公司内部确认一下。"
+      },
+      {
+        "who": "me",
+        "text": "ありがとうございます。本日中に、3,000枚・納期75日・FOB8.00ドルで見積書を再提出いたします。有効期限は1月15日までとさせていただきます。",
+        "zh": "谢谢您。今天之内我按 3,000 件、交期 75 天、FOB 8.00 美元重新提交报价单，有效期到 1 月 15 日。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先感谢、表示理解，不当场答应降价",
+        "en": "Thank them and show understanding, but don't agree to the cut on the spot",
+        "ja": "まず感謝と理解を示し、その場で値下げに応じない"
+      },
+      {
+        "zh": "用一句话说明价格依据（面料涨价、已是底价）",
+        "en": "Justify the price in one sentence (fabric cost up, already at the floor)",
+        "ja": "価格の根拠を一文で説明する（生地代の上昇・ぎりぎりの価格）"
+      },
+      {
+        "zh": "每让一步都换条件：加量 / 改面料 / 改交期",
+        "en": "Trade every concession: more quantity, other fabric or longer lead time",
+        "ja": "譲るたびに条件を交換する：数量増・生地変更・納期変更"
+      },
+      {
+        "zh": "每个方案都报出具体价格（8.20 / 7.90 / 8.25 / 8.00）",
+        "en": "Give an exact price for each option (8.20 / 7.90 / 8.25 / 8.00)",
+        "ja": "各案に具体的な単価を示す（8.20／7.90／8.25／8.00ドル）"
+      },
+      {
+        "zh": "收尾复述成交条件，说明何时重新报价和有效期",
+        "en": "Recap the agreed terms, say when the new quote comes and how long it's valid",
+        "ja": "最後に条件を復唱し、再見積の提出時期と有効期限を伝える"
+      }
+    ]
+  },
+  {
+    "id": "color-complaint",
+    "title": {
+      "zh": "客户投诉色差，电话里先稳住",
+      "en": "Client complains about shade difference: calm things down on the phone",
+      "ja": "色違いのクレーム電話：まず落ち着いて対応する"
+    },
+    "lang": "ja",
+    "ai_role": {
+      "zh": "商社品质担当 高桥，很生气，下周就要上柜，会追问「怎么办」「怎么赔」",
+      "en": "Ms. Takahashi, trading-company QC rep. Upset because goods hit stores next week; keeps asking what you'll do and how you'll compensate.",
+      "ja": "商社品質担当の高橋さん。来週店頭投入なので怒っており、「どうするのか」「どう補償するのか」を追及してくる。"
+    },
+    "goal": {
+      "zh": "先道歉稳住情绪，问清数量、要照片和批号，给出回复时间；原因未查清前不承诺赔偿金额",
+      "en": "Apologize and calm them, get the quantity, photos and lot number, set a reply time; don't promise an amount before the cause is known.",
+      "ja": "謝罪して落ち着いてもらい、数量・写真・ロット番号を確認、回答期限を伝える。原因が分かる前に補償金額は約束しない。"
+    },
+    "setup": {
+      "zh": "款号 24AW-CT308 全棉卫衣 藏青色，已交货 1,500 件。店铺检品发现约 120 件比确认样偏紫。我方承诺：今天查同批面料和染色记录，明天 15:00 前一次报告，3 天内出原因 + 再发防止报告书；如确属我方责任，按客户意愿选择重做（有面料约 10 天可出货，今天内确认）或折价。",
+      "en": "Style 24AW-CT308 cotton sweatshirt, navy, 1,500 pcs delivered. Store inspection found about 120 pcs more purple than the approved sample. Our commitment: check the same fabric lot and dye records today, first report by 3 p.m. tomorrow, full report with cause and prevention within 3 days. If it's our fault, remake (about 10 days if fabric is available; confirm today) or a discount, as the client prefers.",
+      "ja": "品番24AW-CT308綿スウェット ネイビー、納品済1,500枚。店舗検品で約120枚が確認サンプルより紫っぽいと判明。弊社の約束：本日中に同ロットの生地と染色記録を確認、明日15時までに一次報告、3日以内に原因と再発防止策の報告書。弊社に原因があれば、ご希望に応じて再生産（生地があれば約10日で出荷、本日中に確認）か値引き対応。"
+    },
+    "opener": {
+      "text": "先日納品いただいたCT308のネイビーですが、店舗の検品で色が違うと言われています。どういうことですか。",
+      "zh": "前几天交的 CT308 藏青色，店铺检品说颜色不对。这是怎么回事？"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "先日納品いただいたCT308のネイビーですが、店舗の検品で色が違うと言われています。どういうことですか。",
+        "zh": "前几天交的 CT308 藏青色，店铺检品说颜色不对。这是怎么回事？"
+      },
+      {
+        "who": "me",
+        "text": "大変申し訳ございません。ご迷惑をおかけしております。まず状況を確認させてください。何枚ほどでしょうか。",
+        "zh": "非常抱歉，给您添麻烦了。请先让我确认一下情况，大概有多少件？"
+      },
+      {
+        "who": "ai",
+        "text": "1,500枚のうち、約120枚が確認サンプルより明らかに紫っぽいです。",
+        "zh": "1,500 件里，大约 120 件明显比确认样偏紫。"
+      },
+      {
+        "who": "me",
+        "text": "承知しました。恐れ入りますが、問題の商品とサンプルを並べた写真と、下げ札のロット番号をお送りいただけますでしょうか。",
+        "zh": "明白了。麻烦您把问题货和确认样放在一起拍的照片，以及吊牌上的批号发给我们好吗？"
+      },
+      {
+        "who": "ai",
+        "text": "写真はすぐ送ります。でも来週から店頭に出す予定なんですよ。どうするんですか。",
+        "zh": "照片马上发。可是下周就要上柜了，你们打算怎么办？"
+      },
+      {
+        "who": "me",
+        "text": "おっしゃる通りです。本日中に弊社に残っている同じロットの生地と染色記録を確認し、明日15時までに一次報告をいたします。",
+        "zh": "您说得对。我们今天之内核查厂里剩下的同批面料和染色记录，明天 15 点前给您一次报告。"
+      },
+      {
+        "who": "ai",
+        "text": "原因がわかったとして、120枚はどうしてくれるんですか。",
+        "zh": "就算查出原因，这 120 件你们怎么处理？"
+      },
+      {
+        "who": "me",
+        "text": "弊社に原因がある場合は、再生産か値引き対応か、御社のご希望に沿って対応いたします。再生産なら約10日で出荷できるか、生地の在庫を本日中に確認いたします。",
+        "zh": "如果是我们的原因，重做还是折价，按贵司的意愿来处理。重做的话能不能约 10 天出货，我们今天内确认面料库存。"
+      },
+      {
+        "who": "ai",
+        "text": "わかりました。明日の15時ですね。必ず連絡ください。",
+        "zh": "好，明天 15 点是吧。一定要联系我。"
+      },
+      {
+        "who": "me",
+        "text": "承知いたしました。明日15時までに一次報告、3日以内に原因と再発防止策の報告書をお送りいたします。このたびは誠に申し訳ございません。",
+        "zh": "好的。明天 15 点前一次报告，3 天内把原因和再发防止对策的报告书发给您。这次实在非常抱歉。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "第一句先道歉，不辩解、不说「不可能」",
+        "en": "Apologize in the first line; no excuses, no \"that's impossible\"",
+        "ja": "第一声で謝罪し、言い訳や「ありえない」は言わない"
+      },
+      {
+        "zh": "问清件数，要照片和批号作证据",
+        "en": "Ask how many pieces and request photos and lot numbers",
+        "ja": "枚数を確認し、写真とロット番号を依頼する"
+      },
+      {
+        "zh": "给具体回复时间：明天 15:00 一次报告、3 天内报告书",
+        "en": "Give exact reply times: first report by 3 p.m. tomorrow, full report in 3 days",
+        "ja": "具体的な回答期限を示す：明日15時に一次報告、3日以内に報告書"
+      },
+      {
+        "zh": "原因没查清前不承诺赔偿金额，只给可选处理方式",
+        "en": "Don't promise an amount before the cause is known; offer options only",
+        "ja": "原因が分かるまで金額は約束せず、対応の選択肢だけ示す"
+      },
+      {
+        "zh": "收尾复述约定，再次道歉",
+        "en": "Recap the commitments and apologize again at the end",
+        "ja": "最後に約束を復唱し、改めて謝罪する"
+      }
+    ]
+  },
+  {
+    "id": "overdue-payment",
+    "title": {
+      "zh": "打电话催一笔逾期 30 天的尾款",
+      "en": "Call to chase a balance that is 30 days overdue",
+      "ja": "支払期日を30日過ぎた残金を電話で催促する"
+    },
+    "lang": "ja",
+    "ai_role": {
+      "zh": "商社经理担当 中村，态度客气，会找理由拖延（换了担当、要等月底结算）",
+      "en": "Mr. Nakamura, trading-company accounting. Polite but stalls (new staff, must wait for month-end closing).",
+      "ja": "商社経理担当の中村さん。丁寧だが、担当交代や月末締めを理由に先延ばししようとする。"
+    },
+    "goal": {
+      "zh": "礼貌但坚定：讲清发票号和金额，要到具体付款日期（年内），要求汇款凭证，并说明下次出货在收款后",
+      "en": "Polite but firm: state invoice and amount, get a concrete payment date (this year), ask for remittance proof, and say the next shipment waits for payment.",
+      "ja": "丁寧かつ毅然と：請求書番号と金額を伝え、年内の具体的な支払日を取り付け、送金明細を依頼し、次回出荷は入金確認後と伝える。"
+    },
+    "setup": {
+      "zh": "发票 INV-2611-045，尾款 US$18,600，付款期限 11/24，今天 12/24，已逾期 30 天。目标：12/28 前汇款（日本年末最后营业日附近）。下次出货在收款确认后。",
+      "en": "Invoice INV-2611-045, balance US$18,600, due Nov 24. Today is Dec 24, 30 days overdue. Target: payment by Dec 28 (near Japan's last business day of the year). Next shipment only after payment is confirmed.",
+      "ja": "請求書INV-2611-045、残金18,600ドル、支払期日11月24日。本日12月24日で30日超過。目標：12月28日（年内最終営業日付近）までの振込。次回出荷は入金確認後。"
+    },
+    "opener": {
+      "text": "はい、山田商事経理部の中村でございます。",
+      "zh": "您好，我是山田商事财务部的中村。"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "はい、山田商事経理部の中村でございます。",
+        "zh": "您好，我是山田商事财务部的中村。"
+      },
+      {
+        "who": "me",
+        "text": "いつもお世話になっております。（示例）華盛ニットの王でございます。請求書INV-2611-045の件でお電話いたしました。今、お時間よろしいでしょうか。",
+        "zh": "一直承蒙关照。我是（示例）华盛针织的王，为发票 INV-2611-045 的事打电话来，现在方便吗？"
+      },
+      {
+        "who": "ai",
+        "text": "はい、どうぞ。",
+        "zh": "可以，您请说。"
+      },
+      {
+        "who": "me",
+        "text": "恐れ入りますが、11月24日がお支払期日の残金18,600ドルが、本日時点でまだ確認できておりません。念のため、ご確認いただけますでしょうか。",
+        "zh": "不好意思，付款期限是 11 月 24 日的尾款 18,600 美元，到今天我们还没有确认到款。麻烦您核对一下好吗？"
+      },
+      {
+        "who": "ai",
+        "text": "申し訳ありません。経理の担当が変わって、処理が漏れていたようです。",
+        "zh": "抱歉，财务换了担当，好像漏处理了。"
+      },
+      {
+        "who": "me",
+        "text": "ご事情、承知いたしました。お手数ですが、お支払いの予定日を教えていただけますでしょうか。",
+        "zh": "情况我了解了。麻烦您告诉我预计的付款日期好吗？"
+      },
+      {
+        "who": "ai",
+        "text": "今月末の締めで処理しますので、お支払いは来月になるかと思います。",
+        "zh": "要走这个月底的结算，付款大概要到下个月了。"
+      },
+      {
+        "who": "me",
+        "text": "大変恐縮ですが、すでに期日から30日が過ぎておりますので、12月28日までにお振込みいただけないでしょうか。",
+        "zh": "非常不好意思，已经过期 30 天了，能否请您在 12 月 28 日之前汇款？"
+      },
+      {
+        "who": "ai",
+        "text": "社内で確認しますが、28日なら何とかなると思います。",
+        "zh": "我内部确认一下，28 号的话应该能想办法。"
+      },
+      {
+        "who": "me",
+        "text": "ありがとうございます。お振込み後、送金明細をメールでお送りいただけますと助かります。なお、次回の出荷は入金確認後とさせていただきますので、ご了承ください。",
+        "zh": "谢谢您。汇款后请把汇款凭证用邮件发给我们。另外，下次出货会在确认到款之后安排，还请谅解。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "开场先确认对方是否方便，语气礼貌",
+        "en": "Open politely and check if it's a good time",
+        "ja": "冒頭で相手の都合を確認し、丁寧に話す"
+      },
+      {
+        "zh": "讲清发票号、金额、原期限，不指责对方",
+        "en": "State invoice number, amount and due date without blaming",
+        "ja": "請求書番号・金額・期日を明確に伝え、相手を責めない"
+      },
+      {
+        "zh": "不接受「下个月」，要到具体日期（12/28）",
+        "en": "Don't accept \"next month\"; get a concrete date (Dec 28)",
+        "ja": "「来月」で引き下がらず、具体的な日付（12月28日）を取り付ける"
+      },
+      {
+        "zh": "要求汇款凭证，方便核对",
+        "en": "Ask for remittance proof",
+        "ja": "送金明細の送付を依頼する"
+      },
+      {
+        "zh": "坚定说明后果：下次出货在收款确认后",
+        "en": "Firmly state the consequence: next shipment after payment",
+        "ja": "次回出荷は入金確認後と毅然と伝える"
+      }
+    ]
+  },
+  {
+    "id": "new-buyer-inquiry-en",
+    "title": {
+      "zh": "欧美新客户询价电话：问 MOQ、交期、价格",
+      "en": "Inquiry call from a new Western buyer: MOQ, lead time, price",
+      "ja": "欧米の新規顧客からの問い合わせ電話：MOQ・納期・価格"
+    },
+    "lang": "en",
+    "ai_role": {
+      "zh": "美国（示例）ABC Trading 采购经理 Emily，说话快、直接，在比较几家工厂",
+      "en": "Emily, sourcing manager at ABC Trading (example), US. Talks fast and direct; comparing several factories.",
+      "ja": "米国（示例）ABC Tradingの調達マネージャー、エミリーさん。早口で率直、複数の工場を比較中。"
+    },
+    "goal": {
+      "zh": "用短句答清 MOQ、打样和大货交期、阶梯价、付款方式，最后要到 tech pack 并约定 24 小时内正式报价",
+      "en": "Answer MOQ, sample and bulk lead times, tiered price and payment terms in short sentences; get the tech pack and promise a formal quote within 24 hours.",
+      "ja": "MOQ・サンプル/本生産の納期・数量別単価・支払条件を短く答え、仕様書をもらい24時間以内の正式見積を約束する。"
+    },
+    "setup": {
+      "zh": "女式圆领 T 恤，全棉平纹针织 180 g/m²。MOQ 每款 1,000 件、每色至少 300 件。打样 10 天；大货在确认样和收到定金后 45 天。参考价 FOB 上海：1,000 件 US$4.20，3,000 件 US$3.90（看 tech pack 后确认）。付款：30% T/T 定金，70% 出货前付清。",
+      "en": "Women's crew-neck tee, 100% cotton jersey, 180 GSM. MOQ 1,000 pcs per style, at least 300 pcs per color. Samples in 10 days; bulk 45 days after sample approval and deposit. Price FOB Shanghai: US$4.20 at 1,000 pcs, US$3.90 at 3,000 pcs (to confirm after tech pack). Payment: 30% T/T deposit, 70% before shipment.",
+      "ja": "レディース クルーネックTシャツ、綿100%天竺180g/m²。MOQは1型1,000枚、1色300枚以上。サンプル10日、本生産はサンプル承認と前金入金後45日。参考価格FOB上海：1,000枚で4.20ドル、3,000枚で3.90ドル（仕様書確認後に確定）。支払：前金30%（T/T）、残り70%は出荷前。"
+    },
+    "opener": {
+      "text": "Hi, this is Emily from ABC Trading. I found your company online. Do you have a minute to talk about T-shirts?",
+      "zh": "你好，我是 ABC Trading 的 Emily，在网上看到你们公司。有空聊几分钟 T 恤的事吗？"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "Hi, this is Emily from ABC Trading. I found your company online. Do you have a minute to talk about T-shirts?",
+        "zh": "你好，我是 ABC Trading 的 Emily，在网上看到你们公司。有空聊几分钟 T 恤的事吗？"
+      },
+      {
+        "who": "me",
+        "text": "Of course, Emily. Thanks for calling. I'm Wang from the sales team. What style are you looking for?",
+        "zh": "当然可以，Emily，谢谢来电。我是销售部的王。您想做什么款？"
+      },
+      {
+        "who": "ai",
+        "text": "A basic women's crew-neck tee. 100% cotton jersey, about 180 GSM. What's your MOQ?",
+        "zh": "基础款女式圆领 T 恤，全棉平纹，大约 180 克。你们起订量多少？"
+      },
+      {
+        "who": "me",
+        "text": "Our MOQ is 1,000 pieces per style, with at least 300 pieces per color.",
+        "zh": "我们每款起订 1,000 件，每个颜色至少 300 件。"
+      },
+      {
+        "who": "ai",
+        "text": "OK. And what's your lead time?",
+        "zh": "好的。交期呢？"
+      },
+      {
+        "who": "me",
+        "text": "Samples take 10 days. Bulk production takes 45 days after sample approval and deposit.",
+        "zh": "打样 10 天。大货在确认样和收到定金后 45 天。"
+      },
+      {
+        "who": "ai",
+        "text": "That works for us. Can you give me a rough price?",
+        "zh": "这个可以。能给个大概价格吗？"
+      },
+      {
+        "who": "me",
+        "text": "For 1,000 pieces, about 4.20 US dollars FOB Shanghai. At 3,000 pieces, it's 3.90. I'll confirm after I see your tech pack.",
+        "zh": "1,000 件大约 FOB 上海 4.20 美元，3,000 件是 3.90 美元。看到您的 tech pack 后我再确认。"
+      },
+      {
+        "who": "ai",
+        "text": "Sounds reasonable. What are your payment terms?",
+        "zh": "听起来合理。付款方式是什么？"
+      },
+      {
+        "who": "me",
+        "text": "30% deposit by T/T, and the 70% balance before shipment. Could you email me the tech pack today? I'll send a formal quote within 24 hours.",
+        "zh": "30% 电汇定金，70% 尾款出货前付清。您今天能把 tech pack 发邮件给我吗？我 24 小时内发正式报价。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "先感谢来电、报自己名字和部门，再问需求",
+        "en": "Thank them, give your name and team, then ask what they need",
+        "ja": "電話のお礼と名乗りをしてから要望を聞く"
+      },
+      {
+        "zh": "MOQ 说清「每款 + 每色」两个数",
+        "en": "State MOQ with both numbers: per style and per color",
+        "ja": "MOQは「1型あたり」と「1色あたり」の両方を伝える"
+      },
+      {
+        "zh": "交期分开说打样和大货，并说明从什么时候起算",
+        "en": "Give sample and bulk lead times separately, and when the clock starts",
+        "ja": "サンプルと本生産の納期を分け、起算点も伝える"
+      },
+      {
+        "zh": "报价带贸易条件（FOB 上海）和数量阶梯，并留「看资料后确认」的余地",
+        "en": "Quote with Incoterm (FOB Shanghai) and quantity tiers; leave room to confirm after the tech pack",
+        "ja": "価格は貿易条件（FOB上海）と数量別で示し、仕様書確認後に確定と余地を残す"
+      },
+      {
+        "zh": "收尾要资料并承诺正式报价时间（24 小时）",
+        "en": "Close by asking for the tech pack and promising a formal quote in 24 hours",
+        "ja": "最後に仕様書を依頼し、24時間以内の正式見積を約束する"
+      }
+    ]
+  },
+  {
+    "id": "video-sample-review",
+    "title": {
+      "zh": "视频会议确认头样修改意见",
+      "en": "Video meeting: confirm comments on the first sample",
+      "ja": "ビデオ会議で頭サンプルの修正コメントを確認する"
+    },
+    "lang": "ja",
+    "ai_role": {
+      "zh": "品牌设计师 木村，说话快，一次说一条修改，不会主动讲测量方法",
+      "en": "Ms. Kimura, brand designer. Talks fast, gives one change at a time, doesn't explain how to measure.",
+      "ja": "ブランドのデザイナー木村さん。早口で修正を一つずつ伝え、測り方は自分からは説明しない。"
+    },
+    "goal": {
+      "zh": "逐条带数字复述确认，主动问易误解的测量点，最后整体复述，给出二次样寄出日期并承诺会后发纪要",
+      "en": "Repeat each change with numbers, ask about easily misread measuring points, recap all changes, give the 2nd sample ship date, and promise minutes.",
+      "ja": "修正を一つずつ数字で復唱し、誤解しやすい測り方を確認、最後に全体を復唱、セカンドサンプル発送日を伝え、議事録送付を約束する。"
+    },
+    "setup": {
+      "zh": "款号 26SS-KN112 女式针织套头衫，头样。修改 3 点：衣长 58 cm → 60 cm（+2 cm，肩颈点量到下摆）；领口开口收窄 1 cm（前领深不变）；袖口罗纹 5 cm → 3 cm。二次样 1/20 寄出，会议纪要当天邮件发出。",
+      "en": "Style 26SS-KN112 women's knit pullover, first sample. 3 changes: body length 58 cm → 60 cm (+2 cm, HPS to hem); neck width 1 cm narrower (front neck drop unchanged); cuff rib 5 cm → 3 cm. 2nd sample ships Jan 20; minutes emailed the same day.",
+      "ja": "品番26SS-KN112レディースニットプルオーバー、頭サンプル。修正3点：着丈58cm→60cm（＋2cm、肩の一番高い所から裾まで）／ネックの開きを1cm狭く（前下がりはそのまま）／袖口リブ5cm→3cm。セカンドサンプルは1月20日発送、議事録は当日メール送付。"
+    },
+    "opener": {
+      "text": "お疲れさまです。では、KN112の頭サンプルのコメントをお伝えしますね。",
+      "zh": "辛苦了。那我来说一下 KN112 头样的修改意见。"
+    },
+    "model": [
+      {
+        "who": "ai",
+        "text": "お疲れさまです。では、KN112の頭サンプルのコメントをお伝えしますね。",
+        "zh": "辛苦了。那我来说一下 KN112 头样的修改意见。"
+      },
+      {
+        "who": "me",
+        "text": "よろしくお願いいたします。メモを取りながら伺いますので、一つずつ確認させてください。",
+        "zh": "麻烦您了。我边听边记，请让我一条一条确认。"
+      },
+      {
+        "who": "ai",
+        "text": "まず着丈ですが、2cm長くしてください。",
+        "zh": "首先衣长，请加长 2 厘米。"
+      },
+      {
+        "who": "me",
+        "text": "承知しました。着丈を58cmから60cmに変更ですね。測る位置は、肩の一番高い所から裾まででよろしいでしょうか。",
+        "zh": "明白。衣长从 58 厘米改成 60 厘米对吧。测量位置是从肩颈点量到下摆，可以吗？"
+      },
+      {
+        "who": "ai",
+        "text": "はい、そうです。次に、ネックの開きが広いので1cm狭くしてください。",
+        "zh": "对。然后领口开得太大，请收窄 1 厘米。"
+      },
+      {
+        "who": "me",
+        "text": "ネックの開きを1cm狭くですね。前下がりは今のままでよろしいですか。",
+        "zh": "领口开口收窄 1 厘米。前领深保持现在这样可以吗？"
+      },
+      {
+        "who": "ai",
+        "text": "前下がりはそのままで大丈夫です。あと、袖口のリブが太すぎるので、5cmから3cmにしてください。",
+        "zh": "前领深不用改。还有袖口罗纹太宽了，请从 5 厘米改成 3 厘米。"
+      },
+      {
+        "who": "me",
+        "text": "念のため復唱いたします。着丈プラス2cmで60cm、ネックの開きマイナス1cm、袖口リブ3cm。以上3点でお間違いないでしょうか。",
+        "zh": "保险起见我复述一下：衣长加 2 厘米到 60 厘米，领口开口收窄 1 厘米，袖口罗纹改 3 厘米。就这 3 点，没错吧？"
+      },
+      {
+        "who": "ai",
+        "text": "はい、間違いありません。セカンドサンプルはいつ頃になりますか。",
+        "zh": "对，没错。二次样大概什么时候？"
+      },
+      {
+        "who": "me",
+        "text": "修正後のセカンドサンプルは1月20日に発送いたします。本日の内容は議事録にまとめ、今日中にメールでお送りいたします。",
+        "zh": "改好的二次样 1 月 20 日寄出。今天的内容我整理成会议纪要，今天之内邮件发给您。"
+      }
+    ],
+    "rubric": [
+      {
+        "zh": "每条修改都带数字复述（58→60 cm、−1 cm、5→3 cm）",
+        "en": "Repeat each change with numbers (58→60 cm, −1 cm, 5→3 cm)",
+        "ja": "各修正を数字付きで復唱する（58→60cm、−1cm、5→3cm）"
+      },
+      {
+        "zh": "主动问容易误解的点：测量位置、前领深要不要动",
+        "en": "Ask about easily misread points: where to measure, whether the front neck drop changes",
+        "ja": "誤解しやすい点を自分から確認する：測る位置、前下がりの変更有無"
+      },
+      {
+        "zh": "最后把全部修改整体复述一遍",
+        "en": "Recap all changes together at the end",
+        "ja": "最後に全修正点をまとめて復唱する"
+      },
+      {
+        "zh": "给出二次样具体寄出日期（1/20）",
+        "en": "Give a concrete 2nd-sample ship date (Jan 20)",
+        "ja": "セカンドサンプルの具体的な発送日（1月20日）を伝える"
+      },
+      {
+        "zh": "承诺当天发会议纪要",
+        "en": "Promise to send meeting minutes the same day",
+        "ja": "当日中に議事録を送ると約束する"
+      }
+    ]
+  }
+]
