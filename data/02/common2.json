@@ -1,0 +1,2644 @@
+[
+ {
+  "id": "natural-kei",
+  "kind": "common",
+  "name": {
+   "zh": "日杂风",
+   "en": "Natural style",
+   "ja": "ナチュラル系"
+  },
+  "kana": "なちゅらるけい",
+  "aka": {
+   "zh": "日杂、森女成熟版、亚麻棉麻风、生活杂货店风",
+   "en": "Japanese lifestyle-mag look, linen-and-cotton casual",
+   "ja": "ナチュラル服、リネン服、大人ナチュラル、雑貨屋系"
+  },
+  "one": {
+   "zh": "棉麻素色、宽松舒服，像在生活杂货店上班的人的日常穿搭。",
+   "en": "Relaxed linen and cotton basics in muted tones, built for slow everyday living.",
+   "ja": "リネンやコットンの素朴な服をゆったり重ねる、暮らし目線の着こなし。"
+  },
+  "look": [
+   {
+    "zh": "亚麻/棉布有自然皱，颜色洗得发旧",
+    "en": "Soft-wrinkled linen and washed cotton",
+    "ja": "シワ感のあるリネンと洗いざらしの綿"
+   },
+   {
+    "zh": "长裙或阔腿裤外面再叠一件罩衫/背心",
+    "en": "Long skirt or wide pants layered under a smock or vest",
+    "ja": "ロングスカートやワイドパンツにスモックを重ねる"
+   },
+   {
+    "zh": "米白、卡其、灰蓝，几乎不印花",
+    "en": "Ecru, khaki, faded blue; almost no print",
+    "ja": "生成り・カーキ・くすみブルー、柄はほぼなし"
+   }
+  ],
+  "items": [
+   {
+    "zh": "亚麻罩衫/大翻领衬衫",
+    "en": "Linen smock blouse",
+    "ja": "リネンのスモックブラウス"
+   },
+   {
+    "zh": "松紧腰长裙",
+    "en": "Elastic-waist maxi skirt",
+    "ja": "ウエストゴムのロングスカート"
+   },
+   {
+    "zh": "背带裙/吊带连衣裙",
+    "en": "Pinafore dress",
+    "ja": "ジャンパースカート"
+   },
+   {
+    "zh": "棉麻阔腿裤",
+    "en": "Cotton-linen wide pants",
+    "ja": "綿麻ワイドパンツ"
+   },
+   {
+    "zh": "粗针开衫",
+    "en": "Chunky cardigan",
+    "ja": "ざっくりカーディガン"
+   }
+  ],
+  "fabrics": [
+   "linen",
+   "cotton",
+   "organic-cotton",
+   "plain-weave",
+   "ramie"
+  ],
+  "fabric_note": {
+   "zh": "亚麻 120–180g/㎡平纹，做酵素洗/石磨洗出自然皱；缩水率先控在 3% 以内再裁。",
+   "en": "120–180 gsm linen plain weave, enzyme or stone washed; pre-shrink to under 3% before cutting.",
+   "ja": "リネン平織120〜180g/㎡、バイオ・ストーンウォッシュ。裁断前に縮率3%以内へ。"
+  },
+  "colors": [
+   {
+    "hex": "#efe8da",
+    "name": {
+     "zh": "生成米白",
+     "en": "Ecru",
+     "ja": "生成り"
+    }
+   },
+   {
+    "hex": "#a79b7d",
+    "name": {
+     "zh": "卡其灰",
+     "en": "Khaki grey",
+     "ja": "カーキグレー"
+    }
+   },
+   {
+    "hex": "#8a9bae",
+    "name": {
+     "zh": "灰蓝",
+     "en": "Faded blue",
+     "ja": "くすみブルー"
+    }
+   },
+   {
+    "hex": "#5b5146",
+    "name": {
+     "zh": "炭褐",
+     "en": "Charcoal brown",
+     "ja": "チャコールブラウン"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "整体宽松 A 字，落肩，裙长过小腿（约 100–110cm），层次叠穿。",
+   "en": "Loose A-line, dropped shoulders, below-calf skirts (100–110 cm), layered.",
+   "ja": "ゆったりAライン、ドロップショルダー、ふくらはぎ下丈で重ね着。"
+  },
+  "audience": {
+   "zh": "30–50 岁女性，日常、带娃、咖啡店；生活杂货店、百货休闲层、网店买。",
+   "en": "Women 30–50 for daily life and cafés; lifestyle shops, department stores, online.",
+   "ja": "30〜50代女性の普段着。雑貨店併設のセレクト、百貨店、通販で購入。"
+  },
+  "persona": {
+   "zh": "40 岁、住在郊区独栋、晒手作面包和陶器的生活博主。",
+   "en": "A 40-something suburban homemaker posting home-baked bread and pottery.",
+   "ja": "郊外の一軒家で手作りパンや器を発信する40代の暮らし系インスタグラマー。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "上衣约 ¥6,000–15,000，长裙约 ¥8,000–18,000（估算）",
+    "en": "Tops ≈ ¥6,000–15,000, skirts ≈ ¥8,000–18,000 (est.)",
+    "ja": "トップス約6,000〜15,000円、スカート約8,000〜18,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "梭织衬衫、长裙、背带裙为主；单款 300–1,000 件，多色小批量，回头款多。",
+   "en": "Woven shirts, skirts, pinafores; 300–1,000 pcs per style, many colors, frequent reorders.",
+   "ja": "布帛シャツ・スカート・ジャンスカ中心。1型300〜1,000枚、多色小ロット、リピート多め。"
+  },
+  "factory": {
+   "zh": "要有成衣洗水线；亚麻洗后缩率和色差大，先打洗水样，尺寸表按洗后尺寸做。",
+   "en": "Need garment-wash capacity; linen shrinks and shades after washing, so wash-test first and size after wash.",
+   "ja": "製品洗い設備が必要。リネンは縮みと色ブレが大きいので洗い見本で仕上がり寸法を決める。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 2,
+   "bold": 1,
+   "loose": 4,
+   "func": 2
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社跟单确认洗水效果",
+    "en": "Trading-company merchandiser checking the wash",
+    "ja": "商社担当が洗い加工を確認"
+   },
+   "who": "buyer",
+   "en": "Please make the linen softer with a natural wrinkle after washing.",
+   "ja": "製品洗いでもう少し柔らかく、自然なシワ感を出してください。",
+   "zh": "麻再洗软一点，要有自然的皱感。"
+  },
+  "related": [
+   "mori-girl",
+   "scandi",
+   "one-mile-wear"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult Japanese woman in her late 30s wearing a wrinkled ecru linen smock blouse over a long khaki cotton maxi skirt and canvas flats, plain warm beige backdrop, soft daylight",
+   "Street snap of an adult Japanese woman in her 30s walking past a wooden café, faded blue linen pinafore dress layered over a white cotton shirt, chunky oatmeal cardigan, woven basket bag, gentle afternoon light",
+   "Half-body portrait of an adult East Asian woman in her 40s in a loose charcoal brown cotton-linen shirt with dropped shoulders and wide ecru pants, holding a ceramic mug in a sunlit kitchen",
+   "Flat lay on a pale wooden floor of a wrinkled ecru linen smock blouse, a khaki elastic-waist maxi skirt and a cream chunky knit cardigan, natural textures, soft overhead daylight"
+  ]
+ },
+ {
+  "id": "french-chic",
+  "kind": "common",
+  "name": {
+   "zh": "法式风",
+   "en": "French chic",
+   "ja": "フレンチシック"
+  },
+  "kana": "ふれんちしっく",
+  "aka": {
+   "zh": "法式慵懒、巴黎女人风、法式随性",
+   "en": "Parisian chic, effortless French",
+   "ja": "パリジェンヌ風、フレンチカジュアル、こなれ感"
+  },
+  "one": {
+   "zh": "条纹衫、风衣、直筒牛仔，基础款穿出随意又精致的感觉。",
+   "en": "Stripes, trench and straight jeans worn with an effortless, polished ease.",
+   "ja": "ボーダー・トレンチ・ストレートデニムを気負わずこなれて着る。"
+  },
+  "look": [
+   {
+    "zh": "海军条纹针织 + 直筒牛仔",
+    "en": "Navy Breton stripe with straight jeans",
+    "ja": "ネイビーボーダーとストレートデニム"
+   },
+   {
+    "zh": "米色风衣不系扣、袖口随手挽起",
+    "en": "Beige trench worn open, sleeves pushed up",
+    "ja": "ベージュのトレンチを前開け、袖をくしゅっと"
+   },
+   {
+    "zh": "红唇/红色小物点一处颜色",
+    "en": "One red accent, often lips or a bag",
+    "ja": "赤リップや赤小物で一点差し"
+   }
+  ],
+  "items": [
+   {
+    "zh": "船领条纹长袖针织",
+    "en": "Boat-neck Breton top",
+    "ja": "バスクシャツ"
+   },
+   {
+    "zh": "米色双排扣风衣",
+    "en": "Beige double-breasted trench",
+    "ja": "ベージュのトレンチコート"
+   },
+   {
+    "zh": "高腰直筒牛仔裤",
+    "en": "High-rise straight jeans",
+    "ja": "ハイウエストストレートデニム"
+   },
+   {
+    "zh": "小碎花茶歇裙",
+    "en": "Small-print tea dress",
+    "ja": "小花柄ワンピース"
+   },
+   {
+    "zh": "V 领开衫",
+    "en": "V-neck cardigan",
+    "ja": "Vネックカーディガン"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "single-jersey",
+   "twill",
+   "denim",
+   "tc-poly-cotton"
+  ],
+  "fabric_note": {
+   "zh": "条纹衫用 220–260g/㎡ 粗支棉平针，硬挺不透；风衣用 2/2 斜纹棉或涤棉，做防泼水。",
+   "en": "Breton: 220–260 gsm heavy cotton jersey; trench: 2/2 cotton or poly-cotton twill with water repellent.",
+   "ja": "バスクは220〜260g/㎡の太番手天竺、トレンチは綿・TCギャバ2/2綾に撥水加工。"
+  },
+  "colors": [
+   {
+    "hex": "#1f2a44",
+    "name": {
+     "zh": "海军蓝",
+     "en": "Navy",
+     "ja": "ネイビー"
+    }
+   },
+   {
+    "hex": "#f4f1ea",
+    "name": {
+     "zh": "米白",
+     "en": "Off-white",
+     "ja": "オフホワイト"
+    }
+   },
+   {
+    "hex": "#c8b28e",
+    "name": {
+     "zh": "风衣米",
+     "en": "Trench beige",
+     "ja": "トレンチベージュ"
+    }
+   },
+   {
+    "hex": "#b3262e",
+    "name": {
+     "zh": "法式红",
+     "en": "French red",
+     "ja": "フレンチレッド"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "合身偏直，不紧不宽；上衣短到腰或塞进裤，裤长九分露脚踝。",
+   "en": "Straight and close but not tight; tops tucked or waist-length, ankle-length pants.",
+   "ja": "程よいストレート。トップスはイン、パンツはくるぶし丈。"
+  },
+  "audience": {
+   "zh": "25–45 岁女性上班族和妈妈，通勤和周末；百货、精品店、杂志通贩。",
+   "en": "Women 25–45, office and weekend; department stores, boutiques, magazine e-shops.",
+   "ja": "25〜45歳の働く女性・ママ。通勤と休日。百貨店、セレクト、雑誌通販。"
+  },
+  "persona": {
+   "zh": "35 岁、在东京做编辑、周末逛面包店和花市的穿搭博主。",
+   "en": "A 35-year-old Tokyo editor who blogs weekend bakery and flower-market outfits.",
+   "ja": "週末はパン屋と花市場をめぐる35歳の編集者ブロガー。"
+  },
+  "price": {
+   "band": 3,
+   "jp": {
+    "zh": "条纹衫约 ¥8,000–15,000，风衣约 ¥30,000–60,000（估算）",
+    "en": "Breton ≈ ¥8,000–15,000, trench ≈ ¥30,000–60,000 (est.)",
+    "ja": "バスク約8,000〜15,000円、トレンチ約30,000〜60,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "条纹针织（色织/横条对位）、风衣、连衣裙；条纹衫每色 500–2,000 件，长销款。",
+   "en": "Striped knits, trenches, dresses; Bretons 500–2,000 pcs per color, long-running basics.",
+   "ja": "ボーダー、トレンチ、ワンピース。バスクは1色500〜2,000枚の定番品。"
+  },
+  "factory": {
+   "zh": "条纹要在侧缝和袖窿对条，裁床排料多耗约 8%；风衣要做里布、肩襻、袖襻，工序 60+ 道。",
+   "en": "Stripes must match at side seams and armholes (≈8% extra fabric); trench needs 60+ operations with lining and tabs.",
+   "ja": "ボーダーは脇・袖ぐりで柄合わせ（用尺約8%増）。トレンチは裏地・ベルト類で60工程超。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 3,
+   "bold": 2,
+   "loose": 2,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计室看条纹样衣",
+    "en": "Design studio reviewing a stripe sample",
+    "ja": "デザイン室がボーダー見本を確認"
+   },
+   "who": "buyer",
+   "en": "The stripes must line up at the side seams.",
+   "ja": "脇線でボーダーの柄合わせをお願いします。",
+   "zh": "侧缝的条纹一定要对齐。"
+  },
+  "related": [
+   "minimal",
+   "old-money",
+   "preppy"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her early 30s wearing a navy and off-white striped boat-neck cotton top tucked into high-rise straight light-blue jeans, red ballet flats, plain cream backdrop",
+   "Street snap on a cobblestone city street of an adult Japanese woman in her 30s in an open beige cotton gabardine trench coat with sleeves pushed up, white tee, straight jeans, carrying a baguette in a woven tote",
+   "Half-body portrait of an adult Japanese woman in her late 20s wearing a small floral navy tea dress with a soft V-neck cream cardigan draped on her shoulders, red lips, café window light",
+   "Beige double-breasted cotton trench coat hanging on a wooden hanger beside a folded navy striped boat-neck knit top, against a plain off-white wall, soft daylight"
+  ]
+ },
+ {
+  "id": "boho",
+  "kind": "common",
+  "name": {
+   "zh": "波西米亚风",
+   "en": "Boho",
+   "ja": "ボヘミアン"
+  },
+  "kana": "ぼへみあん",
+  "aka": {
+   "zh": "波西、民族风、嬉皮度假风",
+   "en": "Bohemian, folk, festival boho",
+   "ja": "ボーホー、エスニック、フォークロア"
+  },
+  "one": {
+   "zh": "流苏、刺绣、碎花、大摆长裙，自由随性带点民族感。",
+   "en": "Fringe, embroidery, florals and flowing maxis with a free folk spirit.",
+   "ja": "刺繍・フリンジ・花柄の揺れるロング丈で自由な民族調。"
+  },
+  "look": [
+   {
+    "zh": "领口/袖口有刺绣或钩花蕾丝",
+    "en": "Embroidery or crochet lace at neck and cuffs",
+    "ja": "衿や袖に刺繍・クロシェレース"
+   },
+   {
+    "zh": "层层荷叶边大摆长裙",
+    "en": "Tiered ruffled maxi skirts",
+    "ja": "ティアードのロングスカート"
+   },
+   {
+    "zh": "暖土色 + 小碎花/佩斯利",
+    "en": "Earthy warm tones with florals or paisley",
+    "ja": "アーストーンに小花・ペイズリー"
+   }
+  ],
+  "items": [
+   {
+    "zh": "刺绣泡泡袖罩衫",
+    "en": "Embroidered peasant blouse",
+    "ja": "刺繍のペザントブラウス"
+   },
+   {
+    "zh": "多层蛋糕长裙",
+    "en": "Tiered maxi skirt",
+    "ja": "ティアードスカート"
+   },
+   {
+    "zh": "流苏麂皮感马甲",
+    "en": "Fringed suede-look vest",
+    "ja": "フリンジベスト"
+   },
+   {
+    "zh": "钩针开衫",
+    "en": "Crochet cardigan",
+    "ja": "クロシェカーディガン"
+   },
+   {
+    "zh": "印花吊带长裙",
+    "en": "Printed slip maxi dress",
+    "ja": "プリントのキャミワンピース"
+   }
+  ],
+  "fabrics": [
+   "viscose-rayon",
+   "cotton",
+   "chiffon",
+   "linen",
+   "leather"
+  ],
+  "fabric_note": {
+   "zh": "人棉印花 100–130g/㎡ 要垂坠，蛋糕裙每层抽褶 1.5–2 倍；刺绣布先打绣花样确认针数。",
+   "en": "100–130 gsm printed rayon for drape; tiers gathered 1.5–2×; strike-off embroidery first.",
+   "ja": "レーヨンプリント100〜130g/㎡で落ち感。ティアードはギャザー1.5〜2倍、刺繍は先に打ち見本。"
+  },
+  "colors": [
+   {
+    "hex": "#b5643c",
+    "name": {
+     "zh": "赤陶",
+     "en": "Terracotta",
+     "ja": "テラコッタ"
+    }
+   },
+   {
+    "hex": "#d9b26f",
+    "name": {
+     "zh": "芥末黄",
+     "en": "Mustard",
+     "ja": "マスタード"
+    }
+   },
+   {
+    "hex": "#f2e6d0",
+    "name": {
+     "zh": "奶油白",
+     "en": "Cream",
+     "ja": "クリーム"
+    }
+   },
+   {
+    "hex": "#6b7a4a",
+    "name": {
+     "zh": "橄榄绿",
+     "en": "Olive",
+     "ja": "オリーブ"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上身宽松泡袖，下身大摆及踝（约 110–120cm），整体飘逸。",
+   "en": "Loose puff-sleeve tops, full ankle-length skirts (110–120 cm), flowing overall.",
+   "ja": "ゆったりパフ袖トップスに足首丈の広がるスカート。"
+  },
+  "audience": {
+   "zh": "20–40 岁女性，度假、音乐节、周末；网店、快时尚、海边精品店。",
+   "en": "Women 20–40 for holidays, festivals, weekends; online, fast fashion, resort shops.",
+   "ja": "20〜40代女性の旅行・フェス・休日。通販、ファストファッション、リゾートの店。"
+  },
+  "persona": {
+   "zh": "20 多岁、背着相机满世界跑音乐节的旅行博主。",
+   "en": "A late-20s travel creator hopping between outdoor music festivals.",
+   "ja": "カメラを持って野外フェスを巡る20代後半の旅系インフルエンサー。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "罩衫约 ¥5,000–12,000，长裙约 ¥7,000–16,000（估算）",
+    "en": "Blouses ≈ ¥5,000–12,000, skirts ≈ ¥7,000–16,000 (est.)",
+    "ja": "ブラウス約5,000〜12,000円、スカート約7,000〜16,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "印花人棉连衣裙、刺绣罩衫、钩针件；单款 500–3,000 件，季节性强、交期紧。",
+   "en": "Printed rayon dresses, embroidered blouses, crochet; 500–3,000 pcs, highly seasonal, tight lead times.",
+   "ja": "レーヨンプリントワンピ、刺繍ブラウス、クロシェ。1型500〜3,000枚、季節性強く短納期。"
+  },
+  "factory": {
+   "zh": "人棉缩率 4–6% 要预缩；刺绣和钩针常外发，要排好外协周期（约 7–10 天）。",
+   "en": "Rayon shrinks 4–6%, pre-shrink; embroidery and crochet often outsourced, plan 7–10 extra days.",
+   "ja": "レーヨンは縮率4〜6%で要地伸し。刺繍・クロシェは外注で7〜10日見込む。"
+  },
+  "season": [
+   "ss"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 1,
+   "bold": 4,
+   "loose": 4,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "批发商下印花追单",
+    "en": "Wholesaler placing a print reorder",
+    "ja": "卸がプリント柄を追加発注"
+   },
+   "who": "buyer",
+   "en": "Can you add 1,000 more of the paisley maxi before June?",
+   "ja": "ペイズリーのマキシ、6月前に1,000枚追加できますか。",
+   "zh": "佩斯利长裙，6 月前能再追 1,000 件吗？"
+  },
+  "related": [
+   "resort",
+   "cottagecore",
+   "furugi-mix"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her late 20s wearing a cream embroidered peasant blouse with puff sleeves and a terracotta tiered rayon maxi skirt, leather sandals, plain sand-colored backdrop",
+   "Lifestyle full-body shot of an adult Japanese woman in her 20s at an outdoor summer music festival field, mustard paisley slip maxi dress, open cream crochet cardigan, layered beaded necklaces, golden hour light",
+   "Half-body portrait of an adult East Asian woman in her 30s in an olive fringed suede-look vest over a white cotton embroidered blouse, wavy hair, warm sunlight through palm leaves",
+   "Flat lay on a woven rattan mat of a terracotta tiered maxi skirt, a cream embroidered peasant blouse, a fringed suede-look vest and beaded bracelets, warm natural light"
+  ]
+ },
+ {
+  "id": "balletcore",
+  "kind": "common",
+  "name": {
+   "zh": "芭蕾风",
+   "en": "Balletcore",
+   "ja": "バレエコア"
+  },
+  "kana": "ばれえこあ",
+  "aka": {
+   "zh": "芭蕾少女风、练功服风、蝴蝶结风",
+   "en": "Ballet-inspired, ballerina style, bow trend",
+   "ja": "バレエ風、リボンコーデ、レオタード風"
+  },
+  "one": {
+   "zh": "把练功服元素（裹身衫、纱裙、芭蕾鞋）穿到日常，柔和又纤细。",
+   "en": "Dance-studio pieces—wrap tops, tulle, ballet flats—turned into soft daily wear.",
+   "ja": "ラップトップやチュール、バレエシューズを普段着にした可憐なスタイル。"
+  },
+  "look": [
+   {
+    "zh": "交叉裹身小开衫 + 贴身打底",
+    "en": "Cross-wrap shrug over a fitted base layer",
+    "ja": "カシュクールのボレロとフィットインナー"
+   },
+   {
+    "zh": "纱裙/飘逸半裙配平底芭蕾鞋",
+    "en": "Tulle or floaty skirt with ballet flats",
+    "ja": "チュールスカートにバレエシューズ"
+   },
+   {
+    "zh": "浅粉、奶白、灰粉，加缎带蝴蝶结",
+    "en": "Pale pink, milk white, satin bows",
+    "ja": "淡ピンク・ミルク白、サテンリボン"
+   }
+  ],
+  "items": [
+   {
+    "zh": "交叉裹身针织小开衫",
+    "en": "Wrap-front knit shrug",
+    "ja": "カシュクールニットボレロ"
+   },
+   {
+    "zh": "多层纱半裙",
+    "en": "Layered tulle skirt",
+    "ja": "チュールスカート"
+   },
+   {
+    "zh": "方领贴身打底衫",
+    "en": "Square-neck fitted top",
+    "ja": "スクエアネックのフィットトップ"
+   },
+   {
+    "zh": "针织暖腿/护腿",
+    "en": "Knit leg warmers",
+    "ja": "レッグウォーマー"
+   },
+   {
+    "zh": "缎面蝴蝶结发饰/包",
+    "en": "Satin bow accessories",
+    "ja": "サテンリボン小物"
+   }
+  ],
+  "fabrics": [
+   "rib",
+   "modal",
+   "spandex",
+   "mesh",
+   "satin"
+  ],
+  "fabric_note": {
+   "zh": "打底用莫代尔+氨纶 5–8% 罗纹，回弹好；纱裙用 20–30D 软网纱叠 3–4 层，手感要软不扎。",
+   "en": "Base: modal with 5–8% spandex rib; skirt: 3–4 layers of soft 20–30D tulle, never scratchy.",
+   "ja": "インナーはモダール＋PU5〜8%のリブ。スカートは20〜30Dのソフトチュールを3〜4枚重ね。"
+  },
+  "colors": [
+   {
+    "hex": "#f3d6d8",
+    "name": {
+     "zh": "芭蕾粉",
+     "en": "Ballet pink",
+     "ja": "バレエピンク"
+    }
+   },
+   {
+    "hex": "#f7f3ec",
+    "name": {
+     "zh": "奶白",
+     "en": "Milk white",
+     "ja": "ミルクホワイト"
+    }
+   },
+   {
+    "hex": "#c9b8bd",
+    "name": {
+     "zh": "灰粉",
+     "en": "Dusty mauve",
+     "ja": "グレージュピンク"
+    }
+   },
+   {
+    "hex": "#2b2b2e",
+    "name": {
+     "zh": "练功黑",
+     "en": "Studio black",
+     "ja": "レッスンブラック"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上身短而贴（衣长约 40–45cm），下身蓬或飘，腰线提高，显纤细。",
+   "en": "Short, fitted tops (40–45 cm long) over full or floaty skirts; raised waistline.",
+   "ja": "着丈40〜45cmの短めフィット×ふんわりスカートでハイウエスト。"
+  },
+  "audience": {
+   "zh": "18–30 岁女性，约会、看展、拍照；快时尚、网店、商场年轻层。",
+   "en": "Women 18–30 for dates and outings; fast fashion, online, young mall floors.",
+   "ja": "18〜30歳女性のデートやお出かけ。ファスト、通販、駅ビル。"
+  },
+  "persona": {
+   "zh": "学过十年芭蕾、现在做上班族、发拉伸和穿搭视频的 25 岁女生。",
+   "en": "A 25-year-old office worker and former ballet student posting stretch and outfit clips.",
+   "ja": "10年バレエを習っていた25歳会社員、ストレッチと着こなし動画を発信。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "小开衫约 ¥4,000–9,000，纱裙约 ¥5,000–12,000（估算）",
+    "en": "Shrugs ≈ ¥4,000–9,000, tulle skirts ≈ ¥5,000–12,000 (est.)",
+    "ja": "ボレロ約4,000〜9,000円、チュールスカート約5,000〜12,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "针织小开衫、罗纹打底、纱裙；单款 1,000–3,000 件，潮流款周期短，追单快。",
+   "en": "Knit shrugs, rib tops, tulle skirts; 1,000–3,000 pcs, short trend cycles, fast reorders.",
+   "ja": "ニットボレロ、リブT、チュール。1型1,000〜3,000枚、トレンド短命で追加早い。"
+  },
+  "factory": {
+   "zh": "网纱易勾丝、拉链处要包边；氨纶面料缝线要用弹力线和 4 线包缝，拉伸 150% 不断线。",
+   "en": "Tulle snags—bind zip edges; stretch fabrics need stretch thread and 4-thread overlock surviving 150% stretch.",
+   "ja": "チュールは引っ掛け注意、ファスナー部はパイピング。PU混はウーリー糸と4本ロックで150%伸長に耐えること。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 2,
+   "bold": 2,
+   "loose": 2,
+   "func": 2
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认纱裙层数",
+    "en": "Factory confirming tulle layers",
+    "ja": "工場がチュールの枚数を確認"
+   },
+   "who": "factory",
+   "en": "Three tulle layers keep the cost down; four look fuller.",
+   "ja": "チュールは3枚ならコストを抑えられ、4枚だとよりふんわりします。",
+   "zh": "纱 3 层成本低，4 层更蓬。"
+  },
+  "related": [
+   "korean-casual",
+   "cottagecore",
+   "french-chic"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her mid 20s wearing a pale pink wrap-front knit shrug over a white square-neck rib top and a layered milk-white tulle midi skirt, satin ballet flats, plain blush backdrop",
+   "Street snap of an adult Japanese woman in her 20s outside a dance studio, black fitted rib bodysuit top, dusty mauve floaty chiffon skirt, grey knit leg warmers, satin hair bow, soft overcast light",
+   "Half-body portrait of an adult East Asian woman in her late 20s in a fitted milk-white modal square-neck top with a pink satin ribbon tied in her low bun, delicate posture, window light",
+   "Flat lay on a pale pink surface of a ballet pink wrap knit shrug, a layered white tulle skirt, satin ballet flats and a satin hair ribbon, soft even light"
+  ]
+ },
+ {
+  "id": "cottagecore",
+  "kind": "common",
+  "name": {
+   "zh": "田园风",
+   "en": "Cottagecore",
+   "ja": "コテージコア"
+  },
+  "kana": "こてーじこあ",
+  "aka": {
+   "zh": "田园少女、乡村碎花、复古田园",
+   "en": "Countryside romantic, prairie style",
+   "ja": "カントリー調、ガーリー田舎風、プレーリー"
+  },
+  "one": {
+   "zh": "碎花、泡袖、荷叶边、围裙感，想象乡间小屋的浪漫生活。",
+   "en": "Florals, puff sleeves and ruffles evoking a romantic country-cottage life.",
+   "ja": "小花柄・パフ袖・フリルで田舎の小屋暮らしを夢見る装い。"
+  },
+  "look": [
+   {
+    "zh": "小碎花/格子连衣裙",
+    "en": "Ditsy floral or gingham dresses",
+    "ja": "小花柄やギンガムのワンピース"
+   },
+   {
+    "zh": "大泡泡袖 + 方领 + 荷叶边",
+    "en": "Big puff sleeves, square neck, ruffles",
+    "ja": "パフ袖・スクエアネック・フリル"
+   },
+   {
+    "zh": "草编篮、蕾丝领、针织小背心",
+    "en": "Straw basket, lace collar, knit vest",
+    "ja": "かごバッグ、レース襟、ニットベスト"
+   }
+  ],
+  "items": [
+   {
+    "zh": "碎花泡袖长连衣裙",
+    "en": "Floral puff-sleeve maxi dress",
+    "ja": "小花柄パフ袖ワンピース"
+   },
+   {
+    "zh": "蕾丝大翻领衬衫",
+    "en": "Lace-collar blouse",
+    "ja": "レース襟ブラウス"
+   },
+   {
+    "zh": "针织小背心",
+    "en": "Knit vest",
+    "ja": "ニットベスト"
+   },
+   {
+    "zh": "格子背带裙",
+    "en": "Gingham pinafore",
+    "ja": "ギンガムのジャンスカ"
+   },
+   {
+    "zh": "抽褶半裙",
+    "en": "Gathered midi skirt",
+    "ja": "ギャザースカート"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "poplin",
+   "linen",
+   "plain-weave",
+   "viscose-rayon"
+  ],
+  "fabric_note": {
+   "zh": "全棉府绸 100–120g/㎡ 印小花，花型 1–2cm；泡袖用薄而挺的布，袖山抽褶约 1.8 倍。",
+   "en": "100–120 gsm cotton poplin with 1–2 cm florals; crisp light cloth for puff sleeves, cap gathered ~1.8×.",
+   "ja": "綿ポプリン100〜120g/㎡に1〜2cmの小花。パフ袖は薄くハリのある生地で袖山ギャザー約1.8倍。"
+  },
+  "colors": [
+   {
+    "hex": "#f5efe2",
+    "name": {
+     "zh": "奶油",
+     "en": "Cream",
+     "ja": "クリーム"
+    }
+   },
+   {
+    "hex": "#e3a9a5",
+    "name": {
+     "zh": "玫瑰粉",
+     "en": "Rose",
+     "ja": "ローズ"
+    }
+   },
+   {
+    "hex": "#9bb08a",
+    "name": {
+     "zh": "鼠尾草绿",
+     "en": "Sage",
+     "ja": "セージグリーン"
+    }
+   },
+   {
+    "hex": "#a8c3d9",
+    "name": {
+     "zh": "矢车菊蓝",
+     "en": "Cornflower blue",
+     "ja": "コーンフラワーブルー"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上身合体高腰，袖子蓬，下身大摆过膝到脚踝。",
+   "en": "Fitted high-waist bodice, voluminous sleeves, full skirt below knee to ankle.",
+   "ja": "胸下切替のフィット身頃にボリューム袖、膝下〜足首丈のフレア。"
+  },
+  "audience": {
+   "zh": "18–35 岁女性，野餐、旅行、拍照；网店、少女系品牌、古着店。",
+   "en": "Women 18–35 for picnics, travel, photos; online, girly labels, vintage shops.",
+   "ja": "18〜35歳女性のピクニック・旅行・撮影。通販、ガーリー系、古着屋。"
+  },
+  "persona": {
+   "zh": "在乡下租了老房子、种香草烤司康的 20 多岁手作博主。",
+   "en": "A 20-something maker in a rented countryside house, growing herbs and baking scones.",
+   "ja": "田舎の古民家を借りてハーブを育てスコーンを焼く20代の手作り系発信者。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "连衣裙约 ¥7,000–18,000，衬衫约 ¥5,000–10,000（估算）",
+    "en": "Dresses ≈ ¥7,000–18,000, blouses ≈ ¥5,000–10,000 (est.)",
+    "ja": "ワンピース約7,000〜18,000円、ブラウス約5,000〜10,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "印花棉连衣裙、蕾丝领衬衫、针织背心；单款 500–2,000 件，花型多、换色快。",
+   "en": "Printed cotton dresses, lace-collar blouses, knit vests; 500–2,000 pcs, many prints, quick colorways.",
+   "ja": "綿プリントワンピ、レース襟ブラウス、ニットベスト。1型500〜2,000枚、柄数多くカラバリ早い。"
+  },
+  "factory": {
+   "zh": "泡袖抽褶要均匀，袖山弧线多次试样；蕾丝领要对称、手工整烫，单件约多 3–5 分钟。",
+   "en": "Even puff-sleeve gathers, refine sleeve-cap curve over fittings; symmetric lace collars need hand pressing (+3–5 min/pc).",
+   "ja": "袖山ギャザーを均一に、袖山カーブは複数回修正。レース襟は左右対称・手アイロンで1枚3〜5分増。"
+  },
+  "season": [
+   "ss"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 2,
+   "bold": 3,
+   "loose": 3,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计室改泡袖",
+    "en": "Design studio adjusting sleeves",
+    "ja": "デザイン室が袖を修正"
+   },
+   "who": "buyer",
+   "en": "Make the puff sleeves a bit smaller so it's easier to wear.",
+   "ja": "パフ袖を少し控えめにして、着やすくしてください。",
+   "zh": "泡泡袖收小一点，好穿一些。"
+  },
+  "related": [
+   "mori-girl",
+   "boho",
+   "balletcore"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult Japanese woman in her mid 20s wearing a cream cotton poplin maxi dress with tiny rose floral print, square neckline and big puff sleeves, straw basket in hand, plain sage backdrop",
+   "Lifestyle full-body shot of an adult East Asian woman in her late 20s walking through a wildflower meadow, cornflower blue gingham pinafore over a white lace-collar blouse, sunlit afternoon",
+   "Half-body portrait of an adult Japanese woman in her 20s in a sage knit vest layered over a white ruffled puff-sleeve cotton blouse, holding fresh herbs in a rustic kitchen",
+   "Flat lay on a linen tablecloth of a rose floral puff-sleeve cotton dress, a white lace collar blouse, a sage knit vest and a small straw basket, soft morning light"
+  ]
+ },
+ {
+  "id": "dark-academia",
+  "kind": "common",
+  "name": {
+   "zh": "暗黑学院风",
+   "en": "Dark academia",
+   "ja": "ダークアカデミア"
+  },
+  "kana": "だーくあかでみあ",
+  "aka": {
+   "zh": "暗学院、图书馆风、复古英伦学者风",
+   "en": "Dark academic, library aesthetic",
+   "ja": "ダーアカ、クラシカル学者風、図書館コーデ"
+  },
+  "one": {
+   "zh": "深色粗花呢、格纹、高领毛衣，像泡在老图书馆的文科生。",
+   "en": "Dark tweeds, plaids and turtlenecks—a humanities student living in an old library.",
+   "ja": "ツイードやチェック、タートルネックの暗色で古い図書館の学徒風。"
+  },
+  "look": [
+   {
+    "zh": "深棕/墨绿/酒红，整体暗调",
+    "en": "Dark browns, forest green, burgundy",
+    "ja": "ダークブラウン・深緑・ボルドー"
+   },
+   {
+    "zh": "粗花呢西装 + 高领针织",
+    "en": "Tweed blazer over a turtleneck",
+    "ja": "ツイードジャケットにタートル"
+   },
+   {
+    "zh": "格纹长裙/西裤 + 牛津鞋",
+    "en": "Plaid skirt or trousers with oxfords",
+    "ja": "チェックスカートやスラックスにローファー"
+   }
+  ],
+  "items": [
+   {
+    "zh": "粗花呢西装外套",
+    "en": "Tweed blazer",
+    "ja": "ツイードジャケット"
+   },
+   {
+    "zh": "高领羊毛针织",
+    "en": "Wool turtleneck",
+    "ja": "ウールタートルネック"
+   },
+   {
+    "zh": "格纹百褶长裙",
+    "en": "Plaid pleated skirt",
+    "ja": "チェックのプリーツスカート"
+   },
+   {
+    "zh": "高腰羊毛西裤",
+    "en": "High-waist wool trousers",
+    "ja": "ハイウエストウールスラックス"
+   },
+   {
+    "zh": "长款大衣",
+    "en": "Long overcoat",
+    "ja": "ロングコート"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "merino",
+   "twill",
+   "corduroy",
+   "wool-poly"
+  ],
+  "fabric_note": {
+   "zh": "外套用 400–500g/m 粗花呢或羊毛斜纹，西裤 260–300g/m；针织 12–14 针美丽诺，起球 3.5 级以上。",
+   "en": "Jackets: 400–500 g/m tweed or wool twill; trousers 260–300 g/m; 12–14 gauge merino knits, pilling grade 3.5+.",
+   "ja": "ジャケットは400〜500g/mのツイード、パンツ260〜300g/m。ニットは12〜14Gメリノ、抗ピル3.5級以上。"
+  },
+  "colors": [
+   {
+    "hex": "#4a3426",
+    "name": {
+     "zh": "深咖",
+     "en": "Dark brown",
+     "ja": "ダークブラウン"
+    }
+   },
+   {
+    "hex": "#2f3d2e",
+    "name": {
+     "zh": "墨绿",
+     "en": "Forest green",
+     "ja": "フォレストグリーン"
+    }
+   },
+   {
+    "hex": "#5c1f26",
+    "name": {
+     "zh": "酒红",
+     "en": "Burgundy",
+     "ja": "ボルドー"
+    }
+   },
+   {
+    "hex": "#8a7a62",
+    "name": {
+     "zh": "旧纸卡其",
+     "en": "Parchment khaki",
+     "ja": "古紙カーキ"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "外套略宽长（盖臀），下装长到小腿或全长，层层叠穿偏端正。",
+   "en": "Slightly roomy hip-length jackets, calf or full-length bottoms, neat layering.",
+   "ja": "ヒップ丈のややゆとりあるジャケット、ふくらはぎ丈以下のボトムで端正に重ねる。"
+  },
+  "audience": {
+   "zh": "18–35 岁，学生和文艺上班族，秋冬；古着店、网店、男女通用店铺。",
+   "en": "Ages 18–35, students and bookish workers, autumn/winter; vintage, online, unisex shops.",
+   "ja": "18〜35歳の学生・文系社会人の秋冬。古着屋、通販、ユニセックス店。"
+  },
+  "persona": {
+   "zh": "读文学研究生、在旧书店打工、发读书笔记的 26 岁博主。",
+   "en": "A 26-year-old literature grad student working in a used bookstore and posting reading notes.",
+   "ja": "古書店でバイトしながら読書ノートを発信する26歳の文学院生。"
+  },
+  "price": {
+   "band": 3,
+   "jp": {
+    "zh": "西装约 ¥15,000–40,000，针织约 ¥8,000–18,000（估算）",
+    "en": "Blazers ≈ ¥15,000–40,000, knits ≈ ¥8,000–18,000 (est.)",
+    "ja": "ジャケット約15,000〜40,000円、ニット約8,000〜18,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "毛呢外套、西裤、高领针织、格纹裙；单款 300–1,500 件，秋冬集中出货。",
+   "en": "Wool jackets, trousers, turtlenecks, plaid skirts; 300–1,500 pcs, concentrated AW shipping.",
+   "ja": "ウールジャケット、スラックス、タートル、チェックスカート。1型300〜1,500枚、秋冬集中。"
+  },
+  "factory": {
+   "zh": "格纹要对格（前中、口袋、袖），用料多约 10%；毛呢外套要粘衬+手工驳头，需要整烫定型设备。",
+   "en": "Match plaids at front, pockets, sleeves (+≈10% fabric); wool jackets need fusing, lapel shaping and pressing equipment.",
+   "ja": "チェックは前中・ポケット・袖で柄合わせ（用尺約10%増）。ジャケットは接着芯、ラペル成型とプレス設備が必要。"
+  },
+  "season": [
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 4,
+   "bold": 2,
+   "loose": 2,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社确认格纹对格",
+    "en": "Trading company checking plaid matching",
+    "ja": "商社がチェック柄合わせを確認"
+   },
+   "who": "buyer",
+   "en": "Please match the check at the pocket and the front opening.",
+   "ja": "ポケットと前端でチェックの柄を合わせてください。",
+   "zh": "口袋和门襟的格子要对上。"
+  },
+  "related": [
+   "preppy",
+   "old-money",
+   "mode-black"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian man in his late 20s wearing a dark brown wool tweed blazer over a forest green merino turtleneck, high-waist charcoal wool trousers and brown leather oxfords, plain deep olive backdrop",
+   "Street snap of an adult Japanese woman in her mid 20s on stone steps of an old university building, long camel overcoat over a burgundy turtleneck, dark green plaid pleated midi skirt, carrying hardback books, autumn leaves",
+   "Half-body portrait of an adult East Asian woman in her late 20s in a parchment khaki corduroy blazer over a cream wool cable knit, reading in a dim wood-paneled library, warm lamp light",
+   "Dark brown tweed blazer on a wooden hanger beside a folded burgundy wool turtleneck and a forest green plaid skirt, against an old wooden bookshelf, warm soft light"
+  ]
+ },
+ {
+  "id": "techwear",
+  "kind": "common",
+  "name": {
+   "zh": "机能风",
+   "en": "Techwear",
+   "ja": "テックウェア"
+  },
+  "kana": "てっくうぇあ",
+  "aka": {
+   "zh": "机能风、战术风、城市机能",
+   "en": "Tactical urban wear, functional street",
+   "ja": "機能系、タクティカル、アーバンテック"
+  },
+  "one": {
+   "zh": "黑色为主的功能面料、多口袋、扣具和防水拉链，像城市里的装备。",
+   "en": "Mostly black performance gear—pockets, buckles, waterproof zips—worn as city kit.",
+   "ja": "黒基調の機能素材に多ポケット・バックル・止水ジップ、都市の装備感。"
+  },
+  "look": [
+   {
+    "zh": "全黑或黑灰，面料有哑光涂层感",
+    "en": "All black or black-grey with matte coated fabrics",
+    "ja": "オールブラック、マットなコーティング素材"
+   },
+   {
+    "zh": "立体口袋、织带、插扣、防水拉链",
+    "en": "3D pockets, webbing, buckles, water-resistant zips",
+    "ja": "立体ポケット、テープ、バックル、止水ジップ"
+   },
+   {
+    "zh": "束脚工装裤 + 连帽硬壳外套",
+    "en": "Tapered cargo pants with hooded shell",
+    "ja": "裾絞りカーゴとフード付きシェル"
+   }
+  ],
+  "items": [
+   {
+    "zh": "防水连帽硬壳外套",
+    "en": "Waterproof hooded shell",
+    "ja": "防水フードシェル"
+   },
+   {
+    "zh": "束脚多袋工装裤",
+    "en": "Tapered multi-pocket cargos",
+    "ja": "裾絞りマルチポケットカーゴ"
+   },
+   {
+    "zh": "胸挂/斜挎机能包",
+    "en": "Chest rig or sling bag",
+    "ja": "チェストリグ・スリングバッグ"
+   },
+   {
+    "zh": "速干长袖 T",
+    "en": "Quick-dry long-sleeve tee",
+    "ja": "速乾ロンT"
+   },
+   {
+    "zh": "软壳夹克",
+    "en": "Softshell jacket",
+    "ja": "ソフトシェルジャケット"
+   }
+  ],
+  "fabrics": [
+   "nylon",
+   "polyester-functional",
+   "pu-coated",
+   "spandex",
+   "recycled-nylon"
+  ],
+  "fabric_note": {
+   "zh": "外套用 70D 尼龙 + 覆膜，耐水压 ≥10,000mm、透湿 ≥8,000g；裤子用 4 向弹尼龙，含氨纶 8–10%，做 DWR 防泼水。",
+   "en": "Shell: 70D nylon laminate, ≥10,000 mm water column, ≥8,000 g breathability; pants: 4-way stretch nylon, 8–10% spandex, DWR.",
+   "ja": "シェルは70Dナイロンラミネート耐水圧10,000mm以上・透湿8,000g以上。パンツは4WAYナイロン（PU8〜10%）にDWR。"
+  },
+  "colors": [
+   {
+    "hex": "#121314",
+    "name": {
+     "zh": "哑光黑",
+     "en": "Matte black",
+     "ja": "マットブラック"
+    }
+   },
+   {
+    "hex": "#3a3d40",
+    "name": {
+     "zh": "炭灰",
+     "en": "Charcoal",
+     "ja": "チャコール"
+    }
+   },
+   {
+    "hex": "#4b5141",
+    "name": {
+     "zh": "军橄榄",
+     "en": "Tactical olive",
+     "ja": "タクティカルオリーブ"
+    }
+   },
+   {
+    "hex": "#e0612b",
+    "name": {
+     "zh": "警示橙点缀",
+     "en": "Signal orange accent",
+     "ja": "シグナルオレンジ"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上身宽松可叠穿，裤子腿部宽、脚口收（束口或抽绳），立体剪裁便于活动。",
+   "en": "Roomy layerable tops; pants full through leg, cinched at hem; articulated cuts.",
+   "ja": "重ねやすいゆとりトップス、裾絞りパンツ、立体裁断で動きやすく。"
+  },
+  "audience": {
+   "zh": "20–35 岁男性为主，通勤骑车、城市户外；潮牌店、网店、运动品牌线。",
+   "en": "Mainly men 20–35, cycling commutes and city outdoors; streetwear shops, online, sports lines.",
+   "ja": "主に20〜35歳男性の自転車通勤や街アウトドア。セレクト、通販、スポーツ系。"
+  },
+  "persona": {
+   "zh": "在东京骑公路车上班、发装备拆解视频的 28 岁程序员。",
+   "en": "A 28-year-old Tokyo programmer who bike-commutes and films gear breakdowns.",
+   "ja": "ロードバイク通勤でギア解説動画を出す28歳のエンジニア。"
+  },
+  "price": {
+   "band": 3,
+   "jp": {
+    "zh": "外套约 ¥25,000–60,000，裤子约 ¥12,000–25,000（估算）",
+    "en": "Shells ≈ ¥25,000–60,000, pants ≈ ¥12,000–25,000 (est.)",
+    "ja": "シェル約25,000〜60,000円、パンツ約12,000〜25,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "功能外套、工装裤、配件包；单款 300–1,000 件，辅料多、单价高，适合有压胶设备的厂。",
+   "en": "Performance shells, cargos, bags; 300–1,000 pcs, trim-heavy, high unit price; suits seam-taping factories.",
+   "ja": "機能アウター、カーゴ、バッグ類。1型300〜1,000枚、副資材多く単価高め。シームテープ設備のある工場向け。"
+  },
+  "factory": {
+   "zh": "需要压胶机做全压胶，针孔漏水要做淋雨测试；防水拉链等高端辅料交期 4–6 周要提前订。",
+   "en": "Need seam-taping machines and spray tests for needle-hole leaks; waterproof zips and trims take 4–6 weeks—order early.",
+   "ja": "シームテープ機と散水試験が必須。止水ジップ等の副資材は納期4〜6週、早めに手配。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "men",
+  "axes": {
+   "formal": 1,
+   "bold": 2,
+   "loose": 3,
+   "func": 5
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提醒压胶成本",
+    "en": "Factory flagging seam-tape cost",
+    "ja": "工場がシームテープ費用を説明"
+   },
+   "who": "factory",
+   "en": "Fully taped seams add about 15% to the sewing cost.",
+   "ja": "全シームテープにすると縫製工賃が約15%上がります。",
+   "zh": "全压胶的话，加工费大概多 15%。"
+  },
+  "related": [
+   "gorpcore",
+   "streetwear",
+   "mode-black"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian man in his late 20s in a matte black hooded nylon shell jacket with taped seams, tapered black multi-pocket stretch cargo pants, black chest rig, plain dark grey backdrop",
+   "Street snap of an adult Japanese man in his 20s on a rainy neon-lit city crosswalk at night, charcoal softshell jacket, black cinched cargo pants, sling bag with buckles, wet reflective pavement",
+   "Half-body portrait of an adult East Asian woman in her late 20s wearing a tactical olive quick-dry long-sleeve top under a black nylon vest with webbing straps and a small orange zip pull, concrete wall",
+   "Flat lay on dark concrete of a black hooded waterproof shell jacket, tapered black cargo pants with 3D pockets, a black sling bag and orange zip pulls, crisp overhead light"
+  ]
+ },
+ {
+  "id": "scandi",
+  "kind": "common",
+  "name": {
+   "zh": "北欧极简",
+   "en": "Scandi minimal",
+   "ja": "北欧ミニマル"
+  },
+  "kana": "ほくおうみにまる",
+  "aka": {
+   "zh": "北欧风、斯堪的纳维亚风、北欧简约",
+   "en": "Scandinavian style, Nordic minimal",
+   "ja": "スカンジナビアン、北欧カジュアル"
+  },
+  "one": {
+   "zh": "大廓形、好面料、低饱和中性色，简单但有设计感，保暖实用。",
+   "en": "Oversized shapes, quality materials and muted neutrals—simple, designed, warm.",
+   "ja": "大きめシルエット・良素材・くすみ中間色で、簡潔かつ実用的。"
+  },
+  "look": [
+   {
+    "zh": "灰、燕麦、黑白，一身不超三色",
+    "en": "Grey, oatmeal, black-white; three colors max",
+    "ja": "グレー・オートミール・白黒で3色以内"
+   },
+   {
+    "zh": "大廓形羊毛大衣/粗针毛衣",
+    "en": "Oversized wool coat or chunky knit",
+    "ja": "オーバーサイズのウールコートや厚手ニット"
+   },
+   {
+    "zh": "线条干净，几乎没有装饰",
+    "en": "Clean lines, almost zero ornament",
+    "ja": "装飾をほぼ排したクリーンな線"
+   }
+  ],
+  "items": [
+   {
+    "zh": "落肩羊毛大衣",
+    "en": "Dropped-shoulder wool coat",
+    "ja": "ドロップショルダーのウールコート"
+   },
+   {
+    "zh": "粗针羊毛毛衣",
+    "en": "Chunky wool sweater",
+    "ja": "ローゲージウールニット"
+   },
+   {
+    "zh": "直筒针织长裙",
+    "en": "Straight knit maxi skirt",
+    "ja": "ストレートニットスカート"
+   },
+   {
+    "zh": "宽松白衬衫",
+    "en": "Oversized white shirt",
+    "ja": "オーバーサイズ白シャツ"
+   },
+   {
+    "zh": "直筒宽腿西裤",
+    "en": "Straight wide trousers",
+    "ja": "ストレートワイドパンツ"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "alpaca",
+   "organic-cotton",
+   "lyocell-tencel",
+   "recycled-polyester"
+  ],
+  "fabric_note": {
+   "zh": "大衣用 500–700g/m 双面呢；毛衣 3–7 针粗针含羊驼 20–30% 更蓬松；讲环保可用有机棉、再生涤。",
+   "en": "Coats: 500–700 g/m double-face wool; 3–7 gauge knits with 20–30% alpaca for loft; organic and recycled options.",
+   "ja": "コートは500〜700g/mのダブルフェイス。3〜7Gニットにアルパカ20〜30%でふくらみ。オーガニック・再生素材も。"
+  },
+  "colors": [
+   {
+    "hex": "#d8d2c6",
+    "name": {
+     "zh": "燕麦",
+     "en": "Oatmeal",
+     "ja": "オートミール"
+    }
+   },
+   {
+    "hex": "#8c8f90",
+    "name": {
+     "zh": "雾灰",
+     "en": "Fog grey",
+     "ja": "フォググレー"
+    }
+   },
+   {
+    "hex": "#1c1c1c",
+    "name": {
+     "zh": "墨黑",
+     "en": "Ink black",
+     "ja": "インクブラック"
+    }
+   },
+   {
+    "hex": "#fbfaf7",
+    "name": {
+     "zh": "雪白",
+     "en": "Snow white",
+     "ja": "スノーホワイト"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "整体宽松落肩，大衣长过膝（约 110cm），下装直筒，比例上松下直。",
+   "en": "Relaxed dropped shoulders, below-knee coats (~110 cm), straight bottoms.",
+   "ja": "ドロップショルダーでゆったり、コートは膝下約110cm、ボトムはストレート。"
+  },
+  "audience": {
+   "zh": "25–45 岁男女，通勤和周末；设计师精品店、百货、网店。",
+   "en": "Men and women 25–45, work and weekend; design boutiques, department stores, online.",
+   "ja": "25〜45歳の男女の通勤・休日。セレクト、百貨店、通販。"
+  },
+  "persona": {
+   "zh": "做室内设计、骑自行车带娃、家里全是原木家具的 35 岁夫妇。",
+   "en": "A 35-year-old interior-designer couple cycling with their kid, home full of pale wood.",
+   "ja": "子どもを自転車に乗せる、白木家具の家に住む35歳のインテリアデザイナー夫婦。"
+  },
+  "price": {
+   "band": 3,
+   "jp": {
+    "zh": "大衣约 ¥35,000–80,000，毛衣约 ¥12,000–25,000（估算）",
+    "en": "Coats ≈ ¥35,000–80,000, sweaters ≈ ¥12,000–25,000 (est.)",
+    "ja": "コート約35,000〜80,000円、ニット約12,000〜25,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "羊毛大衣、粗针毛衣、针织长裙；单款 300–1,000 件，少色多面料，看重手感和成分标。",
+   "en": "Wool coats, chunky knits, knit skirts; 300–1,000 pcs, few colors, focus on hand-feel and content labels.",
+   "ja": "ウールコート、ローゲージニット、ニットスカート。1型300〜1,000枚、色数少なく風合いと組成表示重視。"
+  },
+  "factory": {
+   "zh": "双面呢要手工暗缝合边，单件约 40–60 分钟；粗针机要有 3–5 针横机，成分标误差控制在 ±3%。",
+   "en": "Double-face wool needs hand-felled edges (40–60 min/pc); need 3–5 gauge flatbeds; fiber content within ±3%.",
+   "ja": "ダブルフェイスは手まつりで1着40〜60分。3〜5G横編機が必要、混率表示は±3%以内に。"
+  },
+  "season": [
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 3,
+   "bold": 1,
+   "loose": 4,
+   "func": 3
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计室确认毛衣手感",
+    "en": "Design studio on sweater hand-feel",
+    "ja": "デザイン室がニットの風合いを確認"
+   },
+   "who": "buyer",
+   "en": "We'd like it loftier—can you raise the alpaca to 30%?",
+   "ja": "もっとふっくらさせたいので、アルパカを30%に上げられますか。",
+   "zh": "想更蓬一点，羊驼能加到 30% 吗？"
+  },
+  "related": [
+   "minimal",
+   "natural-kei",
+   "normcore"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her early 30s in an oversized oatmeal double-face wool coat with dropped shoulders over a fog grey chunky knit and straight black wide trousers, plain pale grey backdrop",
+   "Street snap of an adult Japanese man in his 30s cycling along a quiet waterfront in winter, long ink black wool coat, snow white chunky alpaca sweater, straight grey trousers, crisp cold light",
+   "Half-body portrait of an adult East Asian woman in her late 20s in an oversized white organic cotton shirt tucked loosely into an oatmeal straight knit maxi skirt, sitting in a pale wooden room",
+   "Oversized oatmeal wool coat on a pale wooden hanger next to a folded fog grey chunky alpaca sweater, against a plain white wall, soft Nordic daylight"
+  ]
+ },
+ {
+  "id": "mode-black",
+  "kind": "common",
+  "name": {
+   "zh": "日系モード黑",
+   "en": "Japanese avant-garde black",
+   "ja": "モード系"
+  },
+  "kana": "もーどけい",
+  "aka": {
+   "zh": "モード系、暗黑系、黑色不对称、设计师风",
+   "en": "Mode-kei, dark avant-garde, deconstructed black",
+   "ja": "モード、黒服、アシンメトリー、デザイナーズ系"
+  },
+  "one": {
+   "zh": "全黑、不对称、解构剪裁和层叠，重在轮廓和面料肌理。",
+   "en": "All-black, asymmetric, deconstructed layers—driven by silhouette and texture.",
+   "ja": "黒一色にアシンメトリーと解体的な重ね、シルエットと素材感で見せる。"
+  },
+  "look": [
+   {
+    "zh": "从头到脚全黑，用质感区分层次",
+    "en": "Head-to-toe black, layered by texture",
+    "ja": "全身黒、素材感で奥行きを出す"
+   },
+   {
+    "zh": "不对称下摆、斜门襟、错位领",
+    "en": "Asymmetric hems, off-center closures",
+    "ja": "アシメ裾、斜めの前立て、ずれた衿"
+   },
+   {
+    "zh": "长度很长，层叠堆积",
+    "en": "Very long lengths, stacked layers",
+    "ja": "長い丈を重ねて積み上げる"
+   }
+  ],
+  "items": [
+   {
+    "zh": "不对称长衬衫",
+    "en": "Asymmetric long shirt",
+    "ja": "アシンメトリーロングシャツ"
+   },
+   {
+    "zh": "低裆宽裤/裙裤",
+    "en": "Drop-crotch wide pants",
+    "ja": "サルエル・ワイドパンツ"
+   },
+   {
+    "zh": "无领长外套",
+    "en": "Collarless long coat",
+    "ja": "ノーカラーロングコート"
+   },
+   {
+    "zh": "长款针织开衫",
+    "en": "Long drape cardigan",
+    "ja": "ロングカーディガン"
+   },
+   {
+    "zh": "褶皱长裙",
+    "en": "Crinkled long skirt",
+    "ja": "シワ加工ロングスカート"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "cotton",
+   "triacetate",
+   "linen",
+   "cupro"
+  ],
+  "fabric_note": {
+   "zh": "黑色要做到真黑（反应染/硫化黑后加深），三醋酸做褶皱定型；棉做做旧洗皱，不同黑要有 2–3 种肌理。",
+   "en": "Deep true black dyeing; triacetate for heat-set crinkles; washed cotton crinkles; mix 2–3 black textures.",
+   "ja": "深黒染め（濃染加工）。トリアセでプリーツ・シワ固定、綿は製品洗いでシワ。黒の素材感を2〜3種。"
+  },
+  "colors": [
+   {
+    "hex": "#0b0b0c",
+    "name": {
+     "zh": "墨黑",
+     "en": "Jet black",
+     "ja": "漆黒"
+    }
+   },
+   {
+    "hex": "#26262a",
+    "name": {
+     "zh": "炭黑",
+     "en": "Charcoal black",
+     "ja": "チャコールブラック"
+    }
+   },
+   {
+    "hex": "#4a4a4f",
+    "name": {
+     "zh": "铁灰",
+     "en": "Iron grey",
+     "ja": "アイアングレー"
+    }
+   },
+   {
+    "hex": "#efece6",
+    "name": {
+     "zh": "骨白点缀",
+     "en": "Bone white accent",
+     "ja": "ボーンホワイト"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "宽大长，衣长常到小腿（约 100cm+），低裆、斜线、不对称，整体是立体雕塑感。",
+   "en": "Big and long—often calf-length (100 cm+), drop crotch, bias lines, sculptural.",
+   "ja": "大きく長く、ふくらはぎ丈（100cm超）、ローライズ股上と斜めの線で彫刻的。"
+  },
+  "audience": {
+   "zh": "25–50 岁男女，做设计、艺术、美容行业；百货设计师层、精品店。",
+   "en": "Men and women 25–50 in design, art, beauty; department-store designer floors, boutiques.",
+   "ja": "25〜50歳の男女、デザイン・アート・美容業界。百貨店デザイナーズ、セレクト。"
+  },
+  "persona": {
+   "zh": "在原宿开美发店、一年四季只穿黑的 40 岁发型师。",
+   "en": "A 40-year-old salon owner in a youth-fashion district who wears only black year-round.",
+   "ja": "原宿で美容室を営む、一年中黒しか着ない40歳のスタイリスト。"
+  },
+  "price": {
+   "band": 4,
+   "jp": {
+    "zh": "衬衫约 ¥25,000–60,000，外套约 ¥60,000–150,000（估算）",
+    "en": "Shirts ≈ ¥25,000–60,000, coats ≈ ¥60,000–150,000 (est.)",
+    "ja": "シャツ約25,000〜60,000円、コート約60,000〜150,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "设计师品牌的小批量梭织；单款 50–300 件，打样次数多（3–5 轮），单价高。",
+   "en": "Small designer-label woven runs; 50–300 pcs per style, 3–5 sampling rounds, high unit price.",
+   "ja": "デザイナーズの小ロット布帛。1型50〜300枚、サンプル3〜5回、単価高。"
+  },
+  "factory": {
+   "zh": "不对称纸样要左右分开推码，排料不能对折；全黑面料缸差大，同批要同缸裁剪、编缸号。",
+   "en": "Asymmetric patterns graded per side, no folded marker; black dye lots vary—cut by lot and tag lot numbers.",
+   "ja": "アシメは左右別グレーディングで差し込み不可。黒は反ブレが大きく、同ロットで裁断しロット管理。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 3,
+   "bold": 3,
+   "loose": 5,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计师看黑色色差",
+    "en": "Designer checking black shade",
+    "ja": "デザイナーが黒の色差を確認"
+   },
+   "who": "buyer",
+   "en": "This black looks slightly brown—please dye it deeper.",
+   "ja": "この黒は少し茶っぽいので、もっと深く染めてください。",
+   "zh": "这个黑有点发棕，再染深一点。"
+  },
+  "related": [
+   "minimal",
+   "techwear",
+   "dark-academia"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian man in his 30s wearing a jet black asymmetric long cotton shirt over black drop-crotch wide pants and a collarless charcoal wool long coat, plain light grey backdrop",
+   "Street snap of an adult Japanese woman in her late 30s on a minimal concrete street, layered black crinkled triacetate long skirt, black asymmetric hem tunic and long drape cardigan, chunky black boots, overcast light",
+   "Half-body portrait of an adult East Asian man in his 40s in a black cupro shirt with an off-center placket and bias-cut collar, bone white inner layer at the neck, stark side lighting",
+   "Black asymmetric long shirt and black collarless wool coat hanging on a metal rail against a bare white concrete wall, dramatic side light showing fabric textures"
+  ]
+ },
+ {
+  "id": "furugi-mix",
+  "kind": "common",
+  "name": {
+   "zh": "古着混搭",
+   "en": "Vintage mix",
+   "ja": "古着ミックス"
+  },
+  "kana": "ふるぎみっくす",
+  "aka": {
+   "zh": "古着风、vintage 混搭、下北泽风",
+   "en": "Thrift mix, secondhand-style layering",
+   "ja": "古着MIX、ヴィンテージ風、古着コーデ"
+  },
+  "one": {
+   "zh": "新衣做出旧衣感：褪色、做旧、复古花型，再和新衣混穿出个性。",
+   "en": "Faded, worn-in retro pieces mixed with new ones for a one-of-a-kind look.",
+   "ja": "色落ち・ユーズド感・レトロ柄を新品と混ぜて個性を出す。"
+  },
+  "look": [
+   {
+    "zh": "褪色、磨白、起毛的做旧感",
+    "en": "Faded, abraded, worn-in finishes",
+    "ja": "色褪せ・アタリ・毛羽のユーズド感"
+   },
+   {
+    "zh": "复古花型、老式格纹、怀旧配色",
+    "en": "Retro prints, old-school checks, nostalgic colors",
+    "ja": "レトロ柄、昔風チェック、懐かし配色"
+   },
+   {
+    "zh": "尺码不统一：大上衣配窄或宽裤",
+    "en": "Mixed proportions: big tops with odd-fit bottoms",
+    "ja": "サイズ感をあえてちぐはぐに"
+   }
+  ],
+  "items": [
+   {
+    "zh": "做旧印花 T 恤",
+    "en": "Faded graphic tee",
+    "ja": "フェード加工プリントT"
+   },
+   {
+    "zh": "复古花衬衫",
+    "en": "Retro print shirt",
+    "ja": "レトロ柄シャツ"
+   },
+   {
+    "zh": "水洗做旧牛仔裤",
+    "en": "Vintage-wash jeans",
+    "ja": "ヴィンテージ加工デニム"
+   },
+   {
+    "zh": "灯芯绒夹克",
+    "en": "Corduroy jacket",
+    "ja": "コーデュロイジャケット"
+   },
+   {
+    "zh": "提花复古毛衣",
+    "en": "Retro jacquard sweater",
+    "ja": "ジャカード柄ニット"
+   }
+  ],
+  "fabrics": [
+   "denim",
+   "corduroy",
+   "single-jersey",
+   "jacquard-woven",
+   "cotton"
+  ],
+  "fabric_note": {
+   "zh": "T 恤用 200–240g/㎡ 吊机感厚平针；牛仔 12–14oz 做石磨 + 手擦；印花用颜料印花洗后自然龟裂。",
+   "en": "200–240 gsm loopwheel-style jersey; 12–14 oz denim stone-washed with hand-sanded fades; pigment prints washed to crack.",
+   "ja": "Tは200〜240g/㎡の吊り編み風天竺。デニム12〜14ozをストーン加工。顔料プリントを洗って自然なひび割れ。"
+  },
+  "colors": [
+   {
+    "hex": "#7d8fa6",
+    "name": {
+     "zh": "褪色牛仔蓝",
+     "en": "Faded denim",
+     "ja": "フェードブルー"
+    }
+   },
+   {
+    "hex": "#a6633a",
+    "name": {
+     "zh": "焦糖棕",
+     "en": "Caramel",
+     "ja": "キャメルブラウン"
+    }
+   },
+   {
+    "hex": "#c9a648",
+    "name": {
+     "zh": "旧金黄",
+     "en": "Old gold",
+     "ja": "オールドゴールド"
+    }
+   },
+   {
+    "hex": "#5d6b3a",
+    "name": {
+     "zh": "军绿",
+     "en": "Army green",
+     "ja": "アーミーグリーン"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上衣偏大（落肩、衣长盖臀），下装宽直或喇叭，随意不成套。",
+   "en": "Oversized tops (dropped shoulder, hip length), wide-straight or flared bottoms, deliberately mismatched.",
+   "ja": "ドロップショルダーの大きめトップスにワイドかフレア、あえて揃えない。"
+  },
+  "audience": {
+   "zh": "18–30 岁男女学生和年轻上班族；古着店、潮流精品店、网店。",
+   "en": "Students and young workers 18–30; vintage stores, select shops, online.",
+   "ja": "18〜30歳の学生・若手社会人。古着屋、セレクト、通販。"
+  },
+  "persona": {
+   "zh": "在小剧场街区的古着店打工、发每日混搭的 22 岁女生。",
+   "en": "A 22-year-old who works at a vintage shop in a theater district and posts daily mixes.",
+   "ja": "小劇場の街の古着屋で働き、毎日の古着MIXを投稿する22歳。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "T 恤约 ¥4,000–8,000，牛仔约 ¥8,000–18,000（估算）",
+    "en": "Tees ≈ ¥4,000–8,000, jeans ≈ ¥8,000–18,000 (est.)",
+    "ja": "T約4,000〜8,000円、デニム約8,000〜18,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "做旧 T 恤、水洗牛仔、复古花衬衫；单款 300–1,500 件，洗水和印花工艺决定成败。",
+   "en": "Washed tees, vintage denim, retro shirts; 300–1,500 pcs; wash and print finishes make or break it.",
+   "ja": "加工T、ヴィンテージデニム、レトロ柄シャツ。1型300〜1,500枚、洗い加工とプリントが肝。"
+  },
+  "factory": {
+   "zh": "每批洗水效果要和确认样比对（色差 ≤4 级）；做旧件每件都不同，要和客户约定允差范围。",
+   "en": "Match each wash lot to the approved standard (shade ≥ grade 4); every distressed piece differs—agree tolerances.",
+   "ja": "洗い加工はロットごとに承認見本と比較（色差4級以上）。一点ずつ違うので許容範囲を事前に合意。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 1,
+   "bold": 4,
+   "loose": 4,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂解释做旧差异",
+    "en": "Factory explaining wash variation",
+    "ja": "工場が加工のばらつきを説明"
+   },
+   "who": "factory",
+   "en": "Each washed piece will vary slightly; please approve a tolerance range.",
+   "ja": "加工品は一枚ずつ多少差が出ますので、許容範囲をご承認ください。",
+   "zh": "做旧每件都会有点不一样，请先定一个允许范围。"
+  },
+  "related": [
+   "americana-workwear",
+   "y2k",
+   "boho"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult Japanese man in his late 20s wearing an oversized faded olive graphic cotton tee under an open caramel corduroy jacket, light vintage-wash wide jeans, plain mustard backdrop",
+   "Street snap of an adult East Asian woman in her late 20s on a narrow shopping street lined with small shops, retro floral print shirt tucked into faded flared jeans, old gold jacquard cardigan, warm afternoon light",
+   "Half-body portrait of an adult Japanese woman in her mid 20s in a chunky retro jacquard sweater with nostalgic geometric pattern over a white collared shirt, short bob hair, cozy shop interior",
+   "Flat lay on a worn wooden floor of a faded graphic tee, stone-washed straight jeans, a caramel corduroy jacket and a retro print shirt, warm natural light"
+  ]
+ },
+ {
+  "id": "genderless",
+  "kind": "common",
+  "name": {
+   "zh": "中性风",
+   "en": "Genderless",
+   "ja": "ジェンダーレス"
+  },
+  "kana": "じぇんだーれす",
+  "aka": {
+   "zh": "无性别风、男女同款、中性宽松",
+   "en": "Gender-neutral, unisex fashion",
+   "ja": "ユニセックス、性別に縛られない服"
+  },
+  "one": {
+   "zh": "不分男女的版型和颜色，同一件男女都能穿，尺码按身高分。",
+   "en": "Cuts and colors made for anyone; same garment for all, sized by height.",
+   "ja": "男女を問わない型と色。同じ服を誰でも着られ、身長でサイズ分け。"
+  },
+  "look": [
+   {
+    "zh": "宽松直身，看不出男款女款",
+    "en": "Loose straight cuts with no gender cue",
+    "ja": "どちらの服か分からないゆったり直線"
+   },
+   {
+    "zh": "中性色：黑白灰、米、浅蓝",
+    "en": "Neutral palette: monochrome, beige, pale blue",
+    "ja": "白黒グレー、ベージュ、淡いブルー"
+   },
+   {
+    "zh": "衬衫、西装、宽裤叠穿",
+    "en": "Shirts, blazers, wide trousers layered",
+    "ja": "シャツ・ジャケット・ワイドパンツの重ね"
+   }
+  ],
+  "items": [
+   {
+    "zh": "宽松长衬衫",
+    "en": "Oversized long shirt",
+    "ja": "ビッグロングシャツ"
+   },
+   {
+    "zh": "落肩西装外套",
+    "en": "Dropped-shoulder blazer",
+    "ja": "ドロップショルダージャケット"
+   },
+   {
+    "zh": "宽腿西裤",
+    "en": "Wide trousers",
+    "ja": "ワイドスラックス"
+   },
+   {
+    "zh": "厚棉卫衣",
+    "en": "Heavy cotton sweatshirt",
+    "ja": "厚手スウェット"
+   },
+   {
+    "zh": "针织背心",
+    "en": "Knit vest",
+    "ja": "ニットベスト"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "oxford",
+   "french-terry",
+   "wool-poly",
+   "tc-poly-cotton"
+  ],
+  "fabric_note": {
+   "zh": "衬衫用 40 支牛津或府绸，卫衣 330–400g/㎡ 毛圈；西装用 TR 或毛涤 260–300g/m，免烫好打理。",
+   "en": "40s oxford or poplin shirts; 330–400 gsm French terry sweats; 260–300 g/m wool-poly suiting, easy-care.",
+   "ja": "シャツは40番オックス・ブロード、スウェット330〜400g/㎡裏毛、ジャケットはウールポリ260〜300g/mでイージーケア。"
+  },
+  "colors": [
+   {
+    "hex": "#f2f1ee",
+    "name": {
+     "zh": "纸白",
+     "en": "Paper white",
+     "ja": "ペーパーホワイト"
+    }
+   },
+   {
+    "hex": "#9c9a94",
+    "name": {
+     "zh": "石灰",
+     "en": "Stone grey",
+     "ja": "ストーングレー"
+    }
+   },
+   {
+    "hex": "#bfcbd8",
+    "name": {
+     "zh": "浅冰蓝",
+     "en": "Ice blue",
+     "ja": "アイスブルー"
+    }
+   },
+   {
+    "hex": "#202020",
+    "name": {
+     "zh": "黑",
+     "en": "Black",
+     "ja": "ブラック"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "直身宽松，肩线下落 5–8cm，腰部不收，裤子高腰阔腿。",
+   "en": "Straight and roomy, shoulders dropped 5–8 cm, no waist shaping, high wide trousers.",
+   "ja": "肩線5〜8cm落とした直線的なゆとり、ウエスト絞りなし、ハイウエストワイド。"
+  },
+  "audience": {
+   "zh": "18–35 岁男女，日常和校园、上班；潮流精品店、网店、情侣同款。",
+   "en": "Anyone 18–35, daily, campus, work; select shops, online, couple matching.",
+   "ja": "18〜35歳の男女、日常・学校・職場。セレクト、通販、カップルお揃い。"
+  },
+  "persona": {
+   "zh": "和室友共用衣柜、发同一件衣服两人穿法的 24 岁创作者。",
+   "en": "A 24-year-old creator sharing a closet with a roommate, posting two ways to wear one piece.",
+   "ja": "ルームメイトとクローゼットを共有し1着2通りの着方を発信する24歳。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "衬衫约 ¥6,000–14,000，西装约 ¥15,000–30,000（估算）",
+    "en": "Shirts ≈ ¥6,000–14,000, blazers ≈ ¥15,000–30,000 (est.)",
+    "ja": "シャツ約6,000〜14,000円、ジャケット約15,000〜30,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "衬衫、卫衣、西装、宽裤；单款 500–2,000 件，尺码少（S/M/L 或 1/2/3）但跨度大。",
+   "en": "Shirts, sweats, blazers, wide pants; 500–2,000 pcs, few sizes (1/2/3) spanning a wide range.",
+   "ja": "シャツ、スウェット、ジャケット、ワイドパンツ。1型500〜2,000枚、サイズ数少（1/2/3）で幅広い。"
+  },
+  "factory": {
+   "zh": "尺码表要同时照顾男女体型（肩宽差约 4cm），试穿要男女各一人；纽扣方向要和客户确认。",
+   "en": "Size chart must fit both builds (≈4 cm shoulder gap); fit-test on one man and one woman; confirm button side.",
+   "ja": "男女の体型差（肩幅約4cm）を両立する寸法表に。男女1名ずつで試着、ボタンの合わせ方向も確認。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 3,
+   "bold": 1,
+   "loose": 4,
+   "func": 2
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计室定纽扣方向",
+    "en": "Design studio deciding button side",
+    "ja": "デザイン室がボタンの合わせを決める"
+   },
+   "who": "buyer",
+   "en": "Unisex sizing, please—men's button side, sizes 1 to 3.",
+   "ja": "ユニセックス展開で、合わせはメンズ仕様、サイズは1〜3でお願いします。",
+   "zh": "做男女同款，纽扣按男款方向，尺码 1 到 3。"
+  },
+  "related": [
+   "minimal",
+   "city-boy",
+   "normcore"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian person in their mid 20s with short hair wearing an oversized paper white cotton oxford long shirt, stone grey dropped-shoulder blazer and wide black trousers, plain pale grey backdrop",
+   "Street snap of two adult Japanese friends in their 20s, a man and a woman, wearing matching ice blue heavy cotton sweatshirts and wide stone grey trousers, walking on a sunny city sidewalk",
+   "Half-body portrait of an adult East Asian woman in her late 20s with cropped hair in a grey knit vest over a crisp oversized white shirt with sleeves rolled, calm neutral studio light",
+   "Flat lay on a light grey surface of an oversized white oxford shirt, a stone grey blazer, wide black trousers and an ice blue sweatshirt arranged neatly, even soft light"
+  ]
+ },
+ {
+  "id": "resort",
+  "kind": "common",
+  "name": {
+   "zh": "度假风",
+   "en": "Resort",
+   "ja": "リゾート"
+  },
+  "kana": "りぞーと",
+  "aka": {
+   "zh": "度假风、海岛风、假日穿搭",
+   "en": "Resortwear, vacation style, holiday look",
+   "ja": "リゾートコーデ、バカンス服、旅行服"
+  },
+  "one": {
+   "zh": "轻薄透气、颜色明亮、印花大方，为海边和度假地设计。",
+   "en": "Light, airy, bright and boldly printed—made for beaches and getaways.",
+   "ja": "軽く涼しく、明るい色と大胆な柄の、海辺と休暇のための服。"
+  },
+  "look": [
+   {
+    "zh": "大印花：棕榈叶、热带花、条纹",
+    "en": "Big prints: palms, tropical florals, stripes",
+    "ja": "ヤシ・トロピカル花・ストライプの大柄"
+   },
+   {
+    "zh": "吊带长裙、开领衬衫、阔腿短裤",
+    "en": "Slip maxis, camp shirts, wide shorts",
+    "ja": "キャミマキシ、開襟シャツ、ワイドショーツ"
+   },
+   {
+    "zh": "白色、海蓝、珊瑚、日落黄",
+    "en": "White, ocean blue, coral, sunset yellow",
+    "ja": "白・オーシャンブルー・コーラル・サンセットイエロー"
+   }
+  ],
+  "items": [
+   {
+    "zh": "吊带印花长裙",
+    "en": "Printed slip maxi dress",
+    "ja": "プリントキャミマキシ"
+   },
+   {
+    "zh": "开领度假衬衫",
+    "en": "Camp-collar shirt",
+    "ja": "開襟シャツ"
+   },
+   {
+    "zh": "亚麻阔腿短裤",
+    "en": "Linen wide shorts",
+    "ja": "リネンワイドショーツ"
+   },
+   {
+    "zh": "罩衫式防晒开衫",
+    "en": "Sheer cover-up",
+    "ja": "シアーな羽織り"
+   },
+   {
+    "zh": "绑带裹身裙",
+    "en": "Tie wrap skirt",
+    "ja": "ラップスカート"
+   }
+  ],
+  "fabrics": [
+   "linen",
+   "viscose-rayon",
+   "cupro",
+   "chiffon",
+   "lyocell-tencel"
+  ],
+  "fabric_note": {
+   "zh": "人棉/铜氨 90–120g/㎡ 凉滑透气；数码印花单花回 ≥60cm 才显大气；亚麻短裤做柔软整理。",
+   "en": "90–120 gsm rayon or cupro for cool drape; digital prints with ≥60 cm repeat; softened linen shorts.",
+   "ja": "レーヨン・キュプラ90〜120g/㎡で涼感。デジタルプリントはリピート60cm以上。リネンは柔軟加工。"
+  },
+  "colors": [
+   {
+    "hex": "#ffffff",
+    "name": {
+     "zh": "纯白",
+     "en": "Pure white",
+     "ja": "ピュアホワイト"
+    }
+   },
+   {
+    "hex": "#2f7fb5",
+    "name": {
+     "zh": "海蓝",
+     "en": "Ocean blue",
+     "ja": "オーシャンブルー"
+    }
+   },
+   {
+    "hex": "#f08a6c",
+    "name": {
+     "zh": "珊瑚",
+     "en": "Coral",
+     "ja": "コーラル"
+    }
+   },
+   {
+    "hex": "#f4c04e",
+    "name": {
+     "zh": "日落黄",
+     "en": "Sunset yellow",
+     "ja": "サンセットイエロー"
+    }
+   },
+   {
+    "hex": "#3e7d5a",
+    "name": {
+     "zh": "棕榈绿",
+     "en": "Palm green",
+     "ja": "パームグリーン"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "宽松飘逸，长裙及踝、衬衫箱型、短裤宽脚，露肩露背适度。",
+   "en": "Loose and flowing: ankle maxis, boxy shirts, wide shorts, some shoulder or back.",
+   "ja": "ゆったり揺れる。足首丈マキシ、ボクシーシャツ、ワイドショーツ、肩や背中見せ。"
+  },
+  "audience": {
+   "zh": "25–50 岁男女，海岛旅行、夏季度假；百货夏季特设区、旅行网店、度假区商店。",
+   "en": "Men and women 25–50 for island trips; department-store summer pop-ups, travel e-shops, resort stores.",
+   "ja": "25〜50歳の男女の南国旅行。百貨店の夏催事、旅行通販、リゾート内ショップ。"
+  },
+  "persona": {
+   "zh": "每年带家人去南方海岛、发酒店和海边穿搭的 38 岁上班族妈妈。",
+   "en": "A 38-year-old working mom who takes family island trips and posts hotel and beach outfits.",
+   "ja": "毎年家族で南の島へ行き、ホテルと海辺の服を発信する38歳ワーママ。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "长裙约 ¥8,000–20,000，衬衫约 ¥6,000–14,000（估算）",
+    "en": "Maxis ≈ ¥8,000–20,000, shirts ≈ ¥6,000–14,000 (est.)",
+    "ja": "マキシ約8,000〜20,000円、シャツ約6,000〜14,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "印花连衣裙、开领衬衫、短裤；单款 500–2,000 件，3–6 月集中交货，旺季前追单多。",
+   "en": "Printed dresses, camp shirts, shorts; 500–2,000 pcs, delivery concentrated Mar–Jun, reorders before peak.",
+   "ja": "プリントワンピ、開襟シャツ、ショーツ。1型500〜2,000枚、3〜6月集中納品、繁忙前の追加多い。"
+  },
+  "factory": {
+   "zh": "大花型要定位裁（前中花对称），用料多约 15%；人棉滑、易歪斜，缝纫用细针 9–11 号。",
+   "en": "Big prints need placement cutting (centered motif, ≈15% more fabric); slippery rayon—use size 9–11 needles.",
+   "ja": "大柄は柄合わせ裁断（前中心対称、用尺約15%増）。レーヨンは滑るので9〜11番針で。"
+  },
+  "season": [
+   "ss"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 2,
+   "bold": 4,
+   "loose": 4,
+   "func": 2
+  },
+  "talk": {
+   "scene": {
+    "zh": "商社确认花位",
+    "en": "Trading company checking motif placement",
+    "ja": "商社が柄位置を確認"
+   },
+   "who": "buyer",
+   "en": "Center the big palm motif on the front of each dress.",
+   "ja": "大きなヤシ柄がワンピースの前中心に来るようにしてください。",
+   "zh": "大棕榈花要放在每件裙子的前中。"
+  },
+  "related": [
+   "boho",
+   "french-chic",
+   "natural-kei"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her early 30s wearing a flowing ocean blue and white palm print rayon slip maxi dress, woven sandals, plain warm sand backdrop",
+   "Lifestyle full-body shot of an adult Japanese man in his 30s on a sunny beach boardwalk, coral tropical floral camp-collar shirt, white linen wide shorts, straw hat, turquoise sea behind",
+   "Half-body portrait of an adult East Asian woman in her late 20s in a sheer white chiffon cover-up over a sunset yellow wrap top, wind in her hair, hotel terrace with palms",
+   "Flat lay on white sand of a palm print slip maxi dress, a coral camp-collar shirt, white linen shorts, straw hat and sunglasses, bright summer sunlight"
+  ]
+ },
+ {
+  "id": "grunge",
+  "kind": "common",
+  "name": {
+   "zh": "垃圾摇滚风",
+   "en": "Grunge",
+   "ja": "グランジ"
+  },
+  "kana": "ぐらんじ",
+  "aka": {
+   "zh": "颓废风、grunge、乐队风",
+   "en": "Grunge revival, band-kid style",
+   "ja": "グランジ系、ロック古着、ダメージ系"
+  },
+  "one": {
+   "zh": "法兰绒格子衬衫、破洞、褪色乐队 T，故意不修边幅的颓废感。",
+   "en": "Flannel checks, rips and faded band-style tees—deliberately undone and moody.",
+   "ja": "ネルシャツ・ダメージ・色褪せたバンド風T、わざと崩したけだるさ。"
+  },
+  "look": [
+   {
+    "zh": "格子法兰绒衬衫敞开或系腰",
+    "en": "Plaid flannel worn open or tied at waist",
+    "ja": "チェックのネルシャツを羽織るか腰巻き"
+   },
+   {
+    "zh": "破洞、毛边、脱线的做旧",
+    "en": "Rips, raw edges, laddered knits",
+    "ja": "ダメージ・切りっぱなし・ほつれ"
+   },
+   {
+    "zh": "黑、深红、墨绿，整体脏旧色",
+    "en": "Black, oxblood, dark green; grimy tones",
+    "ja": "黒・オックスブラッド・深緑のくすみ"
+   }
+  ],
+  "items": [
+   {
+    "zh": "格子法兰绒衬衫",
+    "en": "Plaid flannel shirt",
+    "ja": "チェックネルシャツ"
+   },
+   {
+    "zh": "褪色印花 T 恤",
+    "en": "Faded graphic tee",
+    "ja": "フェードプリントT"
+   },
+   {
+    "zh": "破洞牛仔裤",
+    "en": "Ripped jeans",
+    "ja": "ダメージデニム"
+   },
+   {
+    "zh": "松垮破洞毛衣",
+    "en": "Loose laddered sweater",
+    "ja": "ほつれ加工ルーズニット"
+   },
+   {
+    "zh": "吊带碎花裙叠 T",
+    "en": "Slip dress over a tee",
+    "ja": "キャミワンピ×Tシャツ"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "twill",
+   "denim",
+   "single-jersey",
+   "acrylic"
+  ],
+  "fabric_note": {
+   "zh": "法兰绒用色织格子 170–200g/㎡ 双面拉毛；破洞用激光+手工，开洞后要锁边防继续散；毛衣 5–7 针做脱线效果。",
+   "en": "170–200 gsm yarn-dyed plaid flannel, brushed both sides; laser plus hand rips with bar-tacked edges; 5–7 gauge laddered knits.",
+   "ja": "先染めチェック170〜200g/㎡両面起毛。ダメージはレーザー＋手作業で端止め。ニットは5〜7Gでラダー加工。"
+  },
+  "colors": [
+   {
+    "hex": "#1a1a1a",
+    "name": {
+     "zh": "旧黑",
+     "en": "Washed black",
+     "ja": "ウォッシュブラック"
+    }
+   },
+   {
+    "hex": "#5e1d1d",
+    "name": {
+     "zh": "牛血红",
+     "en": "Oxblood",
+     "ja": "オックスブラッド"
+    }
+   },
+   {
+    "hex": "#3a4a3a",
+    "name": {
+     "zh": "墨绿",
+     "en": "Dark green",
+     "ja": "ダークグリーン"
+    }
+   },
+   {
+    "hex": "#6f7b8c",
+    "name": {
+     "zh": "旧牛仔蓝",
+     "en": "Worn denim",
+     "ja": "ユーズドブルー"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上衣大、松、长（盖臀），下装直筒或紧身，整体垮。",
+   "en": "Big, slouchy, hip-length tops over straight or skinny bottoms; slumped overall.",
+   "ja": "大きく長いだらっとしたトップスにストレートかスキニー。"
+  },
+  "audience": {
+   "zh": "18–30 岁男女，玩音乐、看演出；古着店、潮流店、网店。",
+   "en": "Ages 18–30 into music and live shows; vintage, street shops, online.",
+   "ja": "18〜30歳の音楽好き・ライブ通い。古着屋、ストリート系、通販。"
+  },
+  "persona": {
+   "zh": "在小 livehouse 打鼓、白天在唱片店打工的 23 岁乐手。",
+   "en": "A 23-year-old drummer in small live houses who works days at a record store.",
+   "ja": "小さなライブハウスで叩き、昼はレコード屋で働く23歳のドラマー。"
+  },
+  "price": {
+   "band": 2,
+   "jp": {
+    "zh": "法兰绒衬衫约 ¥5,000–12,000，破洞牛仔约 ¥8,000–16,000（估算）",
+    "en": "Flannels ≈ ¥5,000–12,000, ripped jeans ≈ ¥8,000–16,000 (est.)",
+    "ja": "ネルシャツ約5,000〜12,000円、ダメージデニム約8,000〜16,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "法兰绒衬衫、做旧 T、破洞牛仔、毛衣；单款 300–1,500 件，后整理占成本大头。",
+   "en": "Flannels, washed tees, ripped denim, knits; 300–1,500 pcs; finishing is the main cost.",
+   "ja": "ネルシャツ、加工T、ダメージデニム、ニット。1型300〜1,500枚、後加工がコストの大半。"
+  },
+  "factory": {
+   "zh": "格子衬衫要对格（门襟、口袋、领）；破洞位置用模板定位，每件偏差 ≤1cm，开洞后过洗水再检针。",
+   "en": "Match checks at placket, pocket, collar; place rips with templates (±1 cm), wash, then metal-detect.",
+   "ja": "前立て・ポケット・衿でチェック合わせ。ダメージ位置は型紙で±1cm、洗い後に検針。"
+  },
+  "season": [
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 1,
+   "bold": 3,
+   "loose": 4,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "设计室要更旧",
+    "en": "Design studio wants it rougher",
+    "ja": "デザイン室がもっと古くしたい"
+   },
+   "who": "buyer",
+   "en": "Make the rips rougher, but the knee hole must stay under 5 cm.",
+   "ja": "ダメージはもっと荒く、ただし膝の穴は5cm以内に。",
+   "zh": "破洞再糙一点，但膝盖的洞不要超过 5cm。"
+  },
+  "related": [
+   "furugi-mix",
+   "streetwear",
+   "y2k"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian man in his late 20s in an open oxblood and black plaid flannel shirt over a faded washed black graphic tee, ripped light blue straight jeans and worn black boots, plain grey backdrop",
+   "Street snap of an adult Japanese woman in her late 20s outside a small music venue at dusk, dark green slip dress layered over a white tee, oversized plaid flannel tied at the waist, chunky boots",
+   "Half-body portrait of an adult East Asian man in his mid 20s in a loose laddered dark green acrylic sweater with frayed cuffs, messy hair, holding drumsticks in a dim rehearsal room",
+   "Flat lay on a scuffed wooden floor of a red and black plaid flannel shirt, ripped stone-washed jeans, a faded black graphic tee and a laddered knit sweater, moody low light"
+  ]
+ },
+ {
+  "id": "new-chinese",
+  "kind": "common",
+  "name": {
+   "zh": "新中式",
+   "en": "Neo-Chinese style",
+   "ja": "新中華スタイル"
+  },
+  "kana": "しんちゅうかすたいる",
+  "aka": {
+   "zh": "新中式、国风日常、改良中式",
+   "en": "Modern Chinese style, neo-traditional",
+   "ja": "モダンチャイナ、チャイナ風、中華モダン"
+  },
+  "one": {
+   "zh": "盘扣、立领、斜襟这些中式细节，用现代版型和面料做成日常衣。",
+   "en": "Frog buttons, mandarin collars and side closures rebuilt into modern everyday cuts.",
+   "ja": "チャイナボタン・スタンドカラー・斜め打ち合わせを現代的な日常服に。"
+  },
+  "look": [
+   {
+    "zh": "立领 + 盘扣 + 斜襟",
+    "en": "Mandarin collar, frog buttons, side closure",
+    "ja": "スタンドカラー、チャイナボタン、斜め前"
+   },
+   {
+    "zh": "暗纹提花、真丝或香云纱质感",
+    "en": "Tonal jacquards and silky textures",
+    "ja": "地紋ジャカードやシルク調の質感"
+   },
+   {
+    "zh": "墨黑、月白、黛青、胭脂红",
+    "en": "Ink black, moon white, indigo-teal, rouge red",
+    "ja": "墨黒・月白・青緑・臙脂"
+   }
+  ],
+  "items": [
+   {
+    "zh": "盘扣立领衬衫",
+    "en": "Frog-button mandarin shirt",
+    "ja": "チャイナボタンのスタンドカラーシャツ"
+   },
+   {
+    "zh": "改良旗袍连衣裙",
+    "en": "Modern qipao-style dress",
+    "ja": "モダンチャイナドレス"
+   },
+   {
+    "zh": "马面裙",
+    "en": "Pleated horse-face skirt",
+    "ja": "馬面スカート"
+   },
+   {
+    "zh": "斜襟夹棉短外套",
+    "en": "Quilted side-closure jacket",
+    "ja": "斜め前の中綿ジャケット"
+   },
+   {
+    "zh": "宽松阔腿裤",
+    "en": "Wide flowing pants",
+    "ja": "ワイドパンツ"
+   }
+  ],
+  "fabrics": [
+   "mulberry-silk",
+   "jacquard-woven",
+   "acetate",
+   "linen",
+   "satin"
+  ],
+  "fabric_note": {
+   "zh": "真丝 16–22 姆米或醋酸仿真丝；提花选同色暗纹；马面裙褶要定型（每片褶宽约 3cm），盘扣手工或外发。",
+   "en": "16–22 momme silk or acetate; tonal jacquards; heat-set ~3 cm pleats on horse-face skirts; frog buttons handmade or outsourced.",
+   "ja": "シルク16〜22匁またはアセテート。同色地紋ジャカード。馬面スカートは約3cmのプリーツをセット、チャイナボタンは手作りか外注。"
+  },
+  "colors": [
+   {
+    "hex": "#161616",
+    "name": {
+     "zh": "墨黑",
+     "en": "Ink black",
+     "ja": "墨黒"
+    }
+   },
+   {
+    "hex": "#eef0ea",
+    "name": {
+     "zh": "月白",
+     "en": "Moon white",
+     "ja": "月白"
+    }
+   },
+   {
+    "hex": "#2f5257",
+    "name": {
+     "zh": "黛青",
+     "en": "Deep teal",
+     "ja": "青緑"
+    }
+   },
+   {
+    "hex": "#a3323b",
+    "name": {
+     "zh": "胭脂红",
+     "en": "Rouge red",
+     "ja": "臙脂"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "上衣合体或微宽、立领 3–4cm，下装 A 字长裙或阔腿裤，线条修长。",
+   "en": "Fitted or slightly loose tops with 3–4 cm stand collar, A-line long skirts or wide pants.",
+   "ja": "3〜4cmのスタンドカラーで程よいフィット、Aラインロングかワイドで縦長に。"
+  },
+  "audience": {
+   "zh": "25–45 岁女性为主，聚会、茶会、拍照、节日；网店、设计师店、在日华人和喜欢东方风的日本客人。",
+   "en": "Mainly women 25–45 for gatherings, tea events, festivals; online, designer stores, Asian-aesthetic fans.",
+   "ja": "主に25〜45歳女性の会食・茶会・行事。通販、デザイナーズ、オリエンタル好き。"
+  },
+  "persona": {
+   "zh": "学茶道和书法、周末开小茶会的 32 岁上班族。",
+   "en": "A 32-year-old office worker studying tea and calligraphy who hosts weekend tea gatherings.",
+   "ja": "茶道と書道を習い週末に小さな茶会を開く32歳会社員。"
+  },
+  "price": {
+   "band": 3,
+   "jp": {
+    "zh": "衬衫约 ¥10,000–25,000，连衣裙约 ¥18,000–45,000（估算）",
+    "en": "Shirts ≈ ¥10,000–25,000, dresses ≈ ¥18,000–45,000 (est.)",
+    "ja": "シャツ約10,000〜25,000円、ワンピース約18,000〜45,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "盘扣衬衫、改良连衣裙、马面裙、夹棉外套；单款 200–1,000 件，细节工多、单价中高。",
+   "en": "Frog-button shirts, modern dresses, pleated skirts, quilted jackets; 200–1,000 pcs, detail-heavy, mid-high price.",
+   "ja": "チャイナボタンシャツ、ドレス、馬面スカート、中綿ジャケット。1型200〜1,000枚、手間多く単価中高。"
+  },
+  "factory": {
+   "zh": "盘扣每粒手工约 3–5 分钟，要提前备料；真丝要专门的平车和压脚，车速放慢，防抽丝和针孔。",
+   "en": "Each frog button takes 3–5 min by hand—stock early; silk needs dedicated machines and feet, slower speeds, to avoid snags and needle holes.",
+   "ja": "チャイナボタンは1個3〜5分の手仕事で先行準備。シルクは専用ミシンと押さえ、低速で糸引け・針穴を防ぐ。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "women",
+  "axes": {
+   "formal": 4,
+   "bold": 3,
+   "loose": 2,
+   "func": 1
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂说明盘扣交期",
+    "en": "Factory explaining frog-button lead time",
+    "ja": "工場がチャイナボタンの納期を説明"
+   },
+   "who": "factory",
+   "en": "Handmade frog buttons need an extra ten days for 1,000 pieces.",
+   "ja": "手作りのチャイナボタンは1,000枚分で10日ほど余分にかかります。",
+   "zh": "手工盘扣，1,000 件要多 10 天左右。"
+  },
+  "related": [
+   "old-money",
+   "quiet-luxury",
+   "minimal"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult East Asian woman in her early 30s wearing a moon white silk mandarin collar shirt with frog buttons and a deep teal pleated jacquard horse-face skirt, plain warm grey backdrop",
+   "Lifestyle full-body shot of an adult East Asian woman in her late 20s in a modern ink black satin qipao-style midi dress with side slit, walking through a traditional garden with stone paths and bamboo",
+   "Half-body portrait of an adult East Asian man in his 30s in a quilted ink black side-closure jacket with fabric knot buttons over a moon white stand collar shirt, calm tea room light",
+   "Moon white silk frog-button shirt and a rouge red tonal jacquard skirt hanging on a dark wooden hanger against a pale plaster wall, soft diffused light"
+  ]
+ },
+ {
+  "id": "one-mile-wear",
+  "kind": "common",
+  "name": {
+   "zh": "近所穿（一英里服）",
+   "en": "One-mile wear",
+   "ja": "ワンマイルウェア"
+  },
+  "kana": "わんまいるうぇあ",
+  "aka": {
+   "zh": "家居外出两用、睡衣能出门、宅外穿",
+   "en": "Lounge-to-errand wear, homewear you can step out in",
+   "ja": "ワンマイル、ルームウェア兼用、近所着"
+  },
+  "one": {
+   "zh": "在家穿得舒服、出门买菜接娃也不丢人的家居外出两用衣。",
+   "en": "Comfy enough for home, neat enough for the store or school run.",
+   "ja": "家でラク、コンビニや送迎にもそのまま出られる兼用服。"
+  },
+  "look": [
+   {
+    "zh": "成套针织/卫衣套装",
+    "en": "Matching knit or sweat sets",
+    "ja": "ニットやスウェットのセットアップ"
+   },
+   {
+    "zh": "松紧腰、无钢圈、无硬扣",
+    "en": "Elastic waists, soft closures",
+    "ja": "ウエストゴム、硬いパーツなし"
+   },
+   {
+    "zh": "柔和色：灰、燕麦、浅灰蓝",
+    "en": "Soft tones: grey, oatmeal, pale blue-grey",
+    "ja": "グレー・オートミール・淡いブルーグレー"
+   }
+  ],
+  "items": [
+   {
+    "zh": "毛圈卫衣套装",
+    "en": "Terry sweat set",
+    "ja": "裏毛セットアップ"
+   },
+   {
+    "zh": "针织阔腿裤",
+    "en": "Knit wide pants",
+    "ja": "ニットワイドパンツ"
+   },
+   {
+    "zh": "长款罗纹连衣裙",
+    "en": "Long rib dress",
+    "ja": "リブロングワンピース"
+   },
+   {
+    "zh": "摇粒绒开衫",
+    "en": "Fleece cardigan",
+    "ja": "フリースカーディガン"
+   },
+   {
+    "zh": "宽松长袖 T",
+    "en": "Relaxed long-sleeve tee",
+    "ja": "ゆるロンT"
+   }
+  ],
+  "fabrics": [
+   "french-terry",
+   "rib",
+   "modal",
+   "fleece",
+   "cotton"
+  ],
+  "fabric_note": {
+   "zh": "卫衣 280–330g/㎡ 毛圈，内里柔软；罗纹用莫代尔混纺更垂；全部可机洗、缩率 ≤5%、起球 ≥3.5 级。",
+   "en": "280–330 gsm soft French terry; modal-blend rib for drape; machine-washable, shrink ≤5%, pilling ≥3.5.",
+   "ja": "裏毛280〜330g/㎡、リブはモダール混で落ち感。全品家庭洗濯可・縮率5%以内・抗ピル3.5級以上。"
+  },
+  "colors": [
+   {
+    "hex": "#b9b6b0",
+    "name": {
+     "zh": "麻灰",
+     "en": "Heather grey",
+     "ja": "杢グレー"
+    }
+   },
+   {
+    "hex": "#e0d6c5",
+    "name": {
+     "zh": "燕麦",
+     "en": "Oatmeal",
+     "ja": "オートミール"
+    }
+   },
+   {
+    "hex": "#a9b5c2",
+    "name": {
+     "zh": "雾蓝",
+     "en": "Misty blue",
+     "ja": "ミストブルー"
+    }
+   },
+   {
+    "hex": "#4d4945",
+    "name": {
+     "zh": "炭灰",
+     "en": "Charcoal",
+     "ja": "チャコール"
+    }
+   }
+  ],
+  "silhouette": {
+   "zh": "宽松不贴身，落肩，裤子松紧腰直筒或阔腿，长度九分到全长。",
+   "en": "Relaxed, dropped shoulders, elastic-waist straight or wide pants, ankle to full length.",
+   "ja": "体に沿わないゆとり、ドロップショルダー、ウエストゴムのストレート〜ワイド。"
+  },
+  "audience": {
+   "zh": "25–50 岁男女，居家办公、带娃、周末近所；网店、快时尚、超市服装区。",
+   "en": "Ages 25–50, remote work, parenting, weekend errands; online, fast fashion, supermarket apparel.",
+   "ja": "25〜50歳の在宅勤務・子育て・休日の近所。通販、ファスト、量販店の衣料売場。"
+  },
+  "persona": {
+   "zh": "居家办公、早上送娃再去咖啡店开会的 36 岁妈妈。",
+   "en": "A 36-year-old remote-working mom who does the school drop-off then a café call.",
+   "ja": "在宅勤務で、朝の送迎ついでにカフェで打ち合わせする36歳ママ。"
+  },
+  "price": {
+   "band": 1,
+   "jp": {
+    "zh": "单件约 ¥2,500–6,000，套装约 ¥5,000–12,000（估算）",
+    "en": "Pieces ≈ ¥2,500–6,000, sets ≈ ¥5,000–12,000 (est.)",
+    "ja": "単品約2,500〜6,000円、セット約5,000〜12,000円（推定）"
+   }
+  },
+  "orders": {
+   "zh": "针织套装、卫衣、罗纹裙；单款 2,000–10,000 件，量大价低，翻单稳定。",
+   "en": "Knit sets, sweats, rib dresses; 2,000–10,000 pcs, high volume, low price, steady reorders.",
+   "ja": "ニットセット、スウェット、リブワンピ。1型2,000〜10,000枚、大量・低単価・リピート安定。"
+  },
+  "factory": {
+   "zh": "成本卡得紧，要控面料损耗 ≤8%；上下装要同缸染色防色差，水洗测试 5 次后尺寸和起球要达标。",
+   "en": "Tight costing—fabric waste ≤8%; dye tops and bottoms in the same lot; pass size and pilling after 5 home washes.",
+   "ja": "コスト厳しく生地ロス8%以内。上下は同ロット染めで色差防止、家庭洗濯5回後の寸法・ピリング基準をクリア。"
+  },
+  "season": [
+   "ss",
+   "aw"
+  ],
+  "gender": "unisex",
+  "axes": {
+   "formal": 1,
+   "bold": 1,
+   "loose": 4,
+   "func": 3
+  },
+  "talk": {
+   "scene": {
+    "zh": "量贩店买手谈成套色差",
+    "en": "Mass retailer buyer on set color match",
+    "ja": "量販バイヤーがセットの色合わせを指摘"
+   },
+   "who": "buyer",
+   "en": "Tops and bottoms are sold as a set, so the colors must match.",
+   "ja": "上下セット販売なので、色を必ず合わせてください。",
+   "zh": "上下是成套卖的，颜色一定要一致。"
+  },
+  "related": [
+   "athleisure",
+   "natural-kei",
+   "normcore"
+  ],
+  "prompts": [
+   "Full-body studio lookbook of an adult Japanese woman in her mid 30s in a matching oatmeal French terry sweatshirt and wide elastic-waist sweatpants set, white sneakers, plain soft beige backdrop",
+   "Street snap of an adult East Asian man in his 30s walking to a neighborhood convenience store in the morning, heather grey relaxed long-sleeve tee, charcoal knit wide pants, slip-on shoes, tote bag",
+   "Half-body portrait of an adult Japanese woman in her late 30s in a misty blue long rib modal dress with a cream fleece cardigan, holding a coffee cup by a bright window at home",
+   "Flat lay on a light wooden floor of a folded oatmeal terry sweat set, a heather grey long-sleeve tee, a misty blue rib dress and a cream fleece cardigan, soft morning light"
+  ]
+ }
+]
