@@ -1,0 +1,963 @@
+[
+ {
+  "id": "jp-ss27-mint-aqua",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "薄荷绿·水蓝绿",
+   "en": "Mint & Aqua Green",
+   "ja": "ミント・アクアグリーン"
+  },
+  "kana": "みんと・あくあぐりーん",
+  "one": {
+   "zh": "带凉感的浅蓝绿，上下同色系穿，夏天看着降温",
+   "en": "Cool pale blue-green, often worn head-to-toe in one tone",
+   "ja": "涼しげな青緑系。上下同系色でまとめて夏に清涼感"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒27春夏男装色彩篇点名薄荷绿；2027年度色又是蓝绿，双重推高",
+   "en": "Japanese SS27 menswear color report names mint; 2027 Color of the Year is also aqua",
+   "ja": "27SSメンズ色特集でミントを提案。2027年の年間カラーもアクア系で追い風"
+  },
+  "strength": 2,
+  "hex": [
+   "#a8dcc8",
+   "#5cc4bd"
+  ],
+  "fabrics": [
+   "cotton",
+   "linen",
+   "single-jersey"
+  ],
+  "styles": [
+   "our-tsuyu-breeze"
+  ],
+  "orders": {
+   "zh": "夏季T恤、开襟衬衫、针织开衫的彩色款；一款3–5色里加1色薄荷，每色300–500件，零售¥2,990–5,990",
+   "en": "Mint as 1 of 3–5 colorways for tees, camp shirts, cardigans; 300–500 pcs per color",
+   "ja": "Tシャツ・開襟シャツ・カーデの1色追加。各色300〜500枚、上代2,990〜5,990円"
+  },
+  "factory": {
+   "zh": "提前打3个浅蓝绿色卡给客户挑；浅色易色差，批间ΔE≤1.0，耐光4级；纱染交期多留7天",
+   "en": "Prepare 3 lab dips; pale tones show shade variance, keep ΔE≤1.0 and light fastness grade 4",
+   "ja": "3色のラボディップを準備。淡色は色ブレしやすくΔE1.0以内・耐光4級。糸染めは7日余裕"
+  },
+  "risk": {
+   "zh": "浅色易显汗渍和发黄；到6月动销不好就别追加，回落到白/米",
+   "en": "Pale tones show sweat and yellowing; if June sell-through is weak, stop reorders",
+   "ja": "汗ジミ・黄変が目立つ。6月の消化が鈍ければ追加せず白・生成りへ戻す"
+  },
+  "talk": {
+   "scene": {
+    "zh": "日本客户定27春夏颜色",
+    "en": "Japanese buyer picking SS27 colors",
+    "ja": "SS27の色決め"
+   },
+   "who": "buyer",
+   "en": "Add one mint colorway, but keep it soft, not too blue.",
+   "ja": "ミントを1色追加で。青っぽくなりすぎない、やさしいトーンでお願いします。",
+   "zh": "加一个薄荷色，但要柔和一点，别太偏蓝。"
+  },
+  "gtrends": "ミントグリーン コーデ",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "2027年春夏メンズトレンド　カラー／マテリアル編──デザートカラーとクラフトマンシップ",
+    "url": "https://www.fashionsnap.com/article/menstrend-27ss-color/",
+    "date": "",
+    "note": {
+     "zh": "27春夏男装：薄荷绿作为清凉色被提出，上下同色系搭配",
+     "en": "SS27 menswear: mint proposed as a cooling color, tonal head-to-toe",
+     "ja": "27SSメンズ：清涼感のある色としてミントグリーン、同系色上下"
+    }
+   },
+   {
+    "type": "official",
+    "title": "What is Pantone's Color of the Year 2027? Meet Aqua Splash",
+    "url": "https://fashionunited.com/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120176035",
+    "date": "2026-12-01",
+    "note": {
+     "zh": "2027年度色为蓝绿色Aqua Splash（14-4812），12月1日发布；全球性，非日本专属",
+     "en": "2027 Color of the Year Aqua Splash 14-4812, announced Dec 1; global",
+     "ja": "2027年の年間カラーは青緑のアクアスプラッシュ（世界共通）"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-desert-neutrals",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "沙漠色·米白棕",
+   "en": "Desert Neutrals",
+   "ja": "デザートカラー"
+  },
+  "kana": "でざーとからー",
+  "one": {
+   "zh": "棕、沙米、米白这类自然色当底色，继续是主力",
+   "en": "Brown, sand beige and off-white stay the base palette",
+   "ja": "ブラウン・サンドベージュ・オフホワイトの自然色がベース"
+  },
+  "dir": "flat",
+  "dir_note": {
+   "zh": "日媒称沙漠色是本季的轴；女装也说中性色、浅色为主——稳定大盘",
+   "en": "Japanese reports call desert colors the season's axis; neutrals stay central",
+   "ja": "デザートカラーが今季の軸、ニュートラル中心という報道で安定"
+  },
+  "strength": 3,
+  "hex": [
+   "#8b6a4c",
+   "#d6c3a3",
+   "#f1ece2"
+  ],
+  "fabrics": [
+   "linen",
+   "cotton",
+   "twill"
+  ],
+  "styles": [
+   "natural-kei",
+   "minimal"
+  ],
+  "orders": {
+   "zh": "基本款大货：亚麻混纺衬衫、斜纹裤、针织套装；单色1,000件以上翻单，零售¥3,990–9,900",
+   "en": "Core bulk: linen-blend shirts, twill pants, knit sets; 1,000+ pcs per color, repeat orders",
+   "ja": "定番量産：麻混シャツ・チノ・ニットセットアップ。1色1,000枚以上の追加型"
+  },
+  "factory": {
+   "zh": "坯布可提前备：米白/沙米两色先染30%量；亚麻混纺缩率控制在3%内，洗后测尺",
+   "en": "Pre-dye 30% greige in off-white/sand; keep linen-blend shrinkage under 3%",
+   "ja": "生成り・サンドを3割先行染め。麻混の縮率3%以内、洗い後寸法チェック"
+  },
+  "risk": {
+   "zh": "太基础容易被比价；靠质感（麻感、水洗）拉开，别只拼价格",
+   "en": "Too basic invites price fights; differentiate with linen hand and washing",
+   "ja": "定番すぎて価格勝負に。麻の風合いや製品洗いで差をつける"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户下翻单",
+    "en": "Buyer placing a repeat",
+    "ja": "追加発注時"
+   },
+   "who": "buyer",
+   "en": "Same beige as last season, please. Keep the shade exactly consistent.",
+   "ja": "前シーズンと同じベージュで。色ブレだけは絶対に出さないでください。",
+   "zh": "跟上季一样的米色，色差绝对不能有。"
+  },
+  "gtrends": "ベージュ コーデ",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "2027年春夏メンズトレンド　カラー／マテリアル編──デザートカラーとクラフトマンシップ",
+    "url": "https://www.fashionsnap.com/article/menstrend-27ss-color/",
+    "date": "",
+    "note": {
+     "zh": "棕、沙米、米白的沙漠色被分析为本季主轴",
+     "en": "Brown, sand beige, off-white called the season's axis",
+     "ja": "ブラウン・サンドベージュ・オフホワイトが今季の軸"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-burgundy-fade",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "酒红退潮",
+   "en": "Burgundy Fading",
+   "ja": "バーガンディ減速"
+  },
+  "kana": "ばーがんでぃげんそく",
+  "one": {
+   "zh": "前两季大热的深酒红，红色系转向更鲜亮的正红",
+   "en": "Deep burgundy of recent seasons gives way to brighter reds",
+   "ja": "ここ数季のバーガンディから、より鮮やかな赤へ移行"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "日媒：红色比上季的酒红更鲜艳——酒红本身在让位",
+   "en": "Japanese report: reds are brighter than last season's burgundy",
+   "ja": "前シーズンのバーガンディより鮮やかさが増したと報道"
+  },
+  "strength": 2,
+  "hex": [
+   "#6b1f2e",
+   "#c8202f"
+  ],
+  "fabrics": [
+   "wool",
+   "polyester",
+   "acrylic"
+  ],
+  "styles": [
+   "dark-academia"
+  ],
+  "orders": {
+   "zh": "别再给酒红备大货；红色改做小件点缀：针织帽、领带、T恤印花，每色200–300件试水",
+   "en": "Stop bulk burgundy; use red in small items—caps, ties, prints—200–300 pcs",
+   "ja": "バーガンディの量産は控え、赤は小物・プリントで200〜300枚から"
+  },
+  "factory": {
+   "zh": "库存酒红纱线/面料尽快消化（做AW26翻单或内搭）；正红要测耐摩擦，湿擦≥3级",
+   "en": "Clear burgundy yarn stock; bright red needs wet rub fastness ≥ grade 3",
+   "ja": "バーガンディ在庫は早めに消化。赤は湿摩擦3級以上を確認"
+  },
+  "risk": {
+   "zh": "秋冬酒红仍有基本需求，别一刀切；SS27春夏不要新开酒红色",
+   "en": "Burgundy still sells in AW basics; just don't open new SS27 burgundy",
+   "ja": "秋冬定番では残る。SS27で新規に色起こししないこと"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂跟客户确认色组",
+    "en": "Factory confirming color set",
+    "ja": "カラー展開の確認"
+   },
+   "who": "factory",
+   "en": "Burgundy is slowing. Shall we switch to a brighter red for SS27?",
+   "ja": "バーガンディは落ち着いてきたので、SS27は鮮やかな赤に切り替えますか？",
+   "zh": "酒红在降温了，27春夏要不要换成亮一点的红？"
+  },
+  "gtrends": "バーガンディ コーデ",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "2027年春夏メンズトレンド　カラー／マテリアル編──デザートカラーとクラフトマンシップ",
+    "url": "https://www.fashionsnap.com/article/menstrend-27ss-color/",
+    "date": "",
+    "note": {
+     "zh": "红×黑更鲜亮，比上季酒红色强；常用在领带、帽子等小件",
+     "en": "Red×black brighter than last season's burgundy, often in ties and caps",
+     "ja": "前季のバーガンディより鮮やかな赤。小物の差し色に"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-sheer-layering",
+  "season": "SS27",
+  "cat": "fabric",
+  "name": {
+   "zh": "透纱叠穿",
+   "en": "Sheer Layering",
+   "ja": "シアーレイヤード"
+  },
+  "kana": "しあーれいやーど",
+  "one": {
+   "zh": "欧根纱、雪纺、网纱故意叠在外面，透出里层，轻又立体",
+   "en": "Organza, chiffon and tulle layered on top to show what's underneath",
+   "ja": "オーガンジー・シフォン・チュールを重ねて透け感と立体感"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "两家日媒都点名：透薄素材叠穿、‘裹着空气的轻’是新潮流",
+   "en": "Both Japanese outlets cite sheer layering and 'airy lightness' as new",
+   "ja": "2媒体とも透け素材の重ね着・空気をまとう軽さを新潮流と報道"
+  },
+  "strength": 3,
+  "hex": [],
+  "fabrics": [
+   "chiffon",
+   "polyester",
+   "nylon",
+   "mesh"
+  ],
+  "styles": [
+   "balletcore"
+  ],
+  "orders": {
+   "zh": "透纱罩衫、叠层裙、针织+网纱拼接上衣；每款500–1,000件，零售¥4,990–12,900",
+   "en": "Sheer blouses, layered skirts, knit×tulle tops; 500–1,000 pcs per style",
+   "ja": "シアーブラウス・重ねスカート・ニット×チュール切替。1型500〜1,000枚"
+  },
+  "factory": {
+   "zh": "薄料要细针（9–11号）+ 来去缝/包边；滑移测试（缝口脱开≤6mm）；裁床加纸防滑",
+   "en": "Fine needles 9–11, French seams; seam slippage ≤6mm; paper-backed cutting",
+   "ja": "9〜11番針・袋縫い。縫い目滑脱6mm以内、裁断は紙敷きで"
+  },
+  "risk": {
+   "zh": "透度过高日本客户会退（需内衬）；勾纱、起皱投诉多——先做洗涤和勾丝测试",
+   "en": "Too sheer gets rejected without lining; test snagging and washing first",
+   "ja": "透けすぎは裏地必須。引っかけ・洗濯シワのクレームに注意"
+  },
+  "talk": {
+   "scene": {
+    "zh": "打样时客户看透度",
+    "en": "Buyer checking sheerness on sample",
+    "ja": "サンプルの透け確認"
+   },
+   "who": "buyer",
+   "en": "The sheerness is nice, but please add an inner layer to the body.",
+   "ja": "透け感はいいですね。ただ身頃にはインナーを付けてください。",
+   "zh": "透感不错，但大身要加内衬。"
+  },
+  "gtrends": "シアー トップス",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "華やかさを日常の装いに。2027年春夏ウィメンズのリアルトレンドは「軽やかさ」と「自分らしさ」がキーワード",
+    "url": "https://www.wwdjapan.com/articles/2574048",
+    "date": "2026-12-18",
+    "note": {
+     "zh": "透薄素材刻意叠穿出立体感，蕾丝、手工刺绣",
+     "en": "Sheer fabrics deliberately layered for depth; lace, craft embroidery",
+     "ja": "透ける素材をあえて重ねて立体感"
+    }
+   },
+   {
+    "type": "runway",
+    "title": "スカートが着こなしの主役に　2027年春夏ウィメンズトレンド【アイテム／スタイル編】",
+    "url": "https://www.fashionsnap.com/article/27ss-womens-trend-item-style/",
+    "date": "",
+    "note": {
+     "zh": "透薄素材叠穿、‘裹着空气的轻’是新潮流，点名欧根纱、薄纱、雪纺",
+     "en": "Sheer layering, 'wearing air'; organza, tulle, chiffon named",
+     "ja": "オーガンザ・チュール・シフォンの重ね、空気をまとう軽さ"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-crinkle-nylon",
+  "season": "SS27",
+  "cat": "fabric",
+  "name": {
+   "zh": "皱感尼龙",
+   "en": "Crinkle Nylon",
+   "ja": "シワ加工ナイロン"
+  },
+  "kana": "しわかこうないろん",
+  "one": {
+   "zh": "故意留皱、表面凹凸的薄尼龙，不怕皱、轻、快干",
+   "en": "Thin nylon with intentional wrinkles and texture—light, quick-dry",
+   "ja": "あえてシワ・凹凸を残した薄手ナイロン。軽くて速乾"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒27春夏女装点名尼龙的皱和凹凸质感；故意留皱是新潮流",
+   "en": "SS27 women's report names nylon's wrinkled, uneven texture",
+   "ja": "27SSウィメンズでナイロンのシワ・凹凸感を利かせた質感に言及"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "nylon",
+   "recycled-nylon",
+   "polyester"
+  ],
+  "styles": [
+   "our-wash-and-stand",
+   "our-one-bag-trip-setup"
+  ],
+  "orders": {
+   "zh": "皱感尼龙裙、宽松衬衫、轻外套、旅行套装；每款500–800件，零售¥5,990–14,900",
+   "en": "Crinkle skirts, shirts, light jackets, travel sets; 500–800 pcs",
+   "ja": "シワ加工スカート・シャツ・軽アウター・旅セットアップ。1型500〜800枚"
+  },
+  "factory": {
+   "zh": "找20–40D尼龙塔夫绸做压皱或热定型皱；洗3次后皱形保持度要拍照留样；缩率≤3%",
+   "en": "Source 20–40D nylon taffeta, set crinkle by heat; check after 3 washes",
+   "ja": "20〜40Dナイロンタフタをシワ加工。3回洗い後のシワ保持を記録、縮率3%以内"
+  },
+  "risk": {
+   "zh": "皱形不均会被当瑕疵退货；客户说‘看着像没熨’时就该收手",
+   "en": "Uneven crinkle gets rejected as defect; watch for 'looks unironed' feedback",
+   "ja": "シワムラは不良扱いに。『アイロン忘れに見える』声が出たら引き際"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户问面料",
+    "en": "Buyer asking about fabric",
+    "ja": "素材相談"
+   },
+   "who": "buyer",
+   "en": "Can the crinkle stay after home washing? We want it travel-friendly.",
+   "ja": "家庭洗濯してもシワ感は残りますか？旅行向けで打ち出したいので。",
+   "zh": "家洗后皱感还能保持吗？我们想主打旅行。"
+  },
+  "gtrends": "シワ加工 スカート",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "スカートが着こなしの主役に　2027年春夏ウィメンズトレンド【アイテム／スタイル編】",
+    "url": "https://www.fashionsnap.com/article/27ss-womens-trend-item-style/",
+    "date": "",
+    "note": {
+     "zh": "尼龙：利用皱和凹凸的质感；故意留皱的不规则肌理",
+     "en": "Nylon with wrinkles and unevenness used as texture",
+     "ja": "ナイロン：シワや凹凸を生かした質感"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-aw26-fleece-revival",
+  "season": "AW26",
+  "cat": "fabric",
+  "name": {
+   "zh": "摇粒绒回潮",
+   "en": "Fleece Revival",
+   "ja": "フリース再燃"
+  },
+  "kana": "ふりーすさいねん",
+  "one": {
+   "zh": "90年代末的平价摇粒绒又火了，能当外套也能当内搭",
+   "en": "Late-90s style fleece is back as outer or mid-layer",
+   "ja": "90年代後半のフリースが再ブーム。アウターにもインナーにも"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒年终盘点：平成复古、物价高、暖冬下摇粒绒卖得好",
+   "en": "Year-end review: Heisei revival, inflation, mild winter drive fleece sales",
+   "ja": "平成リバイバル・物価高・暖冬で売れ行き好調と年末総括"
+  },
+  "strength": 3,
+  "hex": [],
+  "fabrics": [
+   "fleece",
+   "recycled-polyester",
+   "polyester"
+  ],
+  "styles": [
+   "our-second-life-fleece",
+   "gorpcore"
+  ],
+  "orders": {
+   "zh": "立领拉链摇粒绒、半拉链套头、马甲；多色（一款10色以上）每色300件，零售¥1,990–5,990",
+   "en": "Zip fleeces, half-zips, vests in many colors; 300 pcs/color",
+   "ja": "ジップ・ハーフジップ・ベスト。多色展開各色300枚、上代1,990〜5,990円"
+  },
+  "factory": {
+   "zh": "备200–300g/m²再生涤纶摇粒绒；起球测试≥3.5级；AW27要在2027年4月前定色",
+   "en": "Stock 200–300 g/m² recycled-poly fleece; pilling ≥3.5; lock AW27 colors by April 2027",
+   "ja": "再生ポリ200〜300g/m²。抗ピル3.5級以上、AW27は27年4月までに色決め"
+  },
+  "risk": {
+   "zh": "低价竞争激烈、毛利薄；暖冬不再或出现‘人人都有’感时会断崖",
+   "en": "Thin margins in price war; drops fast once everyone owns one",
+   "ja": "低価格競争で利益薄。行き渡った感が出たら急減"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户追加AW27",
+    "en": "Buyer planning AW27",
+    "ja": "AW27企画"
+   },
+   "who": "buyer",
+   "en": "Fleece did well. For AW27 we want more colors at a lower cost.",
+   "ja": "フリースが好調だったので、AW27は色数を増やしてコストを下げたいです。",
+   "zh": "摇粒绒卖得好，AW27想多出几个颜色、成本再压低。"
+  },
+  "gtrends": "フリース メンズ",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "FASHIONSNAPが選ぶ2026年下半期重大ニュース〜アイテム編〜",
+    "url": "https://www.fashionsnap.com/article/2026-second-half-items/",
+    "date": "",
+    "note": {
+     "zh": "2026下半年重大新闻：摇粒绒再燃，平成复古+物价高+暖冬，有17色款",
+     "en": "H2 2026 top news: fleece revival; 17-color offering cited",
+     "ja": "フリース再燃。平成リバイバル・物価高・暖冬が背景、全17色"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-balloon-silhouette",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "气球廓形",
+   "en": "Balloon Silhouette",
+   "ja": "バルーンシルエット"
+  },
+  "kana": "ばるーんしるえっと",
+  "one": {
+   "zh": "下摆或腰臀处鼓起来的圆润造型，用软料做得不沉",
+   "en": "Rounded volume at hem or hips, kept light with soft fabrics",
+   "ja": "裾や腰回りにふくらみ。柔らかい素材で重く見せない"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒27春夏女装：气球廓形‘抬头’，与紧身线条形成对比",
+   "en": "SS27 report says balloon shapes are rising vs. tight lines",
+   "ja": "27SSでバルーンシルエットが台頭と報道"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "polyester",
+   "cotton",
+   "nylon"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "气球裙、气球裤、下摆收口上衣；每款300–600件，零售¥4,990–9,900",
+   "en": "Balloon skirts, pants, gathered-hem tops; 300–600 pcs per style",
+   "ja": "バルーンスカート・パンツ・裾絞りトップス。1型300〜600枚"
+  },
+  "factory": {
+   "zh": "要做里布或下摆抽绳撑型；纸样放量8–15cm，先做3个尺码试穿",
+   "en": "Use lining or drawcord to hold volume; add 8–15cm ease; fit 3 sizes first",
+   "ja": "裏地やドローコードで形を保つ。ゆとり8〜15cm、3サイズで試着"
+  },
+  "risk": {
+   "zh": "显胖是日本客户最大顾虑；样衣试穿反馈‘显胖’就缩小量感",
+   "en": "'Looks bulky' is the top concern; reduce volume if fittings say so",
+   "ja": "『着太りする』が最大の懸念。試着で出たらボリューム縮小"
+  },
+  "talk": {
+   "scene": {
+    "zh": "看样衣",
+    "en": "Fitting review",
+    "ja": "サンプル試着"
+   },
+   "who": "buyer",
+   "en": "Nice shape, but reduce the volume a bit so it doesn't look bulky.",
+   "ja": "形はいいですが、着太りしないようにボリュームを少し抑えてください。",
+   "zh": "形不错，但量感收一点，别显胖。"
+  },
+  "gtrends": "バルーンスカート",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "スカートが着こなしの主役に　2027年春夏ウィメンズトレンド【アイテム／スタイル編】",
+    "url": "https://www.fashionsnap.com/article/27ss-womens-trend-item-style/",
+    "date": "",
+    "note": {
+     "zh": "气球廓形抬头：下摆或腰部鼓起，用软料减轻沉重感",
+     "en": "Balloon shapes rising, soft fabrics keep them light",
+     "ja": "バルーンシルエットが台頭、柔らかい素材で軽く"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-peplum-short-jacket",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "短夹克+荷叶腰",
+   "en": "Cropped Jacket & Peplum",
+   "ja": "ショート丈×ペプラム"
+  },
+  "kana": "しょーとたけ×ぺぷらむ",
+  "one": {
+   "zh": "短款外套配下摆荷叶散开的上衣，收腰显比例",
+   "en": "Short jacket over a flared peplum for a defined waist",
+   "ja": "短丈ジャケットにペプラムの広がりを合わせウエストを強調"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒27春夏女装‘真实趋势’点名短夹克×荷叶腰组合",
+   "en": "WWDJAPAN SS27 real-trend piece names cropped jacket × peplum",
+   "ja": "WWDJAPANの27SSリアルトレンドで短丈ジャケット×ペプラム"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "poplin",
+   "cotton",
+   "twill",
+   "polyester"
+  ],
+  "styles": [
+   "jp-office"
+  ],
+  "orders": {
+   "zh": "通勤款荷叶腰衬衫、短款西装、套装；きれいめ价位¥6,990–15,900，每款300–800件",
+   "en": "Commute peplum blouses, cropped blazers, sets; 300–800 pcs",
+   "ja": "通勤向けペプラムブラウス・短丈ジャケット。上代6,990〜15,900円"
+  },
+  "factory": {
+   "zh": "荷叶要斜裁或圆裁，下摆卷边2–3mm；短夹克衣长控制在45–50cm，打2版对比",
+   "en": "Bias-cut peplum, 2–3mm rolled hem; jacket length 45–50cm, sample 2 versions",
+   "ja": "ペプラムはバイアス裁ち、裾2〜3mm三つ巻。丈45〜50cmで2型比較"
+  },
+  "risk": {
+   "zh": "荷叶腰是周期性款，看上市后4周的销售再决定翻单",
+   "en": "Peplum is cyclical; check the first 4 weeks of sales before reorders",
+   "ja": "ペプラムは周期的。発売後4週の消化を見て追加を判断"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户企划通勤线",
+    "en": "Buyer planning office line",
+    "ja": "通勤企画"
+   },
+   "who": "buyer",
+   "en": "We want a peplum blouse that works for the office, not too sweet.",
+   "ja": "オフィスでも着られる、甘すぎないペプラムブラウスが欲しいです。",
+   "zh": "想要上班能穿、不太甜的荷叶腰衬衫。"
+  },
+  "gtrends": "ペプラム ブラウス",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "華やかさを日常の装いに。2027年春夏ウィメンズのリアルトレンドは「軽やかさ」と「自分らしさ」がキーワード",
+    "url": "https://www.wwdjapan.com/articles/2574048",
+    "date": "2026-12-18",
+    "note": {
+     "zh": "短款夹克与荷叶腰下摆的组合；一衣多穿、通勤休闲两用",
+     "en": "Cropped jacket × peplum flare; one piece many ways, on/off use",
+     "ja": "短い丈のジャケットとペプラムの広がりを組み合わせる"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-fulllength-wide-pants-fade",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "拖地阔腿裤降温",
+   "en": "Full-Length Wide Pants Cooling",
+   "ja": "フルレングスワイド減速"
+  },
+  "kana": "ふるれんぐすわいどげんそく",
+  "one": {
+   "zh": "长年主流的及地阔腿裤让位：裙子和七分/裙裤变主角",
+   "en": "Long-dominant full wide pants give way to skirts and capris/culottes",
+   "ja": "長く主流のワイドパンツから、スカートやカプリ・キュロットへ"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "日媒：长期主流的全长阔腿裤之外，短裤长回潮；‘从阔腿裤潮流转向裙子’",
+   "en": "Reports: cropped lengths return vs. full wide pants; skirts gain presence",
+   "ja": "フルレングスのワイドに対し半端丈が復権、スカートの存在感が増すと報道"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "twill",
+   "polyester",
+   "tc-poly-cotton"
+  ],
+  "styles": [
+   "city-boy"
+  ],
+  "orders": {
+   "zh": "阔腿裤翻单量减到原来6–7成；新开七分裤、裙裤、及膝裙，每款300–500件试水",
+   "en": "Cut wide-pant reorders to 60–70%; test capris, culottes, knee skirts at 300–500",
+   "ja": "ワイドの追加は6〜7割に。カプリ・キュロット・膝丈スカートを300〜500枚で"
+  },
+  "factory": {
+   "zh": "阔腿裤面料别再按去年量备；裤长改版只动纸样，裁剪排料提前重算，用料约省15–25%",
+   "en": "Don't stock wide-pant fabric at last year's level; cropped patterns save ~15–25% fabric",
+   "ja": "ワイド用生地は昨年並みに備蓄しない。丈変更で用尺15〜25%減"
+  },
+  "risk": {
+   "zh": "阔腿裤仍是基本款不会消失；只是不再是增长点，男装城市风另看",
+   "en": "Wide pants remain a basic; they just stop growing—menswear differs",
+   "ja": "定番としては残る。伸びが止まるだけ、メンズは別判断"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂建议客户调结构",
+    "en": "Factory suggesting a mix shift",
+    "ja": "構成見直しの提案"
+   },
+   "who": "factory",
+   "en": "Wide pants are slowing. Shall we shift some volume to capris?",
+   "ja": "ワイドパンツは落ち着いてきたので、一部をカプリ丈に振りませんか？",
+   "zh": "阔腿裤在降温，要不要分一部分量做七分裤？"
+  },
+  "gtrends": "カプリパンツ",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "スカートが着こなしの主役に　2027年春夏ウィメンズトレンド【アイテム／スタイル編】",
+    "url": "https://www.fashionsnap.com/article/27ss-womens-trend-item-style/",
+    "date": "",
+    "note": {
+     "zh": "相对长期主流的全长阔腿裤，七分、裙裤等短裤长复权",
+     "en": "Capris/culottes return against long-dominant full wide pants",
+     "ja": "長らく主流だったフルレングスのワイドに対し半端丈が復権"
+    }
+   },
+   {
+    "type": "report",
+    "title": "華やかさを日常の装いに。2027年春夏ウィメンズのリアルトレンドは「軽やかさ」と「自分らしさ」がキーワード",
+    "url": "https://www.wwdjapan.com/articles/2574048",
+    "date": "2026-12-18",
+    "note": {
+     "zh": "从阔腿裤潮流转向，裙子存在感增强",
+     "en": "Skirts gain presence after the wide-pants wave",
+     "ja": "ワイドパンツの潮流からスカートの存在感が増す"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-aw26-napoleon-jacket",
+  "season": "AW26",
+  "cat": "keyword",
+  "name": {
+   "zh": "拿破仑夹克",
+   "en": "Napoleon Jacket",
+   "ja": "ナポレオンジャケット"
+  },
+  "kana": "なぽれおんじゃけっと",
+  "one": {
+   "zh": "军装风短外套：肩章、绳绣、盘扣环，复古又显精神",
+   "en": "Military-inspired jacket with epaulettes, cord embroidery, loop buttons",
+   "ja": "肩章・コード刺しゅう・ループボタンの軍服調ジャケット"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒年终盘点：10–20岁人群带火、2000年代后再度回潮",
+   "en": "Year-end review: revived, led by teens to 20s",
+   "ja": "10〜20代中心に人気が広がり復活と年末総括"
+  },
+  "strength": 3,
+  "hex": [
+   "#1f2a44",
+   "#111111"
+  ],
+  "fabrics": [
+   "twill",
+   "wool-poly",
+   "polyester"
+  ],
+  "styles": [
+   "furugi-mix"
+  ],
+  "orders": {
+   "zh": "短款拿破仑夹克、带肩章/绳绣细节的开衫和衬衫；AW27可接500–1,000件，零售¥7,990–19,900",
+   "en": "Napoleon jackets plus cardigans/shirts with epaulette or cord details; 500–1,000 pcs",
+   "ja": "ナポレオンJKや肩章・コード使いのカーデ・シャツ。500〜1,000枚"
+  },
+  "factory": {
+   "zh": "绳绣要外发绣花厂，单件加工多1–2天；金属扣环要做拉力测试≥90N；面料用280–350g/m²斜纹",
+   "en": "Outsource cord embroidery (+1–2 days); loop buttons pull test ≥90N; 280–350 g/m² twill",
+   "ja": "コード刺しゅうは外注で1〜2日増。ボタン引張90N以上、280〜350g/m²ツイル"
+  },
+  "risk": {
+   "zh": "年轻人带起的快潮，AW27可能见顶；只做细节元素版更稳",
+   "en": "Youth-driven fad may peak by AW27; detail-only versions are safer",
+   "ja": "若年層発の旬もの。AW27でピークの可能性、ディテール使いが安全"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户提AW27企划",
+    "en": "Buyer briefing AW27",
+    "ja": "AW27企画"
+   },
+   "who": "buyer",
+   "en": "Napoleon jackets sold out. Can you add cord embroidery to a cardigan?",
+   "ja": "ナポレオンJKが完売したので、カーデにコード刺しゅうを入れられますか？",
+   "zh": "拿破仑夹克卖空了，开衫上能加绳绣吗？"
+  },
+  "gtrends": "ナポレオンジャケット",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "FASHIONSNAPが選ぶ2026年下半期重大ニュース〜アイテム編〜",
+    "url": "https://www.fashionsnap.com/article/2026-second-half-items/",
+    "date": "",
+    "note": {
+     "zh": "2026下半年重大新闻：拿破仑夹克复活，10–20岁为主，休闲款融入细节",
+     "en": "H2 2026 top news: Napoleon jacket returns, led by teens–20s",
+     "ja": "ナポレオンジャケット復活、10〜20代中心"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-aw26-triangle-knit-scarf",
+  "season": "AW26",
+  "cat": "keyword",
+  "name": {
+   "zh": "三角针织围巾",
+   "en": "Triangle Knit Scarf",
+   "ja": "トライアングルスカーフ"
+  },
+  "kana": "とらいあんぐるすかーふ",
+  "one": {
+   "zh": "对折成三角的围巾，多为针织，可围脖、包头、系腰",
+   "en": "Triangle-shaped scarf, mostly knit, worn on neck, head or waist",
+   "ja": "三角形のスカーフ。ニット中心で首・頭・腰に巻ける"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "日媒年终盘点：三角围巾‘急增’，从快时尚到奢侈品都在出，大尺寸更受欢迎",
+   "en": "Year-end review: surging from fast fashion to luxury; large sizes popular",
+   "ja": "急増、ファストからラグジュアリーまで展開、大判が人気"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "acrylic",
+   "wool",
+   "mohair"
+  ],
+  "styles": [
+   "korean-casual"
+  ],
+  "orders": {
+   "zh": "针织三角巾（含大尺寸）、配套帽子；小件好起订，每色200–500件，零售¥1,990–4,990",
+   "en": "Knit triangle scarves (incl. oversized) and matching hats; 200–500 pcs/color",
+   "ja": "ニット三角スカーフ（大判含む）と帽子。各色200〜500枚"
+  },
+  "factory": {
+   "zh": "电脑横机7–12针都能做，单件织造约15–25分钟；马海毛混纺要做掉毛测试",
+   "en": "Make on 7–12gg flat knitting; test shedding on mohair blends",
+   "ja": "7〜12Gの横編みで対応。モヘア混は毛抜けテストを"
+  },
+  "risk": {
+   "zh": "门槛低、跟风者多，价格崩得快；当看到¥990款铺满就别追",
+   "en": "Low barrier, fast price erosion; stop when ¥990 versions flood",
+   "ja": "参入障壁が低く値崩れ早い。990円品が溢れたら撤退"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户加单配件",
+    "en": "Buyer adding accessories",
+    "ja": "小物追加"
+   },
+   "who": "buyer",
+   "en": "Can you make a bigger triangle scarf in the same yarn as the sweater?",
+   "ja": "ニットと同じ糸で、大判のトライアングルスカーフも作れますか？",
+   "zh": "能用跟毛衣同样的纱做一条大号三角围巾吗？"
+  },
+  "gtrends": "三角スカーフ ニット",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "FASHIONSNAPが選ぶ2026年下半期重大ニュース〜アイテム編〜",
+    "url": "https://www.fashionsnap.com/article/2026-second-half-items/",
+    "date": "",
+    "note": {
+     "zh": "三角围巾急增，以针织为主，用法多样，大尺寸人气上升",
+     "en": "Triangle scarves surging, mainly knit, large sizes gaining",
+     "ja": "トライアングルスカーフ急増、ニット中心、大判が人気"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26",
+  "region": "jp"
+ },
+ {
+  "id": "jp-ss27-quiet-luxury-fade",
+  "season": "SS27",
+  "cat": "keyword",
+  "name": {
+   "zh": "静奢风降温",
+   "en": "Quiet Luxury Cooling",
+   "ja": "クワイエットラグジュアリー減速"
+  },
+  "kana": "くわいえっとらぐじゅありーげんそく",
+  "one": {
+   "zh": "全素色、无logo的极简‘低调高级’，开始让位给颜色、印花、装饰",
+   "en": "Logo-free, all-neutral 'quiet' look yields to color, print and embellishment",
+   "ja": "無地・ロゴなしの静かな高級感から、色・柄・装飾へ"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "欧美报道称几年‘安静美学’后设计师转向色彩和装饰；日本未见直接点名，属判断",
+   "en": "US report: after quiet years, designers embraced color and embellishment; JP not named",
+   "ja": "米メディアは静かな美学から色・装飾へと指摘。日本での明言は未確認"
+  },
+  "strength": 1,
+  "hex": [],
+  "fabrics": [
+   "cashmere",
+   "merino",
+   "wool"
+  ],
+  "styles": [
+   "quiet-luxury",
+   "old-money"
+  ],
+  "orders": {
+   "zh": "素色高价针织别再加大货；改成素色底+刺绣/蕾丝/立体花等局部装饰款，每款300件起",
+   "en": "Don't expand plain premium knits; add embroidery, lace or 3D flower accents",
+   "ja": "無地高価格ニットは拡大せず、刺しゅう・レース・立体花の部分使いへ"
+  },
+  "factory": {
+   "zh": "准备装饰工艺：刺绣、钉珠、蕾丝拼接的外协名单和报价；装饰件单价加¥150–600要提前报",
+   "en": "Line up embroidery/beading/lace subcontractors; quote +¥150–600 per piece",
+   "ja": "刺しゅう・ビーズ・レース切替の外注先と工賃（1枚150〜600円増）を準備"
+  },
+  "risk": {
+   "zh": "日本きれいめ通勤仍要素色基本款，降的是‘纯极简’溢价，不是素色本身",
+   "en": "Japanese office basics still need plain pieces; only the minimalism premium fades",
+   "ja": "きれいめ通勤の無地定番は残る。落ちるのは『ミニマル』のプレミアム"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提案装饰款",
+    "en": "Factory pitching embellished version",
+    "ja": "装飾提案"
+   },
+   "who": "factory",
+   "en": "Plain knits are slowing. How about adding embroidery on the cuffs?",
+   "ja": "無地ニットは落ち着いてきたので、袖口に刺しゅうを入れるのはどうでしょう？",
+   "zh": "纯色针织在降温，袖口加点刺绣怎么样？"
+  },
+  "gtrends": "クワイエットラグジュアリー",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "The Spring/Summer 2027 Report: 12 Major Trends Set to Shape the Season Ahead",
+    "url": "https://www.whowhatwear.com/fashion/trends/spring-summer-2027-fashion-trends",
+    "date": "",
+    "note": {
+     "zh": "春夏27报告：几年安静美学之后，设计师拥抱色彩、印花和装饰（欧美视角）",
+     "en": "SS27 report: after quiet aesthetics, designers embrace color, print, embellishment",
+     "ja": "数年の静かな美学の後、色・柄・装飾へ（欧米視点）"
+    }
+   },
+   {
+    "type": "report",
+    "title": "華やかさを日常の装いに。2027年春夏ウィメンズのリアルトレンドは「軽やかさ」と「自分らしさ」がキーワード",
+    "url": "https://www.wwdjapan.com/articles/2574048",
+    "date": "2026-12-18",
+    "note": {
+     "zh": "日本27春夏关键词是‘轻’和‘做自己’，强调颜色/素材叠搭和手工感刺绣（间接佐证）",
+     "en": "JP SS27 keywords: lightness and self-expression; layering colors/materials, craft embroidery",
+     "ja": "『軽やかさ』『自分らしさ』、色や素材の重ね方・クラフト調刺しゅう（間接）"
+    }
+   }
+  ],
+  "verified": false,
+  "checked": "2026-12-26",
+  "region": "jp"
+ }
+]

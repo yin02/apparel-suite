@@ -1,0 +1,777 @@
+[
+ {
+  "id": "us-ss27-cobalt-blue",
+  "region": "us",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "钴蓝",
+   "en": "Cobalt Blue",
+   "ja": "コバルトブルー"
+  },
+  "kana": "こばるとぶるー",
+  "one": {
+   "zh": "高饱和的钴蓝（克莱因蓝），整身穿或做一件亮点单品。",
+   "en": "Saturated cobalt (Klein) blue, worn head-to-toe or as one pop piece.",
+   "ja": "彩度の高いコバルト（クラインブルー）。全身でも差し色一点でも。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "纽约 SS27 秀场报道称钴蓝是本季明确赢家，原话「只会往上走」。",
+   "en": "NYFW SS27 coverage calls cobalt the clear color winner, with 'only up from here'.",
+   "ja": "NY SS27のレポートは今季の勝ち色と評し「ここから上がるだけ」と記述。"
+  },
+  "strength": 3,
+  "hex": [
+   "#0047AB",
+   "#1F3FBF"
+  ],
+  "fabrics": [
+   "poplin",
+   "satin",
+   "single-jersey"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "女装衬衫、半裙、针织开衫、T恤的钴蓝色款；美国中价位每色 300–800 件起，可做快反补单。",
+   "en": "Cobalt shirts, skirts, cardigans and tees; US mid-price, 300–800 pcs per color, quick-turn reorders.",
+   "ja": "コバルトのシャツ・スカート・カーデ・Tシャツ。米国中価格帯で1色300〜800枚、追加の短納期対応。"
+  },
+  "factory": {
+   "zh": "提前和染厂锁色：活性染料钴蓝要做 3 个色样 + 耐光 4 级、水洗色牢度 4 级测试，打色样留 7–10 天。",
+   "en": "Lock lab dips early: 3 cobalt submits, light and wash fastness grade 4; allow 7–10 days for dips.",
+   "ja": "染工場と早めに色決め。ラボディップ3案、耐光・洗濯堅牢度4級、色出しに7〜10日。"
+  },
+  "risk": {
+   "zh": "高饱和蓝易出现批次色差和串色；若补单开始只要藏青，说明热度在退。",
+   "en": "Bright blue shows shade lots and bleeding; reorders shifting to navy signal fading.",
+   "ja": "鮮やかな青はロット差・色泣きが出やすい。追加がネイビーに寄ったら下火の合図。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "美国买手确认色卡",
+    "en": "US buyer approving lab dips",
+    "ja": "米国バイヤーのラボディップ承認"
+   },
+   "who": "buyer",
+   "en": "Cobalt is our hero color for spring — please match the lab dip exactly.",
+   "ja": "春のメインカラーはコバルトです。ラボディップ通りに合わせてください。",
+   "zh": "钴蓝是我们春季主推色，请严格按色样对色。"
+  },
+  "gtrends": "cobalt blue dress",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "9 New York Fashion Week Trends the Chicest Dressers Will Wear in 2027",
+    "url": "https://www.whowhatwear.com/fashion/runway/new-york-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-17",
+    "note": {
+     "zh": "「Cobalt Craze」一节：钴蓝/克莱因蓝做点缀或主角。",
+     "en": "'Cobalt Craze' section: cobalt/Klein blue as pop or focal point.",
+     "ja": "「Cobalt Craze」：差し色にも主役にもコバルト。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-aqua-splash",
+  "region": "us",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "水花青绿",
+   "en": "Aqua Splash",
+   "ja": "アクアスプラッシュ"
+  },
+  "kana": "あくあすぷらっしゅ",
+  "one": {
+   "zh": "潘通 2027 年度色：偏浅的蓝绿色，像开阔海水。",
+   "en": "Pantone's 2027 Color of the Year: a pale blue-green like open sea.",
+   "ja": "パントン2027年の色。海のような淡いブルーグリーン。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "12 月 1 日潘通公布 2027 年度色，纽约秀场已有该色风衣出现，明年零售会跟进。",
+   "en": "Named Pantone 2027 COTY on Dec 1; already seen on an aqua trench at a NY show.",
+   "ja": "12月1日にパントンが発表。NYのショーでも同色トレンチが登場。"
+  },
+  "strength": 2,
+  "hex": [
+   "#7FCFCB",
+   "#A6DCD6"
+  ],
+  "fabrics": [
+   "cotton",
+   "linen",
+   "single-jersey",
+   "recycled-polyester"
+  ],
+  "styles": [
+   "resort"
+  ],
+  "orders": {
+   "zh": "度假系连衣裙、亚麻衬衫、泳装外搭、T恤；美国量贩和中价位，每色 500–2000 件。",
+   "en": "Resort dresses, linen shirts, swim cover-ups, tees; US mass and mid-price, 500–2,000 pcs per color.",
+   "ja": "リゾートワンピ・リネンシャツ・水着羽織・Tシャツ。米国量販〜中価格、1色500〜2000枚。"
+  },
+  "factory": {
+   "zh": "浅蓝绿在棉麻上易发灰，要做 2 次色样；涤纶回收料用分散染料，对色看 D65 和 TL84 两种光源。",
+   "en": "Pale aqua turns grey on cotton/linen: 2 dip rounds; disperse-dye rPET and check under D65 and TL84.",
+   "ja": "淡色は綿麻でくすみやすく色出し2回。再生ポリは分散染料、D65とTL84で確認。"
+  },
+  "risk": {
+   "zh": "年度色常被大量铺货，过季打折快；别囤坯布，按单染色。",
+   "en": "COTY gets flooded and marked down fast; dye to order, don't stock greige in color.",
+   "ja": "年の色は出回りすぎて値引きが早い。生機で持ち後染めで。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "美国买手追加年度色",
+    "en": "US buyer adding the COTY color",
+    "ja": "米国バイヤーが年の色を追加"
+   },
+   "who": "buyer",
+   "en": "Can we add Aqua Splash to this style for Resort delivery?",
+   "ja": "この型にアクアスプラッシュを追加してリゾート納期で出せますか？",
+   "zh": "这款能加一个 Aqua Splash 色、赶度假季交货吗？"
+  },
+  "gtrends": "aqua splash pantone",
+  "evidence": [
+   {
+    "type": "official",
+    "title": "Pantone announces Aqua Splash as 2027 Color of the Year",
+    "url": "https://abc7.com/story/aqua-splash-pantones-2027-color-year-was-everywhere-summer/20107308/",
+    "date": "2026-12-01",
+    "note": {
+     "zh": "报道称浅蓝绿色，并提到纽约某秀场的同色风衣和手袋。",
+     "en": "Calls it a pale blue-green; notes an aqueous trench at a New York show.",
+     "ja": "淡いブルーグリーン。NYのショーで同色のトレンチとバッグ。"
+    }
+   },
+   {
+    "type": "official",
+    "title": "What is Pantone's Color of the Year 2027? Meet Aqua Splash",
+    "url": "https://fashionunited.com/news/fashion/what-is-pantones-color-of-the-year-2027-meet-aqua-splash/2026120176035",
+    "date": "",
+    "note": {
+     "zh": "搜索结果所见，色号 PANTONE 14-4812（hex 为近似）。",
+     "en": "Seen in search results; PANTONE 14-4812 (hex approximate).",
+     "ja": "検索結果で確認。PANTONE 14-4812（hexは近似）。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-aw26-butter-yellow",
+  "region": "us",
+  "season": "AW26",
+  "cat": "color",
+  "name": {
+   "zh": "奶油黄",
+   "en": "Butter Yellow",
+   "ja": "バターイエロー"
+  },
+  "kana": "ばたーいえろー",
+  "one": {
+   "zh": "柔和的淡奶油黄，前两季从针织到半裙铺满全身。",
+   "en": "Soft pale butter yellow that covered knits to skirts the past seasons.",
+   "ja": "ここ数季ニットからスカートまで広がった淡いバター色。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "美国编辑 12 月文章把「奶油黄一切」列为 2027 不再时髦，改推宝石色。",
+   "en": "Dec US editorial lists 'Butter-Yellow Everything' as dated for 2027, saving jewel tones.",
+   "ja": "米メディア12月記事が「バター色だらけ」を2027年に古いと名指し、宝石色へ。"
+  },
+  "strength": 2,
+  "hex": [
+   "#F3E5AB"
+  ],
+  "fabrics": [
+   "cotton",
+   "viscose-rayon",
+   "single-jersey"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "手上奶油黄的翻单要压量：只接 300 件内小单，新款改报紫、绿等宝石色。",
+   "en": "Cap butter-yellow repeats under 300 pcs; quote new styles in jewel purples and greens.",
+   "ja": "バター色の追加は300枚以内に抑え、新型は紫・緑の宝石色で提案。"
+  },
+  "factory": {
+   "zh": "清点奶油黄色纱和成品色布库存，60 天内消化；新色样改做深紫、墨绿各 2 个。",
+   "en": "Clear butter-yellow yarn and dyed fabric within 60 days; prep 2 dips each in deep purple and green.",
+   "ja": "バター色の糸・染反は60日で消化。濃紫・深緑を各2案。"
+  },
+  "risk": {
+   "zh": "别再整缸染奶油黄备货；只有特价渠道还在要货时说明已到尾声。",
+   "en": "Don't dye butter-yellow stock lots; demand only from off-price means it's the tail.",
+   "ja": "バター色の見込み染めは止める。オフプライスだけの注文は末期の印。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂提醒客户换色",
+    "en": "Factory suggesting a recolor",
+    "ja": "工場が色替えを提案"
+   },
+   "who": "factory",
+   "en": "Butter yellow is slowing; shall we swap this style to a jewel tone?",
+   "ja": "バターイエローは落ち着いてきたので、宝石色に替えませんか？",
+   "zh": "奶油黄在降温，这款要不要换成宝石色？"
+  },
+  "gtrends": "butter yellow dress",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "I Hate to Break It to You, But These 6 Fashion Trends Won't Feel as Chic in 2027",
+    "url": "https://www.whowhatwear.com/fashion/trends/dated-fashion-trends-2027",
+    "date": "2026-12-14",
+    "note": {
+     "zh": "「Skipping: Butter-Yellow Everything」→「Saving: Jewel-Tones」。",
+     "en": "'Skipping: Butter-Yellow Everything' → 'Saving: Jewel-Tones'.",
+     "ja": "「Skipping: Butter-Yellow Everything」→「Saving: Jewel-Tones」。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-liquid-satin",
+  "region": "us",
+  "season": "SS27",
+  "cat": "fabric",
+  "name": {
+   "zh": "液态缎",
+   "en": "Liquid Satin",
+   "ja": "リキッドサテン"
+  },
+  "kana": "りきっどさてん",
+  "one": {
+   "zh": "柔软垂坠、贴着身体流动的亮面缎，取代硬挺塔夫绸。",
+   "en": "Fluid, glossy satin that moves with the body, replacing stiff taffeta.",
+   "ja": "体に沿って流れる柔らかなサテン。張りのあるタフタに代わる。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "纽约 SS27 报道：液态缎上位，塔夫绸是 2026 年的主角。",
+   "en": "NYFW SS27: liquid satin rises; taffeta 'commanded' 2026.",
+   "ja": "NY SS27：リキッドサテンが台頭、タフタは2026年の主役だった。"
+  },
+  "strength": 2,
+  "hex": [
+   "#C8B8A8"
+  ],
+  "fabrics": [
+   "satin",
+   "acetate",
+   "viscose-rayon",
+   "polyester"
+  ],
+  "styles": [
+   "quiet-luxury"
+  ],
+  "orders": {
+   "zh": "斜裁吊带裙、缎面半裙、宽松缎面衬衫；美国中价位每款 300–1000 件，交期 60–75 天。",
+   "en": "Bias slip dresses, satin skirts, loose satin shirts; US mid-price 300–1,000 pcs/style, 60–75 days.",
+   "ja": "バイアスのスリップドレス、サテンスカート、ゆったりシャツ。1型300〜1000枚、60〜75日。"
+  },
+  "factory": {
+   "zh": "选 75D–100D 醋酯或涤纶缎，克重 90–120g/㎡；斜裁要吊挂静置 24 小时再修下摆，用细针 9–11 号防抽丝。",
+   "en": "75D–100D acetate/poly satin, 90–120 gsm; hang bias pieces 24 h before hemming; size 9–11 needles.",
+   "ja": "75〜100Dアセテート/ポリサテン、90〜120g/㎡。バイアスは24時間吊るしてから裾上げ、9〜11番針。"
+  },
+  "risk": {
+   "zh": "缎面易起皱、勾丝、缝份透印，退货率高；硬挺面料回潮时它就退。",
+   "en": "Satin creases, snags and shows seam shadows — returns risk; fades when crisp fabrics return.",
+   "ja": "シワ・引きつれ・縫い代透けで返品リスク。張り素材が戻ると後退。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "讨论面料替换",
+    "en": "Discussing a fabric swap",
+    "ja": "素材変更の相談"
+   },
+   "who": "buyer",
+   "en": "Swap the taffeta for a fluid satin — it needs to drape, not stand.",
+   "ja": "タフタを落ち感のあるサテンに替えて。張りより落ち感が欲しい。",
+   "zh": "把塔夫绸换成垂坠的缎，要垂，不要挺。"
+  },
+  "gtrends": "satin slip skirt",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "9 New York Fashion Week Trends the Chicest Dressers Will Wear in 2027",
+    "url": "https://www.whowhatwear.com/fashion/runway/new-york-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-17",
+    "note": {
+     "zh": "「Liquid Satin」一节，称其取代 2026 年的塔夫绸。",
+     "en": "'Liquid Satin' section, replacing 2026's taffeta.",
+     "ja": "「Liquid Satin」、2026年のタフタに代わると記述。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-jacquard",
+  "region": "us",
+  "season": "SS27",
+  "cat": "fabric",
+  "name": {
+   "zh": "提花与肌理面料",
+   "en": "Jacquard & Texture",
+   "ja": "ジャカードと凹凸素材"
+  },
+  "kana": "じゃかーどとおうとつそざい",
+  "one": {
+   "zh": "织出图案和凹凸手感的提花布，用在外套、半裙、背心上。",
+   "en": "Woven-in patterns and tactile relief on jackets, skirts and vests.",
+   "ja": "柄や凹凸を織りで出すジャカード。ジャケット・スカート・ベストに。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "纽约 SS27 趋势清单单列「Jacquard」和「Tactile Texture」两项（细节页面未展开）。",
+   "en": "NYFW SS27 list names 'Jacquard' and 'Tactile Texture' (sections not fully read).",
+   "ja": "NY SS27のリストに「Jacquard」「Tactile Texture」（本文は未確認）。"
+  },
+  "strength": 1,
+  "hex": [],
+  "fabrics": [
+   "jacquard-woven",
+   "cotton",
+   "polyester",
+   "linen"
+  ],
+  "styles": [
+   "old-money"
+  ],
+  "orders": {
+   "zh": "提花短外套、A字半裙、马甲套装；美国中高价位，每款 200–600 件小批量。",
+   "en": "Jacquard cropped jackets, A-line skirts, vest sets; US mid-upper price, 200–600 pcs.",
+   "ja": "ジャカードの短丈ジャケット・Aラインスカート・ベストのセットアップ。200〜600枚。"
+  },
+  "factory": {
+   "zh": "找有电子提花机的织厂，开花版 7–10 天、起订 300–500 米；夏季做棉麻提花 180–260g/㎡。",
+   "en": "Use electronic jacquard mills: 7–10 days for design, 300–500 m MOQ; summer cotton/linen 180–260 gsm.",
+   "ja": "電子ジャカード機の織屋で柄出し7〜10日、最小300〜500m。夏は綿麻180〜260g/㎡。"
+  },
+  "risk": {
+   "zh": "提花布起订高、交期长，小单不划算；证据还只是秀场苗头，先打样别囤布。",
+   "en": "High MOQ and long lead time; still only a runway signal — sample first, don't stock.",
+   "ja": "最小ロットと納期が重い。まだ兆し段階なのでサンプル優先、反物を抱えない。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂报提花起订",
+    "en": "Factory explaining jacquard MOQ",
+    "ja": "工場がジャカードの最小ロットを説明"
+   },
+   "who": "factory",
+   "en": "For a custom jacquard the mill needs 300 meters per pattern.",
+   "ja": "別注ジャカードは1柄300mから織れます。",
+   "zh": "定制提花一个花型要 300 米起织。"
+  },
+  "gtrends": "jacquard jacket",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "9 New York Fashion Week Trends the Chicest Dressers Will Wear in 2027",
+    "url": "https://www.whowhatwear.com/fashion/runway/new-york-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-17",
+    "note": {
+     "zh": "目录列出 Jacquard、Tactile Texture，正文本次未读到。",
+     "en": "Menu lists Jacquard and Tactile Texture; body not read this time.",
+     "ja": "目次にJacquard・Tactile Texture。本文は今回未読。"
+    }
+   }
+  ],
+  "verified": false,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-full-midi-skirt",
+  "region": "us",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "大摆中长裙",
+   "en": "Full Midi Skirt",
+   "ja": "ボリュームミディスカート"
+  },
+  "kana": "ぼりゅーむみでぃすかーと",
+  "one": {
+   "zh": "占空间的大摆半裙，多为中长款，各种面料印花都有。",
+   "en": "Skirts that take up space, mostly midi, in every fabric and print.",
+   "ja": "広がるボリュームスカート。主にミディ丈、素材も柄も多彩。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "纽约 SS27 报道：大摆裙「正准备回归」，直筒裙仍在。",
+   "en": "NYFW SS27: full skirts are 'prepping for a comeback'; columns remain.",
+   "ja": "NY SS27：フルスカートは「復活の準備中」、タイトも残る。"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "poplin",
+   "cotton",
+   "satin",
+   "linen"
+  ],
+  "styles": [
+   "balletcore"
+  ],
+  "orders": {
+   "zh": "府绸/亚麻大摆裙、碎褶半裙、配套上衣；美国量贩每色 1000 件以上，中价位 300–800 件。",
+   "en": "Poplin/linen full skirts, gathered midis, matching tops; mass 1,000+ per color, mid 300–800.",
+   "ja": "ポプリン・リネンのフレア、ギャザーミディ、共布トップ。量販1色1000枚〜。"
+  },
+  "factory": {
+   "zh": "一条裙用布 2.2–3 米（幅宽 145cm），排料损耗要重算；碎褶用打褶机，腰头加 3cm 宽衬。",
+   "en": "2.2–3 m fabric per skirt at 145 cm width — recalc marker loss; gathering machine, 3 cm waistband interlining.",
+   "ja": "1着2.2〜3m（145cm幅）で用尺再計算。ギャザー機、ウエスト3cm芯。"
+  },
+  "risk": {
+   "zh": "用布多、单价高，美国关税下 FOB 要控；买手退回直筒款就是信号。",
+   "en": "Heavy fabric use pushes FOB under US tariffs; buyers reverting to columns is the warning.",
+   "ja": "用尺が多くFOBが上がる。バイヤーがタイトに戻したら要注意。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "讨论裙摆用料",
+    "en": "Discussing skirt sweep",
+    "ja": "裾幅の相談"
+   },
+   "who": "buyer",
+   "en": "We want more volume — can you widen the sweep without raising FOB?",
+   "ja": "もっとボリュームが欲しい。FOBを上げずに裾幅を広げられますか？",
+   "zh": "想要更大的摆，能不加 FOB 把下摆放宽吗？"
+  },
+  "gtrends": "full midi skirt",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "9 New York Fashion Week Trends the Chicest Dressers Will Wear in 2027",
+    "url": "https://www.whowhatwear.com/fashion/runway/new-york-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-17",
+    "note": {
+     "zh": "「Skirts That Take Up Space」一节。",
+     "en": "'Skirts That Take Up Space' section.",
+     "ja": "「Skirts That Take Up Space」の項。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-aw26-barrel-jeans",
+  "region": "us",
+  "season": "AW26",
+  "cat": "silhouette",
+  "name": {
+   "zh": "夸张桶形牛仔裤",
+   "en": "Exaggerated Barrel Jeans",
+   "ja": "バレルデニム"
+  },
+  "kana": "ばれるでにむ",
+  "one": {
+   "zh": "膝部鼓起、裤口收小的弧形桶裤，被利落直筒替代。",
+   "en": "Curved barrel leg ballooning at the knee, giving way to straight legs.",
+   "ja": "膝が膨らみ裾がすぼまる弧形デニム。ストレートに置き換わる。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "美国编辑 12 月文章：跳过夸张桶裤，留下利落直筒（高腰或宽松）。",
+   "en": "Dec US editorial: skip exaggerated barrel jeans, save streamlined straight-leg.",
+   "ja": "米メディア12月記事：バレルは卒業、すっきりストレートへ。"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "denim",
+   "cotton",
+   "cotton-spandex"
+  ],
+  "styles": [
+   "americana-workwear"
+  ],
+  "orders": {
+   "zh": "桶形翻单压到 500 件内；新单转直筒：浅蓝洗和深色洗各开一版。",
+   "en": "Cap barrel repeats under 500 pcs; move new orders to straight legs in light and dark washes.",
+   "ja": "バレルの追加は500枚以内。新規はストレートで淡色・濃色の2ウォッシュ。"
+  },
+  "factory": {
+   "zh": "直筒版改纸样：腿围从膝到口差 ≤2cm；12–13oz 牛仔布，洗水色样各 3 个、缩率控制 ≤3%。",
+   "en": "Re-pattern: knee-to-hem difference ≤2 cm; 12–13 oz denim, 3 wash standards each, shrinkage ≤3%.",
+   "ja": "型紙修正：膝〜裾差2cm以内。12〜13ozデニム、ウォッシュ見本各3、縮率3%以内。"
+  },
+  "risk": {
+   "zh": "别再囤桶裤专用的弧形裁片布；只剩折扣店下单说明它已过气。",
+   "en": "Stop stocking for curved barrel cuts; orders only from discounters means it's over.",
+   "ja": "バレル用の見込み生産は停止。ディスカウント店だけが発注なら終わり。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "美国买手改版",
+    "en": "US buyer changing the fit",
+    "ja": "米国バイヤーのシルエット変更"
+   },
+   "who": "buyer",
+   "en": "Let's retire the barrel fit and move to a clean straight leg.",
+   "ja": "バレルはやめて、すっきりしたストレートにしましょう。",
+   "zh": "桶形版不做了，改成利落的直筒。"
+  },
+  "gtrends": "barrel jeans",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "I Hate to Break It to You, But These 6 Fashion Trends Won't Feel as Chic in 2027",
+    "url": "https://www.whowhatwear.com/fashion/trends/dated-fashion-trends-2027",
+    "date": "2026-12-14",
+    "note": {
+     "zh": "「Skipping: Exaggerated Barrel Jeans」→「Saving: Streamlined Straight-Leg Jeans」。",
+     "en": "'Skipping: Exaggerated Barrel Jeans' → 'Saving: Streamlined Straight-Leg Jeans'.",
+     "ja": "「Skipping: Exaggerated Barrel Jeans」→ ストレートへ。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-aw26-bubble-hem",
+  "region": "us",
+  "season": "AW26",
+  "cat": "silhouette",
+  "name": {
+   "zh": "泡泡下摆",
+   "en": "Bubble Hem",
+   "ja": "バルーンヘム"
+  },
+  "kana": "ばるーんへむ",
+  "one": {
+   "zh": "下摆内收鼓起成泡泡状的裙和连衣裙，被修长铅笔裙替代。",
+   "en": "Hems gathered into a puffed bubble, giving way to longline pencil skirts.",
+   "ja": "裾を絞って膨らませたバルーン。ロングのペンシルに置き換わる。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "美国编辑 12 月文章：跳过泡泡下摆，留下长款铅笔裙。",
+   "en": "Dec US editorial: skip bubble hemlines, save longline pencil skirts.",
+   "ja": "米メディア12月記事：バルーンヘムは卒業、ロングペンシルへ。"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "ponte",
+   "satin",
+   "polyester",
+   "spandex"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "orders": {
+   "zh": "泡泡裙不再开新款；转做长款铅笔裙/直筒中长裙，罗马布或双弹针织，黑、深灰各 300–800 件。",
+   "en": "No new bubble styles; switch to longline pencil skirts in ponte or bi-stretch, black and dark grey, 300–800 pcs.",
+   "ja": "バルーンの新型は止め、ポンチ・ツーウェイのロングペンシルを黒・濃グレーで300〜800枚。"
+  },
+  "factory": {
+   "zh": "罗马布 280–320g/㎡，后中开衩 20–25cm，用包缝 + 绷缝机；拆掉泡泡下摆的里衬工序。",
+   "en": "Ponte 280–320 gsm, back slit 20–25 cm, overlock + coverstitch; drop the bubble lining step.",
+   "ja": "ポンチ280〜320g/㎡、後ろスリット20〜25cm、ロック＋カバーステッチ。バルーン裏工程は廃止。"
+  },
+  "risk": {
+   "zh": "泡泡下摆工序多、用料多，剩余里布和松紧带尽快消化。",
+   "en": "Bubble hems are labor- and fabric-heavy; burn off leftover lining and elastic.",
+   "ja": "バルーンは工程・用尺が多い。残った裏地・ゴムは早めに消化。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂建议换款",
+    "en": "Factory suggesting a style swap",
+    "ja": "工場が型替えを提案"
+   },
+   "who": "factory",
+   "en": "Bubble hems are cooling — want a longline pencil skirt in ponte instead?",
+   "ja": "バルーンヘムは下火です。代わりにポンチのロングペンシルはいかが？",
+   "zh": "泡泡下摆在退，换成罗马布长款铅笔裙怎么样？"
+  },
+  "gtrends": "bubble skirt",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "I Hate to Break It to You, But These 6 Fashion Trends Won't Feel as Chic in 2027",
+    "url": "https://www.whowhatwear.com/fashion/trends/dated-fashion-trends-2027",
+    "date": "2026-12-14",
+    "note": {
+     "zh": "「Skipping: Bubble Hemlines」→「Saving: Longline Pencil Skirts」（双弹针织、麂皮、皮革）。",
+     "en": "'Skipping: Bubble Hemlines' → 'Saving: Longline Pencil Skirts' (bi-stretch, suede, nappa).",
+     "ja": "「Skipping: Bubble Hemlines」→ ロングペンシル（ツーウェイ・スエード等）。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-cummerbund-belt",
+  "region": "us",
+  "season": "SS27",
+  "cat": "keyword",
+  "name": {
+   "zh": "宽腰封",
+   "en": "Cummerbund Belt",
+   "ja": "カマーバンドベルト"
+  },
+  "kana": "かまーばんどべると",
+  "one": {
+   "zh": "礼服式宽腰封/宽腰带，系在衬衫、西装、连衣裙外收腰。",
+   "en": "Tuxedo-style wide sash belt cinched over shirts, blazers and dresses.",
+   "ja": "タキシード風の幅広ベルト。シャツやジャケット、ワンピの上から。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "美国编辑 12 月文章把缎面腰封列为 2027 年「留下」的单品。",
+   "en": "Dec US editorial 'saves' satin cummerbund belts for 2027.",
+   "ja": "米メディア12月記事がサテンのカマーバンドを2027年の「残す」品に。"
+  },
+  "strength": 2,
+  "hex": [
+   "#111111"
+  ],
+  "fabrics": [
+   "satin",
+   "polyester",
+   "acetate"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "orders": {
+   "zh": "缎面宽腰封单卖或随衬衫/连衣裙配套；小件单价低，适合每款 1000–3000 件加单。",
+   "en": "Satin cummerbunds sold alone or bundled with shirts/dresses; low-cost add-on, 1,000–3,000 pcs.",
+   "ja": "サテンのカマーバンド単品または服とセット。低単価で1型1000〜3000枚。"
+  },
+  "factory": {
+   "zh": "缎面 + 衬布 + 褶裥 3–5 道，后片用松紧或魔术贴；用边角料做，一件用布约 0.25 米。",
+   "en": "Satin + interlining, 3–5 pleats, elastic or hook back; ~0.25 m per piece, use offcuts.",
+   "ja": "サテン＋芯、タック3〜5本、後ろゴムかフック。1本約0.25m、残反活用。"
+  },
+  "risk": {
+   "zh": "配件类热度短，别单独大批备货；跟着成衣订单走。",
+   "en": "Accessory fads are short; don't stock big lots — ride on garment orders.",
+   "ja": "小物の流行は短い。単独で大量在庫を持たず服の注文に乗せる。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "买手要配套腰封",
+    "en": "Buyer wants a matching belt",
+    "ja": "バイヤーが共布ベルトを要望"
+   },
+   "who": "buyer",
+   "en": "Add a self-fabric cummerbund to the dress, please — same satin.",
+   "ja": "ワンピに共布のカマーバンドを付けてください。同じサテンで。",
+   "zh": "连衣裙配一条同料的缎面腰封。"
+  },
+  "gtrends": "cummerbund belt",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "I Hate to Break It to You, But These 6 Fashion Trends Won't Feel as Chic in 2027",
+    "url": "https://www.whowhatwear.com/fashion/trends/dated-fashion-trends-2027",
+    "date": "2026-12-14",
+    "note": {
+     "zh": "「Saving: Cummerbund Belts」，示例为黑色缎面腰封。",
+     "en": "'Saving: Cummerbund Belts', example a black satin one.",
+     "ja": "「Saving: Cummerbund Belts」、黒サテンの例。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "us-ss27-romantic-corset",
+  "region": "us",
+  "season": "SS27",
+  "cat": "keyword",
+  "name": {
+   "zh": "浪漫束腰",
+   "en": "Romantic Corset",
+   "ja": "ロマンティックコルセット"
+  },
+  "kana": "ろまんてぃっくこるせっと",
+  "one": {
+   "zh": "束腰继续出现，但从内衣感转为带荷叶边、贴花、露肩的优雅版。",
+   "en": "Corsets stay, shifting from lingerie-like to elegant with peplum, appliqué, off-shoulder.",
+   "ja": "コルセットは継続、下着風からペプラム・アップリケの上品版へ。"
+  },
+  "dir": "flat",
+  "dir_note": {
+   "zh": "纽约 SS27 报道称「回归」，但前几季一直有，只是换了形态，判为平稳。",
+   "en": "NYFW SS27 calls it a 'comeback', but it never left — form changed, so flat.",
+   "ja": "NY SS27は「復活」と書くが過去数季も継続、形が変わっただけなので横ばい。"
+  },
+  "strength": 2,
+  "hex": [],
+  "fabrics": [
+   "cotton",
+   "satin",
+   "poplin",
+   "jacquard-woven"
+  ],
+  "styles": [
+   "balletcore"
+  ],
+  "orders": {
+   "zh": "束腰上衣、带腰封的衬衫裙、荷叶边下摆款；美国中价位每款 300–800 件，稳定补单。",
+   "en": "Corset tops, corseted shirt dresses, peplum styles; US mid-price 300–800 pcs, steady repeats.",
+   "ja": "コルセットトップ・コルセット付きシャツワンピ・ペプラム。300〜800枚の定番追加。"
+  },
+  "factory": {
+   "zh": "用塑胶骨或螺旋钢骨 6–10 根，骨位缝道要两道车线；试身样至少 2 轮，胸围腰围公差 ±1cm。",
+   "en": "6–10 plastic or spiral steel bones, double-stitched channels; 2+ fit rounds, bust/waist tolerance ±1 cm.",
+   "ja": "樹脂またはスパイラルボーン6〜10本、二本ステッチ。フィッティング2回以上、公差±1cm。"
+  },
+  "risk": {
+   "zh": "尺码公差紧、退货多；内衣感的旧版别再做，看补单是否从束腰转向宽松款。",
+   "en": "Tight fit tolerances cause returns; drop lingerie-style versions; watch for shifts to loose fits.",
+   "ja": "サイズ公差が厳しく返品が多い。下着風の旧型は止め、ゆるい形への移行を注視。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂确认骨位",
+    "en": "Factory confirming boning",
+    "ja": "工場がボーン位置を確認"
+   },
+   "who": "factory",
+   "en": "Do you want plastic or spiral steel boning in this corset top?",
+   "ja": "このコルセットトップ、ボーンは樹脂とスパイラルどちらにしますか？",
+   "zh": "这款束腰上衣用塑胶骨还是螺旋钢骨？"
+  },
+  "gtrends": "corset top",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "9 New York Fashion Week Trends the Chicest Dressers Will Wear in 2027",
+    "url": "https://www.whowhatwear.com/fashion/runway/new-york-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-17",
+    "note": {
+     "zh": "「The Corset Comeback」：更浪漫优雅，不同于前几季的内衣感。",
+     "en": "'The Corset Comeback': more romantic, unlike past lingerie-esque corsets.",
+     "ja": "「The Corset Comeback」：以前の下着風よりロマンティック。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ }
+]

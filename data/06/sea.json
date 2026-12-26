@@ -1,0 +1,683 @@
+[
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-earth-pastel-hijab",
+  "cat": "color",
+  "name": {
+   "zh": "大地色+粉彩打底",
+   "en": "Earth tones & pastels base",
+   "ja": "アースカラーとパステル"
+  },
+  "kana": "あーすからーとぱすてる",
+  "one": {
+   "zh": "沙色、摩卡、米色、奶油、浅蓝、浅粉，仍是印尼头巾穿搭的主力色",
+   "en": "Sand, mocha, beige, cream, baby blue and soft pink stay the core palette for hijab outfits.",
+   "ja": "サンド・モカ・ベージュ・クリーム・ベビーブルー・淡ピンクが、ヒジャブコーデの定番色のまま。"
+  },
+  "dir": "flat",
+  "dir_note": {
+   "zh": "印尼媒体原话「大地色和粉彩仍是主力」；开斋节 2026 设计师也说大地色很突出",
+   "en": "Indonesian media: earth tones and pastels 'remain the go-to'; Lebaran 2026 designers called earthy tones very prominent.",
+   "ja": "インドネシア媒体は「定番のまま」と明記。2026年レバランでもアース系が目立つと報道。"
+  },
+  "strength": 3,
+  "hex": [
+   "#c8b08f",
+   "#8b6a55",
+   "#b9d3e8"
+  ],
+  "fabrics": [
+   "viscose-rayon",
+   "chiffon",
+   "polyester",
+   "linen"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "orders": {
+   "zh": "长袍、长罩衫、头巾配套两件套；每色 300–500 件起，FOB 6–12 美元，靠多色拼单",
+   "en": "Long dresses, outers and hijab-matching two-piece sets; 300–500 pcs per colour, FOB USD 6–12, many colourways.",
+   "ja": "ロングワンピ・羽織・ヒジャブ合わせのセットアップ。1色300〜500枚、FOB 6〜12ドル、多色展開。"
+  },
+  "factory": {
+   "zh": "备 6–8 个基础色的人棉/雪纺色卡，色差控制在 ΔE≤1.0；同一色头巾与衣身同缸或对色，打样 7 天",
+   "en": "Keep 6–8 base shades in rayon/chiffon lab dips, ΔE≤1.0; match hijab and body in the same dye lot; 7-day sampling.",
+   "ja": "レーヨン/シフォンで基本6〜8色をラボディップ、ΔE≤1.0。ヒジャブと身頃は同ロット染め、サンプル7日。"
+  },
+  "risk": {
+   "zh": "主力色利润薄、同行多；别囤坯布，先跟订单染色；若客户只要黑色/亮色加单，说明换季",
+   "en": "Core colours are crowded and low-margin; dye to order. If reorders shift to black/brights, the palette is rotating.",
+   "ja": "定番色は競合多く薄利。生機在庫は持たず受注染め。黒や鮮色ばかり追加なら切り替わりの合図。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "印尼客户确认开斋节色卡",
+    "en": "Indonesian buyer confirming the Lebaran colour card",
+    "ja": "インドネシアの客がレバラン用の色見本を確認"
+   },
+   "who": "buyer",
+   "en": "Keep sand, mocha and baby blue, but match the hijab exactly to the dress.",
+   "ja": "サンド、モカ、ベビーブルーは継続。ヒジャブと服の色はぴったり合わせて。",
+   "zh": "沙色、摩卡、浅蓝继续做，头巾和衣服颜色必须完全对上。"
+  },
+  "gtrends": "hijab warna earth tone",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "把大地色和粉彩列为 2026 头巾穿搭仍然的主力色，并点出沙色、摩卡、浅蓝等",
+     "en": "Lists earth tones and pastels as the still-dominant 2026 hijab outfit colours.",
+     "ja": "2026年ヒジャブコーデの定番としてアース系・パステルを挙げる。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "Indonesia’s Lebaran 2026 style: Earth tones, ‘beskap’ and layered looks",
+    "url": "https://asianews.network/?p=264030",
+    "date": "2026-03-23",
+    "note": {
+     "zh": "开斋节 2026 报道：设计师称大地色非常突出，也有柔和粉彩",
+     "en": "Lebaran 2026 report: designers say earthy tones are very prominent, plus soft pastels.",
+     "ja": "2026年レバラン報道：アース系が非常に目立ち、淡いパステルも。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-bold-accent-color",
+  "cat": "color",
+  "name": {
+   "zh": "黑橙红亮色点缀",
+   "en": "Bold black, orange & red",
+   "ja": "黒・オレンジ・赤の強色"
+  },
+  "kana": "くろ・おれんじ・あかのきょうしょく",
+  "one": {
+   "zh": "在大地色底上加黑、橙、红、酒红做主角单品，比如外套或长裙",
+   "en": "Black, orange, red and wine used as the hero piece over a neutral base, e.g. an outer or long skirt.",
+   "ja": "ニュートラルの上に黒・オレンジ・赤・ワインを主役アイテムで差す。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "印尼媒体称亮色是 2026 新一波；开斋节系列也用酒红做点缀",
+   "en": "Indonesian media calls bold colours a new 2026 wave; a Lebaran collection used wine accents.",
+   "ja": "強色は2026年の新しい波と報道。レバランでもワインを差し色に。"
+  },
+  "strength": 1,
+  "hex": [
+   "#1a1a1a",
+   "#e2662a",
+   "#8e1f2f"
+  ],
+  "fabrics": [
+   "polyester",
+   "satin",
+   "viscose-rayon"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "亮色外套、半裙、单件长衫做小单快反；每色 100–200 件试单，直播爆了再追 1000 件",
+   "en": "Bright outers, skirts and tunics as small quick-response runs: 100–200 pcs per colour to test, 1,000 on a live-stream hit.",
+   "ja": "鮮色の羽織・スカート・チュニックを小ロット短納期で。1色100〜200枚で試し、配信でヒットしたら1,000枚追加。"
+  },
+  "factory": {
+   "zh": "红橙色涤纶/缎面要测耐摩擦色牢度≥3–4 级、耐汗渍≥4 级；预留 10 天翻单交期",
+   "en": "Test red/orange poly and satin for rubbing fastness ≥3–4 and perspiration ≥4; keep a 10-day reorder slot.",
+   "ja": "赤・オレンジのポリ/サテンは摩擦堅牢度3〜4級以上、汗4級以上を確認。追加は10日枠を確保。"
+  },
+  "risk": {
+   "zh": "仍是苗头，只占少量 SKU；别整批做亮色，橙红在热带易显汗渍",
+   "en": "Still an early signal—keep it to a few SKUs; orange/red show sweat marks in the tropics.",
+   "ja": "まだ兆し段階。SKUは少数に。赤・オレンジは汗じみが目立つ。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "马来西亚直播卖家要试款",
+    "en": "Malaysian live-seller wants test styles",
+    "ja": "マレーシアのライブ販売者が試作を依頼"
+   },
+   "who": "buyer",
+   "en": "Give me 150 pieces in burnt orange first; if the live sells out, we reorder fast.",
+   "ja": "まずバーントオレンジで150枚。配信で完売したらすぐ追加します。",
+   "zh": "先给我焦橙色 150 件，直播卖空了马上翻单。"
+  },
+  "gtrends": "hijab warna bold",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "写明黑、橙、红等大胆颜色会在 2026 成为新一波",
+     "en": "States bold colours such as black, orange and red appear as a new wave in 2026.",
+     "ja": "黒・オレンジ・赤などの強色が2026年の新しい波になると記載。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "Indonesia’s Lebaran 2026 style: Earth tones, ‘beskap’ and layered looks",
+    "url": "https://asianews.network/?p=264030",
+    "date": "2026-03-23",
+    "note": {
+     "zh": "开斋节 2026 有设计师在蓝和大地色里加酒红点缀",
+     "en": "A Lebaran 2026 collection added bold wine accents to blues and earth tones.",
+     "ja": "2026年レバランで青・アース系にワインの差し色。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-rayon-linen-bamboo",
+  "cat": "fabric",
+  "name": {
+   "zh": "人棉亚麻竹纤维",
+   "en": "Rayon, linen & bamboo viscose",
+   "ja": "レーヨン・リネン・竹レーヨン"
+  },
+  "kana": "れーよん・りねん・たけれーよん",
+  "one": {
+   "zh": "热带节日装改用透气的人棉、亚麻、竹浆粘胶，替代闷热的全涤",
+   "en": "Festive wear in the tropics shifts to breathable rayon, linen and bamboo viscose instead of stuffy full polyester.",
+   "ja": "熱帯の祭事服は蒸れるポリ100%から、通気性のあるレーヨン・リネン・竹レーヨンへ。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "开斋节 2026 报道列出人棉、亚麻、竹粘胶；印尼媒体称天然面料 2026 上升（该文 AI 辅助写作）",
+   "en": "Lebaran 2026 coverage lists rayon, linen, bamboo viscose; an Indonesian outlet (AI-assisted) says natural fabrics rise in 2026.",
+   "ja": "2026年レバラン報道にレーヨン・リネン・竹レーヨン。天然素材の上昇を挙げる記事も（AI補助記事）。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "viscose-rayon",
+   "linen",
+   "bamboo-fiber",
+   "cotton"
+  ],
+  "styles": [
+   "natural-kei"
+  ],
+  "orders": {
+   "zh": "长衫、宽裤套装、开斋节家庭同色款；每款 500–1000 件，FOB 7–14 美元",
+   "en": "Tunics, wide-pant sets and matching family Lebaran outfits; 500–1,000 pcs per style, FOB USD 7–14.",
+   "ja": "チュニック・ワイドパンツセット・家族お揃いのレバラン服。1型500〜1,000枚、FOB 7〜14ドル。"
+  },
+  "factory": {
+   "zh": "人棉 100–130 g/㎡、亚麻/人棉 55/45 混纺 140 g/㎡；预缩做到缩率≤3%，亚麻防皱整理；面料备货 20–25 天",
+   "en": "Rayon 100–130 gsm, linen/rayon 55/45 at 140 gsm; pre-shrink to ≤3%, anti-wrinkle finish on linen; fabric lead 20–25 days.",
+   "ja": "レーヨン100〜130g/㎡、リネン/レーヨン55/45で140g/㎡。収縮率3%以内、リネンは防シワ加工。生地手配20〜25日。"
+  },
+  "risk": {
+   "zh": "人棉湿强低、水洗缩；亚麻贵且起皱，客户压价时会退回全涤",
+   "en": "Rayon is weak when wet and shrinks; linen is pricey and creases—price pressure pushes buyers back to polyester.",
+   "ja": "レーヨンは湿潤強度が低く縮む。リネンは高くシワになりやすく、値下げ圧力でポリに戻りがち。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "印尼品牌问面料",
+    "en": "Indonesian brand asking about fabric",
+    "ja": "インドネシアのブランドが素材を相談"
+   },
+   "who": "buyer",
+   "en": "It must breathe in Jakarta heat. Can you do linen-rayon under 3% shrinkage?",
+   "ja": "ジャカルタの暑さでも蒸れない素材で。リネンレーヨンで縮み3%以内にできますか？",
+   "zh": "雅加达那么热一定要透气，亚麻人棉能把缩率做到 3% 以内吗？"
+  },
+  "gtrends": "baju lebaran bahan rayon",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "Indonesia’s Lebaran 2026 style: Earth tones, ‘beskap’ and layered looks",
+    "url": "https://asianews.network/?p=264030",
+    "date": "2026-03-23",
+    "note": {
+     "zh": "开斋节 2026 各系列用到人棉、亚麻、竹粘胶、丝、棉、提花",
+     "en": "Lebaran 2026 collections use rayon, linen, bamboo viscose, silk, cotton and jacquard.",
+     "ja": "2026年レバランのコレクションにレーヨン・リネン・竹レーヨン・シルク・綿・ジャカード。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "10 Tren Fashion 2026: Prediksi Gaya Berpakaian yang Akan Viral",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-fashion-2026-go25q3-00-b57n8-tz5hkd/amp",
+    "date": "2025-12-24",
+    "note": {
+     "zh": "印尼媒体（注明 AI 辅助）把天然环保面料列为 2026 上升元素",
+     "en": "Indonesian outlet (AI-assisted) lists natural, eco-friendly fabrics as a rising 2026 element.",
+     "ja": "インドネシア媒体（AI補助と明記）が天然・エコ素材を2026年の上昇要素に。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-modest-denim",
+  "cat": "fabric",
+  "name": {
+   "zh": "头巾穿搭牛仔",
+   "en": "Denim in modest outfits",
+   "ja": "ヒジャブ×デニム"
+  },
+  "kana": "ひじゃぶでにむ",
+  "one": {
+   "zh": "牛仔长裙、牛仔外套、牛仔宽裤配头巾，日常通勤也穿",
+   "en": "Denim maxi skirts, jackets and wide jeans paired with hijab for daily and commute wear.",
+   "ja": "デニムのロングスカート・ジャケット・ワイドパンツをヒジャブと合わせて日常使い。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "印尼头巾 2026 趋势文点名牛仔：百搭又不牺牲舒适",
+   "en": "Indonesian 2026 hijab-trend article names denim as versatile without sacrificing comfort.",
+   "ja": "2026年ヒジャブトレンド記事がデニムを「万能で快適」と名指し。"
+  },
+  "strength": 2,
+  "hex": [
+   "#4a6b8a"
+  ],
+  "fabrics": [
+   "denim",
+   "cotton-spandex",
+   "lyocell-tencel"
+  ],
+  "styles": [
+   "korean-casual"
+  ],
+  "orders": {
+   "zh": "牛仔长裙、长版衬衫外套、宽腿裤；每款 300–800 件，FOB 9–16 美元，适合直播快反",
+   "en": "Denim maxi skirts, long shirt-jackets, wide jeans; 300–800 pcs per style, FOB USD 9–16, suits live-stream quick response.",
+   "ja": "デニムロングスカート・ロングシャツジャケット・ワイド。1型300〜800枚、FOB 9〜16ドル、ライブ向け短納期。"
+  },
+  "factory": {
+   "zh": "热带用薄牛仔 6–8 oz，可加 30% 天丝提升垂感；长裙裙长 ≥ 脚踝，水洗后缩率≤3%；洗水打样 10 天",
+   "en": "Use lightweight 6–8 oz denim, up to 30% Tencel for drape; ankle-length skirts; ≤3% shrink after wash; 10-day wash sampling.",
+   "ja": "熱帯向け6〜8ozの薄デニム、テンセル30%で落ち感。丈はくるぶし以上、洗い後収縮3%以内、洗い加工サンプル10日。"
+  },
+  "risk": {
+   "zh": "12 oz 以上厚牛仔在热带卖不动；做破洞、紧身款会违背保守着装需求",
+   "en": "Heavy 12 oz+ denim does not sell in the heat; ripped or skinny cuts clash with modest needs.",
+   "ja": "12oz以上の厚手は熱帯で売れない。ダメージやスキニーはモデスト需要と合わない。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "越南/印尼客户谈克重",
+    "en": "Buyer discussing denim weight",
+    "ja": "バイヤーがデニムの重さを相談"
+   },
+   "who": "buyer",
+   "en": "Make the maxi skirt in 7 oz denim with Tencel—it has to flow and stay cool.",
+   "ja": "ロングスカートはテンセル混の7オンスデニムで。落ち感と涼しさが必須です。",
+   "zh": "长裙用加天丝的 7 盎司牛仔，要垂、要凉快。"
+  },
+  "gtrends": "rok denim hijab",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "点名牛仔是 2026 头巾穿搭趋势之一：百搭、时髦且舒适",
+     "en": "Names denim among 2026 hijab-outfit trends: versatile, stylish and comfortable.",
+     "ja": "2026年ヒジャブコーデのトレンドとしてデニムを挙げる。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-wide-leg-tunic",
+  "cat": "silhouette",
+  "name": {
+   "zh": "宽腿裤配长衫",
+   "en": "Wide-leg pants + long tunic",
+   "ja": "ワイドパンツ×ロングチュニック"
+  },
+  "kana": "わいどぱんつ・ろんぐちゅにっく",
+  "one": {
+   "zh": "落地宽腿裤或喇叭裤，上配过臀长衫、oversize 衬衫或马甲",
+   "en": "Floor-length wide-leg or flared trousers under hip-covering tunics, oversized shirts or vests.",
+   "ja": "床丈ワイドやフレアパンツに、ヒップが隠れるチュニック・オーバーシャツ・ベストを重ねる。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "雅加达穆斯林时装周 2026 宽腿裤频繁出现；开斋节报道也提喇叭裤、宽松版",
+   "en": "Wide-leg pants appeared often at JMFW 2026; Lebaran coverage also cites flared trousers and relaxed cuts.",
+   "ja": "JMFW 2026でワイドパンツ多数。レバラン報道もフレアパンツとリラックスシルエットを挙げる。"
+  },
+  "strength": 3,
+  "fabrics": [
+   "viscose-rayon",
+   "linen",
+   "polyester",
+   "twill"
+  ],
+  "styles": [
+   "minimal"
+  ],
+  "orders": {
+   "zh": "宽裤+长衫两件套、单条宽裤；每款 500–1500 件，FOB 6–13 美元，开斋节前大单",
+   "en": "Wide pants + tunic sets and single wide pants; 500–1,500 pcs per style, FOB USD 6–13, big pre-Lebaran runs.",
+   "ja": "ワイド+チュニックのセット、単品ワイド。1型500〜1,500枚、FOB 6〜13ドル、レバラン前の大口。"
+  },
+  "factory": {
+   "zh": "裤长 100–105 cm、裤口 30–35 cm，长衫后中长 ≥ 85 cm 盖臀；松紧腰+侧袋；裁床排料用量比直筒裤多约 15%",
+   "en": "Trouser length 100–105 cm, hem 30–35 cm; tunic CB ≥85 cm to cover hips; elastic waist + side pockets; ~15% more fabric than straight leg.",
+   "ja": "パンツ丈100〜105cm、裾幅30〜35cm、チュニック後ろ丈85cm以上。ゴムウエスト+脇ポケット、用尺はストレートより約15%増。"
+  },
+  "risk": {
+   "zh": "开斋节过后需求骤降，交期晚一周就压货；尺码要覆盖到 XXL",
+   "en": "Demand drops sharply after Lebaran—one week late means dead stock; size range must reach XXL.",
+   "ja": "レバラン後は需要急減。1週間遅れで在庫化。サイズはXXLまで必要。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "印尼客户定版",
+    "en": "Indonesian buyer fixing the pattern",
+    "ja": "インドネシアの客がパターンを確定"
+   },
+   "who": "buyer",
+   "en": "The tunic must cover the hips, and the pants need a 32 cm hem.",
+   "ja": "チュニックはお尻が隠れる丈で、パンツの裾幅は32センチにしてください。",
+   "zh": "长衫一定要盖住臀部，裤口做 32 厘米。"
+  },
+  "gtrends": "celana kulot",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "写明宽腿裤在 JMFW 2026 频繁出现，搭长衫、oversize 衬衫、西装、马甲",
+     "en": "Says wide-leg pants appeared often at JMFW 2026, paired with tunics, oversized shirts, blazers and vests.",
+     "ja": "JMFW 2026でワイドパンツが頻出、チュニックやオーバーシャツと合わせると記載。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "Indonesia’s Lebaran 2026 style: Earth tones, ‘beskap’ and layered looks",
+    "url": "https://asianews.network/?p=264030",
+    "date": "2026-03-23",
+    "note": {
+     "zh": "开斋节 2026 系列有喇叭裤、直筒扎染裤、宽松衬衫",
+     "en": "Lebaran 2026 collections show flared trousers, tie-dye straight trousers and relaxed shirts.",
+     "ja": "2026年レバランにフレアパンツ、絞り染めストレート、リラックスシャツ。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "2026 Southeast Asia Modest Fashion Export Strategy White Paper - Alibaba.com Seller Blog",
+    "url": "https://seller.alibaba.com/blogs/2026/southeast-asia/modest-fashion/export-strategy-white-paper",
+    "date": "",
+    "note": {
+     "zh": "东南亚穆斯林时尚白皮书把西装+宽腿裤等混搭列为方向",
+     "en": "SEA modest-fashion white paper names tailored blazers and wide-leg trousers as the hybrid direction.",
+     "ja": "東南アジアのモデスト白書がブレザー+ワイドパンツ型を方向性に挙げる。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-sloppy-oversize",
+  "cat": "silhouette",
+  "name": {
+   "zh": "松垮无结构大廓形",
+   "en": "Sloppy, unstructured oversize",
+   "ja": "だぼだぼオーバーサイズ"
+  },
+  "kana": "だぼだぼおーばーさいず",
+  "one": {
+   "zh": "纯放大码、没肩线没版型的大 T、大罩衫，被有结构的宽松版取代",
+   "en": "Plain upsized tees and smocks with no shoulder or shape are giving way to structured relaxed cuts.",
+   "ja": "肩も形もないただの大きいTやスモックが、構築的なゆったり型に置き換わる。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "印尼媒体说 oversize 仍在但「更整齐」、要有结构的外套和宽裤；纯松垮款降温是我们的判断",
+   "en": "Indonesian media: oversize remains but 'neater', with structured outers and wide pants; decline of sloppy cuts is our inference.",
+   "ja": "オーバーサイズは続くが「よりきちんと」と報道。だぼだぼ型の後退は当方の判断。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "single-jersey",
+   "polyester",
+   "cotton"
+  ],
+  "styles": [
+   "streetwear"
+  ],
+  "orders": {
+   "zh": "别再接无版型大 T/大罩衫的低价大单；改接有肩线、有省道的宽松外套和衬衫，FOB 可多 1–2 美元",
+   "en": "Stop chasing low-price shapeless big tees/smocks; take relaxed outers and shirts with set shoulders and darts at USD 1–2 more FOB.",
+   "ja": "形のないビッグT・スモックの安値大口は控え、肩線・ダーツのあるゆったり羽織・シャツへ。FOBは1〜2ドル上乗せ可。"
+  },
+  "factory": {
+   "zh": "版房把落肩量控制在 5–8 cm、加过肩和领座；黏衬肩部；纯放码的旧纸样停用，库存坯布先消化",
+   "en": "Keep drop shoulder to 5–8 cm, add yokes and collar stands; fuse shoulders; retire simple upsized patterns, use up greige first.",
+   "ja": "ドロップ量5〜8cm、ヨークと台衿を追加、肩に芯貼り。単純拡大の旧型紙は廃止、生機在庫は先に消化。"
+  },
+  "risk": {
+   "zh": "基础款大 T 在平台低价区仍有量，别一刀切；看客户退货是否集中在「太邋遢」",
+   "en": "Basic big tees still sell in the bargain tier—don't cut all; watch for returns citing 'looks sloppy'.",
+   "ja": "安価帯ではビッグTはまだ売れる。一律撤退は避け、「だらしない」理由の返品に注目。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂跟客户建议改版",
+    "en": "Factory suggesting a pattern change",
+    "ja": "工場が客にパターン変更を提案"
+   },
+   "who": "factory",
+   "en": "Keep it loose, but let's add a yoke and set the drop shoulder at 6 cm.",
+   "ja": "ゆったりは残しつつ、ヨークを入れてドロップ6センチにしませんか。",
+   "zh": "还是宽松，但加个过肩、落肩做 6 厘米，您看行吗？"
+  },
+  "gtrends": "outfit oversized hijab",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "FAQ 里写 oversize 2026 仍流行，但更整齐、要有结构的剪裁",
+     "en": "FAQ says oversize is still trending in 2026 but neater, with structured cuts.",
+     "ja": "FAQで2026年もオーバーサイズは続くが、よりきちんと構築的に、と回答。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "10 Tren Fashion 2026: Prediksi Gaya Berpakaian yang Akan Viral",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-fashion-2026-go25q3-00-b57n8-tz5hkd/amp",
+    "date": "2025-12-24",
+    "note": {
+     "zh": "印尼媒体（AI 辅助）把「有结构的 oversize」列为 2026 趋势",
+     "en": "Indonesian outlet (AI-assisted) lists 'Oversized Structured Wear' as a 2026 trend.",
+     "ja": "インドネシア媒体（AI補助）が「構築的オーバーサイズ」を2026年トレンドに。"
+    }
+   }
+  ],
+  "verified": false
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-beskap-layering",
+  "cat": "keyword",
+  "name": {
+   "zh": "开斋节叠穿：短外套与长背心",
+   "en": "Lebaran layering: beskap & long vests",
+   "ja": "レバランの重ね着"
+  },
+  "kana": "ればらんのかさねぎ",
+  "one": {
+   "zh": "爪哇立领短外套、高领 kebaya、蕾丝长背心叠在长袍或长衫外面",
+   "en": "Javanese beskap jackets, high-collar kebaya and long lace vests layered over gamis or tunics.",
+   "ja": "ジャワの立衿ジャケット（ベスカップ）や高衿クバヤ、レースのロングベストをガミスやチュニックに重ねる。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "开斋节 2026 报道称短外套是「今年的大亮点」、叠穿「正当红」",
+   "en": "Lebaran 2026 coverage calls the beskap 'a major moment' and layering 'very much in right now'.",
+   "ja": "2026年レバラン報道でベスカップは「今年の大きな流れ」、重ね着は「今まさに旬」。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "jacquard-woven",
+   "viscose-rayon",
+   "linen",
+   "cotton"
+  ],
+  "styles": [
+   "new-chinese"
+  ],
+  "orders": {
+   "zh": "立领短外套、长背心、外套+长衫套装；每款 200–600 件，FOB 10–20 美元，比单件长袍单价高",
+   "en": "Stand-collar jackets, long vests, jacket + tunic sets; 200–600 pcs per style, FOB USD 10–20, higher unit price than plain gamis.",
+   "ja": "立衿ジャケット・ロングベスト・羽織+チュニックのセット。1型200〜600枚、FOB 10〜20ドル、単品ガミスより高単価。"
+  },
+  "factory": {
+   "zh": "提花/人棉外套要上黏合衬、包缝或滚边；后中一排装饰扣要钉扣机；2027 开斋节（约 3 月上旬）要赶 1 月底前出货",
+   "en": "Fuse jacquard/rayon jackets, bind or overlock seams; a button column on the back needs a button machine; ship by end-Jan for Lebaran 2027 (~early March).",
+   "ja": "ジャカード/レーヨンの羽織は芯貼り・パイピング。後ろ中心の飾りボタン列はボタン付け機。2027年レバラン（3月上旬頃）に向け1月末出荷。"
+  },
+  "risk": {
+   "zh": "传统元素版型地域性强，别按日本版型直接放码；节后基本不卖，翻单窗口只有 4–6 周",
+   "en": "Regional cuts—don't grade from Japanese blocks; almost no sales after the holiday, reorder window only 4–6 weeks.",
+   "ja": "地域色の強い型なので日本の原型から単純展開しない。祭事後は売れず、追加の窓は4〜6週のみ。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "印尼品牌下开斋节单",
+    "en": "Indonesian brand placing a Lebaran order",
+    "ja": "インドネシアのブランドがレバラン向け発注"
+   },
+   "who": "buyer",
+   "en": "We want the beskap as a set with the long tunic, shipped before end of January.",
+   "ja": "ベスカップはロングチュニックとのセットで、1月末までに出荷してください。",
+   "zh": "短外套要和长衫配成套，1 月底前出货。"
+  },
+  "gtrends": "beskap wanita",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "Indonesia’s Lebaran 2026 style: Earth tones, ‘beskap’ and layered looks",
+    "url": "https://asianews.network/?p=264030",
+    "date": "2026-03-23",
+    "note": {
+     "zh": "写明短外套是今年大亮点、kebaya janggan 将流行、叠穿正当红（如长袍外罩蕾丝长背心）",
+     "en": "States the beskap is a major moment, kebaya janggan will be popular, and layering such as lace vests over gamis is in.",
+     "ja": "ベスカップが今年の大きな流れ、高衿クバヤも人気、ガミスにレースベストの重ね着が旬と記載。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "7 Tren Outfit Wanita Hijab 2026, Earth Tone sampai Monogram",
+    "url": "https://www.popbela.com/fashion/style-trends/tren-outfit-wanita-hijab-2026-n3v01-00-fzpls-z90t07",
+    "date": "2025-12-22",
+    "note": {
+     "zh": "头巾穿搭 2026：针织马甲、西装叠穿，蜡染改成长外套和两件套",
+     "en": "Hijab 2026: layering knit vests and blazers; batik reworked into long outers and two-piece sets.",
+     "ja": "2026年ヒジャブ：ニットベストやブレザーの重ね着、バティックをロング羽織やセットに。"
+    }
+   }
+  ],
+  "verified": true
+ },
+ {
+  "region": "sea",
+  "season": "SS27",
+  "checked": "2026-12-26",
+  "id": "sea-ss27-basic-abaya",
+  "cat": "keyword",
+  "name": {
+   "zh": "无设计感基础阿拜",
+   "en": "Plain basic abaya",
+   "ja": "無地ベーシックアバヤ"
+  },
+  "kana": "むじべーしっくあばや",
+  "one": {
+   "zh": "纯黑或纯色、直身无细节的基础阿拜长袍，供应商太多、拼价格",
+   "en": "Plain black or solid straight abayas with no details—too many suppliers competing on price.",
+   "ja": "黒や無地でディテールのないストレートアバヤ。供給過多で価格競争。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "东南亚穆斯林时尚白皮书称阿拜品类供需比 1:10、已饱和、在拼低价（卖方平台数据，未核实）",
+   "en": "SEA modest white paper says abaya supply-demand is 1:10, saturated, racing to the bottom (vendor data, unverified).",
+   "ja": "東南アジアのモデスト白書：アバヤは需給比1:10で飽和、安値競争（出店者向けデータ、未検証）。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "polyester",
+   "satin"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "别再接 FOB 5 美元以下的纯色阿拜走量单；只接有刺绣、面料升级、或配运动/泳装功能的款",
+   "en": "Skip sub-USD 5 FOB plain abaya volume orders; take only embroidered, upgraded-fabric or functional styles.",
+   "ja": "FOB5ドル以下の無地アバヤ量産は見送り。刺繍・素材アップ・機能付きのみ受ける。"
+  },
+  "factory": {
+   "zh": "清掉黑色涤纶坯布库存，不再预染黑色；转刺绣机排产和 OEKO-TEX 认证面料，打样 10–14 天",
+   "en": "Clear black poly greige stock, stop pre-dyeing black; shift capacity to embroidery and OEKO-TEX fabrics; 10–14-day samples.",
+   "ja": "黒ポリの生機在庫を処分し先染めを止める。刺繍機とOEKO-TEX素材に振り向け、サンプル10〜14日。"
+  },
+  "risk": {
+   "zh": "中东和本地大客户仍会下返单，别全停；色差、线头、尺码不准是退货主因",
+   "en": "Gulf and local key accounts still reorder—don't stop entirely; colour mismatch, loose threads and sizing drive returns.",
+   "ja": "中東や現地大口の追加はあるので全停止は不可。色ブレ・糸始末・サイズ誤差が返品の主因。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂婉拒低价单",
+    "en": "Factory declining a low-price order",
+    "ja": "工場が安値注文を断る"
+   },
+   "who": "factory",
+   "en": "At that price we can't do plain abayas, but an embroidered version works at 7 dollars.",
+   "ja": "その価格で無地アバヤは難しいですが、刺繍入りなら7ドルでできます。",
+   "zh": "这个价做不了纯色阿拜，加刺绣的版本 7 美元可以做。"
+  },
+  "gtrends": "abaya hitam polos",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "2026 Southeast Asia Modest Fashion Export Strategy White Paper - Alibaba.com Seller Blog",
+    "url": "https://seller.alibaba.com/blogs/2026/southeast-asia/modest-fashion/export-strategy-white-paper",
+    "date": "",
+    "note": {
+     "zh": "白皮书写阿拜品类供需比 1:10、低质同质供应商涌入，B2B 交易额预计 2025 比 2023 降 12.85%（无发布日期、平台自有数据）",
+     "en": "White paper: abaya supply-demand 1:10 from undifferentiated suppliers; B2B trade projected down 12.85% in 2025 vs 2023 (undated, platform data).",
+     "ja": "白書：アバヤは同質な供給者流入で需給比1:10、B2B取引額は2025年に2023年比12.85%減の見込み（日付なし・自社データ）。"
+    }
+   }
+  ],
+  "verified": false
+ }
+]

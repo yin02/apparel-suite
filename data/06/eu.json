@@ -1,0 +1,828 @@
+[
+ {
+  "id": "eu-ss27-bruised-purple",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "瘀青紫·紫色系",
+   "en": "Bruised Purples",
+   "ja": "ブルーズドパープル"
+  },
+  "kana": "ぶるーずどぱーぷる",
+  "one": {
+   "zh": "从淡丁香紫到皇家紫，单品或整套都用紫；AW27面料展也押深紫。",
+   "en": "Purple from pale lilac to royal violet, single items or head-to-toe; the AW27 fabric fair also bets on deep violet.",
+   "ja": "淡いライラックからロイヤルパープルまで。AW27の素材展も深いバイオレットを推す。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "巴黎SS27七大趋势点名「瘀青色调」；PV展把深紫列为AW27关键信息，连续两季。",
+   "en": "Paris SS27 report names 'Bruised Hues'; Première Vision calls deep violet a key AW27 message: two seasons running.",
+   "ja": "パリSS27で「ブルーズドヒュー」、PV展もAW27で深紫を主役に。2季連続。"
+  },
+  "strength": 2,
+  "hex": [
+   "#c8a2c8",
+   "#7851a9",
+   "#4b2a5c"
+  ],
+  "fabrics": [
+   "poplin",
+   "single-jersey",
+   "satin"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "紫色府绸衬衫、短款针织上衣、缎面半裙；欧洲中端一般开2–3个紫，单色300–800件。",
+   "en": "Purple poplin shirts, cropped knit tops, satin skirts; EU mid-market usually 2–3 purple shades, 300–800 pcs per colour.",
+   "ja": "紫のブロードシャツ、短丈ニット、サテンスカート。2〜3色展開、1色300〜800枚。"
+  },
+  "factory": {
+   "zh": "备浅/中/深3档紫色色样；紫色易偏红偏蓝，D65+TL84双光源对色，ΔE≤1.0，打色7–10天。",
+   "en": "Prep 3 purple lab-dip levels; purple drifts red or blue, so check under D65 and TL84, ΔE≤1.0; lab dips 7–10 days.",
+   "ja": "薄・中・濃の3段階ラボディップを準備。D65とTL84で確認、ΔE1.0以内、7〜10日。"
+  },
+  "risk": {
+   "zh": "紫色同色异谱、色牢度投诉多；若AW27订单不再追加深紫，说明在退。",
+   "en": "Purples bring metamerism and colourfastness claims; if AW27 orders stop adding deep violet, it is fading.",
+   "ja": "紫はメタメリズムと堅牢度クレームが多い。AW27で深紫の追加がなければ退潮。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲买手确认色样",
+    "en": "EU buyer approving lab dips",
+    "ja": "欧州バイヤーの色見本確認"
+   },
+   "who": "buyer",
+   "en": "The lilac and the deep violet must match under store lighting. Please resend both lab dips.",
+   "ja": "ライラックと濃い紫、店舗照明でも合うようにラボディップを再提出してください。",
+   "zh": "丁香紫和深紫要在店铺灯光下也对得上，两个色样请重打一次。"
+  },
+  "gtrends": "purple dress",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "From top-to-toe gold to bruised hues - the 7 standout trends from Paris Fashion Week SS27",
+    "url": "https://www.hellomagazine.com/hfm/fashion-trends/927679/paris-fashion-week-ss27-trend-report/",
+    "date": "2026-10-07",
+    "note": {
+     "zh": "七大趋势之一「Bruised Hues」：多个大牌用淡紫到皇家紫做包、短上衣和学院风衬衫。",
+     "en": "One of 7 trends, 'Bruised Hues': lilac to royal purple on bags, crop tops and preppy shirts.",
+     "ja": "7大トレンドの一つ「ブルーズドヒュー」。淡紫〜ロイヤルパープルのバッグやシャツ。"
+    }
+   },
+   {
+    "type": "fair",
+    "title": "Première Vision Paris: What fabrics reveal about AW27/28 trends",
+    "url": "https://fashionunited.com/news/fairs/premiere-vision-paris-what-fabrics-reveal-about-aw27-28-trends/2026090474424",
+    "date": "",
+    "note": {
+     "zh": "AW27/28面料展以深紫为关键信息，配李子色、灰粉、淡紫和带色调的黑。",
+     "en": "AW27/28 fair: deep violet is a key message, with plums, dusty pinks, mauves and tinted off-blacks.",
+     "ja": "AW27/28素材展：深紫が主役、プラム・ダスティピンク・モーブ・色味のある黒。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-bold-primaries",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "正红·克莱因蓝·血橙",
+   "en": "True Red, Klein Blue, Blood Orange",
+   "ja": "真紅・クラインブルー"
+  },
+  "kana": "しんく・くらいんぶるー",
+  "one": {
+   "zh": "告别米驼，饱和正红、克莱因蓝、血橙、迷幻水绿成了夏季主角。",
+   "en": "After beige seasons, saturated true red, Klein blue, blood orange and aquamarine lead summer.",
+   "ja": "ベージュの季節から一転、真紅・クラインブルー・ブラッドオレンジが夏の主役に。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "媒体称SS27巴黎米兰是「有意的色彩反叛」并点名6个色；街拍报道也说色彩重新显得新鲜。",
+   "en": "Press calls SS27 Paris/Milan an 'intentional chromatic rebellion' naming six colours; street coverage says colour feels fresh again.",
+   "ja": "SS27のパリ・ミラノは「意図的な色の反逆」と報道、6色を名指し。"
+  },
+  "strength": 2,
+  "hex": [
+   "#c8102e",
+   "#002fa7",
+   "#e2582c"
+  ],
+  "fabrics": [
+   "cotton",
+   "poplin",
+   "linen",
+   "single-jersey"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "纯色T恤、亚麻衬衫、府绸连衣裙的高饱和色加单；单色小批300–500件，补单要快。",
+   "en": "Bright add-on colourways for tees, linen shirts, poplin dresses; 300–500 pcs per colour with fast repeats.",
+   "ja": "Tシャツ・リネンシャツ・ブロードワンピの鮮色追加。1色300〜500枚、短納期リピート。"
+  },
+  "factory": {
+   "zh": "高饱和活性染色要做到水洗牢度≥4级、湿摩擦≥3级；亚麻正红易染花，预留2轮匀染试样。",
+   "en": "Reactive-dyed brights need wash fastness ≥4 and wet rub ≥3; linen reds streak, so budget 2 levelling trials.",
+   "ja": "鮮色は洗濯堅牢度4級以上・湿摩擦3級以上。リネンの赤はムラ注意、試染2回を見込む。"
+  },
+  "risk": {
+   "zh": "正红湿擦、沾色最容易被退货；零售折扣区堆满亮色，说明退了。",
+   "en": "Bright reds fail wet rub and bleed first; if brights pile up in markdowns, the wave is over.",
+   "ja": "赤は湿摩擦・色移りで返品されやすい。セールに鮮色が溢れたら退潮。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户加色",
+    "en": "EU client adding colourways",
+    "ja": "欧州顧客のカラー追加"
+   },
+   "who": "buyer",
+   "en": "Keep the same body, but add Klein blue and true red, 300 pieces each as a first test.",
+   "ja": "ボディは同じで、クラインブルーと真紅を各300枚テストで追加したいです。",
+   "zh": "版型不变，加克莱因蓝和正红两个色，各300件先试。"
+  },
+  "gtrends": "klein blue",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "Forget Quiet Luxury: These Six Colours Are Set to Take Over Summer 2027",
+    "url": "https://graziamagazine.com/articles/forget-quiet-luxury-these-six-colours-are-set-to-take-over-summer-2027/",
+    "date": "",
+    "note": {
+     "zh": "文章列出六色：正红、血橙、克莱因蓝、迷幻水绿、脏马提尼黄绿、极浅米色，称为「有意的色彩反叛」。",
+     "en": "Lists six colours: true red, blood orange, Yves Klein Blue, psychedelic aquamarine, dirty martini chartreuse, barely-there beige.",
+     "ja": "6色：真紅、ブラッドオレンジ、クラインブルー、アクアマリン、シャルトルーズ、淡ベージュ。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "From Milan to Paris: What’s next on the streets?",
+    "url": "https://www.dailysabah.com/life/fashion/from-milan-to-paris-whats-next-on-the-streets/amp",
+    "date": "",
+    "note": {
+     "zh": "仅在搜索结果中看到摘要：多季米、黑、灰之后，色彩又显得新鲜（未打开全文）。",
+     "en": "Seen only as a search snippet: after seasons of beige, black and grey, colour feels fresh again (full text not opened).",
+     "ja": "検索結果の要約のみ：ベージュ・黒・グレーの後、色が新鮮に（本文未確認）。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-oatmeal-neutrals",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "color",
+  "name": {
+   "zh": "燕麦米驼「静奢」色",
+   "en": "Oatmeal & Camel Neutrals",
+   "ja": "オートミール系ベージュ"
+  },
+  "kana": "おーとみーるけいべーじゅ",
+  "one": {
+   "zh": "燕麦米、驼色的「静奢」全身配色在欧洲秀场退场，只剩极浅米色作点缀。",
+   "en": "The oatmeal-and-camel 'quiet luxury' head-to-toe look is fading; only barely-there beige stays as an accent.",
+   "ja": "オートミールやキャメルの「静かなラグジュアリー」配色は後退、ごく淡いベージュだけ残る。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "媒体原话：静奢是「燕麦色羊绒、安全驼色单品的无尽循环」，SS27要打破沉默。",
+   "en": "Press calls quiet luxury 'an endless loop of oatmeal cashmere, safe camel separates'; SS27 breaks the silence.",
+   "ja": "「オートミールのカシミヤと無難なキャメルの無限ループ」と評され、SS27は脱却へ。"
+  },
+  "strength": 2,
+  "hex": [
+   "#d8cbb5",
+   "#c19a6b"
+  ],
+  "fabrics": [
+   "cashmere",
+   "wool",
+   "linen"
+  ],
+  "styles": [
+   "quiet-luxury",
+   "old-money"
+  ],
+  "orders": {
+   "zh": "米驼基础款还在，但建议只留1个浅米，驼色单款压到300–500件，别按往年量备。",
+   "en": "Basics stay, but keep one pale beige and cap camel at 300–500 pcs per style; don't stock at last year's volume.",
+   "ja": "定番は残るが淡ベージュ1色に絞り、キャメルは1型300〜500枚に。前年並みの備蓄は不可。"
+  },
+  "factory": {
+   "zh": "停止提前囤米驼色纱和坯布；库存改染深紫或藏青（羊毛改染小样2轮，约10天）。",
+   "en": "Stop pre-buying beige/camel yarn and greige; overdye stock to violet or navy (2 wool trials, about 10 days).",
+   "ja": "ベージュ・キャメル糸の先行手配を止め、在庫は紫・紺に後染め（ウール試染2回、約10日）。"
+  },
+  "risk": {
+   "zh": "日本市场米色仍是常青色，别把欧洲信号直接套到对日单上。",
+   "en": "Beige is still evergreen in Japan; don't apply this EU signal to Japanese orders.",
+   "ja": "日本ではベージュは定番のまま。欧州の流れを対日注文に当てはめないこと。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂跟欧洲客户确认备纱",
+    "en": "Factory checking yarn plan with EU client",
+    "ja": "欧州顧客と糸手配の確認"
+   },
+   "who": "factory",
+   "en": "Should we still reserve camel yarn for next season, or switch that allocation to darker shades?",
+   "ja": "来季もキャメル糸を確保しますか、それとも濃色に振り替えますか？",
+   "zh": "下季还要预留驼色纱吗，还是改备深色？"
+  },
+  "gtrends": "quiet luxury",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "Forget Quiet Luxury: These Six Colours Are Set to Take Over Summer 2027",
+    "url": "https://graziamagazine.com/articles/forget-quiet-luxury-these-six-colours-are-set-to-take-over-summer-2027/",
+    "date": "",
+    "note": {
+     "zh": "标题即「忘掉静奢」，称燕麦羊绒、驼色单品已成无尽循环；极浅米色作为「进化的中性色」保留。",
+     "en": "Headline says 'Forget Quiet Luxury'; oatmeal cashmere and camel called an endless loop; barely-there beige kept as an evolved neutral.",
+     "ja": "見出しは「静かなラグジュアリーは忘れて」。淡ベージュのみ進化した中間色として残る。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-aw27-double-face-wool",
+  "region": "eu",
+  "season": "AW27",
+  "cat": "fabric",
+  "name": {
+   "zh": "可拆双面呢",
+   "en": "Separable Double-Face Wool",
+   "ja": "ダブルフェイスウール"
+  },
+  "kana": "だぶるふぇいすうーる",
+  "one": {
+   "zh": "两层羊毛织在一起可剥开，做无里布、可双面穿的大衣，边缘暗缝收口。",
+   "en": "Two woven wool layers that can be split, for unlined reversible coats with invisible hand-finished edges.",
+   "ja": "2層を剥がせるウール。裏地なし・リバーシブルのコートを縫い目を見せず仕立てる。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "PV展称高端双面呢以更多品质和克重回归，是被「重新发现」的传统工艺。",
+   "en": "Première Vision says double-face wool returns in more qualities and weights, a 'rediscovered' technique.",
+   "ja": "PV展で、品質・目付の幅を広げて復活した「再発見」の技術と紹介。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "wool",
+   "cashmere",
+   "alpaca"
+  ],
+  "styles": [
+   "minimal",
+   "scandi"
+  ],
+  "orders": {
+   "zh": "AW27无里双面呢大衣、短外套、马甲；欧洲中高端单款200–500件，单价高。",
+   "en": "AW27 unlined double-face coats, short jackets, vests; EU upper-mid market, 200–500 pcs per style, high unit price.",
+   "ja": "AW27の裏地なしダブルフェイスコート・ジャケット・ベスト。1型200〜500枚、高単価。"
+  },
+  "factory": {
+   "zh": "要熟练的剥层+手缲工，一件大衣手缝边约2–4小时；面料约500–700g/m，面料交期8–10周。",
+   "en": "Needs skilled split-and-handstitch workers, about 2–4 h edging per coat; fabric ~500–700 g/m, 8–10 weeks lead.",
+   "ja": "剥がし＋手まつりの熟練工が必要（1着約2〜4時間）。生地約500〜700g/m、納期8〜10週。"
+  },
+  "risk": {
+   "zh": "工时贵、返修难；若客户只要粘合仿双面效果，别投专门产线。",
+   "en": "Labour-heavy and hard to rework; if clients only want bonded look-alikes, don't build a dedicated line.",
+   "ja": "工賃高・修正困難。接着の「風」でよい顧客なら専用ラインは不要。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户问工艺",
+    "en": "EU buyer asking about construction",
+    "ja": "欧州バイヤーの仕様確認"
+   },
+   "who": "buyer",
+   "en": "Can you do a true double-face finish, no lining, with hand-stitched edges?",
+   "ja": "裏地なし、端は手まつりの本物のダブルフェイス仕立ては可能ですか？",
+   "zh": "能做真双面呢工艺吗？无里布，边缘手缝。"
+  },
+  "gtrends": "double face coat",
+  "evidence": [
+   {
+    "type": "fair",
+    "title": "Première Vision Paris: What fabrics reveal about AW27/28 trends",
+    "url": "https://fashionunited.com/news/fairs/premiere-vision-paris-what-fabrics-reveal-about-aw27-28-trends/2026090474424",
+    "date": "",
+    "note": {
+     "zh": "高端可拆双面羊毛「以更多品质与克重回归」，用于隐形收边和双面穿服装。",
+     "en": "Separable double-faced wool returns in more varied qualities and weights, for invisible finishes and reversible garments.",
+     "ja": "剥離可能なダブルフェイスウールが品質・目付の幅を広げて復活。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-aw27-fine-light-wool",
+  "region": "eu",
+  "season": "AW27",
+  "cat": "fabric",
+  "name": {
+   "zh": "轻薄超细羊毛",
+   "en": "Light Superfine Wool",
+   "ja": "軽量スーパーファインウール"
+  },
+  "kana": "けいりょうすーぱーふぁいんうーる",
+  "one": {
+   "zh": "长纤维、超细纱、紧密针织，手感像丝或棉，保暖不靠化纤。",
+   "en": "Long fibres, ultrafine yarns, tight knits with a silk- or cotton-like hand; warmth without synthetics.",
+   "ja": "長繊維・極細糸・緻密な編み。シルクや綿のような手触りで、化繊なしで暖かい。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "PV展称羊毛变得更轻更软；男装SS27报道也说回归天然纤维、轻量针织是重点。",
+   "en": "Première Vision says wool is getting lighter and softer; SS27 menswear coverage cites natural fibres and light knits.",
+   "ja": "PV展はウールの軽量化を指摘、SS27メンズも天然繊維と軽量ニットへ回帰。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "merino",
+   "wool",
+   "single-jersey",
+   "rib"
+  ],
+  "styles": [
+   "our-machine-wash-wool",
+   "minimal"
+  ],
+  "orders": {
+   "zh": "美利奴（18–19.5μm）细针T恤、POLO、开衫，四季可穿；欧洲单款300–1000件。",
+   "en": "Fine-gauge merino (18–19.5μm) tees, polos, cardigans for year-round wear; 300–1,000 pcs per style.",
+   "ja": "メリノ（18〜19.5μm）のハイゲージTシャツ・ポロ・カーディガン。1型300〜1000枚。"
+  },
+  "factory": {
+   "zh": "备14–18针横机或28G圆机；纱线做抗起球，标可机洗要过TM31 5A水洗测试，打样约2周。",
+   "en": "Ready 14–18GG flatbeds or 28G circulars; anti-pill yarns; machine-wash claims need TM31 5A tests; ~2-week samples.",
+   "ja": "14〜18Gの横編機か28G丸編機。抗ピル糸、洗濯表示はTM31 5A試験、試作約2週間。"
+  },
+  "risk": {
+   "zh": "超细羊毛易起球、易破洞，退货多；羊毛原料大涨时客户会改回混纺。",
+   "en": "Superfine wool pills and holes easily; if wool prices spike, clients revert to blends.",
+   "ja": "極細ウールは毛玉・穴あきが多い。原毛高騰なら顧客は混紡に戻る。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户提手感要求",
+    "en": "EU buyer setting hand-feel target",
+    "ja": "欧州バイヤーの風合い指定"
+   },
+   "who": "buyer",
+   "en": "We want it to feel like cotton but stay 100% wool. Can you hit 160 grams per square metre?",
+   "ja": "綿のような手触りでウール100%、目付160g/㎡でできますか？",
+   "zh": "要摸起来像棉，但100%羊毛，克重能做到160克每平方米吗？"
+  },
+  "gtrends": "merino t-shirt",
+  "evidence": [
+   {
+    "type": "fair",
+    "title": "Première Vision Paris: What fabrics reveal about AW27/28 trends",
+    "url": "https://fashionunited.com/news/fairs/premiere-vision-paris-what-fabrics-reveal-about-aw27-28-trends/2026090474424",
+    "date": "",
+    "note": {
+     "zh": "羊毛借长纤维、超细纱和紧密针织变轻变软，手感近丝或棉，被看重为不依赖化纤的保暖。",
+     "en": "Wool gets lighter and softer via long fibres, ultrafine yarns and tight knits; valued for warmth without synthetics.",
+     "ja": "長繊維・極細糸・緻密な編みでウールが軽く柔らかく、化繊に頼らない保温性。"
+    }
+   },
+   {
+    "type": "runway",
+    "title": "PFW: Designers focused on “ease, quality and longevity”",
+    "url": "https://fashionunited.com/news/fashion/pfw-designers-focused-on-ease-quality-and-longevity/2026070173259",
+    "date": "2026-07-01",
+    "note": {
+     "zh": "伦敦百货买手总结男装SS27：回归天然纤维，轻量针织是重点单品。",
+     "en": "A London store buyer on menswear SS27: a return to natural fibres, lightweight knits as key pieces.",
+     "ja": "ロンドン百貨店バイヤー：SS27メンズは天然繊維回帰、軽量ニットが重点。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-aw27-all-synthetic-tech-look",
+  "region": "eu",
+  "season": "AW27",
+  "cat": "fabric",
+  "name": {
+   "zh": "全化纤外露运动感",
+   "en": "All-Synthetic Tech Look",
+   "ja": "化繊100%のスポーツ顔"
+  },
+  "kana": "かせんひゃくぱーせんとのすぽーつがお",
+  "one": {
+   "zh": "一眼看出是运动科技料的全涤/全锦外观；功能还要，但要藏进像西装料的面料里。",
+   "en": "Visibly sporty all-poly or nylon looks; performance stays but must hide inside suiting-like cloth.",
+   "ja": "見るからにスポーツな化繊100%。機能は残しつつ、スーツ地の見た目に隠す方向。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "PV展专家主张「摆脱全化纤」，功能要藏在材料里而非外露，防水透气西装料受关注。",
+   "en": "PV expert urges 'freeing ourselves from all-synthetic'; performance should be hidden, as membrane suitings rise.",
+   "ja": "PV展は「化繊100%からの脱却」を提唱、機能は見せずに内蔵へ。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "polyester",
+   "nylon",
+   "wool-poly",
+   "polyester-functional"
+  ],
+  "styles": [
+   "techwear",
+   "gorpcore"
+  ],
+  "orders": {
+   "zh": "把冲锋衣面料单转成「西装外观+防水膜」：羊毛混纺三层压胶西装外套、风衣，单款300–800件。",
+   "en": "Shift shell orders to suiting-look 3-layer membrane wool-blend blazers and trenches; 300–800 pcs per style.",
+   "ja": "シェル系から、スーツ顔の3層ラミネート・ウール混ジャケットやトレンチへ。1型300〜800枚。"
+  },
+  "factory": {
+   "zh": "需热风压胶机贴条；羊毛混纺覆膜料打样约3–4周；减少亮面纯涤库存。",
+   "en": "Need hot-air seam-taping machines; wool-blend laminate sampling about 3–4 weeks; cut stock of shiny 100% poly.",
+   "ja": "熱風シームテープ機が必要。ウール混ラミネート試作約3〜4週、テカる化繊100%の在庫削減。"
+  },
+  "risk": {
+   "zh": "欧洲客户越强调天然纤维，纯化纤越难卖；但日本平价通勤仍大量用涤纶，别全线砍。",
+   "en": "The more EU clients stress natural fibres, the harder pure synthetics sell; Japan's budget commuter wear still uses poly.",
+   "ja": "欧州が天然繊維を重視するほど化繊100%は厳しい。ただ日本の低価格通勤服は依然ポリ主体。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户改面料",
+    "en": "EU buyer changing fabric brief",
+    "ja": "欧州バイヤーの素材変更"
+   },
+   "who": "buyer",
+   "en": "Keep the waterproof membrane, but the face must look like wool suiting, not a ski jacket.",
+   "ja": "防水膜は残して、表はスキーウェアでなくウールのスーツ地に見せてください。",
+   "zh": "防水膜要留，但表面要像羊毛西装料，不要像滑雪服。"
+  },
+  "gtrends": "technical wool blazer",
+  "evidence": [
+   {
+    "type": "fair",
+    "title": "Première Vision Paris: What fabrics reveal about AW27/28 trends",
+    "url": "https://fashionunited.com/news/fairs/premiere-vision-paris-what-fabrics-reveal-about-aw27-28-trends/2026090474424",
+    "date": "",
+    "note": {
+     "zh": "外露的运动/科技美学被淡化，功能要藏进材料；专家原话「摆脱全化纤」；展出三层防水透气、双向弹西装料。",
+     "en": "Overt sportswear/tech aesthetics de-emphasised, performance hidden; expert: 'freeing ourselves from all-synthetic'; 3-layer membrane and bi-stretch suitings shown.",
+     "ja": "スポーツ・テック感は控えめに、機能は内蔵。「化繊100%からの脱却」。3層防水透湿・2WAYストレッチのスーツ地。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-knee-midi-skirt",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "及膝·中长半裙",
+   "en": "Knee & Midi Skirts",
+   "ja": "ひざ丈・ミディスカート"
+  },
+  "kana": "ひざたけ・みでぃすかーと",
+  "one": {
+   "zh": "及膝到中长半裙成了造型核心，透纱、欧根纱、钉珠款都有，配T恤日常穿。",
+   "en": "Knee-to-midi skirts anchor looks: sheer, organza, embellished, worn casually with a tee.",
+   "ja": "ひざ〜ミディ丈スカートが主役。シアー、オーガンジー、装飾付きをTシャツ感覚で。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "米兰SS27七大趋势第一条「半裙当道」，原话「半裙就像T恤」；巴黎也点名飘逸长裙。",
+   "en": "Milan SS27 trend #1 'Skirts Are It': 'skirts are like T-shirts'; Paris also cites flowing long skirts.",
+   "ja": "ミラノSS27の筆頭「スカート」、「スカートはTシャツのよう」。パリも流れるロング丈。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "chiffon",
+   "satin",
+   "jacquard-woven",
+   "poplin"
+  ],
+  "styles": [
+   "french-chic",
+   "balletcore"
+  ],
+  "orders": {
+   "zh": "及膝A字裙、褶裙、斜裁缎面中长裙、配套上衣成套单；欧洲单款300–800件。",
+   "en": "Knee A-lines, pleated skirts, bias-cut satin midis and matching sets; 300–800 pcs per style.",
+   "ja": "ひざ丈Aライン、プリーツ、サテンのバイアスミディ、セットアップ。1型300〜800枚。"
+  },
+  "factory": {
+   "zh": "斜裁缎面裙挂24小时再定下摆；欧根纱/雪纺用3mm卷边；压褶外发交期多5–7天。",
+   "en": "Hang bias satin 24 h before hemming; 3 mm rolled hems on organza/chiffon; outsourced pleating adds 5–7 days.",
+   "ja": "バイアスサテンは24時間吊ってから裾上げ。薄地は3mm巻き縫い、プリーツ外注で+5〜7日。"
+  },
+  "risk": {
+   "zh": "斜裁下摆起波、尺码偏差投诉多；若裙装比裤装先进折扣区，说明见顶。",
+   "en": "Bias hems ripple and sizing varies; if skirts hit markdown before trousers, it is peaking.",
+   "ja": "バイアス裾の波打ち・サイズ差に注意。スカートが先にセール入りなら頭打ち。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲买手调预算",
+    "en": "EU buyer shifting budget",
+    "ja": "欧州バイヤーの予算配分"
+   },
+   "who": "buyer",
+   "en": "We're moving budget from trousers to skirts. Can you sample a bias-cut satin midi in two weeks?",
+   "ja": "パンツの予算をスカートに回します。サテンのバイアスミディ、2週間で試作できますか？",
+   "zh": "我们把裤子预算挪给半裙，斜裁缎面中长裙两周能打样吗？"
+  },
+  "gtrends": "midi skirt",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "The Season-Defining Shows Happened in Milan, and These 7 Trends Are Set to Be Major",
+    "url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-30",
+    "note": {
+     "zh": "七大趋势第一条：及膝半裙是造型核心，有透纱套装、钉珠款和欧根纱中长裙。",
+     "en": "Trend #1: knee-length skirts anchor looks, incl. sheer sets, bejewelled and organza midi skirts.",
+     "ja": "トレンド1位：ひざ丈スカートが軸。シアーセット、ビジュー、オーガンジーのミディ。"
+    }
+   },
+   {
+    "type": "runway",
+    "title": "From top-to-toe gold to bruised hues - the 7 standout trends from Paris Fashion Week SS27",
+    "url": "https://www.hellomagazine.com/hfm/fashion-trends/927679/paris-fashion-week-ss27-trend-report/",
+    "date": "2026-10-07",
+    "note": {
+     "zh": "「The Lightness of Being」：轻盈叠层和飘逸长裙。",
+     "en": "'The Lightness of Being': light, delicate layers and flowing long skirts.",
+     "ja": "「The Lightness of Being」：軽やかなレイヤードと流れるロングスカート。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-soft-tailoring",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "silhouette",
+  "name": {
+   "zh": "轻软松弛西装",
+   "en": "Soft, Fluid Tailoring",
+   "ja": "やわらかテーラード"
+  },
+  "kana": "やわらかてーらーど",
+  "one": {
+   "zh": "不加厚垫肩、轻衬或无衬，肩线自然、比例宽松的轻西装和无领衬衫。",
+   "en": "Light, unstructured tailoring with natural shoulders and relaxed proportions, plus collarless shirts.",
+   "ja": "肩パッドなし・軽い芯地、自然な肩と余裕ある比例の軽量テーラードと無襟シャツ。"
+  },
+  "dir": "up",
+  "dir_note": {
+   "zh": "男装SS27报道称廓形「更柔和流动」、西装更轻；米兰一条趋势标题是「不要大西装了」。",
+   "en": "SS27 menswear: a 'softer, more fluid silhouette', lighter tailoring; a Milan trend is titled 'No More Big Blazers'.",
+   "ja": "SS27メンズは「より柔らかく流れる」シルエット。ミラノは「大きいブレザーは終わり」。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "linen",
+   "wool",
+   "cotton",
+   "lyocell-tencel"
+  ],
+  "styles": [
+   "minimal",
+   "genderless"
+  ],
+  "orders": {
+   "zh": "无衬/半衬亚麻或天丝混纺西装、无领衬衫、配套裤，男女同码；单款300–600件。",
+   "en": "Unlined/half-lined linen or Tencel-blend blazers, collarless shirts, matching trousers, unisex sizing; 300–600 pcs.",
+   "ja": "アンコン・半裏のリネンやテンセル混ジャケット、無襟シャツ、共パンツ。男女兼用、1型300〜600枚。"
+  },
+  "factory": {
+   "zh": "改用轻薄黏合衬（≤30g/㎡）或只做前片衬；内缝滚边包缝，打样约10–14天。",
+   "en": "Use light fusing (≤30 g/m²) or front panels only; bind inner seams; samples about 10–14 days.",
+   "ja": "接着芯は30g/㎡以下か前身頃のみ。縫い代はパイピング始末、試作約10〜14日。"
+  },
+  "risk": {
+   "zh": "无衬西装易皱变形，客户会投诉「不挺」；订单回到加垫肩廓形就是转向。",
+   "en": "Unstructured jackets wrinkle and lose shape; if orders return to padded shoulders, the trend has turned.",
+   "ja": "アンコンはシワ・型崩れのクレーム注意。肩パッド入りの注文が戻れば転換。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户改版",
+    "en": "EU buyer revising the pattern",
+    "ja": "欧州バイヤーのパターン修正"
+   },
+   "who": "buyer",
+   "en": "Please remove the shoulder pads and lighten the fusing. We want it to drape, not stand.",
+   "ja": "肩パッドを外して芯を軽く。立たせずに落ち感を出したいです。",
+   "zh": "把垫肩去掉，衬改轻，我们要垂坠，不要挺。"
+  },
+  "gtrends": "unstructured blazer",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "PFW: Designers focused on “ease, quality and longevity”",
+    "url": "https://fashionunited.com/news/fashion/pfw-designers-focused-on-ease-quality-and-longevity/2026070173259",
+    "date": "2026-07-01",
+    "note": {
+     "zh": "男装SS27：更柔和流动的廓形、更轻的西装、宽松比例；无领衬衫是重点单品。",
+     "en": "Menswear SS27: softer, more fluid silhouette, lighter tailoring, relaxed proportions; collarless shirting key.",
+     "ja": "SS27メンズ：柔らかく流れるシルエット、軽いテーラード、無襟シャツ。"
+    }
+   },
+   {
+    "type": "runway",
+    "title": "The Season-Defining Shows Happened in Milan, and These 7 Trends Are Set to Be Major",
+    "url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-30",
+    "note": {
+     "zh": "七大趋势之一标题为「No More Big Blazers」（页面正文未读到细节）。",
+     "en": "One of 7 trends is titled 'No More Big Blazers' (body text not available).",
+     "ja": "7大トレンドの一つが「No More Big Blazers」（本文詳細は未読）。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-heavy-outer-chunky-knit",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "keyword",
+  "name": {
+   "zh": "厚重外套与粗针毛衣",
+   "en": "Heavy Coats & Chunky Knits",
+   "ja": "重衣料アウター・ローゲージ"
+  },
+  "kana": "じゅういりょうあうたー・ろーげーじ",
+  "one": {
+   "zh": "买手在减少厚重大衣和粗重毛衣，顾客要轻、能叠穿、跨季节的单品。",
+   "en": "Buyers are cutting heavy coats and weighty knitwear; shoppers want light, layerable, multi-season pieces.",
+   "ja": "バイヤーは重いコートや厚手ニットを削減。軽く重ね着できる多シーズン品へ。"
+  },
+  "dir": "down",
+  "dir_note": {
+   "zh": "伦敦百货买手原话：顾客偏好更轻更百搭的衣橱，正减少厚重外套和厚重针织。",
+   "en": "A London store buyer says customers favour lighter, versatile wardrobes, so heavy outerwear and weighty knits are cut.",
+   "ja": "ロンドン百貨店バイヤーは、軽い服を好む客に合わせ重衣料を削減と発言。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "wool",
+   "fleece",
+   "acrylic"
+  ],
+  "styles": [],
+  "orders": {
+   "zh": "3–5针粗针毛衣和厚呢大衣量缩；转做中细针开衫、轻夹棉外套、可叠穿马甲。",
+   "en": "Fewer 3–5GG chunky knits and heavy melton coats; shift to mid/fine-gauge cardigans, light padded jackets, vests.",
+   "ja": "3〜5Gのローゲージやメルトンコートは減少。ミドル〜ハイゲージ、軽中綿、ベストへ。"
+  },
+  "factory": {
+   "zh": "别再大量囤粗针纱；横机排产往12–14针调；轻夹棉外套备60–80g/㎡填充。",
+   "en": "Stop bulk-buying chunky yarn; move knitting toward 12–14GG; stock 60–80 g/m² fill for light padded jackets.",
+   "ja": "太番手糸の大量手配はやめ、編機は12〜14Gへ。軽中綿は60〜80g/㎡を準備。"
+  },
+  "risk": {
+   "zh": "这是一位欧洲零售买手的看法，北欧和日本冬季仍要厚款，按实际下单判断。",
+   "en": "One EU retail view only; Nordic and Japanese winters still need heavy pieces, so follow real orders.",
+   "ja": "欧州小売の一意見。北欧や日本の冬は厚物需要あり、実際の発注で判断。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "工厂排来季产能",
+    "en": "Factory planning knitting capacity",
+    "ja": "工場の編機稼働計画"
+   },
+   "who": "factory",
+   "en": "Last year half our capacity was 5-gauge. For next season, how much chunky knit should we keep?",
+   "ja": "昨年は半分が5Gでしたが、来季はローゲージをどれくらい残しますか？",
+   "zh": "去年一半产能做5针，下季粗针还留多少？"
+  },
+  "gtrends": "chunky knit sweater",
+  "evidence": [
+   {
+    "type": "report",
+    "title": "PFW: Designers focused on “ease, quality and longevity”",
+    "url": "https://fashionunited.com/news/fashion/pfw-designers-focused-on-ease-quality-and-longevity/2026070173259",
+    "date": "2026-07-01",
+    "note": {
+     "zh": "买手称顾客偏好更轻、更百搭的衣橱，正在减少厚重外套和厚重针织的配额。",
+     "en": "Buyer says customers favour lighter, versatile wardrobes, so it is reducing heavy outerwear and weighty knitwear.",
+     "ja": "バイヤー：軽く汎用性の高い服が好まれ、重いアウターと厚手ニットを削減。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "eu-ss27-sheer-layering",
+  "region": "eu",
+  "season": "SS27",
+  "cat": "keyword",
+  "name": {
+   "zh": "透纱轻盈叠穿",
+   "en": "Sheer, Airy Layering",
+   "ja": "シアーレイヤード"
+  },
+  "kana": "しあーれいやーど",
+  "one": {
+   "zh": "雪纺、欧根纱、蕾丝的透明叠层，内衣外露式穿搭在秀场很多。",
+   "en": "Transparent layers in chiffon, organza and lace; visible bralettes are common on runways.",
+   "ja": "シフォン・オーガンジー・レースの透け感レイヤード。ブラ見せも多い。"
+  },
+  "dir": "flat",
+  "dir_note": {
+   "zh": "秀场很热（米兰「内衣外露」、巴黎轻盈叠层），但买手直言透视穿搭商业潜力有限，判持平。",
+   "en": "Runways love it (Milan 'Bra Exposure', Paris lightness), but a buyer says sheer has limited commercial potential: flat.",
+   "ja": "ランウェイでは多いが、バイヤーは「商業性は限定的」と指摘。横ばい判定。"
+  },
+  "strength": 2,
+  "fabrics": [
+   "chiffon",
+   "mesh",
+   "nylon",
+   "polyester"
+  ],
+  "styles": [
+   "balletcore"
+  ],
+  "orders": {
+   "zh": "透纱罩衫、网眼打底、蕾丝拼接上衣做小批点缀款，单款200–400件，别当大货主力。",
+   "en": "Sheer overshirts, mesh base layers, lace-panel tops as small accent styles, 200–400 pcs; not core volume.",
+   "ja": "シアーブラウス、メッシュインナー、レース切替トップスを1型200〜400枚の差し色的に。"
+  },
+  "factory": {
+   "zh": "薄纱用11–12号针、细线、3–3.5针/cm，做来去缝；裁剪垫纸防滑。",
+   "en": "Sheers: size 11–12 needles, fine thread, 3–3.5 stitches/cm, French seams; cut on paper to stop slipping.",
+   "ja": "薄地は11〜12番針・細糸・3〜3.5針/cm、袋縫い。裁断は紙を敷いて滑り止め。"
+  },
+  "risk": {
+   "zh": "勾丝、缝口滑移是退货主因；欧洲以外市场接受度差别大。",
+   "en": "Snagging and seam slippage drive returns; acceptance varies widely outside Europe.",
+   "ja": "引っ掛け・縫い目滑脱が返品の主因。欧州外では受容度に差。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户改款",
+    "en": "EU buyer adjusting a style",
+    "ja": "欧州バイヤーの仕様変更"
+   },
+   "who": "buyer",
+   "en": "Keep the sheer layer, but add a matching camisole so office customers can wear it.",
+   "ja": "透け感は残しつつ、オフィス向けに共布キャミを付けてください。",
+   "zh": "透纱保留，但配一件同色吊带，让上班族也能穿。"
+  },
+  "gtrends": "sheer top",
+  "evidence": [
+   {
+    "type": "runway",
+    "title": "The Season-Defining Shows Happened in Milan, and These 7 Trends Are Set to Be Major",
+    "url": "https://www.whowhatwear.com/fashion/runway/milan-fashion-week-trends-spring-summer-2027",
+    "date": "2026-09-30",
+    "note": {
+     "zh": "「Bra Exposure」：透明上衣、敞开衬衫下露出蕾丝或提花文胸。",
+     "en": "'Bra Exposure': lace or jacquard bralettes shown through sheer tops or open shirts.",
+     "ja": "「Bra Exposure」：シアートップスや開いたシャツからレース・ジャカードのブラ。"
+    }
+   },
+   {
+    "type": "report",
+    "title": "PFW: Designers focused on “ease, quality and longevity”",
+    "url": "https://fashionunited.com/news/fashion/pfw-designers-focused-on-ease-quality-and-longevity/2026070173259",
+    "date": "2026-07-01",
+    "note": {
+     "zh": "买手称透视穿搭是秀场宣言，但除少数时尚品牌外商业潜力有限。",
+     "en": "Buyer: sheer dressing is a runway statement with limited commercial potential beyond a few fashion-led brands.",
+     "ja": "バイヤー：シアーはランウェイの主張だが、一部ブランド以外では商業性は限定的。"
+    }
+   }
+  ],
+  "verified": true,
+  "checked": "2026-12-26"
+ }
+]
