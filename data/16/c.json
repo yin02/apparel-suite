@@ -1,0 +1,1269 @@
+[
+ {
+  "id": "uk",
+  "name": {
+   "zh": "英国",
+   "en": "United Kingdom",
+   "ja": "イギリス"
+  },
+  "kana": "いぎりす",
+  "market": {
+   "value": {
+    "zh": "约 755 亿英镑（2023 年英国家庭服装鞋类消费支出，ONS 口径，经 Statista 转引）",
+    "en": "About £75.5bn (UK household spending on clothing & footwear, 2023; ONS data via Statista)",
+    "ja": "約755億ポンド（2023年の英国家計の衣料・靴支出、ONS集計をStatista経由で引用）"
+   },
+   "year": "2023",
+   "src": {
+    "title": "Clothing and footwear expenditure trends 2023 | Statista",
+    "url": "https://www.statista.com/statistics/290686/consumer-spending-on-clothing-and-footwear-in-the-united-kingdom-uk/"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "名义额随通胀小涨，实际销量基本持平；高街品牌关店、线上和折扣店抢份额。",
+    "en": "Nominal spend edges up with inflation, real volumes roughly flat; high-street closures, online and discounters gain.",
+    "ja": "名目はインフレで微増、実質数量はほぼ横ばい。路面店閉鎖が続き、ECと低価格店がシェア拡大。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "£8–£20",
+     "en": "£8–£20",
+     "ja": "8〜20ポンド"
+    },
+    "examples": "Primark, George at Asda, F&F (Tesco)",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "£25–£60",
+     "en": "£25–£60",
+     "ja": "25〜60ポンド"
+    },
+    "examples": "M&S, Next, Uniqlo UK, Zara",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "£80–£250",
+     "en": "£80–£250",
+     "ja": "80〜250ポンド"
+    },
+    "examples": "John Lewis 自有高线, Jigsaw, Hobbs, Toast",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大型连锁零售自有品牌",
+     "en": "Large chain retailers' own labels",
+     "ja": "大手チェーンのPB"
+    },
+    "desc": {
+     "zh": "M&S、Next 这类：有严格供应商手册和审厂，按季度开发，常经香港/上海采购办下单。",
+     "en": "M&S, Next etc.: strict supplier manuals and audits, seasonal ranges, often order via HK/Shanghai sourcing offices.",
+     "ja": "M&S、Next等。サプライヤーマニュアルと工場監査が厳格、シーズン企画で香港・上海の調達拠点経由で発注。"
+    },
+    "moq": {
+     "zh": "单款单色 1,000–3,000 件",
+     "en": "1,000–3,000 pcs per style/colour",
+     "ja": "1型1色 1,000〜3,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "超低价快时尚 / 线上平台",
+     "en": "Fast fashion & online pure players",
+     "ja": "低価格ファスト・EC専業"
+    },
+    "desc": {
+     "zh": "boohoo、ASOS 这类：小单快反，先试 300–500 件，卖得好 2–3 周内翻单，压价狠。",
+     "en": "boohoo, ASOS type: small test orders, repeat within 2–3 weeks if it sells, very price-driven.",
+     "ja": "boohoo、ASOS型。小ロットでテスト、売れれば2〜3週で追加。価格要求が厳しい。"
+    },
+    "moq": {
+     "zh": "单款 300–800 件",
+     "en": "300–800 pcs per style",
+     "ja": "1型 300〜800枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "英国进口商 / 批发商",
+     "en": "UK importers & wholesalers",
+     "ja": "英国の輸入卸"
+    },
+    "desc": {
+     "zh": "替独立店和中小品牌做 ODM，看样册选款，FOB 报价，最在意价格和交期稳定。",
+     "en": "Buy ODM ranges for independents and small brands; pick from catalogues, want FOB quotes and steady delivery.",
+     "ja": "独立店や中小ブランド向けにODM品を仕入れ。カタログから選び、FOB見積と安定納期を重視。"
+    },
+    "moq": {
+     "zh": "单款 500 件左右，可混色",
+     "en": "Around 500 pcs per style, mixed colours",
+     "ja": "1型約500枚、色混ぜ可"
+    }
+   },
+   {
+    "type": {
+     "zh": "设计师 / 可持续小品牌",
+     "en": "Designer & sustainable small brands",
+     "ja": "デザイナー・サステナ系小ブランド"
+    },
+    "desc": {
+     "zh": "要好纱线（羊毛、有机棉）和工艺，愿意付高价，但常要 GOTS/可追溯证明。",
+     "en": "Want quality yarns (wool, organic cotton) and craft, pay more, often ask for GOTS or traceability.",
+     "ja": "良い糸（ウール、オーガニックコットン）と技術を求め単価は高め。GOTSやトレーサビリティを要求しがち。"
+    },
+    "moq": {
+     "zh": "单款 100–300 件",
+     "en": "100–300 pcs per style",
+     "ja": "1型 100〜300枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "Pure London 展会",
+     "en": "Pure London",
+     "ja": "ピュア・ロンドン"
+    },
+    "url": "https://www.purelondon.com/",
+    "note": {
+     "zh": "伦敦每年 2 月、7 月两届服装贸易展，有海外制造商展区。",
+     "en": "London apparel trade show in Feb and Jul, with an overseas manufacturing area.",
+     "ja": "毎年2月・7月のロンドンのアパレル見本市。海外メーカーエリアあり。"
+    }
+   },
+   {
+    "name": {
+     "zh": "UKFT 英国时装纺织协会",
+     "en": "UK Fashion & Textile Association (UKFT)",
+     "ja": "英国ファッション・テキスタイル協会（UKFT）"
+    },
+    "url": "https://www.ukft.org/",
+    "note": {
+     "zh": "英国品牌和进口商的行业协会，发行业数据和展会信息。",
+     "en": "Trade body for UK brands and importers; industry data and events.",
+     "ja": "英国ブランド・輸入業者の業界団体。業界データや展示会情報を発信。"
+    }
+   },
+   {
+    "name": {
+     "zh": "Intertextile 上海服装面料展",
+     "en": "Intertextile Shanghai Apparel Fabrics",
+     "ja": "インターテキスタイル上海"
+    },
+    "url": "https://intertextile-shanghai-apparel-fabrics-autumn.hk.messefrankfurt.com/",
+    "note": {
+     "zh": "英国品牌采购常来逛，在国内就能见到人，带面料样和成衣样。",
+     "en": "UK sourcing teams often visit; meet them in China with fabric and garment samples.",
+     "ja": "英国の調達担当がよく来場。国内で会え、生地と製品サンプルを持参。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "秋冬长，针织开衫/套衫是主力，羊毛混纺最好卖",
+    "en": "Long autumn-winter: knit jumpers/cardigans dominate, wool blends sell best",
+    "ja": "秋冬が長く、ニットが主力。ウール混が売れ筋"
+   },
+   {
+    "zh": "价格敏感，平价店占大头，促销季（黑五、节礼日）冲量",
+    "en": "Price sensitive; value chains dominate, volume peaks at Black Friday and Boxing Day",
+    "ja": "価格に敏感。低価格店が主流、ブラックフライデーとボクシングデーで数量が出る"
+   },
+   {
+    "zh": "颜色偏中性：海军蓝、驼色、灰、黑，春夏才加亮色",
+    "en": "Neutral palette: navy, camel, grey, black; brights only for spring-summer",
+    "ja": "紺・キャメル・グレー・黒など中間色中心。明るい色は春夏のみ"
+   },
+   {
+    "zh": "环保意识强，再生纤维、有机棉是加分项",
+    "en": "Strong sustainability awareness; recycled fibres and organic cotton add value",
+    "ja": "環境意識が高く、再生繊維やオーガニックコットンが加点"
+   },
+   {
+    "zh": "尺码要宽松版、有大码（UK 18–24），日系紧版不行",
+    "en": "Relaxed fits and extended sizes (UK 18–24) needed; slim Japanese fits won't sell",
+    "ja": "ゆったりシルエットと大きいサイズ（UK18〜24）が必要。日本の細身は不向き"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 UK 6–24（UK 10≈日本 11 号），比日本大 1–2 码；男装按胸围英寸，要做长款版。",
+   "en": "Women UK 6–24 (UK 10 ≈ JP 11), 1–2 sizes larger than Japan; men by chest inches, need long fits.",
+   "ja": "レディースUK6〜24（UK10≒日本11号）で日本より1〜2サイズ大きい。メンズは胸囲インチ、丈長版も必要。"
+  },
+  "quality": {
+   "level": 4,
+   "note": {
+    "zh": "大零售商要审厂（SMETA/BSCI）、测试报告、色牢度和缩水率；检针没日本严。",
+    "en": "Big retailers require audits (SMETA/BSCI), lab tests, colour fastness and shrinkage; needle checks less strict than Japan.",
+    "ja": "大手は工場監査（SMETA/BSCI）、試験報告、染色堅牢度・収縮率を要求。検針は日本ほど厳しくない。"
+   }
+  },
+  "lead": {
+   "zh": "海运约 30–40 天，下单到出货 60–90 天；秋冬款 3–5 月打样、7–8 月出货。",
+   "en": "Sea freight ~30–40 days; 60–90 days order-to-ship; AW samples Mar–May, ship Jul–Aug.",
+   "ja": "海上輸送約30〜40日、発注から出荷60〜90日。秋冬はサンプル3〜5月、出荷7〜8月。"
+  },
+  "pay": {
+   "zh": "T/T 30% 定金、70% 见提单；大零售商常 60–90 天账期，可配信用保险。",
+   "en": "T/T 30% deposit, 70% against B/L; big retailers often 60–90 day terms, use credit insurance.",
+   "ja": "T/T前払30%・B/L引換70%。大手は60〜90日サイトが多く、信用保険を併用。"
+  },
+  "entry": {
+   "zh": "脱欧后按英国自己的纺织品标签规则，纤维成分标签必须英文；化学品按 UK REACH。",
+   "en": "Post-Brexit UK rules: English fibre-content labels required; chemicals under UK REACH.",
+   "ja": "EU離脱後は英国独自ルール。繊維組成の英語表示が必須、化学品はUK REACH。"
+  },
+  "china_fit": {
+   "zh": "中国产服装付 MFN 关税（约 12%），孟加拉、柬埔寨靠 DCTS 零关税抢走平价大单；我们靠针织品质和快反做中高档。",
+   "en": "Chinese garments pay MFN duty (~12%); Bangladesh and Cambodia get zero duty under DCTS; we win on knit quality and speed in mid-premium.",
+   "ja": "中国製はMFN関税（約12%）、バングラ・カンボジアはDCTSで無税。中国は品質とQRで中〜高価格帯を狙う。"
+  },
+  "scores": {
+   "size": 4,
+   "growth": 2,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 3,
+   "payrisk": 4,
+   "policy": 4
+  },
+  "score_note": {
+   "size": {
+    "zh": "年服装鞋类消费约 755 亿英镑，欧洲前列",
+    "en": "~£75bn clothing & footwear spend, top in Europe",
+    "ja": "衣料・靴支出約755億ポンドで欧州上位"
+   },
+   "growth": {
+    "zh": "实际销量持平，高街收缩",
+    "en": "Real volume flat, high street shrinking",
+    "ja": "実質横ばい、路面店縮小"
+   },
+   "access": {
+    "zh": "无特殊壁垒，但中国无优惠、对手零关税",
+    "en": "No special barriers, but no preference vs zero-duty rivals",
+    "ja": "障壁はないが中国に特恵なし、競合は無税"
+   },
+   "fit": {
+    "zh": "针织需求大，但平价大单不是强项",
+    "en": "Big knit demand, but low-price bulk isn't our edge",
+    "ja": "ニット需要大、ただし低価格大量は不得手"
+   },
+   "distance": {
+    "zh": "海运一个多月，快反吃亏",
+    "en": "Over a month by sea, hurts quick response",
+    "ja": "海上1か月超でQRに不利"
+   },
+   "lang": {
+    "zh": "英文沟通，需要英文业务员",
+    "en": "English only, need an English-speaking rep",
+    "ja": "英語対応の担当者が必要"
+   },
+   "payrisk": {
+    "zh": "信用体系成熟，但小品牌倒闭风险要防",
+    "en": "Mature credit, but watch small-brand insolvency",
+    "ja": "信用は成熟、小ブランドの倒産に注意"
+   },
+   "policy": {
+    "zh": "关税政策稳定，偶有供应链审查",
+    "en": "Stable tariffs, occasional supply-chain scrutiny",
+    "ja": "関税は安定、時々サプライチェーン調査"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "询价时问交期和审厂",
+    "en": "Asking about lead time and audits at enquiry",
+    "ja": "引合い時に納期と監査を確認"
+   },
+   "who": "buyer",
+   "en": "Can you ship by end of July, and do you have a current SMETA audit?",
+   "ja": "7月末までに出荷できますか？最新のSMETA監査はお持ちですか？",
+   "zh": "七月底之前能出货吗？你们有最新的 SMETA 审厂报告吗？"
+  },
+  "sources": [
+   {
+    "title": "Clothing and footwear expenditure trends 2023 | Statista",
+    "url": "https://www.statista.com/statistics/290686/consumer-spending-on-clothing-and-footwear-in-the-united-kingdom-uk/",
+    "note": {
+     "zh": "2023 年英国服装鞋类消费约 755.2 亿英镑（ONS 数据）",
+     "en": "UK clothing & footwear spend ~£75.52bn in 2023 (ONS data)",
+     "ja": "2023年英国の衣料・靴支出約755.2億ポンド（ONSデータ）"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "kr",
+  "name": {
+   "zh": "韩国",
+   "en": "South Korea",
+   "ja": "韓国"
+  },
+  "kana": "かんこく",
+  "market": {
+   "value": {
+    "zh": "约 393.6 亿美元（2024 年韩国服装零售市场预测值，行业媒体 Apparel Resources）",
+    "en": "About US$39.36bn (2024 forecast for South Korea's apparel retail market, Apparel Resources)",
+    "ja": "約393.6億ドル（2024年韓国アパレル小売市場の予測値、業界メディアApparel Resources）"
+   },
+   "year": "2024",
+   "src": {
+    "title": "South Korea’s apparel retail market to amount to US $ 39.36 billion in 2024 | Retail News South Korea",
+    "url": "https://apparelresources.com/?p=272750"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "down",
+   "note": {
+    "zh": "韩国统计厅：2024 年服装鞋类零售指数同比 -3.7%，暖冬加消费疲软。",
+    "en": "Statistics Korea: 2024 clothing & shoe retail index -3.7% YoY; warm winter and weak spending.",
+    "ja": "韓国統計庁：2024年の衣類・靴小売指数は前年比-3.7%。暖冬と消費低迷。"
+   },
+   "verified": true
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "₩19,900–₩39,900",
+     "en": "₩19,900–₩39,900",
+     "ja": "19,900〜39,900ウォン"
+    },
+    "examples": "SPAO, TOPTEN10, 8seconds, 东大门/网店",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "₩59,000–₩129,000",
+     "en": "₩59,000–₩129,000",
+     "ja": "59,000〜129,000ウォン"
+    },
+    "examples": "Musinsa 入驻品牌, MIXXO, Uniqlo Korea",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "₩200,000–₩500,000",
+     "en": "₩200,000–₩500,000",
+     "ja": "200,000〜500,000ウォン"
+    },
+    "examples": "百货店品牌（Time, SJSJ 等）",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大型时尚集团",
+     "en": "Large fashion groups",
+     "ja": "大手ファッショングループ"
+    },
+    "desc": {
+     "zh": "Samsung C&T、LF、Handsome 这类：多品牌、品质要求接近日本，经韩国贸易公司或直接下单。",
+     "en": "Samsung C&T, LF, Handsome etc.: multi-brand, near-Japanese quality bar, order direct or via Korean traders.",
+     "ja": "サムスン物産、LF、ハンソム等。多ブランドで品質は日本に近い。直接または韓国商社経由で発注。"
+    },
+    "moq": {
+     "zh": "单款 500–1,500 件",
+     "en": "500–1,500 pcs per style",
+     "ja": "1型 500〜1,500枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "SPA 自有品牌",
+     "en": "Domestic SPA brands",
+     "ja": "国内SPAブランド"
+    },
+    "desc": {
+     "zh": "SPAO、TOPTEN10 这类：基础款量大、压价，要求快反，常同时下单越南和中国。",
+     "en": "SPAO, TOPTEN10: high-volume basics, tight prices, quick response; split orders between Vietnam and China.",
+     "ja": "SPAO、TOPTEN10等。ベーシック大量・価格厳しめ・QR重視、ベトナムと中国に振り分け。"
+    },
+    "moq": {
+     "zh": "单款单色 2,000 件以上",
+     "en": "2,000+ pcs per style/colour",
+     "ja": "1型1色 2,000枚以上"
+    }
+   },
+   {
+    "type": {
+     "zh": "线上平台新锐品牌",
+     "en": "Platform-native D2C brands",
+     "ja": "EC発の新興ブランド"
+    },
+    "desc": {
+     "zh": "在 Musinsa、29CM 卖的小品牌：款多量小、追潮流，要 2–3 周翻单，喜欢有面料开发能力的工厂。",
+     "en": "Small brands on Musinsa/29CM: many styles, small runs, trend-led, 2–3 week repeats, value fabric development.",
+     "ja": "Musinsa・29CMの小ブランド。多型小ロット・トレンド重視、2〜3週で追加、生地提案力を評価。"
+    },
+    "moq": {
+     "zh": "单款 100–300 件",
+     "en": "100–300 pcs per style",
+     "ja": "1型 100〜300枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "东大门批发商",
+     "en": "Dongdaemun wholesalers",
+     "ja": "東大門の卸売業者"
+    },
+    "desc": {
+     "zh": "看样即下单，要求极快（7–10 天）、价格低，现款现货，适合有现成面料的款。",
+     "en": "Order on sight, ultra fast (7–10 days), low price, cash on delivery; suits styles with stock fabric.",
+     "ja": "サンプルを見て即発注、超短納期（7〜10日）・低価格・現金決済。在庫生地がある型向き。"
+    },
+    "moq": {
+     "zh": "单款 50–200 件",
+     "en": "50–200 pcs per style",
+     "ja": "1型 50〜200枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "韩国纤维产业联合会（KOFOTI）",
+     "en": "Korea Federation of Textile Industries (KOFOTI)",
+     "ja": "韓国繊維産業連合会（KOFOTI）"
+    },
+    "url": "https://www.kofoti.or.kr/",
+    "note": {
+     "zh": "行业总会，办 Preview in Seoul 面料展，可查会员企业。",
+     "en": "Umbrella trade body; runs Preview in Seoul fabric fair, member directory.",
+     "ja": "業界の総本山。生地展Preview in Seoulを主催、会員企業を検索可。"
+    }
+   },
+   {
+    "name": {
+     "zh": "Musinsa 平台",
+     "en": "Musinsa",
+     "ja": "ムシンサ"
+    },
+    "url": "https://www.musinsa.com/",
+    "note": {
+     "zh": "韩国最大时尚电商，看哪些品牌在卖针织，再去找它们的采购。",
+     "en": "Korea's largest fashion e-commerce; see which brands sell knits, then approach them.",
+     "ja": "韓国最大のファッションEC。ニットを売るブランドを調べて営業先に。"
+    }
+   },
+   {
+    "name": {
+     "zh": "KOTRA 大韩贸易投资振兴公社",
+     "en": "KOTRA",
+     "ja": "大韓貿易投資振興公社（KOTRA）"
+    },
+    "url": "https://www.kotra.or.kr/",
+    "note": {
+     "zh": "有中国各地办事处，可通过它对接韩国进口商。",
+     "en": "Offices across China; can connect you with Korean importers.",
+     "ja": "中国各地に事務所があり、韓国の輸入業者と繋いでもらえる。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "潮流变化快，一季两三波，跟韩剧和网红走",
+    "en": "Fast trend cycles, 2–3 drops a season, driven by K-dramas and influencers",
+    "ja": "トレンドの変化が速く、1シーズン2〜3回投入。ドラマやインフルエンサー次第"
+   },
+   {
+    "zh": "偏爱宽松 oversize 版型和落肩针织",
+    "en": "Love oversized fits and drop-shoulder knits",
+    "ja": "オーバーサイズやドロップショルダーのニットが人気"
+   },
+   {
+    "zh": "颜色偏浅：燕麦、奶油白、浅灰、淡蓝",
+    "en": "Soft colours: oatmeal, cream, light grey, pale blue",
+    "ja": "オートミール、クリーム、ライトグレー、淡いブルーなど淡色"
+   },
+   {
+    "zh": "冬天冷，羊毛、羊绒混纺和厚针织需求大",
+    "en": "Cold winters: strong demand for wool, cashmere blends and chunky knits",
+    "ja": "冬が寒くウール・カシミヤ混や厚手ニットの需要大"
+   },
+   {
+    "zh": "质感要好但价格敏感，线上比价很普遍",
+    "en": "Want good hand-feel yet price-sensitive; online price comparison is common",
+    "ja": "風合い重視だが価格にも敏感、ネットで比較購入が普通"
+   }
+  ],
+  "sizes": {
+   "zh": "女装多用 44/55/66/77 或 S/M/L（55≈日本 9 号）；体型接近日本，日系纸样小改就能用。",
+   "en": "Women often 44/55/66/77 or S/M/L (55 ≈ JP 9); body types close to Japan, Japanese patterns need minor tweaks.",
+   "ja": "レディースは44/55/66/77またはS/M/L（55≒日本9号）。体型が近く日本のパターンを微調整で流用可。"
+  },
+  "quality": {
+   "level": 4,
+   "note": {
+    "zh": "大集团看手感、起球和色牢度；KC 安全标志对童装严格；线头、污渍会扣款。",
+    "en": "Big groups check hand-feel, pilling and colour fastness; KC mark strict for kidswear; loose threads and stains get penalised.",
+    "ja": "大手は風合い・毛玉・堅牢度を重視。子供服はKCマークが厳格。糸くずや汚れは減額対象。"
+   }
+  },
+  "lead": {
+   "zh": "海运 3–5 天（青岛/上海到釜山），常规 30–45 天出货；秋冬 5–6 月打样、8–9 月出货。",
+   "en": "Sea 3–5 days (Qingdao/Shanghai–Busan); 30–45 days to ship; AW samples May–Jun, ship Aug–Sep.",
+   "ja": "海上3〜5日（青島・上海〜釜山）、通常30〜45日で出荷。秋冬はサンプル5〜6月、出荷8〜9月。"
+  },
+  "pay": {
+   "zh": "T/T 为主，30% 定金尾款见提单；大集团可 30–60 天账期，东大门现款。",
+   "en": "Mostly T/T, 30% deposit, balance against B/L; big groups 30–60 days; Dongdaemun pays cash.",
+   "ja": "T/T主体、前払30%・残金B/L引換。大手は30〜60日サイト、東大門は現金。"
+  },
+  "entry": {
+   "zh": "成分、洗标需韩文；童装要 KC 认证；有害物质按韩国产品安全法检测。",
+   "en": "Korean-language fibre and care labels; KC certification for kidswear; hazardous substances under Korean product safety law.",
+   "ja": "組成・洗濯表示は韓国語必須。子供服はKC認証、有害物質は製品安全法で試験。"
+  },
+  "china_fit": {
+   "zh": "韩中 FTA 让多数服装税目逐年降税，物流 3–5 天是最大优势；越南韩资工厂是主要对手，我们赢在小单快反和面料。",
+   "en": "Korea–China FTA phases down most apparel duties; 3–5 day shipping is our edge; Korean-owned Vietnam plants are the main rival.",
+   "ja": "韓中FTAで多くの衣料品目が段階的に減税、物流3〜5日が強み。主な競合はベトナムの韓国系工場。"
+  },
+  "scores": {
+   "size": 3,
+   "growth": 2,
+   "access": 4,
+   "fit": 4,
+   "distance": 5,
+   "lang": 3,
+   "payrisk": 4,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "约 390 亿美元，中等体量",
+    "en": "~US$39bn, mid-sized",
+    "ja": "約390億ドルで中規模"
+   },
+   "growth": {
+    "zh": "2024 年服装零售 -3.7%",
+    "en": "Apparel retail -3.7% in 2024",
+    "ja": "2024年衣類小売-3.7%"
+   },
+   "access": {
+    "zh": "韩中 FTA 降税，无特殊壁垒",
+    "en": "Korea–China FTA cuts, no special barriers",
+    "ja": "韓中FTAで減税、特別な障壁なし"
+   },
+   "fit": {
+    "zh": "品质和体型接近日本，小单多款对路",
+    "en": "Quality & sizing close to Japan, small multi-style fits",
+    "ja": "品質と体型が日本に近く多型小ロット向き"
+   },
+   "distance": {
+    "zh": "海运 3–5 天，比日本还近",
+    "en": "3–5 days by sea, as close as Japan",
+    "ja": "海上3〜5日、日本並みに近い"
+   },
+   "lang": {
+    "zh": "韩文难，但很多韩商在中国有会中文的人",
+    "en": "Korean is hard, but many traders have Chinese speakers",
+    "ja": "韓国語は難しいが中国語人材のいる商社が多い"
+   },
+   "payrisk": {
+    "zh": "大集团信用好，网红小品牌要收定金",
+    "en": "Big groups reliable; take deposits from small brands",
+    "ja": "大手は信用良好、小ブランドは前金必須"
+   },
+   "policy": {
+    "zh": "整体稳定，中韩关系偶有波动",
+    "en": "Generally stable, occasional China–Korea tension",
+    "ja": "概ね安定、中韓関係に時折波あり"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "线上品牌追加订单",
+    "en": "Online brand placing a repeat order",
+    "ja": "EC系ブランドの追加発注"
+   },
+   "who": "buyer",
+   "en": "This knit sold out in a week. Can you repeat 300 pieces within two weeks?",
+   "ja": "このニット、1週間で完売しました。2週間以内に300枚追加できますか？",
+   "zh": "这款针织一周就卖光了，两周内能再翻 300 件吗？"
+  },
+  "sources": [
+   {
+    "title": "South Korea’s apparel retail market to amount to US $ 39.36 billion in 2024 | Retail News South Korea",
+    "url": "https://apparelresources.com/?p=272750",
+    "note": {
+     "zh": "2024 年韩国服装零售市场预测 393.6 亿美元",
+     "en": "2024 forecast US$39.36bn apparel retail market",
+     "ja": "2024年アパレル小売市場予測393.6億ドル"
+    }
+   },
+   {
+    "title": "Fashion firms' sales drop in 2024 due to climate change - The Korea Times",
+    "url": "https://www.koreatimes.co.kr/www/tech/2025/02/419_392239.html",
+    "note": {
+     "zh": "引韩国统计厅：2024 年服装鞋类零售 -3.7%",
+     "en": "Cites Statistics Korea: clothing & shoe retail -3.7% in 2024",
+     "ja": "韓国統計庁引用：2024年衣類・靴小売-3.7%"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "au",
+  "name": {
+   "zh": "澳大利亚",
+   "en": "Australia",
+   "ja": "オーストラリア"
+  },
+  "kana": "おーすとらりあ",
+  "market": {
+   "value": {
+    "zh": "约 30 亿澳元/月，全年约 360 亿澳元（2024 年服装、鞋类及个人配饰零售额；由 ABS 2024 年 10 月「-0.6% = -1,810 万澳元」反推）",
+    "en": "About A$3.0bn a month, ~A$36bn a year (2024 clothing, footwear & personal accessory retail; back-calculated from ABS Oct 2024: -0.6% = -A$18.1m)",
+    "ja": "月約30億豪ドル、年約360億豪ドル（2024年の衣料・靴・身の回り品小売額。ABS 2024年10月「-0.6%＝-1,810万豪ドル」から逆算）"
+   },
+   "year": "2024",
+   "src": {
+    "title": "Retail Trade, Australia",
+    "url": "https://www.abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/oct-2024"
+   },
+   "verified": false
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "ABS 月度数据有涨有跌（8 月 +1.5%、10 月 -0.6%），整体小幅波动；人口增长托底。",
+    "en": "ABS monthly moves mixed (Aug +1.5%, Oct -0.6%); broadly flat, supported by population growth.",
+    "ja": "ABS月次は増減まちまち（8月+1.5%、10月-0.6%）、概ね横ばい。人口増が下支え。"
+   },
+   "verified": true
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "A$15–A$35",
+     "en": "A$15–A$35",
+     "ja": "15〜35豪ドル"
+    },
+    "examples": "Kmart, Target AU, Big W",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "A$50–A$120",
+     "en": "A$50–A$120",
+     "ja": "50〜120豪ドル"
+    },
+    "examples": "Country Road, Witchery, Cotton On, Uniqlo AU",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "A$180–A$450",
+     "en": "A$180–A$450",
+     "ja": "180〜450豪ドル"
+    },
+    "examples": "Viktoria & Woods, Camilla and Marc, Aje",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大众百货 / 折扣连锁",
+     "en": "Discount department stores",
+     "ja": "ディスカウント百貨店"
+    },
+    "desc": {
+     "zh": "Kmart、Big W 这类：基础款大单、价格压到底，多经采购办在中国/孟加拉下单，要审厂。",
+     "en": "Kmart, Big W: big basic orders at rock-bottom prices, via sourcing offices in China/Bangladesh, audits required.",
+     "ja": "Kmart、Big W等。ベーシック大量・最安値志向、中国・バングラの調達拠点経由、工場監査必須。"
+    },
+    "moq": {
+     "zh": "单款单色 3,000 件以上",
+     "en": "3,000+ pcs per style/colour",
+     "ja": "1型1色 3,000枚以上"
+    }
+   },
+   {
+    "type": {
+     "zh": "本土中档品牌集团",
+     "en": "Local mid-market brand groups",
+     "ja": "国内中価格帯ブランド"
+    },
+    "desc": {
+     "zh": "Country Road 集团、Cotton On 这类：自己设计，找工厂做 OEM，看重面料品质和社会责任合规。",
+     "en": "Country Road Group, Cotton On: in-house design, OEM production, value fabric quality and ethical compliance.",
+     "ja": "Country Road、Cotton On等。自社企画でOEM生産、生地品質と倫理面の遵守を重視。"
+    },
+    "moq": {
+     "zh": "单款 500–1,500 件",
+     "en": "500–1,500 pcs per style",
+     "ja": "1型 500〜1,500枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "设计师精品 / 线上小品牌",
+     "en": "Designer & online boutique labels",
+     "ja": "デザイナー・EC小ブランド"
+    },
+    "desc": {
+     "zh": "款多量小，常找 ODM 出样，要有设计感的针织和天然纤维，愿意付溢价。",
+     "en": "Many styles, small runs, often take ODM samples; want design-led knits and natural fibres, pay a premium.",
+     "ja": "多型小ロット、ODM提案を好む。デザイン性のあるニットと天然繊維を求め、高単価も可。"
+    },
+    "moq": {
+     "zh": "单款 150–400 件",
+     "en": "150–400 pcs per style",
+     "ja": "1型 150〜400枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "澳大利亚时装协会（AFC）",
+     "en": "Australian Fashion Council (AFC)",
+     "ja": "オーストラリア・ファッション協議会（AFC）"
+    },
+    "url": "https://ausfashioncouncil.com/",
+    "note": {
+     "zh": "本土品牌行业组织，可看会员品牌名单和行业动态。",
+     "en": "Peak body for local brands; member lists and industry news.",
+     "ja": "国内ブランドの業界団体。会員ブランドや業界動向を確認できる。"
+    }
+   },
+   {
+    "name": {
+     "zh": "Intertextile 上海服装面料展",
+     "en": "Intertextile Shanghai Apparel Fabrics",
+     "ja": "インターテキスタイル上海"
+    },
+    "url": "https://intertextile-shanghai-apparel-fabrics-autumn.hk.messefrankfurt.com/",
+    "note": {
+     "zh": "澳洲品牌采购常到上海看面料，适合当面递样。",
+     "en": "Australian sourcing teams visit for fabrics; good for handing over samples.",
+     "ja": "豪州の調達担当が生地を見に来場。サンプルを直接渡せる。"
+    }
+   },
+   {
+    "name": {
+     "zh": "广交会",
+     "en": "Canton Fair",
+     "ja": "広州交易会"
+    },
+    "url": "https://www.cantonfair.org.cn/",
+    "note": {
+     "zh": "澳洲进口商和中小品牌常来，春秋两届。",
+     "en": "Australian importers and small brands attend; spring and autumn sessions.",
+     "ja": "豪州の輸入業者や中小ブランドが来場。春・秋の2回。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "季节和北半球相反：6–8 月是冬天，针织要 3–4 月到货",
+    "en": "Seasons reversed: winter is Jun–Aug, knits must land by Mar–Apr",
+    "ja": "季節が逆。冬は6〜8月で、ニットは3〜4月着が必要"
+   },
+   {
+    "zh": "冬天不算冷，薄到中厚针织最好卖，厚毛衣少",
+    "en": "Mild winters: light to mid-weight knits sell best, few chunky sweaters",
+    "ja": "冬は温暖で薄手〜中厚手ニットが売れ筋、厚手は少ない"
+   },
+   {
+    "zh": "休闲户外风强，棉、美利奴羊毛、亚麻受欢迎",
+    "en": "Casual outdoor lifestyle; cotton, merino and linen are popular",
+    "ja": "カジュアル・アウトドア志向。綿、メリノウール、リネンが人気"
+   },
+   {
+    "zh": "重视道德采购，品牌常公开工厂名单",
+    "en": "Ethical sourcing matters; brands often publish factory lists",
+    "ja": "エシカル調達を重視、工場リストを公開するブランドが多い"
+   },
+   {
+    "zh": "版型要比日本宽松，需要 AU 16–20 大码",
+    "en": "Fits roomier than Japan; need extended sizes AU 16–20",
+    "ja": "日本より大きめの型、AU16〜20の大きいサイズも必要"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 AU 6–20（同英国码，AU 10≈日本 11 号）；男装 S–3XL，衣长要加长。",
+   "en": "Women AU 6–20 (same as UK, AU 10 ≈ JP 11); men S–3XL with longer body length.",
+   "ja": "レディースAU6〜20（英国と同じ、AU10≒日本11号）。メンズS〜3XLで着丈長め。"
+  },
+  "quality": {
+   "level": 3,
+   "note": {
+    "zh": "大零售商要审厂和测试报告，最在意色牢度、尺寸稳定和童装安全；检针要求低。",
+    "en": "Big retailers want audits and test reports; focus on colour fastness, size stability and kidswear safety; little needle checking.",
+    "ja": "大手は監査と試験報告を要求。染色堅牢度・寸法安定・子供服の安全を重視、検針はほぼ不要。"
+   }
+  },
+  "lead": {
+   "zh": "海运约 15–20 天，下单到出货 60–75 天；冬季针织 11–12 月打样、次年 2–3 月出货。",
+   "en": "Sea ~15–20 days; 60–75 days order-to-ship; winter knits sampled Nov–Dec, ship Feb–Mar.",
+   "ja": "海上約15〜20日、発注から出荷60〜75日。冬物ニットは11〜12月サンプル、翌2〜3月出荷。"
+  },
+  "pay": {
+   "zh": "T/T 30% 定金、70% 见提单副本；大零售商 30–60 天账期。",
+   "en": "T/T 30% deposit, 70% against copy B/L; big retailers 30–60 day terms.",
+   "ja": "T/T前払30%・B/Lコピー引換70%。大手は30〜60日サイト。"
+  },
+  "entry": {
+   "zh": "必须有英文洗涤保养标签（强制标准）；童装睡衣有阻燃要求；偶氮染料受限。",
+   "en": "Mandatory English care labelling standard; flammability rules for children's nightwear; azo dyes restricted.",
+   "ja": "英語のケア表示が義務。子供用寝間着は難燃基準、アゾ染料は規制あり。"
+  },
+  "china_fit": {
+   "zh": "ChAFTA 让中国产服装零关税，和孟加拉、越南同一起跑线；中国仍是最大来源国，靠品质和小单快反抢中档。",
+   "en": "ChAFTA gives Chinese garments zero duty, level with Bangladesh/Vietnam; China is still the top source; win mid-market on quality and speed.",
+   "ja": "ChAFTAで中国製は無税、バングラ・ベトナムと同条件。中国は最大の供給国、品質とQRで中価格帯を狙う。"
+  },
+  "scores": {
+   "size": 3,
+   "growth": 3,
+   "access": 5,
+   "fit": 3,
+   "distance": 3,
+   "lang": 3,
+   "payrisk": 4,
+   "policy": 4
+  },
+  "score_note": {
+   "size": {
+    "zh": "年约 360 亿澳元，人口少但人均高",
+    "en": "~A$36bn/yr; small population, high per-capita",
+    "ja": "年約360億豪ドル、人口少だが一人当たり高"
+   },
+   "growth": {
+    "zh": "持平偏稳，人口增长托底",
+    "en": "Flat-to-steady, population growth helps",
+    "ja": "横ばい安定、人口増が下支え"
+   },
+   "access": {
+    "zh": "ChAFTA 零关税，无特殊壁垒",
+    "en": "ChAFTA zero duty, no special barriers",
+    "ja": "ChAFTAで無税、特別な障壁なし"
+   },
+   "fit": {
+    "zh": "要宽版大码，季节反向需调排产",
+    "en": "Needs roomy fits, reversed season planning",
+    "ja": "大きめの型と逆季節の生産計画が必要"
+   },
+   "distance": {
+    "zh": "海运半个多月，中等",
+    "en": "About 2–3 weeks by sea, moderate",
+    "ja": "海上2〜3週間で中程度"
+   },
+   "lang": {
+    "zh": "英文沟通，买家直爽好谈",
+    "en": "English, buyers are direct and easy",
+    "ja": "英語、バイヤーは率直で話しやすい"
+   },
+   "payrisk": {
+    "zh": "法治好，信用风险低",
+    "en": "Strong rule of law, low credit risk",
+    "ja": "法制度が整い信用リスク低"
+   },
+   "policy": {
+    "zh": "曾有中澳摩擦，但服装未受限",
+    "en": "Past China–Australia friction, apparel unaffected",
+    "ja": "過去に中豪摩擦、衣料は対象外"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "谈冬季针织的到货时间",
+    "en": "Discussing winter knit delivery",
+    "ja": "冬物ニットの納期の相談"
+   },
+   "who": "buyer",
+   "en": "Our winter starts in June, so the knits need to land in Sydney by early April.",
+   "ja": "こちらの冬は6月からなので、ニットは4月初めまでにシドニー着でお願いします。",
+   "zh": "我们这边六月入冬，所以针织要在四月初之前到悉尼。"
+  },
+  "sources": [
+   {
+    "title": "Retail Trade, Australia",
+    "url": "https://www.abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/oct-2024",
+    "note": {
+     "zh": "2024 年 10 月服装鞋类配饰零售 -0.6%（-1,810 万澳元），据此反推月额约 30 亿澳元",
+     "en": "Oct 2024 clothing, footwear & accessories -0.6% (-A$18.1m); implies ~A$3.0bn/month",
+     "ja": "2024年10月の衣料・靴・身の回り品-0.6%（-1,810万豪ドル）、月約30億豪ドルと逆算"
+    }
+   },
+   {
+    "title": "Retail Trade, Australia",
+    "url": "https://abs.gov.au/statistics/industry/retail-and-wholesale-trade/retail-trade-australia/aug-2024",
+    "note": {
+     "zh": "2024 年 8 月该类零售 +1.5%（+4,570 万澳元）",
+     "en": "Aug 2024 category +1.5% (+A$45.7m)",
+     "ja": "2024年8月同分類+1.5%（+4,570万豪ドル）"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ae",
+  "name": {
+   "zh": "阿联酋",
+   "en": "United Arab Emirates",
+   "ja": "アラブ首長国連邦"
+  },
+  "kana": "あらぶしゅちょうこくれんぽう",
+  "market": {
+   "value": {
+    "zh": "估算约 100–150 亿美元/年（服装零售，含游客消费；未找到官方口径数据）",
+    "en": "Est. US$10–15bn a year (apparel retail incl. tourist spending; no official figure found)",
+    "ja": "推計 年100〜150億ドル（観光客消費を含む衣料小売、公式統計は未確認）"
+   },
+   "year": "2024",
+   "src": null,
+   "verified": false
+  },
+  "growth": {
+   "dir": "up",
+   "note": {
+    "zh": "人口和游客持续增长、新商场不断开，迪拜零售整体向上（经验判断）。",
+    "en": "Population and tourism keep rising, new malls opening; Dubai retail trending up (judgement).",
+    "ja": "人口と観光客が増え続け新モールも開業、ドバイの小売は拡大傾向（経験的判断）。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "AED 39–99",
+     "en": "AED 39–99",
+     "ja": "39〜99ディルハム"
+    },
+    "examples": "Max Fashion, Splash, LC Waikiki",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "AED 129–299",
+     "en": "AED 129–299",
+     "ja": "129〜299ディルハム"
+    },
+    "examples": "Zara, H&M, Uniqlo UAE, Mango",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit jumper",
+     "ja": "レディース ニットセーター"
+    },
+    "range": {
+     "zh": "AED 500–1,500",
+     "en": "AED 500–1,500",
+     "ja": "500〜1,500ディルハム"
+    },
+    "examples": "本地 modest wear 设计师品牌, 百货精品店",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "区域零售集团自有品牌",
+     "en": "Regional retail groups' own labels",
+     "ja": "地域小売グループのPB"
+    },
+    "desc": {
+     "zh": "Landmark Group（Max、Splash）这类：覆盖海湾和印度，多店铺大单，经采购办下单，要审厂。",
+     "en": "Landmark Group (Max, Splash): Gulf + India footprint, big multi-store orders via sourcing offices, audits.",
+     "ja": "Landmark Group（Max、Splash）等。湾岸・インドに展開、多店舗で大口、調達拠点経由・監査あり。"
+    },
+    "moq": {
+     "zh": "单款单色 1,500–3,000 件",
+     "en": "1,500–3,000 pcs per style/colour",
+     "ja": "1型1色 1,500〜3,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "再出口批发商",
+     "en": "Re-export wholesalers",
+     "ja": "再輸出の卸売業者"
+    },
+    "desc": {
+     "zh": "迪拜批发市场的贸易商：转卖到非洲、伊朗、中亚，看价格不看细节，现款多。",
+     "en": "Dubai wholesale traders re-selling to Africa, Iran and Central Asia; price over detail, often cash.",
+     "ja": "ドバイの卸市場の業者。アフリカ・イラン・中央アジアへ転売、細部より価格、現金が多い。"
+    },
+    "moq": {
+     "zh": "单款 500–2,000 件，按柜",
+     "en": "500–2,000 pcs per style, by container",
+     "ja": "1型 500〜2,000枚、コンテナ単位"
+    }
+   },
+   {
+    "type": {
+     "zh": "Modest wear 设计师品牌",
+     "en": "Modest-wear designer labels",
+     "ja": "モデストウェアのデザイナーブランド"
+    },
+    "desc": {
+     "zh": "做长款、宽松、遮盖度高的女装，要垂感好的面料和精细做工，款多量小。",
+     "en": "Long, loose, high-coverage womenswear; need fluid fabrics and fine finishing; many styles, small runs.",
+     "ja": "丈長・ゆったり・露出控えめの婦人服。落ち感のある生地と丁寧な縫製、多型小ロット。"
+    },
+    "moq": {
+     "zh": "单款 100–300 件",
+     "en": "100–300 pcs per style",
+     "ja": "1型 100〜300枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "迪拜世贸中心（DWTC）展会",
+     "en": "Dubai World Trade Centre (DWTC)",
+     "ja": "ドバイ・ワールド・トレード・センター（DWTC）"
+    },
+    "url": "https://www.dwtc.com/",
+    "note": {
+     "zh": "迪拜主要展馆，查有哪些纺织服装展，中国企业常组团参展。",
+     "en": "Dubai's main venue; check textile/apparel shows, Chinese pavilions are common.",
+     "ja": "ドバイの主要展示場。繊維・アパレル展を確認、中国パビリオンも多い。"
+    }
+   },
+   {
+    "name": {
+     "zh": "迪拜工商会",
+     "en": "Dubai Chamber of Commerce",
+     "ja": "ドバイ商工会議所"
+    },
+    "url": "https://www.dubaichamber.com/",
+    "note": {
+     "zh": "可查会员企业、核实买家注册信息。",
+     "en": "Member directory; verify a buyer's registration.",
+     "ja": "会員企業を検索、バイヤーの登記確認に使える。"
+    }
+   },
+   {
+    "name": {
+     "zh": "广交会",
+     "en": "Canton Fair",
+     "ja": "広州交易会"
+    },
+    "url": "https://www.cantonfair.org.cn/",
+    "note": {
+     "zh": "中东采购商是广交会常客，春秋两届都来。",
+     "en": "Middle East buyers are regulars at both spring and autumn sessions.",
+     "ja": "中東バイヤーは春・秋とも常連。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "常年炎热，针织以薄款、凉感棉和粘胶为主",
+    "en": "Hot all year: lightweight knits, cool-touch cotton and viscose",
+    "ja": "年中暑く、薄手ニットや接触冷感の綿・レーヨン中心"
+   },
+   {
+    "zh": "商场空调冷，薄开衫、长袖罩衫很好卖",
+    "en": "Cold air-conditioned malls: light cardigans and long-sleeve layers sell well",
+    "ja": "モールの冷房が強く、薄手カーディガンや長袖の羽織りが売れる"
+   },
+   {
+    "zh": "Modest 需求：长袖、过臀长、宽松、不透",
+    "en": "Modest needs: long sleeves, hip-covering length, loose, non-sheer",
+    "ja": "モデスト需要：長袖・ヒップが隠れる丈・ゆったり・透けない"
+   },
+   {
+    "zh": "斋月和开斋节前是全年销售高峰",
+    "en": "Peak sales before Ramadan and Eid",
+    "ja": "ラマダンとイード前が年間の販売ピーク"
+   },
+   {
+    "zh": "人口多国籍，价格两极：平价量大、奢侈品也强",
+    "en": "Multinational population, polarised prices: big value volume and strong luxury",
+    "ja": "多国籍で価格は二極化、低価格の数量と高級品がともに強い"
+   }
+  ],
+  "sizes": {
+   "zh": "混用欧码、英码和 S–XXL，需覆盖亚洲到欧美体型；modest 款衣长要比日系长 10–20cm。",
+   "en": "Mix of EU, UK and S–XXL; cover Asian to Western bodies; modest styles 10–20cm longer than Japanese.",
+   "ja": "EU・UK・S〜XXLが混在、アジア〜欧米体型をカバー。モデスト品は日本より着丈10〜20cm長く。"
+  },
+  "quality": {
+   "level": 2,
+   "note": {
+    "zh": "再出口单要求宽松；连锁零售看尺寸、色差和包装；modest 品牌在意透度和缝制。",
+    "en": "Re-export orders are lenient; chains check sizing, shade and packing; modest labels care about opacity and sewing.",
+    "ja": "再輸出向けは緩め。チェーンは寸法・色差・梱包、モデスト系は透け感と縫製を重視。"
+   }
+  },
+  "lead": {
+   "zh": "海运约 18–25 天到杰贝阿里港；斋月前 2–3 个月要到货（日期每年前移约 11 天）。",
+   "en": "Sea ~18–25 days to Jebel Ali; land 2–3 months before Ramadan (shifts ~11 days earlier yearly).",
+   "ja": "ジュベル・アリ港まで海上約18〜25日。ラマダンの2〜3か月前着が必要（毎年約11日前倒し）。"
+  },
+  "pay": {
+   "zh": "T/T 30–50% 定金，尾款见提单；新客户要全款或 L/C，别放赊账。",
+   "en": "T/T 30–50% deposit, balance against B/L; new buyers pay in full or by L/C, avoid open credit.",
+   "ja": "T/T前払30〜50%・残金B/L引換。新規は全額前払かL/C、掛売りは避ける。"
+  },
+  "entry": {
+   "zh": "适用海湾统一的低关税，需英文/阿拉伯文标签和原产地证；童装按 GSO 标准。",
+   "en": "Low GCC common external tariff; English/Arabic labels and certificate of origin; kidswear per GSO standards.",
+   "ja": "GCC共通の低関税、英語・アラビア語表示と原産地証明。子供服はGSO規格。"
+  },
+  "china_fit": {
+   "zh": "对中国无歧视关税，中国是主要供货国；对手是印度、孟加拉、土耳其。适合做再出口和 modest 小单，日系精品需求有限。",
+   "en": "No discriminatory duty; China is a leading supplier; rivals India, Bangladesh, Turkey. Good for re-export and modest small runs.",
+   "ja": "中国への差別的関税なし、中国は主要供給国。競合はインド・バングラ・トルコ。再輸出とモデスト小ロット向き。"
+  },
+  "scores": {
+   "size": 2,
+   "growth": 4,
+   "access": 5,
+   "fit": 2,
+   "distance": 3,
+   "lang": 3,
+   "payrisk": 3,
+   "policy": 5
+  },
+  "score_note": {
+   "size": {
+    "zh": "本地人口约千万，体量偏小",
+    "en": "~10m residents, smaller market",
+    "ja": "人口約1千万で規模は小さめ"
+   },
+   "growth": {
+    "zh": "人口和游客持续增长",
+    "en": "Population and tourism growing",
+    "ja": "人口・観光客が増加中"
+   },
+   "access": {
+    "zh": "海湾统一低关税，无对华壁垒",
+    "en": "Low GCC tariff, no China-specific barriers",
+    "ja": "GCC低関税、対中障壁なし"
+   },
+   "fit": {
+    "zh": "厚针织少、价格导向，日系优势用不上",
+    "en": "Few heavy knits, price-led; Japanese edge underused",
+    "ja": "厚手少なく価格重視、日本向けの強み活かしにくい"
+   },
+   "distance": {
+    "zh": "海运约 3 周，中等",
+    "en": "About 3 weeks by sea, moderate",
+    "ja": "海上約3週間で中程度"
+   },
+   "lang": {
+    "zh": "商务用英文，很多华人贸易商",
+    "en": "Business in English, many Chinese traders",
+    "ja": "商談は英語、華人商社も多い"
+   },
+   "payrisk": {
+    "zh": "大集团可靠，批发商要防拖款",
+    "en": "Big groups fine; watch wholesaler delays",
+    "ja": "大手は安心、卸の支払遅延に注意"
+   },
+   "policy": {
+    "zh": "对华友好，政策稳定",
+    "en": "China-friendly, stable policy",
+    "ja": "対中友好的で政策安定"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "为斋月备货谈款",
+    "en": "Planning stock for Ramadan",
+    "ja": "ラマダン向けの仕入れ相談"
+   },
+   "who": "buyer",
+   "en": "We need longer sleeves and a non-sheer fabric. Goods must reach Jebel Ali before Ramadan.",
+   "ja": "袖を長くして、透けない生地にしてください。ラマダン前にジュベル・アリ着が必須です。",
+   "zh": "袖子要加长，面料不能透。货一定要在斋月前到杰贝阿里。"
+  },
+  "sources": [],
+  "checked": "2026-12-27"
+ }
+]

@@ -1,0 +1,910 @@
+[
+ {
+  "id": "jp",
+  "name": {
+   "zh": "日本",
+   "en": "Japan",
+   "ja": "日本"
+  },
+  "kana": "にほん",
+  "market": {
+   "value": {
+    "zh": "约 8.5 兆日元（2024 年国内服装零售总市场：男装+女装+童装，同比 +1.7%）",
+    "en": "About JPY 8.5 trillion (2024 domestic apparel retail market: men's, women's and kids', +1.7% YoY)",
+    "ja": "約8兆5,010億円（2024年 国内アパレル総小売市場：紳士・婦人・ベビー子供服計、前年比101.7%）"
+   },
+   "year": "2024",
+   "src": {
+    "title": "国内アパレル市場に関する調査を実施（2025年） | ニュース・トピックス | 市場調査とマーケティングの矢野経済研究所",
+    "url": "https://www.yano.co.jp/press-release/show/press_id/3961"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "2024 年连续第 4 年正增长但只 +1.7%，仍只有 2019 年的约 93%；矢野预测到 2030 年微增。",
+    "en": "4th straight year of growth but only +1.7% in 2024, still ~93% of 2019; Yano expects slight growth to 2030.",
+    "ja": "2024年は4年連続プラスも+1.7%に鈍化、2019年比約93%。矢野経済研究所は2030年頃まで微増と予測。"
+   },
+   "verified": true
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫（化纤/棉混纺）",
+     "en": "Women's knit pullover (synthetic/cotton blend)",
+     "ja": "レディース ニットプルオーバー（化繊・綿混）"
+    },
+    "range": {
+     "zh": "1,990–3,990 日元",
+     "en": "JPY 1,990–3,990",
+     "ja": "1,990〜3,990円"
+    },
+    "examples": "UNIQLO, GU, しまむら (Shimamura)",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫（羊毛混纺/精纺棉）",
+     "en": "Women's knit pullover (wool blend / fine cotton)",
+     "ja": "レディース ニットプルオーバー（ウール混・上質コットン）"
+    },
+    "range": {
+     "zh": "6,000–15,000 日元",
+     "en": "JPY 6,000–15,000",
+     "ja": "6,000〜15,000円"
+    },
+    "examples": "green label relaxing, URBAN RESEARCH, Adastria brands",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫（美利奴/羊绒混纺）",
+     "en": "Women's knit pullover (merino / cashmere blend)",
+     "ja": "レディース ニットプルオーバー（メリノ・カシミヤ混）"
+    },
+    "range": {
+     "zh": "20,000–50,000 日元",
+     "en": "JPY 20,000–50,000",
+     "ja": "20,000〜50,000円"
+    },
+    "examples": "UNITED ARROWS, BEAMS, 百貨店ブランド (department-store brands)",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "综合商社 / 纤维专业商社（OEM 中间商）",
+     "en": "Trading houses / textile trading firms (OEM middlemen)",
+     "ja": "総合商社・繊維専門商社（OEM窓口）"
+    },
+    "desc": {
+     "zh": "替品牌找厂、管品质和交期；他们出设计和规格书，工厂打样→报价→商社派人驻厂检品，用日元或美元下单。",
+     "en": "Source factories for brands, own QC and delivery; send specs, you sample and quote, their QC staff inspect on site.",
+     "ja": "ブランドに代わり工場を手配し品質・納期を管理。仕様書→サンプル→見積、検品担当が工場に常駐・巡回。"
+    },
+    "moq": {
+     "zh": "单款 300–1,000 件（可分 2–3 色）",
+     "en": "300–1,000 pcs per style (2–3 colors)",
+     "ja": "1型300〜1,000枚（2〜3色展開）"
+    }
+   },
+   {
+    "type": {
+     "zh": "SPA / 大型连锁（快时尚、量贩）",
+     "en": "SPA / large chains (fast fashion, mass retail)",
+     "ja": "SPA・大手チェーン（ファストファッション・量販）"
+    },
+    "desc": {
+     "zh": "自己做企划、直接或经商社下大单；压价狠、要稳定复单能力和工厂审核（社会责任、产能）。",
+     "en": "Plan in-house, order big direct or via traders; tough on price, require repeat capacity and factory audits.",
+     "ja": "自社企画で大量発注（直接または商社経由）。価格要求が厳しく、追加生産力と工場監査（CSR・キャパ）必須。"
+    },
+    "moq": {
+     "zh": "单款 3,000–数万件",
+     "en": "3,000 to tens of thousands per style",
+     "ja": "1型3,000枚〜数万枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "精品店（セレクトショップ）自有品牌",
+     "en": "Select shops' private labels",
+     "ja": "セレクトショップのオリジナル（PB）"
+    },
+    "desc": {
+     "zh": "款多量少、重面料和做工细节；多经日本 OEM 公司或商社下单，看重打样快、能改版。",
+     "en": "Many styles, small lots, care about fabric and finishing; often order via Japanese OEM firms, want fast sampling.",
+     "ja": "多型少量、素材と仕上げ重視。OEM会社・商社経由が多く、サンプルの速さと修正対応を重視。"
+    },
+    "moq": {
+     "zh": "单款 100–300 件",
+     "en": "100–300 pcs per style",
+     "ja": "1型100〜300枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "通贩 / 电商 / D2C 品牌",
+     "en": "Catalog / e-commerce / D2C brands",
+     "ja": "通販・EC・D2Cブランド"
+    },
+    "desc": {
+     "zh": "看销售数据快速追单，要小批量试销 + 2–3 周快速翻单；尺寸表和商品图要求准。",
+     "en": "Test small, reorder fast on sales data (2–3 weeks); need accurate size specs for product pages.",
+     "ja": "小ロットでテスト販売し売れ筋を2〜3週間で追加。EC掲載用の正確な寸法表が必要。"
+    },
+    "moq": {
+     "zh": "单款 50–200 件",
+     "en": "50–200 pcs per style",
+     "ja": "1型50〜200枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "FaW TOKYO（时尚世界东京，含 OEM/ODM 专区）",
+     "en": "FaW TOKYO (Fashion World Tokyo, with OEM/ODM zone)",
+     "ja": "FaW TOKYO（ファッション ワールド 東京・OEM/ODMゾーン）"
+    },
+    "url": "https://www.rxjapan.jp/",
+    "note": {
+     "zh": "主办方 RX Japan；春秋两季在东京 Big Sight，日本品牌/商社采购会来逛，海外工厂可以出展。",
+     "en": "Run by RX Japan; spring and autumn at Tokyo Big Sight, brand and trader buyers attend; overseas factories can exhibit.",
+     "ja": "主催RX Japan。春・秋に東京ビッグサイトで開催、ブランド・商社のバイヤーが来場し海外工場も出展可。"
+    }
+   },
+   {
+    "name": {
+     "zh": "JETRO 日本贸易振兴机构",
+     "en": "JETRO (Japan External Trade Organization)",
+     "ja": "ジェトロ（日本貿易振興機構）"
+    },
+    "url": "https://www.jetro.go.jp/",
+    "note": {
+     "zh": "查日本进口规定、展会日历（J-messe）和商务配对信息。",
+     "en": "Import rules, trade-show calendar (J-messe) and business-matching info.",
+     "ja": "輸入制度、見本市情報（J-messe）、商談会情報を確認。"
+    }
+   },
+   {
+    "name": {
+     "zh": "JAFIC 日本服装时尚产业协会",
+     "en": "JAFIC (Japan Apparel Fashion Industry Council)",
+     "ja": "JAFIC 一般社団法人日本アパレル・ファッション産業協会"
+    },
+    "url": "https://www.jafic.org/",
+    "note": {
+     "zh": "日本服装企业的行业协会，会员名录可用来列目标客户清单。",
+     "en": "Industry body of Japanese apparel firms; member list helps build a target-client list.",
+     "ja": "アパレル企業の業界団体。会員企業一覧をターゲットリスト作りに使える。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "梅雨+酷暑长（6–9 月）：吸湿速干、凉感、防 UV 面料好卖",
+    "en": "Long rainy season and heat (Jun–Sep): moisture-wicking, cooling, UV-cut fabrics sell",
+    "ja": "梅雨・猛暑が長い（6〜9月）：吸水速乾・接触冷感・UVカット素材が売れる"
+   },
+   {
+    "zh": "颜色偏低饱和：米白、灰、藏青、大地色是主力",
+    "en": "Muted colors: off-white, grey, navy and earth tones dominate",
+    "ja": "色は低彩度中心：オフ白・グレー・ネイビー・アースカラー"
+   },
+   {
+    "zh": "宽松廓形、能洗衣机洗、少皱是加分项",
+    "en": "Relaxed silhouettes, machine-washable, low-wrinkle are pluses",
+    "ja": "ゆったりシルエット、洗濯機OK、シワになりにくいが好評"
+   },
+   {
+    "zh": "对手感、起球、缩水极敏感，差一点就差评退货",
+    "en": "Very sensitive to hand-feel, pilling and shrinkage; small flaws mean returns",
+    "ja": "風合い・毛玉・縮みに非常に敏感、小さな不良でも返品"
+   },
+   {
+    "zh": "物价上涨后价格敏感，但愿为面料讲故事（日本产纱、有机棉）多付",
+    "en": "Price-sensitive after inflation, but pay more for fabric stories (Japanese yarn, organic cotton)",
+    "ja": "値上げで価格に敏感だが、素材ストーリー（国産糸・オーガニック）には払う"
+   }
+  ],
+  "sizes": {
+   "zh": "S/M/L/LL（或 7/9/11/13 号），比欧美小 1 码左右；袖长、衣长按日本客户尺寸表做，公差常要求 ±1cm。",
+   "en": "S/M/L/LL (or 7/9/11/13), about one size smaller than US/EU; follow client spec sheet, tolerance often ±1 cm.",
+   "ja": "S/M/L/LL（または7・9・11・13号）。欧米より約1サイズ小さめ。仕様書通り、公差±1cmが多い。"
+  },
+  "quality": {
+   "level": 5,
+   "note": {
+    "zh": "100% 过检针机（断针管理、证明书）、色牢度/缩水率测试、线头和污渍零容忍、品质表示标签（家庭用品品质表示法）必须准确。",
+    "en": "100% needle detection with certificate, colorfastness/shrinkage tests, zero loose threads or stains, accurate quality labels under the Household Goods Quality Labeling Act.",
+    "ja": "全数検針（検針証明・折れ針管理）、染色堅牢度・寸法変化試験、糸くず・汚れゼロ、家庭用品品質表示法に沿った正確な品質表示。"
+   }
+  },
+  "lead": {
+   "zh": "春夏：前一年 9–11 月打样、1–3 月出货；秋冬：3–5 月打样、7–9 月出货。大货一般下单后 45–60 天，翻单要 30 天内。",
+   "en": "SS: sample Sep–Nov, ship Jan–Mar; AW: sample Mar–May, ship Jul–Sep. Bulk 45–60 days, reorders within 30.",
+   "ja": "春夏：前年9〜11月サンプル、1〜3月出荷。秋冬：3〜5月サンプル、7〜9月出荷。本生産45〜60日、追加は30日以内。"
+  },
+  "pay": {
+   "zh": "商社多为 T/T 月结（出货后 30–60 天），信用好；新客户可要 30% 定金。",
+   "en": "Traders usually T/T on monthly terms (30–60 days after shipment), reliable; ask new clients for 30% deposit.",
+   "ja": "商社は月末締め翌月〜翌々月T/T払いが多く信用は高い。新規は30%前払いを交渉。"
+  },
+  "entry": {
+   "zh": "家庭用品品质表示法标签（纤维成分、洗涤符号 JIS L0001）、甲醛等有害物质规定、原产国标识。",
+   "en": "Quality labels (fiber content, JIS L0001 care symbols), formaldehyde and harmful-substance rules, country of origin.",
+   "ja": "家庭用品品質表示法（組成・JIS L0001洗濯表示）、ホルムアルデヒド等の有害物質規制、原産国表示。"
+  },
+  "china_fit": {
+   "zh": "中国产按 MFN 征税、RCEP 下逐年降税；越南、孟加拉、柬埔寨抢走低价大单，但中国面料齐、小批量多款、交期快仍是日本中高档客户首选。",
+   "en": "China-made pays MFN with RCEP cuts phasing in; Vietnam/Bangladesh/Cambodia win cheap bulk, but China's fabric range, small lots and speed still suit mid/upper brands.",
+   "ja": "中国製はMFN税率でRCEPにより段階的に引下げ。低価格大量はベトナム・バングラ・カンボジアへ移るが、素材の豊富さ・小ロット多型・短納期で中高価格帯に強い。"
+  },
+  "scores": {
+   "size": 4,
+   "growth": 2,
+   "access": 4,
+   "fit": 5,
+   "distance": 5,
+   "lang": 3,
+   "payrisk": 5,
+   "policy": 4
+  },
+  "score_note": {
+   "size": {
+    "zh": "约 8.5 兆日元，世界前列",
+    "en": "About JPY 8.5tn, among the largest",
+    "ja": "約8.5兆円で世界有数"
+   },
+   "growth": {
+    "zh": "人口减少，年增 1–2% 靠涨价",
+    "en": "Shrinking population; 1–2% growth from prices",
+    "ja": "人口減、伸びは単価上昇頼みの1〜2%"
+   },
+   "access": {
+    "zh": "无额外惩罚关税，RCEP 降税",
+    "en": "No punitive tariffs; RCEP cuts",
+    "ja": "追加関税なし、RCEPで引下げ"
+   },
+   "fit": {
+    "zh": "就是我们现在的主业",
+    "en": "This is our core business today",
+    "ja": "現在の主力事業そのもの"
+   },
+   "distance": {
+    "zh": "海运 2–5 天到港",
+    "en": "2–5 days by sea",
+    "ja": "海上輸送2〜5日"
+   },
+   "lang": {
+    "zh": "要日文，靠商社或翻译可应付",
+    "en": "Japanese needed; manageable via traders",
+    "ja": "日本語必須、商社経由なら対応可"
+   },
+   "payrisk": {
+    "zh": "商社信用好，坏账极少",
+    "en": "Traders reliable; bad debt rare",
+    "ja": "商社の信用が高く焦付き少ない"
+   },
+   "policy": {
+    "zh": "日中关系有波动但贸易稳定",
+    "en": "Politics fluctuate, trade stable",
+    "ja": "日中関係は揺れるが貿易は安定"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "出货前商社跟单员确认文件",
+    "en": "Trader's merchandiser checking documents before shipment",
+    "ja": "出荷前に商社担当が書類を確認"
+   },
+   "who": "buyer",
+   "en": "Please send the needle-detection certificate and the care-label proof before shipping.",
+   "ja": "出荷前に検針証明書と品質表示ラベルの校正を必ず送ってください。",
+   "zh": "出货前请务必把检针证明书和品质表示标签的校样发给我们。"
+  },
+  "sources": [
+   {
+    "title": "国内アパレル市場に関する調査を実施（2025年） | ニュース・トピックス | 市場調査とマーケティングの矢野経済研究所",
+    "url": "https://www.yano.co.jp/press-release/show/press_id/3961",
+    "note": {
+     "zh": "2024 年市场规模 8 兆 5,010 亿日元、+1.7%、2019 年的约 93%",
+     "en": "2024 market JPY 8.501tn, +1.7%, ~93% of 2019",
+     "ja": "2024年市場規模8兆5,010億円、前年比101.7%、2019年比約93%"
+    }
+   },
+   {
+    "title": "2024年のアパレル総小売市場規模は8.5兆で1.7%増、伸び率鈍化も4年連続でプラス成長",
+    "url": "https://netshop.impress.co.jp/n/2025/12/09/15263",
+    "note": {
+     "zh": "同一调查的媒体报道，含 2030 年微增预测",
+     "en": "Media report of the same survey, incl. outlook to 2030",
+     "ja": "同調査の報道、2030年頃まで微増の予測"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "us",
+  "name": {
+   "zh": "美国",
+   "en": "United States",
+   "ja": "アメリカ"
+  },
+  "kana": "あめりか",
+  "market": {
+   "value": {
+    "zh": "约 2,852 亿美元（2024 年服装及配饰专卖店销售额，NAICS 448；不含百货、综合超市和纯电商）",
+    "en": "About USD 285.2 billion (2024 sales of clothing & clothing accessories stores, NAICS 448; excludes department stores, mass merchants and pure e-commerce)",
+    "ja": "約2,852億ドル（2024年 衣料品・服飾雑貨専門店の売上、NAICS 448。百貨店・量販店・EC専業は含まず）"
+   },
+   "year": "2024",
+   "src": {
+    "title": "Table Data - Clothing and Clothing Accessories Stores: Sales | FRED | St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/data/AIES448RCTUS"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "专卖店口径 2023→2024 从 2,821 亿增到 2,852 亿美元，约 +1.1%，基本持平。",
+    "en": "Store sales rose from USD 282.1bn (2023) to 285.2bn (2024), about +1.1%, roughly flat.",
+    "ja": "専門店売上は2023年2,821億→2024年2,852億ドル、約+1.1%でほぼ横ばい。"
+   },
+   "verified": true
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "15–35 美元",
+     "en": "USD 15–35",
+     "ja": "15〜35ドル"
+    },
+    "examples": "Old Navy, Target, H&M, Walmart",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "50–130 美元",
+     "en": "USD 50–130",
+     "ja": "50〜130ドル"
+    },
+    "examples": "J.Crew, Madewell, Banana Republic, Everlane",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "180–450 美元",
+     "en": "USD 180–450",
+     "ja": "180〜450ドル"
+    },
+    "examples": "Theory, Vince, Eileen Fisher",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大型零售商自有品牌",
+     "en": "Big-box retailer private labels",
+     "ja": "大手小売のPB"
+    },
+    "desc": {
+     "zh": "量极大、价极低，要工厂审核和合规文件；现在多要求非中国产地或中国+1。",
+     "en": "Huge volume at very low price; demand audits and compliance docs, now prefer non-China or China+1.",
+     "ja": "超大量・低価格。工場監査と法令書類必須、近年は中国以外や中国+1を要求。"
+    },
+    "moq": {
+     "zh": "单款 5,000–5 万件以上",
+     "en": "5,000–50,000+ pcs per style",
+     "ja": "1型5,000〜5万枚以上"
+    }
+   },
+   {
+    "type": {
+     "zh": "进口商 / 品牌代工经纪（New York 为主）",
+     "en": "Importers / sourcing agents (mostly New York)",
+     "ja": "輸入業者・ソーシングエージェント（NY中心）"
+    },
+    "desc": {
+     "zh": "替中型品牌和百货下单，FOB 报价，通常承担关税；价格谈得细。",
+     "en": "Order for mid brands and department stores on FOB terms, carry duties; negotiate price closely.",
+     "ja": "中堅ブランドや百貨店向けにFOBで発注、関税は先方負担が多い。価格交渉は細かい。"
+    },
+    "moq": {
+     "zh": "单款 1,000–3,000 件",
+     "en": "1,000–3,000 pcs per style",
+     "ja": "1型1,000〜3,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "D2C / 电商小品牌",
+     "en": "D2C / small e-commerce brands",
+     "ja": "D2C・EC小規模ブランド"
+    },
+    "desc": {
+     "zh": "看重面料故事和小批量，愿付高单价，但量小、关税成本让他们更犹豫。",
+     "en": "Value fabric stories and small lots, pay higher unit price, but tariffs make them hesitant.",
+     "ja": "素材ストーリーと小ロット重視で単価は高め、ただし関税負担で慎重。"
+    },
+    "moq": {
+     "zh": "单款 200–500 件",
+     "en": "200–500 pcs per style",
+     "ja": "1型200〜500枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "SOURCING at MAGIC（拉斯维加斯）",
+     "en": "SOURCING at MAGIC (Las Vegas)",
+     "ja": "SOURCING at MAGIC（ラスベガス）"
+    },
+    "url": "https://www.sourcingatmagic.com/",
+    "note": {
+     "zh": "美国最大的服装采购展之一，每年 2 月、8 月，工厂可出展。",
+     "en": "One of the largest US apparel sourcing shows, Feb and Aug; factories can exhibit.",
+     "ja": "米国最大級の調達展示会、毎年2月・8月、工場出展可。"
+    }
+   },
+   {
+    "name": {
+     "zh": "Texworld / Apparel Sourcing New York",
+     "en": "Texworld / Apparel Sourcing New York",
+     "ja": "Texworld / Apparel Sourcing ニューヨーク"
+    },
+    "url": "https://texworld-usa.us.messefrankfurt.com/new-york/en.html",
+    "note": {
+     "zh": "法兰克福展览公司办，纽约品牌和进口商来找面料和成衣厂。",
+     "en": "Messe Frankfurt show; NY brands and importers look for fabric and garment makers.",
+     "ja": "メッセフランクフルト主催、NYのブランド・輸入業者が素材・縫製工場を探す。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "尺码范围宽：XS–3X，大码（Plus）是独立大品类",
+    "en": "Wide size range XS–3X; plus-size is its own big category",
+    "ja": "サイズ幅が広くXS〜3X、プラスサイズが独立した大カテゴリ"
+   },
+   {
+    "zh": "舒适、运动休闲（athleisure）、弹力面料是主流",
+    "en": "Comfort, athleisure and stretch fabrics dominate",
+    "ja": "快適さ・アスレジャー・ストレッチ素材が主流"
+   },
+   {
+    "zh": "促销驱动，大量折扣季（黑五、返校季）",
+    "en": "Promotion-driven; Black Friday and back-to-school peaks",
+    "ja": "セール主導、ブラックフライデー・新学期が山場"
+   },
+   {
+    "zh": "颜色比日本更鲜艳，季节色变化快",
+    "en": "Brighter colors than Japan, seasonal palettes change fast",
+    "ja": "日本より鮮やかな色、季節色の入替が早い"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 0–16 数字码或 XS–XL，另有 Plus 和 Petite；比日本大 1–2 码，胸围放量要加大。",
+   "en": "Women's 0–16 or XS–XL plus Plus and Petite ranges; 1–2 sizes larger than Japan.",
+   "ja": "婦人0〜16号またはXS〜XL、別途プラス・プチ。日本より1〜2サイズ大きい。"
+  },
+  "quality": {
+   "level": 3,
+   "note": {
+    "zh": "看重尺寸一致和合规（CPSIA 童装铅含量、易燃性），AQL 2.5 抽检为主，外观细节比日本宽松。",
+    "en": "Care about size consistency and compliance (CPSIA for kids, flammability); AQL 2.5 sampling, less strict on cosmetics than Japan.",
+    "ja": "サイズの一貫性と法令順守（子供服CPSIA・燃焼性）重視、AQL2.5抜取、外観は日本より緩め。"
+   }
+  },
+  "lead": {
+   "zh": "提前 6–9 个月企划；秋冬 2–4 月下单、7–8 月到货赶返校季；假日季 9 月前到港。",
+   "en": "Plan 6–9 months ahead; AW orders Feb–Apr, land Jul–Aug for back-to-school; holiday goods in port by Sep.",
+   "ja": "6〜9ヶ月前に企画。秋冬は2〜4月発注、7〜8月着で新学期、ホリデー品は9月までに着港。"
+  },
+  "pay": {
+   "zh": "大零售商出货后 60–90 天账期；中小客户 T/T 30% 定金 + 70% 见提单副本。",
+   "en": "Big retailers pay 60–90 days after shipment; smaller clients 30% T/T deposit + 70% against B/L copy.",
+   "ja": "大手小売は出荷後60〜90日払い。中小は30%前金＋B/Lコピーで残金70%。"
+  },
+  "entry": {
+   "zh": "FTC 纤维成分/原产国/洗标规则、童装 CPSIA，UFLPA 要求证明棉花供应链不涉及新疆。",
+   "en": "FTC textile labeling (fiber, origin, care), CPSIA for kids; UFLPA requires proof cotton isn't from Xinjiang.",
+   "ja": "FTC繊維表示（組成・原産国・洗濯）、子供服CPSIA、UFLPAで綿の新疆非関与の証明が必要。"
+  },
+  "china_fit": {
+   "zh": "中国产服装在 MFN 之外叠加 301 等附加关税，UFLPA 扣货风险高；订单大量流向越南、孟加拉、印度，中国厂更适合只接高附加值小单。",
+   "en": "China-made apparel pays Section 301 and other add-on duties over MFN plus UFLPA detention risk; orders shift to Vietnam, Bangladesh, India.",
+   "ja": "中国製はMFNに加え301条等の追加関税、UFLPAの差止リスクも高い。発注はベトナム・バングラ・インドへ移行。"
+  },
+  "scores": {
+   "size": 5,
+   "growth": 3,
+   "access": 1,
+   "fit": 2,
+   "distance": 2,
+   "lang": 3,
+   "payrisk": 3,
+   "policy": 1
+  },
+  "score_note": {
+   "size": {
+    "zh": "全球最大单一服装市场",
+    "en": "World's largest single apparel market",
+    "ja": "世界最大の単一アパレル市場"
+   },
+   "growth": {
+    "zh": "名义微增约 1%",
+    "en": "Nominal growth around 1%",
+    "ja": "名目で約1%の微増"
+   },
+   "access": {
+    "zh": "301 等附加关税 + UFLPA",
+    "en": "Section 301 add-ons plus UFLPA",
+    "ja": "301条追加関税＋UFLPA"
+   },
+   "fit": {
+    "zh": "要大量低价，跟日系小单不同",
+    "en": "Wants big cheap runs, unlike our small lots",
+    "ja": "大量低価格志向で小ロット日系と異なる"
+   },
+   "distance": {
+    "zh": "海运到西岸 2–3 周",
+    "en": "2–3 weeks by sea to West Coast",
+    "ja": "西海岸まで海上2〜3週間"
+   },
+   "lang": {
+    "zh": "英文沟通，可应付",
+    "en": "English, manageable",
+    "ja": "英語で対応可能"
+   },
+   "payrisk": {
+    "zh": "账期长，零售商破产偶有",
+    "en": "Long terms; retailer bankruptcies happen",
+    "ja": "支払サイト長く小売倒産もある"
+   },
+   "policy": {
+    "zh": "关税政策变动大且频繁",
+    "en": "Tariff policy volatile",
+    "ja": "関税政策の変動が大きい"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "进口商询价时谈关税",
+    "en": "Importer discussing duty during a quote",
+    "ja": "輸入業者が見積時に関税を話す"
+   },
+   "who": "buyer",
+   "en": "With the extra tariffs on China, we need your FOB price down ten percent, or we move this style.",
+   "ja": "中国への追加関税があるので、FOBを10%下げてもらえないとこの型は他国に移します。",
+   "zh": "中国有附加关税，FOB 价要再降 10%，不然这款我们就转去别的国家做了。"
+  },
+  "sources": [
+   {
+    "title": "Table Data - Clothing and Clothing Accessories Stores: Sales | FRED | St. Louis Fed",
+    "url": "https://fred.stlouisfed.org/data/AIES448RCTUS",
+    "note": {
+     "zh": "美国普查局年度综合经济调查（AIES），2022–2024 年专卖店销售额（千美元）",
+     "en": "Census AIES series, store sales 2022–2024 (thousands of USD)",
+     "ja": "米国勢調査局AIESの系列、2022〜2024年専門店売上（千ドル）"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "ca",
+  "name": {
+   "zh": "加拿大",
+   "en": "Canada",
+   "ja": "カナダ"
+  },
+  "kana": "かなだ",
+  "market": {
+   "value": {
+    "zh": "约 300–350 亿加元（服装及配饰零售商年销售额，估算；未查到官方年度数字）",
+    "en": "Roughly CAD 30–35 billion (annual sales of clothing & accessories retailers, estimate; official annual figure not found)",
+    "ja": "約300〜350億カナダドル（衣料品・服飾雑貨小売の年間売上、推計。公式年次値は未確認）"
+   },
+   "year": "2024",
+   "src": null,
+   "verified": false
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "加拿大 2024 年全部零售额 8,652 亿加元、+3.0%（含通胀），服装单项估计持平到小增。",
+    "en": "Total Canadian retail was CAD 865.2bn in 2024, +3.0% nominal; apparel likely flat to slightly up.",
+    "ja": "2024年の小売全体は8,652億加ドル・名目+3.0%、衣料は横ばい〜微増と推定。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "20–45 加元",
+     "en": "CAD 20–45",
+     "ja": "20〜45カナダドル"
+    },
+    "examples": "Joe Fresh, Old Navy, H&M, Winners",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "70–160 加元",
+     "en": "CAD 70–160",
+     "ja": "70〜160カナダドル"
+    },
+    "examples": "Simons, Roots, RW&CO",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装针织套衫",
+     "en": "Women's knit pullover",
+     "ja": "レディース ニットプルオーバー"
+    },
+    "range": {
+     "zh": "180–450 加元",
+     "en": "CAD 180–450",
+     "ja": "180〜450カナダドル"
+    },
+    "examples": "Aritzia, Club Monaco, Holt Renfrew",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "全国连锁 / 超市服装自有品牌",
+     "en": "National chains / grocery apparel private labels",
+     "ja": "全国チェーン・スーパーの衣料PB"
+    },
+    "desc": {
+     "zh": "量中等、要英法双语标签；多通过香港或本地采购办公室下单。",
+     "en": "Mid volumes, need bilingual EN/FR labels; often order via Hong Kong or local buying offices.",
+     "ja": "中規模ロット、英仏二言語表示必須。香港や現地の買付事務所経由が多い。"
+    },
+    "moq": {
+     "zh": "单款 1,000–5,000 件",
+     "en": "1,000–5,000 pcs per style",
+     "ja": "1型1,000〜5,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "加拿大设计品牌（多伦多/蒙特利尔/温哥华）",
+     "en": "Canadian design brands (Toronto/Montreal/Vancouver)",
+     "ja": "カナダのデザイナーブランド（トロント・モントリオール・バンクーバー）"
+    },
+    "desc": {
+     "zh": "重保暖针织和面料品质，愿意小批量，常要求工厂配合开发面料。",
+     "en": "Focus on warm knits and fabric quality, accept small lots, often co-develop fabrics.",
+     "ja": "防寒ニットと素材品質重視、小ロット可、素材の共同開発を求めることが多い。"
+    },
+    "moq": {
+     "zh": "单款 300–800 件",
+     "en": "300–800 pcs per style",
+     "ja": "1型300〜800枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "进口批发商",
+     "en": "Import wholesalers",
+     "ja": "輸入卸"
+    },
+    "desc": {
+     "zh": "给独立店和电商供货，价格敏感，FOB 或 DDP 都有。",
+     "en": "Supply independents and e-tailers; price-sensitive, FOB or DDP.",
+     "ja": "独立系小売・ECへ卸す。価格に敏感、FOBもDDPもある。"
+    },
+    "moq": {
+     "zh": "单款 500–2,000 件",
+     "en": "500–2,000 pcs per style",
+     "ja": "1型500〜2,000枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "加拿大服装联合会 CAF",
+     "en": "Canadian Apparel Federation (CAF)",
+     "ja": "カナダ・アパレル連盟（CAF）"
+    },
+    "url": "https://www.caf-fcv.ca/",
+    "note": {
+     "zh": "加拿大服装行业协会，会员名录和行业活动可用来找品牌客户。",
+     "en": "Canada's apparel industry body; member directory and events help find brand clients.",
+     "ja": "カナダのアパレル業界団体。会員名簿やイベントでブランド顧客を探せる。"
+    }
+   },
+   {
+    "name": {
+     "zh": "SOURCING at MAGIC（拉斯维加斯）",
+     "en": "SOURCING at MAGIC (Las Vegas)",
+     "ja": "SOURCING at MAGIC（ラスベガス）"
+    },
+    "url": "https://www.sourcingatmagic.com/",
+    "note": {
+     "zh": "加拿大采购也常去这个北美采购展，可顺带接触。",
+     "en": "Canadian buyers often attend this North American sourcing show.",
+     "ja": "カナダのバイヤーもよく来る北米の調達展示会。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "冬季长且冷：厚针织、羊毛、抓绒、叠穿单品需求大",
+    "en": "Long cold winters: heavy knits, wool, fleece and layering pieces",
+    "ja": "冬が長く寒い：厚手ニット・ウール・フリース・重ね着需要"
+   },
+   {
+    "zh": "户外休闲风强，功能面料（防风、保暖）加分",
+    "en": "Strong outdoor-casual style; functional fabrics (windproof, warm) win",
+    "ja": "アウトドアカジュアルが強く、防風・保温の機能素材が好評"
+   },
+   {
+    "zh": "环保意识高，回收纤维、有机棉认证受欢迎",
+    "en": "Eco-conscious: recycled fibers and certified organic cotton welcome",
+    "ja": "環境意識が高く、再生繊維・認証オーガニック綿が人気"
+   },
+   {
+    "zh": "价格敏感，跨境网购美国店铺竞争激烈",
+    "en": "Price-sensitive; heavy competition from cross-border US online shopping",
+    "ja": "価格に敏感、米国ECとの越境競争が激しい"
+   }
+  ],
+  "sizes": {
+   "zh": "跟美国体系基本一样（XS–XL、数字码、Plus），比日本大 1–2 码。",
+   "en": "Same as US system (XS–XL, numeric, Plus); 1–2 sizes larger than Japan.",
+   "ja": "米国とほぼ同じ体系（XS〜XL・号数・プラス）、日本より1〜2サイズ大。"
+  },
+  "quality": {
+   "level": 3,
+   "note": {
+    "zh": "重英法双语标签准确、尺寸一致；冬装要求起球、保暖性测试，外观标准介于美日之间。",
+    "en": "Care about accurate bilingual labels and size consistency; pilling and warmth tests for winter wear.",
+    "ja": "英仏表示の正確さとサイズの一貫性を重視、冬物は毛玉・保温性試験。"
+   }
+  },
+  "lead": {
+   "zh": "秋冬是主季：1–3 月打样确认、6–8 月到港；春夏 8–10 月打样、次年 1–2 月到港。",
+   "en": "AW is the main season: confirm samples Jan–Mar, land Jun–Aug; SS sample Aug–Oct, land Jan–Feb.",
+   "ja": "秋冬が主力：1〜3月サンプル確定、6〜8月着。春夏は8〜10月サンプル、翌1〜2月着。"
+  },
+  "pay": {
+   "zh": "T/T 30% 定金 + 余款见提单副本为主，大连锁有 60 天账期。",
+   "en": "Mostly 30% T/T deposit + balance against B/L copy; big chains on 60-day terms.",
+   "ja": "30%前金＋B/Lコピーで残金が主流、大手チェーンは60日サイト。"
+  },
+  "entry": {
+   "zh": "纺织品标签法（英法双语成分、CA 识别号）、洗涤标签，童装另有安全要求。",
+   "en": "Textile Labelling Act (bilingual fiber content, CA identification number), care labels; extra rules for kids' wear.",
+   "ja": "繊維製品表示法（英仏の組成表示・CA番号）、洗濯表示、子供服は追加の安全基準。"
+  },
+  "china_fit": {
+   "zh": "中国产按 MFN 征税、没有自贸协定；越南经 CPTPP、孟加拉经最不发达国家优惠更便宜。机会在冬季针织和中高档小单。",
+   "en": "China-made pays MFN with no FTA; Vietnam (CPTPP) and Bangladesh (LDC preference) are cheaper. Opportunity: winter knits and mid/upper small lots.",
+   "ja": "中国製はMFN税率でFTAなし。ベトナム（CPTPP）・バングラ（LDC特恵）が有利。冬物ニットと中高価格帯小ロットに商機。"
+  },
+  "scores": {
+   "size": 2,
+   "growth": 2,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 3,
+   "payrisk": 4,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "人口约 4 千万，市场中小",
+    "en": "About 40m people; mid-small market",
+    "ja": "人口約4千万、中小規模"
+   },
+   "growth": {
+    "zh": "名义小增，实际持平",
+    "en": "Small nominal growth, flat real",
+    "ja": "名目微増、実質横ばい"
+   },
+   "access": {
+    "zh": "MFN 无优惠，但无美式惩罚关税",
+    "en": "MFN only, but no US-style punitive duty",
+    "ja": "特恵なしだが米国型の追加関税なし"
+   },
+   "fit": {
+    "zh": "冬季针织对口，量偏小",
+    "en": "Winter knits fit; volumes small",
+    "ja": "冬物ニットは合うがロット小"
+   },
+   "distance": {
+    "zh": "海运到温哥华 2–3 周",
+    "en": "2–3 weeks by sea to Vancouver",
+    "ja": "バンクーバーまで海上2〜3週間"
+   },
+   "lang": {
+    "zh": "英文为主，魁北克要法文标签",
+    "en": "English mostly; French labels needed",
+    "ja": "英語中心、仏語表示が必要"
+   },
+   "payrisk": {
+    "zh": "商业信用较好",
+    "en": "Generally good commercial credit",
+    "ja": "商取引の信用は概ね良好"
+   },
+   "policy": {
+    "zh": "对华贸易摩擦时有，服装暂未针对",
+    "en": "China trade frictions occur; apparel not targeted yet",
+    "ja": "対中摩擦はあるが衣料は対象外"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户确认标签细节",
+    "en": "Client confirming label details",
+    "ja": "顧客が表示内容を確認"
+   },
+   "who": "buyer",
+   "en": "All labels must be bilingual, English and French, with our CA number on the care label.",
+   "ja": "ラベルはすべて英語とフランス語の二言語で、洗濯表示に当社のCA番号を入れてください。",
+   "zh": "所有标签都要英法双语，洗标上要印我们的 CA 识别号。"
+  },
+  "sources": [
+   {
+    "title": "Annual retail trade, 2024",
+    "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/260211/dq260211b-eng.htm",
+    "note": {
+     "zh": "加拿大统计局：2024 年零售总额 8,652 亿加元、+3.0%；页面无服装单项数字",
+     "en": "StatCan: 2024 total retail CAD 865.2bn, +3.0%; no apparel breakdown on page",
+     "ja": "カナダ統計局：2024年小売総額8,652億加ドル・+3.0%、衣料の内訳なし"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ }
+]

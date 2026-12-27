@@ -1,0 +1,848 @@
+{
+ "checked": "2026-12-27",
+ "source": "UN Comtrade public API (HS 61+62, imports, primaryValue USD); World Bank WDI SP.POP.TOTL, NY.GDP.PCAP.CD",
+ "partners": {
+  "50": {
+   "zh": "孟加拉",
+   "en": "Bangladesh",
+   "ja": "バングラデシュ"
+  },
+  "56": {
+   "zh": "比利时",
+   "en": "Belgium",
+   "ja": "ベルギー"
+  },
+  "104": {
+   "zh": "缅甸",
+   "en": "Myanmar",
+   "ja": "ミャンマー"
+  },
+  "116": {
+   "zh": "柬埔寨",
+   "en": "Cambodia",
+   "ja": "カンボジア"
+  },
+  "144": {
+   "zh": "斯里兰卡",
+   "en": "Sri Lanka",
+   "ja": "スリランカ"
+  },
+  "156": {
+   "zh": "中国",
+   "en": "China",
+   "ja": "中国"
+  },
+  "251": {
+   "zh": "法国",
+   "en": "France",
+   "ja": "フランス"
+  },
+  "276": {
+   "zh": "德国",
+   "en": "Germany",
+   "ja": "ドイツ"
+  },
+  "340": {
+   "zh": "洪都拉斯",
+   "en": "Honduras",
+   "ja": "ホンジュラス"
+  },
+  "360": {
+   "zh": "印尼",
+   "en": "Indonesia",
+   "ja": "インドネシア"
+  },
+  "380": {
+   "zh": "意大利",
+   "en": "Italy",
+   "ja": "イタリア"
+  },
+  "484": {
+   "zh": "墨西哥",
+   "en": "Mexico",
+   "ja": "メキシコ"
+  },
+  "504": {
+   "zh": "摩洛哥",
+   "en": "Morocco",
+   "ja": "モロッコ"
+  },
+  "528": {
+   "zh": "荷兰",
+   "en": "Netherlands",
+   "ja": "オランダ"
+  },
+  "586": {
+   "zh": "巴基斯坦",
+   "en": "Pakistan",
+   "ja": "パキスタン"
+  },
+  "616": {
+   "zh": "波兰",
+   "en": "Poland",
+   "ja": "ポーランド"
+  },
+  "642": {
+   "zh": "罗马尼亚",
+   "en": "Romania",
+   "ja": "ルーマニア"
+  },
+  "699": {
+   "zh": "印度",
+   "en": "India",
+   "ja": "インド"
+  },
+  "704": {
+   "zh": "越南",
+   "en": "Vietnam",
+   "ja": "ベトナム"
+  },
+  "724": {
+   "zh": "西班牙",
+   "en": "Spain",
+   "ja": "スペイン"
+  },
+  "764": {
+   "zh": "泰国",
+   "en": "Thailand",
+   "ja": "タイ"
+  },
+  "788": {
+   "zh": "突尼斯",
+   "en": "Tunisia",
+   "ja": "チュニジア"
+  },
+  "792": {
+   "zh": "土耳其",
+   "en": "Türkiye",
+   "ja": "トルコ"
+  },
+  "842": {
+   "zh": "美国",
+   "en": "USA",
+   "ja": "米国"
+  }
+ },
+ "markets": {
+  "jp": {
+   "year": 2024,
+   "total": 22842665651,
+   "knit": 11859461957,
+   "woven": 10983203694,
+   "partners": [
+    [
+     156,
+     11197808869
+    ],
+    [
+     704,
+     4213711060
+    ],
+    [
+     50,
+     1256308333
+    ],
+    [
+     116,
+     1250525163
+    ],
+    [
+     104,
+     1095894577
+    ],
+    [
+     380,
+     969879539
+    ],
+    [
+     360,
+     717161821
+    ],
+    [
+     764,
+     359412340
+    ]
+   ],
+   "cn1": 49.0,
+   "pop": 123366734,
+   "pop_year": "2025",
+   "gdppc": 35951,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=392&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/JPN"
+   ],
+   "pc": 185,
+   "y0": 2019,
+   "cn0": 56.8,
+   "p0": {
+    "156": 56.8,
+    "704": 15.4,
+    "50": 4.2,
+    "116": 4.1,
+    "104": 3.7,
+    "360": 3.6
+   }
+  },
+  "us": {
+   "year": 2024,
+   "total": 83709523504,
+   "knit": 47374918519,
+   "woven": 36334604985,
+   "partners": [
+    [
+     156,
+     18393915140
+    ],
+    [
+     704,
+     15325915489
+    ],
+    [
+     50,
+     7404411124
+    ],
+    [
+     699,
+     4933073392
+    ],
+    [
+     360,
+     4432981537
+    ],
+    [
+     116,
+     3999255023
+    ],
+    [
+     484,
+     2779721867
+    ],
+    [
+     340,
+     2483240043
+    ]
+   ],
+   "cn1": 22.0,
+   "pop": 341784857,
+   "pop_year": "2025",
+   "gdppc": 90027,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=842&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/USA"
+   ],
+   "pc": 245,
+   "y0": 2019,
+   "cn0": 30.2,
+   "p0": {
+    "156": 30.2,
+    "704": 15.9,
+    "50": 6.8,
+    "360": 5.2,
+    "699": 4.9,
+    "484": 3.8
+   }
+  },
+  "ca": {
+   "year": 2024,
+   "total": 10898307079,
+   "knit": 6033733062,
+   "woven": 4864574017,
+   "partners": [
+    [
+     156,
+     3218283018
+    ],
+    [
+     704,
+     1625605463
+    ],
+    [
+     50,
+     1418191458
+    ],
+    [
+     116,
+     1090089176
+    ],
+    [
+     380,
+     351747415
+    ],
+    [
+     699,
+     339109449
+    ],
+    [
+     360,
+     332585158
+    ],
+    [
+     842,
+     295929035
+    ]
+   ],
+   "cn1": 29.5,
+   "pop": 41651653,
+   "pop_year": "2025",
+   "gdppc": 55728,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=124&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/CAN"
+   ],
+   "pc": 262,
+   "y0": 2019,
+   "cn0": 35.0,
+   "p0": {
+    "156": 35.0,
+    "50": 12.8,
+    "704": 10.5,
+    "116": 10.0,
+    "699": 3.1,
+    "380": 3.1
+   }
+  },
+  "de": {
+   "year": 2024,
+   "total": 45105672897,
+   "knit": 23615724949,
+   "woven": 21489947949,
+   "partners": [
+    [
+     156,
+     10342311490
+    ],
+    [
+     50,
+     8913108069
+    ],
+    [
+     792,
+     4725217006
+    ],
+    [
+     704,
+     2318938894
+    ],
+    [
+     116,
+     1911074011
+    ],
+    [
+     380,
+     1803984535
+    ],
+    [
+     699,
+     1693989363
+    ],
+    [
+     586,
+     1620176309
+    ]
+   ],
+   "cn1": 22.9,
+   "pop": 83522129,
+   "pop_year": "2025",
+   "gdppc": 61283,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=276&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/DEU"
+   ],
+   "pc": 540,
+   "y0": 2019,
+   "cn0": 23.7,
+   "p0": {
+    "156": 23.7,
+    "50": 15.9,
+    "792": 9.3,
+    "380": 4.9,
+    "699": 4.1,
+    "704": 3.9
+   }
+  },
+  "fr": {
+   "year": 2024,
+   "total": 25523418402,
+   "knit": 12591399334,
+   "woven": 12932019067,
+   "partners": [
+    [
+     156,
+     5723847484
+    ],
+    [
+     50,
+     3814629581
+    ],
+    [
+     380,
+     2697742977
+    ],
+    [
+     792,
+     1645703806
+    ],
+    [
+     704,
+     1308591866
+    ],
+    [
+     699,
+     1115258615
+    ],
+    [
+     116,
+     1056977023
+    ],
+    [
+     788,
+     1006727746
+    ]
+   ],
+   "cn1": 22.4,
+   "pop": 68997455,
+   "pop_year": "2025",
+   "gdppc": 48985,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=251&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/FRA"
+   ],
+   "pc": 370,
+   "y0": 2019,
+   "cn0": 26.3,
+   "p0": {
+    "156": 26.3,
+    "50": 12.8,
+    "380": 8.1,
+    "792": 5.9,
+    "704": 4.7,
+    "699": 4.6
+   }
+  },
+  "it": {
+   "year": 2024,
+   "total": 20740475070,
+   "knit": 10649776892,
+   "woven": 10090698178,
+   "partners": [
+    [
+     156,
+     3394875828
+    ],
+    [
+     724,
+     2337503210
+    ],
+    [
+     50,
+     1602210930
+    ],
+    [
+     251,
+     1526451598
+    ],
+    [
+     528,
+     1470997676
+    ],
+    [
+     276,
+     1237389262
+    ],
+    [
+     56,
+     755149766
+    ],
+    [
+     642,
+     649056759
+    ]
+   ],
+   "cn1": 16.4,
+   "pop": 58943146,
+   "pop_year": "2025",
+   "gdppc": 43422,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=380&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/ITA"
+   ],
+   "pc": 352,
+   "y0": 2019,
+   "cn0": 16.6,
+   "p0": {
+    "156": 16.6,
+    "50": 9.4,
+    "724": 9.1,
+    "251": 7.8,
+    "642": 4.7,
+    "528": 4.5
+   }
+  },
+  "es": {
+   "year": 2024,
+   "total": 19567864528,
+   "knit": 9986512284,
+   "woven": 9581352245,
+   "partners": [
+    [
+     156,
+     3705245507
+    ],
+    [
+     50,
+     3628731736
+    ],
+    [
+     792,
+     1890000047
+    ],
+    [
+     504,
+     1843836007
+    ],
+    [
+     116,
+     1459189702
+    ],
+    [
+     380,
+     964378267
+    ],
+    [
+     586,
+     950844659
+    ],
+    [
+     704,
+     820099181
+    ]
+   ],
+   "cn1": 18.9,
+   "pop": 49359198,
+   "pop_year": "2025",
+   "gdppc": 38690,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=724&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/ESP"
+   ],
+   "pc": 396,
+   "y0": 2019,
+   "cn0": 18.6,
+   "p0": {
+    "156": 18.6,
+    "50": 16.5,
+    "792": 14.1,
+    "504": 10.0,
+    "380": 5.2,
+    "116": 4.5
+   }
+  },
+  "nl": {
+   "year": 2024,
+   "total": 15805532127,
+   "knit": 8295612810,
+   "woven": 7509919317,
+   "partners": [
+    [
+     276,
+     2999244661
+    ],
+    [
+     156,
+     2763713774
+    ],
+    [
+     50,
+     1265827509
+    ],
+    [
+     56,
+     911830134
+    ],
+    [
+     792,
+     845251861
+    ],
+    [
+     616,
+     761279445
+    ],
+    [
+     380,
+     755130882
+    ],
+    [
+     704,
+     698878864
+    ]
+   ],
+   "cn1": 17.5,
+   "pop": 18087118,
+   "pop_year": "2025",
+   "gdppc": 73131,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=528&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/NLD"
+   ],
+   "pc": 874,
+   "y0": 2019,
+   "cn0": 18.7,
+   "p0": {
+    "276": 20.6,
+    "156": 18.7,
+    "50": 9.2,
+    "792": 6.7,
+    "56": 4.8,
+    "380": 3.8
+   }
+  },
+  "uk": {
+   "year": 2024,
+   "total": 19517874433,
+   "knit": 10909672103,
+   "woven": 8608202329,
+   "partners": [
+    [
+     156,
+     4964699006
+    ],
+    [
+     50,
+     3893690007
+    ],
+    [
+     792,
+     1544431123
+    ],
+    [
+     699,
+     1189054517
+    ],
+    [
+     116,
+     1075277334
+    ],
+    [
+     704,
+     1058936906
+    ],
+    [
+     380,
+     1014616355
+    ],
+    [
+     586,
+     939859864
+    ]
+   ],
+   "cn1": 25.4,
+   "pop": 69502000,
+   "pop_year": "2025",
+   "gdppc": 57679,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=826&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/GBR"
+   ],
+   "pc": 281,
+   "y0": 2019,
+   "cn0": 19.4,
+   "p0": {
+    "156": 19.4,
+    "50": 14.6,
+    "380": 7.3,
+    "792": 6.8,
+    "699": 5.7,
+    "528": 5.7
+   }
+  },
+  "kr": {
+   "year": 2024,
+   "total": 12368193011,
+   "knit": 5083166307,
+   "woven": 7285026704,
+   "partners": [
+    [
+     156,
+     4522546706
+    ],
+    [
+     704,
+     3496781985
+    ],
+    [
+     380,
+     867201407
+    ],
+    [
+     50,
+     611399233
+    ],
+    [
+     360,
+     569163072
+    ],
+    [
+     104,
+     451081191
+    ],
+    [
+     116,
+     207103558
+    ],
+    [
+     642,
+     170691381
+    ]
+   ],
+   "cn1": 36.6,
+   "pop": 51684564,
+   "pop_year": "2025",
+   "gdppc": 36408,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=410&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/KOR"
+   ],
+   "pc": 239,
+   "y0": 2019,
+   "cn0": 33.5,
+   "p0": {
+    "704": 34.4,
+    "156": 33.5,
+    "360": 5.8,
+    "380": 5.2,
+    "104": 4.3,
+    "50": 3.2
+   }
+  },
+  "au": {
+   "year": 2024,
+   "total": 8145700728,
+   "knit": 4153168320,
+   "woven": 3992532408,
+   "partners": [
+    [
+     156,
+     4695417512
+    ],
+    [
+     50,
+     932409333
+    ],
+    [
+     704,
+     684583952
+    ],
+    [
+     699,
+     397135185
+    ],
+    [
+     360,
+     289397400
+    ],
+    [
+     116,
+     191218381
+    ],
+    [
+     380,
+     176184539
+    ],
+    [
+     144,
+     110873580
+    ]
+   ],
+   "cn1": 57.6,
+   "pop": 27611026,
+   "pop_year": "2025",
+   "gdppc": 65369,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=36&period=2024&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/AUS"
+   ],
+   "pc": 295,
+   "y0": 2019,
+   "cn0": 63.5,
+   "p0": {
+    "156": 63.5,
+    "50": 10.4,
+    "704": 4.6,
+    "699": 3.6,
+    "360": 3.3,
+    "380": 2.2
+   }
+  },
+  "ae": {
+   "year": 2023,
+   "total": 6606710989,
+   "knit": 3461011592,
+   "woven": 3145699397,
+   "partners": [
+    [
+     156,
+     1871642733
+    ],
+    [
+     699,
+     991270292
+    ],
+    [
+     380,
+     755405301
+    ],
+    [
+     50,
+     645135158
+    ],
+    [
+     704,
+     385537118
+    ],
+    [
+     792,
+     364720269
+    ],
+    [
+     116,
+     226800989
+    ],
+    [
+     586,
+     197820422
+    ]
+   ],
+   "cn1": 28.3,
+   "pop": 11513149,
+   "pop_year": "2025",
+   "gdppc": 53365,
+   "gdppc_year": "2025",
+   "links": [
+    "https://comtradeplus.un.org/TradeFlow?Frequency=A&Flows=M&CommodityCodes=61,62&Partners=0&Reporters=784&period=2023&AggregateBy=none&BreakdownMode=plus",
+    "https://data.worldbank.org/country/ARE"
+   ],
+   "pc": 574,
+   "y0": 2019,
+   "cn0": 30.4,
+   "p0": {
+    "156": 30.4,
+    "699": 17.6,
+    "50": 9.4,
+    "380": 6.5,
+    "792": 5.6,
+    "704": 4.8
+   }
+  }
+ }
+}

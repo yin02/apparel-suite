@@ -1,0 +1,1565 @@
+[
+ {
+  "id": "de",
+  "name": {
+   "zh": "德国",
+   "en": "Germany",
+   "ja": "ドイツ"
+  },
+  "kana": "どいつ",
+  "market": {
+   "value": {
+    "zh": "约 675 亿欧元（2024 年德国纺织服装零售额：服装店、百货、折扣店、网店合计，BTE 口径）",
+    "en": "About EUR 67.5 billion (2024 German textile & apparel retail sales across stores, department stores, discounters and online; BTE figure)",
+    "ja": "約675億ユーロ（2024年ドイツの繊維・衣料品小売売上高。専門店・百貨店・ディスカウンター・ネット通販の合計、BTE集計）"
+   },
+   "year": "2024",
+   "src": {
+    "title": "Modehandel leidet unter sparsamen Kund:innen und hohen Kosten",
+    "url": "https://fashionunited.de/nachrichten/business/modehandel-leidet-unter-sparsamen-kund-innen-und-hohen-kosten/2025021060195"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "BTE：2024 年营业额与上年持平，价格略涨，等于实际件数在减少。",
+    "en": "BTE: 2024 sales flat vs 2023 despite slightly higher prices, so unit volume fell.",
+    "ja": "BTE：2024年の売上は前年並み。価格は微増なので実質の販売点数は減少。"
+   },
+   "verified": true
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "15–30 欧元",
+     "en": "EUR 15–30",
+     "ja": "15〜30ユーロ"
+    },
+    "examples": "Primark, C&A, H&M",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "40–90 欧元",
+     "en": "EUR 40–90",
+     "ja": "40〜90ユーロ"
+    },
+    "examples": "s.Oliver, Tom Tailor, Esprit",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "120–250 欧元",
+     "en": "EUR 120–250",
+     "ja": "120〜250ユーロ"
+    },
+    "examples": "Marc O'Polo, Hugo Boss, Armedangels",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大型连锁 / 折扣店",
+     "en": "Large chains & discounters",
+     "ja": "大手チェーン・ディスカウンター"
+    },
+    "desc": {
+     "zh": "C&A、Aldi/Lidl 非食品区：大单压价，必须过 amfori BSCI 审厂，多经香港采购办下单。",
+     "en": "C&A, Aldi/Lidl non-food: big volumes, hard prices, amfori BSCI audit required; often via Hong Kong buying offices.",
+     "ja": "C&A、Aldi/Lidlの衣料部門：大ロット・低価格。amfori BSCI監査必須、香港の買付事務所経由が多い。"
+    },
+    "moq": {
+     "zh": "5,000–20,000 件/款",
+     "en": "5,000–20,000 pcs/style",
+     "ja": "1型5,000〜20,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "中型品牌商",
+     "en": "Mid-size fashion brands",
+     "ja": "中堅アパレルブランド"
+    },
+    "desc": {
+     "zh": "s.Oliver、Tom Tailor、Gerry Weber 这类：给设计稿和面料要求，找有开发能力的厂做中档针织。",
+     "en": "s.Oliver, Tom Tailor, Gerry Weber type: send tech packs, want factories that can develop mid-price knitwear.",
+     "ja": "s.Oliver、Tom Tailor、Gerry Weber等：仕様書を渡し、開発力のある工場に中価格帯ニットを発注。"
+    },
+    "moq": {
+     "zh": "800–3,000 件/款",
+     "en": "800–3,000 pcs/style",
+     "ja": "1型800〜3,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "电商自有品牌",
+     "en": "E-commerce private labels",
+     "ja": "EC自社ブランド"
+    },
+    "desc": {
+     "zh": "Zalando 自有品牌、Otto 集团（bonprix）：看销售数据追单，要快返和稳定尺码。",
+     "en": "Zalando private labels, Otto Group (bonprix): reorder on sales data, want fast repeats and consistent sizing.",
+     "ja": "Zalandoの自社ブランド、Ottoグループ（bonprix）：販売データで追加発注。短納期リピートと安定したサイズを重視。"
+    },
+    "moq": {
+     "zh": "1,000–5,000 件/款",
+     "en": "1,000–5,000 pcs/style",
+     "ja": "1型1,000〜5,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "可持续小众品牌",
+     "en": "Sustainable niche brands",
+     "ja": "サステナブル系ブランド"
+    },
+    "desc": {
+     "zh": "Armedangels、hessnatur 这类：要 GOTS 有机棉、可追溯，单量小但单价高。",
+     "en": "Armedangels, hessnatur type: GOTS organic cotton, traceability; small runs, higher unit prices.",
+     "ja": "Armedangels、hessnatur等：GOTSオーガニックコットンとトレーサビリティ必須。小ロットだが単価は高い。"
+    },
+    "moq": {
+     "zh": "300–800 件/款",
+     "en": "300–800 pcs/style",
+     "ja": "1型300〜800枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "慕尼黑面料展 Munich Fabric Start",
+     "en": "Munich Fabric Start",
+     "ja": "ミュンヘン・ファブリック・スタート"
+    },
+    "url": "https://www.munichfabricstart.com",
+    "note": {
+     "zh": "每年 2 月、9 月；德语区品牌采购必到，可带面料+成衣样衣参展。",
+     "en": "Held February and September; key show for German-speaking brand buyers, bring fabric and garment samples.",
+     "ja": "毎年2月・9月開催。ドイツ語圏ブランドのバイヤーが集まる。生地と製品サンプルを持参。"
+    }
+   },
+   {
+    "name": {
+     "zh": "德国纺织零售协会 BTE",
+     "en": "BTE (German textile retail association)",
+     "ja": "BTE（ドイツ繊維小売業連盟）"
+    },
+    "url": "https://www.bte.de",
+    "note": {
+     "zh": "看行业数据和会员零售商名单，找中型连锁买家。",
+     "en": "Market data and member retailers; useful for finding mid-size chain buyers.",
+     "ja": "業界データと加盟小売業者を確認でき、中堅チェーンの買い手探しに使える。"
+    }
+   },
+   {
+    "name": {
+     "zh": "德国可持续纺织伙伴关系 Textilbündnis",
+     "en": "Partnership for Sustainable Textiles (Textilbündnis)",
+     "ja": "持続可能な繊維パートナーシップ（Textilbündnis）"
+    },
+    "url": "https://www.textilbuendnis.com",
+    "note": {
+     "zh": "成员名单就是重视合规的品牌清单，先备好审厂报告再联系。",
+     "en": "Member list = compliance-minded brands; have audit reports ready before reaching out.",
+     "ja": "加盟企業はコンプライアンス重視のブランド。監査報告書を準備してから連絡する。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "实用耐穿优先，基础款能卖好几季",
+    "en": "Practical, durable basics that sell for several seasons",
+    "ja": "実用性と耐久性重視、定番が数シーズン売れる"
+   },
+   {
+    "zh": "颜色偏黑、灰、藏青、驼色，少用亮色",
+    "en": "Black, grey, navy and camel dominate; few bright colours",
+    "ja": "黒・グレー・ネイビー・キャメルが中心、派手な色は少ない"
+   },
+   {
+    "zh": "有机棉、OEKO-TEX、GOTS 标签明显加分",
+    "en": "Organic cotton, OEKO-TEX and GOTS labels clearly help sales",
+    "ja": "オーガニックコットン、OEKO-TEX、GOTSラベルが売れ行きに効く"
+   },
+   {
+    "zh": "价格敏感，折扣店和打折季占比高",
+    "en": "Price-sensitive; discounters and sale periods are big",
+    "ja": "価格に敏感、ディスカウンターとセール期の比重が大きい"
+   },
+   {
+    "zh": "秋冬长、厚针织和羊毛混纺需求大",
+    "en": "Long winters drive demand for heavy knits and wool blends",
+    "ja": "冬が長く、厚手ニットやウール混の需要が大きい"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 34–46、男装 46–56（半胸围标法）；人高腿长，衣长袖长要比日本版加 3–5 cm，并备大码。",
+   "en": "Women 34–46, men 46–56; taller customers, add 3–5 cm to body and sleeve length vs Japanese specs and offer larger sizes.",
+   "ja": "婦人34〜46、紳士46〜56。日本仕様より着丈・袖丈を3〜5cm長くし、大きいサイズも用意。"
+  },
+  "quality": {
+   "level": 4,
+   "note": {
+    "zh": "最在意化学品合规（偶氮、PFAS 等 REACH 限用物）、缩水率和色牢度；检针不如日本严。",
+    "en": "Most concerned with chemical compliance (azo dyes, PFAS and other REACH restrictions), shrinkage and colourfastness; needle detection less strict than Japan.",
+    "ja": "化学物質規制（アゾ染料、PFAS等REACH制限物質）、縮率、染色堅牢度を最も重視。検針は日本ほど厳しくない。"
+   }
+  },
+  "lead": {
+   "zh": "总交期 90–120 天；秋冬款 3–5 月下单、7–8 月出货，春夏款 9–11 月下单、次年 1–2 月出货；海运约 30–40 天。",
+   "en": "90–120 days total; AW ordered Mar–May, shipped Jul–Aug; SS ordered Sep–Nov, shipped Jan–Feb; sea freight about 30–40 days.",
+   "ja": "総納期90〜120日。秋冬は3〜5月発注・7〜8月出荷、春夏は9〜11月発注・翌1〜2月出荷。船便は約30〜40日。"
+  },
+  "pay": {
+   "zh": "大客户常见出货后 30–60 天 T/T 或 L/C；中小品牌多 30% 定金、70% 见提单副本付。",
+   "en": "Large buyers: T/T 30–60 days after shipment or L/C; smaller brands: 30% deposit, 70% against B/L copy.",
+   "ja": "大手は出荷後30〜60日のT/TかL/C。中小は前金30%、B/Lコピーで残70%。"
+  },
+  "entry": {
+   "zh": "EU 纤维名称标签法（1007/2011）+ REACH；德国供应链法（LkSG）让买家要求审厂和社会责任证明。",
+   "en": "EU Textile Labelling Regulation (1007/2011) and REACH; Germany's Supply Chain Act (LkSG) makes buyers demand social audits.",
+   "ja": "EU繊維表示規則（1007/2011）とREACH。ドイツのサプライチェーン法（LkSG）により社会監査を求められる。"
+  },
+  "china_fit": {
+   "zh": "中国产针织 MFN 约 12%，孟加拉（EBA 零关税）和土耳其（关税同盟、近）是主要对手；有 BSCI+OEKO-TEX 的厂能抢中档小批量快返单。",
+   "en": "Chinese knitwear pays about 12% MFN; Bangladesh (EBA duty-free) and Turkey (customs union, close) are the rivals. Audited, OEKO-TEX factories can win mid-price small-batch repeats.",
+   "ja": "中国製ニットはMFN約12%。バングラデシュ（EBAで無税）とトルコ（関税同盟・近距離）が競合。BSCI・OEKO-TEX取得工場は中価格帯の小ロット追加生産を狙える。"
+  },
+  "scores": {
+   "size": 5,
+   "growth": 2,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 3,
+   "payrisk": 5,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "欧盟最大服装市场，约 675 亿欧元",
+    "en": "EU's largest apparel market, ~EUR 67.5bn",
+    "ja": "EU最大の衣料市場、約675億ユーロ"
+   },
+   "growth": {
+    "zh": "2024 年营业额持平，实际件数下滑",
+    "en": "2024 sales flat, real volume down",
+    "ja": "2024年は横ばい、実質は減少"
+   },
+   "access": {
+    "zh": "MFN 约 12%，对手享零关税",
+    "en": "~12% MFN while rivals enter duty-free",
+    "ja": "MFN約12%、競合は無税"
+   },
+   "fit": {
+    "zh": "重合规和价格，日系细节溢价有限",
+    "en": "Compliance and price first; little premium for Japanese-level detail",
+    "ja": "規制と価格優先、日本的な細部への評価は限定的"
+   },
+   "distance": {
+    "zh": "海运 30–40 天，比日本远得多",
+    "en": "30–40 days by sea, far vs Japan",
+    "ja": "船便30〜40日、日本よりずっと遠い"
+   },
+   "lang": {
+    "zh": "采购普遍说英语，合同严谨",
+    "en": "Buyers use English; contracts are precise",
+    "ja": "バイヤーは英語可、契約は厳密"
+   },
+   "payrisk": {
+    "zh": "信用好，账期守约",
+    "en": "Strong credit, pays on terms",
+    "ja": "信用力が高く支払いは期日通り"
+   },
+   "policy": {
+    "zh": "LkSG 与欧盟对华审查增加不确定性",
+    "en": "LkSG and EU scrutiny of China add uncertainty",
+    "ja": "LkSGとEUの対中審査で不確実性あり"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "下单前要合规文件",
+    "en": "Compliance documents before ordering",
+    "ja": "発注前のコンプライアンス書類"
+   },
+   "who": "buyer",
+   "en": "Before we place the order, please send your amfori BSCI audit report and OEKO-TEX certificate.",
+   "ja": "発注の前に、amfori BSCIの監査報告書とOEKO-TEXの認証書を送ってください。",
+   "zh": "下单之前，请把你们的 amfori BSCI 审厂报告和 OEKO-TEX 证书发过来。"
+  },
+  "sources": [
+   {
+    "title": "Modehandel leidet unter sparsamen Kund:innen und hohen Kosten",
+    "url": "https://fashionunited.de/nachrichten/business/modehandel-leidet-unter-sparsamen-kund-innen-und-hohen-kosten/2025021060195",
+    "note": {
+     "zh": "FashionUnited 报道 BTE 数据：2024 年 675 亿欧元、与上年持平",
+     "en": "FashionUnited citing BTE: EUR 67.5bn in 2024, flat year on year",
+     "ja": "FashionUnitedがBTEデータを報道：2024年675億ユーロ、前年並み"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "fr",
+  "name": {
+   "zh": "法国",
+   "en": "France",
+   "ja": "フランス"
+  },
+  "kana": "ふらんす",
+  "market": {
+   "value": {
+    "zh": "约 270 亿欧元（法国服装消费额，不含鞋和配饰，行业估算，未核实）",
+    "en": "About EUR 27 billion (French apparel consumer spending, excluding footwear and accessories; industry estimate, unverified)",
+    "ja": "約270億ユーロ（フランスの衣料品消費額、靴・服飾雑貨除く。業界推計・未確認）"
+   },
+   "year": "2023",
+   "src": null,
+   "verified": false
+  },
+  "growth": {
+   "dir": "down",
+   "note": {
+    "zh": "2023–2026 门店销售多月下滑；Shein、Vinted 二手和折扣店分流，中档品牌受挤压。",
+    "en": "Store sales fell in many months 2023–2026; Shein, Vinted resale and discounters squeeze mid-market brands.",
+    "ja": "2023〜2026年は店舗売上の減少月が多い。Shein、Vinted（古着）、ディスカウンターに中価格帯が押される。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "12–30 欧元",
+     "en": "EUR 12–30",
+     "ja": "12〜30ユーロ"
+    },
+    "examples": "Kiabi, Primark, Decathlon",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "40–100 欧元",
+     "en": "EUR 40–100",
+     "ja": "40〜100ユーロ"
+    },
+    "examples": "Promod, Petit Bateau, Sézane",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "150–350 欧元",
+     "en": "EUR 150–350",
+     "ja": "150〜350ユーロ"
+    },
+    "examples": "Sandro, Maje, A.P.C.",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大众连锁 / 超市服装",
+     "en": "Mass chains & hypermarket apparel",
+     "ja": "量販チェーン・スーパーの衣料部門"
+    },
+    "desc": {
+     "zh": "Kiabi、Decathlon、Carrefour 的 TEX：价格第一，经亚洲采购办或代理下大单。",
+     "en": "Kiabi, Decathlon, Carrefour TEX: price first, large orders via Asian sourcing offices or agents.",
+     "ja": "Kiabi、Decathlon、CarrefourのTEX：価格最優先、アジアの調達拠点や代理店経由で大量発注。"
+    },
+    "moq": {
+     "zh": "3,000–10,000 件/款",
+     "en": "3,000–10,000 pcs/style",
+     "ja": "1型3,000〜10,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "中档品牌连锁",
+     "en": "Mid-market fashion chains",
+     "ja": "中価格帯ブランドチェーン"
+    },
+    "desc": {
+     "zh": "Promod、Etam、Jules 这类：每季多款，常通过上海/香港贸易公司找针织厂。",
+     "en": "Promod, Etam, Jules type: many styles per season, often find knit factories via Shanghai/HK trading firms.",
+     "ja": "Promod、Etam、Jules等：シーズン多型、上海・香港の商社経由でニット工場を探すことが多い。"
+    },
+    "moq": {
+     "zh": "800–2,000 件/款",
+     "en": "800–2,000 pcs/style",
+     "ja": "1型800〜2,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "网红直营品牌（DNVB）",
+     "en": "Digital-native brands (DNVB)",
+     "ja": "D2Cブランド"
+    },
+    "desc": {
+     "zh": "Sézane、Rouje 这类：重面料手感和细节，小批量多款、愿意为品质付价。",
+     "en": "Sézane, Rouje type: care about hand-feel and detail, small batches, many styles, will pay for quality.",
+     "ja": "Sézane、Rouje等：風合いと細部を重視。小ロット多型で品質に対価を払う。"
+    },
+    "moq": {
+     "zh": "200–600 件/款",
+     "en": "200–600 pcs/style",
+     "ja": "1型200〜600枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "高端成衣集团",
+     "en": "Premium ready-to-wear groups",
+     "ja": "高級プレタポルテ企業"
+    },
+    "desc": {
+     "zh": "SMCP（Sandro、Maje）这类：版型和羊毛/羊绒品质要求高，审厂严，单量中等。",
+     "en": "SMCP (Sandro, Maje) type: high fit and wool/cashmere standards, strict audits, medium volumes.",
+     "ja": "SMCP（Sandro、Maje）等：パターンとウール・カシミヤ品質の要求が高く、監査も厳格。中ロット。"
+    },
+    "moq": {
+     "zh": "300–1,000 件/款",
+     "en": "300–1,000 pcs/style",
+     "ja": "1型300〜1,000枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "巴黎 Texworld 面料采购展",
+     "en": "Texworld Paris",
+     "ja": "テックスワールド・パリ"
+    },
+    "url": "https://texworld-paris.fr.messefrankfurt.com",
+    "note": {
+     "zh": "每年 2 月、7 月左右；中国面料和成衣厂参展最多的欧洲展之一。",
+     "en": "Around February and July; one of Europe's shows with the most Chinese fabric and garment exhibitors.",
+     "ja": "毎年2月・7月頃。中国の生地・縫製工場の出展が最も多い欧州展示会の一つ。"
+    }
+   },
+   {
+    "name": {
+     "zh": "巴黎第一视觉 Première Vision",
+     "en": "Première Vision Paris",
+     "ja": "プルミエール・ヴィジョン・パリ"
+    },
+    "url": "https://www.premierevision.com",
+    "note": {
+     "zh": "高端面料和制造展，中高档品牌设计师来找面料和工厂。",
+     "en": "Premium fabric and manufacturing show; mid-to-high brand designers source here.",
+     "ja": "高級素材・製造の展示会。中〜高価格帯ブランドのデザイナーが来場。"
+    }
+   },
+   {
+    "name": {
+     "zh": "Who's Next 巴黎时装贸易展",
+     "en": "Who's Next Paris",
+     "ja": "フーズ・ネクスト・パリ"
+    },
+    "url": "https://whosnext.com",
+    "note": {
+     "zh": "品牌和买手店展；用来观察中档品牌、认识 DNVB 买家。",
+     "en": "Brand and boutique trade fair; good to see mid-market brands and meet DNVB buyers.",
+     "ja": "ブランドとセレクトショップの展示会。中価格帯ブランドやD2Cバイヤーとの接点に。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "法式简约：合身剪裁、细针织、条纹海魂衫",
+    "en": "French minimalism: neat fits, fine-gauge knits, Breton stripes",
+    "ja": "フレンチシンプル：すっきりしたシルエット、ハイゲージニット、ボーダー"
+   },
+   {
+    "zh": "偏爱棉、麻、羊毛等天然纤维，化纤要说明",
+    "en": "Prefer natural fibres (cotton, linen, wool); synthetics need justification",
+    "ja": "綿・麻・ウールなど天然素材を好み、化繊は理由が要る"
+   },
+   {
+    "zh": "环保意识强，二手（Vinted）普及，反快时尚情绪",
+    "en": "Strong eco awareness, resale (Vinted) widespread, anti-fast-fashion mood",
+    "ja": "環境意識が高く、古着（Vinted）が普及、反ファストファッション志向"
+   },
+   {
+    "zh": "一年两次法定打折季（1 月、6–7 月）影响备货",
+    "en": "Two regulated sale periods (January, June–July) shape stock planning",
+    "ja": "年2回の法定セール（1月・6〜7月）が在庫計画を左右"
+   },
+   {
+    "zh": "颜色偏海军蓝、米白、黑、酒红",
+    "en": "Colours lean navy, ecru, black, burgundy",
+    "ja": "色はネイビー、生成り、黒、ボルドーが中心"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 FR 34–46（比德码大 2，FR38≈DE36）；版型偏修身，比德国窄，接近日本 M–L。",
+   "en": "Women FR 34–46 (FR = DE + 2, FR38 ≈ DE36); slimmer fits than Germany, close to Japanese M–L.",
+   "ja": "婦人FR34〜46（独サイズ+2、FR38≒DE36）。ドイツより細身で日本のM〜Lに近い。"
+  },
+  "quality": {
+   "level": 4,
+   "note": {
+    "zh": "看重面料手感、版型和成分标签准确；高端客户查羊毛/羊绒含量，环境信息要能追溯。",
+    "en": "Care about hand-feel, fit and accurate composition labels; premium buyers test wool/cashmere content; traceability needed.",
+    "ja": "風合い・パターン・組成表示の正確さを重視。高級ブランドはウール・カシミヤ混率を検査、トレーサビリティも必要。"
+   }
+  },
+  "lead": {
+   "zh": "总交期 90–120 天；秋冬 2–4 月下单、7–8 月出货，春夏 9–10 月下单、次年 1–2 月出货；8 月整月放假别安排确认。",
+   "en": "90–120 days; AW ordered Feb–Apr, shipped Jul–Aug; SS ordered Sep–Oct, shipped Jan–Feb; August is holiday month, avoid approvals then.",
+   "ja": "総納期90〜120日。秋冬は2〜4月発注・7〜8月出荷、春夏は9〜10月発注・翌1〜2月出荷。8月はバカンスで承認が止まる。"
+  },
+  "pay": {
+   "zh": "常见 30% 定金 + 见提单副本付尾款；大集团出货后 45–60 天账期（法国法定上限 60 天）。",
+   "en": "Usually 30% deposit + balance against B/L copy; large groups pay 45–60 days after shipment (French legal cap 60 days).",
+   "ja": "前金30%＋B/Lコピーで残金が一般的。大手は出荷後45〜60日払い（法定上限60日）。"
+  },
+  "entry": {
+   "zh": "EU 标签法 + REACH；法国 AGEC 反浪费法要求环境信息、Triman 回收标识，并需加入 Refashion 生产者责任体系。",
+   "en": "EU labelling + REACH; French AGEC law requires environmental info, Triman recycling logo and Refashion EPR membership.",
+   "ja": "EU表示規則＋REACH。フランスのAGEC法で環境情報表示、Triman回収マーク、Refashion（拡大生産者責任）加入が必要。"
+  },
+  "china_fit": {
+   "zh": "中国产 MFN 约 12%；对手是孟加拉、土耳其、摩洛哥/突尼斯（近、零关税）；反超快时尚风向利好品质型、合规透明的中国厂。",
+   "en": "~12% MFN for China; rivals are Bangladesh, Turkey, Morocco/Tunisia (near, duty-free). Anti-ultra-fast-fashion mood favours quality, transparent Chinese factories.",
+   "ja": "中国製はMFN約12%。競合はバングラデシュ、トルコ、モロッコ・チュニジア（近く無税）。超ファストファッション規制の流れは品質・透明性のある中国工場に追い風。"
+  },
+  "scores": {
+   "size": 4,
+   "growth": 2,
+   "access": 3,
+   "fit": 4,
+   "distance": 2,
+   "lang": 2,
+   "payrisk": 4,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "欧盟第二梯队大市场",
+    "en": "One of the EU's big markets",
+    "ja": "EUの大市場の一つ"
+   },
+   "growth": {
+    "zh": "门店销售连月下滑",
+    "en": "Store sales falling month after month",
+    "ja": "店舗売上が連月減少"
+   },
+   "access": {
+    "zh": "MFN 约 12%，北非零关税近邻",
+    "en": "~12% MFN; North Africa duty-free next door",
+    "ja": "MFN約12%、北アフリカが無税で近い"
+   },
+   "fit": {
+    "zh": "细针织、小批量 DNVB 和日系能力契合",
+    "en": "Fine knits and small-batch DNVBs suit our strengths",
+    "ja": "ハイゲージと小ロットD2Cが当社の強みに合う"
+   },
+   "distance": {
+    "zh": "海运 30–40 天",
+    "en": "30–40 days by sea",
+    "ja": "船便30〜40日"
+   },
+   "lang": {
+    "zh": "中小客户偏好法语",
+    "en": "Smaller buyers prefer French",
+    "ja": "中小の取引先はフランス語を好む"
+   },
+   "payrisk": {
+    "zh": "法定账期上限，整体守约",
+    "en": "Legal payment caps; generally reliable",
+    "ja": "法定支払期限あり、概ね信頼できる"
+   },
+   "policy": {
+    "zh": "环保法规频出，规则常变",
+    "en": "Frequent new eco rules",
+    "ja": "環境規制が頻繁に追加される"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "确认成分和环保信息",
+    "en": "Checking composition and eco info",
+    "ja": "組成と環境情報の確認"
+   },
+   "who": "buyer",
+   "en": "We need the exact fibre composition and the country of each production step for our AGEC labelling.",
+   "ja": "AGEC表示のため、正確な繊維組成と各工程の生産国を教えてください。",
+   "zh": "我们做 AGEC 标签需要准确的纤维成分，以及每道工序在哪个国家完成。"
+  },
+  "sources": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "it",
+  "name": {
+   "zh": "意大利",
+   "en": "Italy",
+   "ja": "イタリア"
+  },
+  "kana": "いたりあ",
+  "market": {
+   "value": {
+    "zh": "约 600 亿欧元（意大利家庭服装+配饰+鞋类支出，行业调查估算，未核实）",
+    "en": "About EUR 60 billion (Italian household spending on clothing, accessories and footwear; industry survey estimate, unverified)",
+    "ja": "約600億ユーロ（イタリア家計の衣料・服飾雑貨・靴支出。業界調査の推計・未確認）"
+   },
+   "year": "2023",
+   "src": null,
+   "verified": false
+  },
+  "growth": {
+   "dir": "down",
+   "note": {
+    "zh": "2023–2024 国内服装鞋类消费下滑，制造业营业额也在缩，消费偏谨慎。",
+    "en": "Domestic clothing/footwear spending fell in 2023–2024; industry turnover also shrank; cautious consumers.",
+    "ja": "2023〜2024年は国内の衣料・靴消費が減少、業界売上も縮小。消費者は慎重。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "15–35 欧元",
+     "en": "EUR 15–35",
+     "ja": "15〜35ユーロ"
+    },
+    "examples": "OVS, Terranova, Primark",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "50–120 欧元",
+     "en": "EUR 50–120",
+     "ja": "50〜120ユーロ"
+    },
+    "examples": "Benetton, Liu Jo, Sisley",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "200–600 欧元",
+     "en": "EUR 200–600",
+     "ja": "200〜600ユーロ"
+    },
+    "examples": "Max Mara, Falconeri, Brunello Cucinelli",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "大众连锁",
+     "en": "Mass-market chains",
+     "ja": "量販チェーン"
+    },
+    "desc": {
+     "zh": "OVS、Calzedonia 集团（Tezenis 等）：基础针织和内衣量大，经亚洲采购办下单，重价格和交期。",
+     "en": "OVS, Calzedonia Group (Tezenis etc.): high-volume basic knits and underwear via Asian sourcing offices; price and timing matter.",
+     "ja": "OVS、Calzedoniaグループ（Tezenis等）：ベーシックニット・インナーを大量にアジア調達拠点経由で発注。価格と納期重視。"
+    },
+    "moq": {
+     "zh": "3,000–10,000 件/款",
+     "en": "3,000–10,000 pcs/style",
+     "ja": "1型3,000〜10,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "中档品牌",
+     "en": "Mid-market brands",
+     "ja": "中価格帯ブランド"
+    },
+    "desc": {
+     "zh": "Benetton、Liu Jo 这类：设计在意大利，生产分到亚洲和东欧，要配色准确和版型稳定。",
+     "en": "Benetton, Liu Jo type: design in Italy, produce in Asia and Eastern Europe; need precise colour matching and stable fits.",
+     "ja": "Benetton、Liu Jo等：企画はイタリア、生産はアジア・東欧。正確な色合わせと安定したパターンが必要。"
+    },
+    "moq": {
+     "zh": "500–2,000 件/款",
+     "en": "500–2,000 pcs/style",
+     "ja": "1型500〜2,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "进口批发商 / 普拉托快时尚",
+     "en": "Importers / Prato fast-fashion wholesalers",
+     "ja": "輸入卸・プラート系ファスト卸"
+    },
+    "desc": {
+     "zh": "米兰、普拉托的批发商：款多量小、追快，常给照片要 2–4 周出货，价格压得低。",
+     "en": "Milan and Prato wholesalers: many styles, small quantities, very fast (2–4 weeks from photo), low prices.",
+     "ja": "ミラノ・プラートの卸：多型小ロット、写真から2〜4週で出荷、価格は低い。"
+    },
+    "moq": {
+     "zh": "200–500 件/款",
+     "en": "200–500 pcs/style",
+     "ja": "1型200〜500枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "高端品牌的副线 / 基础款",
+     "en": "Premium brands' diffusion & basics lines",
+     "ja": "高級ブランドのディフュージョン・定番"
+    },
+    "desc": {
+     "zh": "主线强调意大利制造，但副线 T 恤、针织基础款会找能做高支纱的亚洲厂，审厂和打样很严。",
+     "en": "Main lines stay Made in Italy, but diffusion tees and basic knits go to Asian mills able to handle fine yarns; strict audits and sampling.",
+     "ja": "メインはイタリア製だが、ディフュージョンのTシャツや定番ニットは細番手に対応できるアジア工場へ。監査とサンプル審査は厳格。"
+    },
+    "moq": {
+     "zh": "300–800 件/款",
+     "en": "300–800 pcs/style",
+     "ja": "1型300〜800枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "米兰面料展 Milano Unica",
+     "en": "Milano Unica",
+     "ja": "ミラノ・ウニカ"
+    },
+    "url": "https://www.milanounica.it",
+    "note": {
+     "zh": "每年 2 月、7 月；意大利高端面料展，看流行面料、接触品牌开发人员。",
+     "en": "February and July; Italy's premium fabric fair, for trends and brand developers.",
+     "ja": "毎年2月・7月。イタリアの高級素材展、トレンド把握とブランド開発担当との接点に。"
+    }
+   },
+   {
+    "name": {
+     "zh": "佛罗伦萨 Pitti Immagine（Pitti Uomo 等）",
+     "en": "Pitti Immagine (Pitti Uomo etc.)",
+     "ja": "ピッティ・イマージネ（ピッティ・ウオモ等）"
+    },
+    "url": "https://www.pittimmagine.com",
+    "note": {
+     "zh": "1 月、6 月男装展最出名；Pitti Filati 是针织纱线展，最贴合针织厂。",
+     "en": "Famous menswear fairs in January and June; Pitti Filati is the knitting yarn show, best fit for knit factories.",
+     "ja": "1月・6月の紳士服展が有名。ピッティ・フィラーティはニット糸の展示会でニット工場に最適。"
+    }
+   },
+   {
+    "name": {
+     "zh": "意大利时尚产业联合会 Confindustria Moda",
+     "en": "Confindustria Moda",
+     "ja": "コンフィンドゥストリア・モーダ"
+    },
+    "url": "https://www.confindustriamoda.it",
+    "note": {
+     "zh": "行业协会，看产业数据和会员企业名单。",
+     "en": "Industry federation; market data and member companies.",
+     "ja": "業界団体。産業データと加盟企業を確認。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "重版型和剪裁，修身显精神，宽松款要有设计感",
+    "en": "Fit and cut matter; slim and sharp, loose styles must look designed",
+    "ja": "パターンとカッティング重視。細身できれい、ゆったりでもデザイン性が必要"
+   },
+   {
+    "zh": "爱美利奴羊毛、羊绒、高支棉等好纱线",
+    "en": "Love merino, cashmere and fine-count cotton",
+    "ja": "メリノウール、カシミヤ、細番手コットンを好む"
+   },
+   {
+    "zh": "颜色大胆但讲搭配：驼、橄榄绿、砖红、海军蓝",
+    "en": "Bold but coordinated colours: camel, olive, terracotta, navy",
+    "ja": "大胆だが調和のとれた色：キャメル、オリーブ、テラコッタ、ネイビー"
+   },
+   {
+    "zh": "对「意大利制造」有天然好感，进口货要靠性价比",
+    "en": "Natural preference for Made in Italy; imports must win on value",
+    "ja": "イタリア製を好む傾向。輸入品はコスパで勝負"
+   },
+   {
+    "zh": "南北差异大：北部偏商务，南部更看价格",
+    "en": "Big north–south gap: north more business-wear, south more price-driven",
+    "ja": "南北差が大きい：北はビジネス寄り、南は価格重視"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 IT 38–50（IT = DE + 4，IT42≈DE36）；版型偏修身小码，接近日本，比德国窄短。",
+   "en": "Women IT 38–50 (IT = DE + 4, IT42 ≈ DE36); slim, smaller fits close to Japan, narrower and shorter than Germany.",
+   "ja": "婦人IT38〜50（独サイズ+4、IT42≒DE36）。細身・小さめで日本に近く、ドイツより細く短い。"
+  },
+  "quality": {
+   "level": 4,
+   "note": {
+    "zh": "最挑手感、配色和版型；高端线查纱线支数和起球，成分标签要精确。",
+    "en": "Pickiest about hand-feel, colour and fit; premium lines check yarn count and pilling; exact composition labels.",
+    "ja": "風合い・配色・パターンに最もうるさい。高級ラインは糸番手と毛玉を検査、組成表示は正確に。"
+   }
+  },
+  "lead": {
+   "zh": "品牌单总交期 90–120 天，8 月全国放假；秋冬 2–4 月下单、7 月前出货；批发商快单 2–4 周。",
+   "en": "Brand orders 90–120 days, August shutdown; AW ordered Feb–Apr, shipped before July; wholesaler quick orders 2–4 weeks.",
+   "ja": "ブランド案件は90〜120日、8月は国中が休み。秋冬は2〜4月発注・7月までに出荷。卸の短納期案件は2〜4週。"
+  },
+  "pay": {
+   "zh": "账期普遍长（60–120 天），新客户务必要 30–50% 定金或 L/C。",
+   "en": "Long payment terms common (60–120 days); with new buyers insist on 30–50% deposit or L/C.",
+   "ja": "支払サイトは長め（60〜120日）。新規先は前金30〜50%かL/C必須。"
+  },
+  "entry": {
+   "zh": "EU 标签法 + REACH；意大利要求标签用意大利语，环境标识（回收包装标注）也是强制。",
+   "en": "EU labelling + REACH; labels must be in Italian, and packaging environmental labelling is mandatory.",
+   "ja": "EU表示規則＋REACH。表示はイタリア語必須、包装の環境表示も義務。"
+  },
+  "china_fit": {
+   "zh": "中国产 MFN 约 12%；对手是土耳其、罗马尼亚、突尼斯和本地普拉托华人工厂；机会在高支针织副线和中档品牌的翻单。",
+   "en": "~12% MFN for China; rivals: Turkey, Romania, Tunisia and local Prato factories. Openings: fine-gauge diffusion knits and mid-brand repeats.",
+   "ja": "中国製はMFN約12%。競合はトルコ、ルーマニア、チュニジア、地元プラートの工場。狙い目は高ゲージのディフュージョンニットと中価格帯の追加生産。"
+  },
+  "scores": {
+   "size": 4,
+   "growth": 1,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 2,
+   "payrisk": 2,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "消费规模大，但本土产能也强",
+    "en": "Large spending, but strong domestic supply",
+    "ja": "消費は大きいが国内生産も強い"
+   },
+   "growth": {
+    "zh": "国内消费连续下滑",
+    "en": "Domestic spending keeps falling",
+    "ja": "国内消費が減少続き"
+   },
+   "access": {
+    "zh": "MFN 约 12%，本地制造有偏好",
+    "en": "~12% MFN; preference for local make",
+    "ja": "MFN約12%、国産志向あり"
+   },
+   "fit": {
+    "zh": "高支针织契合，但更看重意大利制造",
+    "en": "Fine knits fit, but Made in Italy wins",
+    "ja": "高ゲージは合うがイタリア製が優先"
+   },
+   "distance": {
+    "zh": "海运 30–35 天",
+    "en": "30–35 days by sea",
+    "ja": "船便30〜35日"
+   },
+   "lang": {
+    "zh": "中小企业英语有限，多用意大利语",
+    "en": "SMEs have limited English",
+    "ja": "中小企業は英語が限られる"
+   },
+   "payrisk": {
+    "zh": "账期长、拖款常见",
+    "en": "Long terms, late payment common",
+    "ja": "支払サイトが長く遅延も多い"
+   },
+   "policy": {
+    "zh": "随欧盟整体，无特别壁垒",
+    "en": "Follows EU; no special barriers",
+    "ja": "EU全体と同じ、特別な障壁なし"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "看样衣时挑手感",
+    "en": "Reviewing a sample's hand-feel",
+    "ja": "サンプルの風合いチェック"
+   },
+   "who": "buyer",
+   "en": "The colour is right, but the hand-feel is too dry. Can you try a softer finish with the same yarn?",
+   "ja": "色は良いですが、風合いが硬すぎます。同じ糸で、もっと柔らかい仕上げを試せますか？",
+   "zh": "颜色对了，但手感太干。能用同一种纱线，试一个更软的后整理吗？"
+  },
+  "sources": [],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "es",
+  "name": {
+   "zh": "西班牙",
+   "en": "Spain",
+   "ja": "スペイン"
+  },
+  "kana": "すぺいん",
+  "market": {
+   "value": {
+    "zh": "约 111 亿欧元（2025 年西班牙时装零售额：纺织、配饰、皮具，Acotex 口径，侧重专门店）",
+    "en": "About EUR 11.1 billion (2025 Spanish fashion retail sales: textiles, accessories, leather; Acotex scope, mainly specialist retail)",
+    "ja": "約111億ユーロ（2025年スペインのファッション小売売上：繊維・服飾雑貨・皮革、Acotex集計、専門店中心）"
+   },
+   "year": "2025",
+   "src": {
+    "title": "El comercio de moda en España cerró 2025 con ventas de 11.107 millones de euros",
+    "url": "https://fashionunited.es/noticias/empresas/el-comercio-de-moda-en-espana-cerro-2025-con-ventas-de-11-107-millones-de-euros/2026042849160"
+   },
+   "verified": true
+  },
+  "growth": {
+   "dir": "flat",
+   "note": {
+    "zh": "Acotex：2025 年销售额只比 2024 年增长约 0.6%，基本停滞。",
+    "en": "Acotex: 2025 sales up only about 0.6% on 2024, essentially stagnant.",
+    "ja": "Acotex：2025年の売上は前年比約0.6%増にとどまり、ほぼ横ばい。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "13–26 欧元",
+     "en": "EUR 13–26",
+     "ja": "13〜26ユーロ"
+    },
+    "examples": "Lefties, Primark, Pull&Bear",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "30–70 欧元",
+     "en": "EUR 30–70",
+     "ja": "30〜70ユーロ"
+    },
+    "examples": "Zara, Mango, Springfield",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "90–200 欧元",
+     "en": "EUR 90–200",
+     "ja": "90〜200ユーロ"
+    },
+    "examples": "Massimo Dutti, Adolfo Domínguez, Mango Selection",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "快时尚巨头",
+     "en": "Fast-fashion majors",
+     "ja": "大手ファストファッション"
+    },
+    "desc": {
+     "zh": "Inditex（Zara 等）、Mango：近岸快返多在土耳其/摩洛哥，中国厂接基础款和计划性大单，要过严格审厂。",
+     "en": "Inditex (Zara etc.), Mango: fast repeats go near-shore (Turkey/Morocco); Chinese factories get basics and planned bulk after strict audits.",
+     "ja": "Inditex（Zara等）、Mango：短納期品はトルコ・モロッコへ。中国工場は定番と計画生産の大口を厳しい監査の後に受注。"
+    },
+    "moq": {
+     "zh": "2,000–10,000 件/款",
+     "en": "2,000–10,000 pcs/style",
+     "ja": "1型2,000〜10,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "百货自有品牌",
+     "en": "Department store private labels",
+     "ja": "百貨店のPB"
+    },
+    "desc": {
+     "zh": "El Corte Inglés 自有品牌：款多、看重性价比和稳定交期，常有上海/香港采购代理。",
+     "en": "El Corte Inglés private labels: many styles, value and reliable delivery; often via Shanghai/HK agents.",
+     "ja": "El Corte InglésのPB：多型、コスパと安定納期重視、上海・香港の代理店経由が多い。"
+    },
+    "moq": {
+     "zh": "800–3,000 件/款",
+     "en": "800–3,000 pcs/style",
+     "ja": "1型800〜3,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "服装集团中档线",
+     "en": "Mid-market apparel groups",
+     "ja": "アパレルグループの中価格帯"
+    },
+    "desc": {
+     "zh": "Tendam（Springfield、Cortefiel）、Desigual：给技术包，需要能配色、印花和针织开发的厂。",
+     "en": "Tendam (Springfield, Cortefiel), Desigual: send tech packs; need factories for colour, print and knit development.",
+     "ja": "Tendam（Springfield、Cortefiel）、Desigual：仕様書を渡し、配色・プリント・ニット開発ができる工場を求める。"
+    },
+    "moq": {
+     "zh": "600–2,000 件/款",
+     "en": "600–2,000 pcs/style",
+     "ja": "1型600〜2,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "多品牌店与批发商",
+     "en": "Multi-brand stores & wholesalers",
+     "ja": "セレクトショップ・卸"
+    },
+    "desc": {
+     "zh": "马德里/巴塞罗那的中小品牌和批发商：小单、要现成款式目录和快交期。",
+     "en": "Small brands and wholesalers in Madrid/Barcelona: small orders, want ready catalogues and fast delivery.",
+     "ja": "マドリード・バルセロナの小規模ブランドや卸：小ロット、既製カタログと短納期を希望。"
+    },
+    "moq": {
+     "zh": "200–600 件/款",
+     "en": "200–600 pcs/style",
+     "ja": "1型200〜600枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "马德里 MOMAD 时装展",
+     "en": "MOMAD Madrid (IFEMA)",
+     "ja": "MOMADマドリード（IFEMA）"
+    },
+    "url": "https://www.ifema.es/momad",
+    "note": {
+     "zh": "西班牙最大的服装贸易展，有采购/制造专区，认识中小品牌和批发商。",
+     "en": "Spain's main apparel trade fair, with a sourcing area; meet small brands and wholesalers.",
+     "ja": "スペイン最大のアパレル見本市。調達ゾーンもあり、中小ブランドや卸と出会える。"
+    }
+   },
+   {
+    "name": {
+     "zh": "西班牙纺织零售商协会 Acotex",
+     "en": "Acotex (Spanish fashion retail association)",
+     "ja": "Acotex（スペイン繊維小売業協会）"
+    },
+    "url": "https://www.acotex.org",
+    "note": {
+     "zh": "看月度销售数据和会员零售商，判断旺季和买家名单。",
+     "en": "Monthly sales data and member retailers; useful for timing and buyer lists.",
+     "ja": "月次売上データと加盟小売業者。繁忙期の把握と買い手リストに。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "天热季节长：T 恤、薄针织、麻棉混纺卖得多",
+    "en": "Long hot season: tees, lightweight knits, linen-cotton blends sell most",
+    "ja": "暑い時期が長く、Tシャツ・薄手ニット・麻綿混がよく売れる"
+   },
+   {
+    "zh": "紧跟潮流，快时尚影响大，换款快",
+    "en": "Trend-driven, heavily shaped by fast fashion, quick turnover",
+    "ja": "トレンド志向でファストファッションの影響大、型の入れ替えが速い"
+   },
+   {
+    "zh": "颜色鲜明：白、米、珊瑚、蓝，夏季印花多",
+    "en": "Bright colours: white, beige, coral, blue; lots of summer prints",
+    "ja": "白・ベージュ・コーラル・ブルーなど明るい色、夏はプリント多め"
+   },
+   {
+    "zh": "价格敏感，打折季（1 月、7 月）销量占比高",
+    "en": "Price-sensitive; sales seasons (January, July) take a big share",
+    "ja": "価格に敏感、セール期（1月・7月）の比重が高い"
+   }
+  ],
+  "sizes": {
+   "zh": "女装 ES 34–46，和法码相同（ES38≈FR38≈DE36）；版型修身偏短，接近日本。",
+   "en": "Women ES 34–46, same as French (ES38 ≈ FR38 ≈ DE36); slim, shorter fits close to Japan.",
+   "ja": "婦人ES34〜46、フランスと同じ（ES38≒FR38≒DE36）。細身でやや短め、日本に近い。"
+  },
+  "quality": {
+   "level": 3,
+   "note": {
+    "zh": "快时尚买家重交期和外观一致，抽检看尺寸、色差、印花牢度；大集团化学品测试严格。",
+    "en": "Fast-fashion buyers focus on timing and consistent look; AQL checks on size, shade and print fastness; majors test chemicals strictly.",
+    "ja": "ファスト系は納期と見た目の一貫性重視。AQL検品で寸法・色差・プリント堅牢度を確認。大手は化学物質試験が厳しい。"
+   }
+  },
+  "lead": {
+   "zh": "中国厂常见 60–90 天；春夏旺季 2–5 月到货，秋冬 8–10 月到货；快返单基本给近岸工厂。",
+   "en": "Chinese suppliers usually 60–90 days; SS goods land Feb–May, AW Aug–Oct; quick repeats mostly go near-shore.",
+   "ja": "中国工場は通常60〜90日。春夏は2〜5月、秋冬は8〜10月入荷。短納期の追加は近隣国へ。"
+  },
+  "pay": {
+   "zh": "大集团出货后 60 天左右；中小客户 30% 定金 + 见提单副本付，付款拖延要防。",
+   "en": "Majors ~60 days after shipment; smaller buyers 30% deposit + balance against B/L copy; watch for late payment.",
+   "ja": "大手は出荷後約60日。中小は前金30%＋B/Lコピーで残金、支払遅延に注意。"
+  },
+  "entry": {
+   "zh": "EU 标签法 + REACH；标签须有西班牙语，大买家还要自家化学品清单（RSL）测试。",
+   "en": "EU labelling + REACH; labels in Spanish, and major buyers require testing to their own RSL.",
+   "ja": "EU表示規則＋REACH。表示はスペイン語必須、大手は自社RSLでの試験も要求。"
+  },
+  "china_fit": {
+   "zh": "中国产 MFN 约 12%；摩洛哥、土耳其近岸快返是最大对手，孟加拉拿走大单基础款；中国厂靠开发能力和面料选择争中档计划单。",
+   "en": "~12% MFN for China; Morocco and Turkey win quick repeats, Bangladesh takes bulk basics; Chinese factories compete on development and fabric range for planned mid-price orders.",
+   "ja": "中国製はMFN約12%。モロッコ・トルコが短納期を、バングラデシュが大口定番を取る。中国工場は開発力と素材の幅で中価格帯の計画生産を狙う。"
+  },
+  "scores": {
+   "size": 3,
+   "growth": 2,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 2,
+   "payrisk": 3,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "中等体量，零售约 111 亿欧元",
+    "en": "Mid-size, ~EUR 11.1bn retail",
+    "ja": "中規模、小売約111億ユーロ"
+   },
+   "growth": {
+    "zh": "2025 年仅 +0.6%",
+    "en": "Only +0.6% in 2025",
+    "ja": "2025年は+0.6%のみ"
+   },
+   "access": {
+    "zh": "MFN 约 12%，摩洛哥近且零关税",
+    "en": "~12% MFN; Morocco near and duty-free",
+    "ja": "MFN約12%、モロッコが近く無税"
+   },
+   "fit": {
+    "zh": "快时尚重速度，日系细节溢价少",
+    "en": "Speed over detail; little premium for Japanese finish",
+    "ja": "速度重視で日本的細部の評価は小さい"
+   },
+   "distance": {
+    "zh": "海运 30–35 天",
+    "en": "30–35 days by sea",
+    "ja": "船便30〜35日"
+   },
+   "lang": {
+    "zh": "大集团说英语，中小客户多西语",
+    "en": "Majors use English, SMEs Spanish",
+    "ja": "大手は英語、中小はスペイン語"
+   },
+   "payrisk": {
+    "zh": "大集团稳，中小客户易拖款",
+    "en": "Majors reliable, SMEs pay late",
+    "ja": "大手は安定、中小は遅延しがち"
+   },
+   "policy": {
+    "zh": "随欧盟整体，无特别壁垒",
+    "en": "Follows EU; no special barriers",
+    "ja": "EU全体と同じ、特別な障壁なし"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "催交期",
+    "en": "Pushing for faster delivery",
+    "ja": "納期の催促"
+   },
+   "who": "buyer",
+   "en": "Our competitors get this from Morocco in four weeks. Can you ship in six if we confirm fabric today?",
+   "ja": "競合はモロッコから4週間で仕入れています。今日生地を確定したら6週間で出荷できますか？",
+   "zh": "我们的竞争对手从摩洛哥四周就能拿到货。如果今天确认面料，你们能六周出货吗？"
+  },
+  "sources": [
+   {
+    "title": "El comercio de moda en España cerró 2025 con ventas de 11.107 millones de euros",
+    "url": "https://fashionunited.es/noticias/empresas/el-comercio-de-moda-en-espana-cerro-2025-con-ventas-de-11-107-millones-de-euros/2026042849160",
+    "note": {
+     "zh": "FashionUnited 报道 Acotex 数据：2025 年 111.07 亿欧元，较 2024 年 +0.61%",
+     "en": "FashionUnited citing Acotex: EUR 11,107m in 2025, +0.61% vs 2024",
+     "ja": "FashionUnitedがAcotexデータを報道：2025年111.07億ユーロ、前年比+0.61%"
+    }
+   }
+  ],
+  "checked": "2026-12-27"
+ },
+ {
+  "id": "nl",
+  "name": {
+   "zh": "荷兰",
+   "en": "Netherlands",
+   "ja": "オランダ"
+  },
+  "kana": "おらんだ",
+  "market": {
+   "value": {
+    "zh": "约 100–170 亿欧元（荷兰服装消费，不同机构口径差距大，估算，未核实）",
+    "en": "About EUR 10–17 billion (Dutch clothing consumer spending; estimates vary widely by scope; unverified)",
+    "ja": "約100〜170億ユーロ（オランダの衣料品消費。調査機関で口径差が大きい推計・未確認）"
+   },
+   "year": "2024",
+   "src": null,
+   "verified": false
+  },
+  "growth": {
+   "dir": "up",
+   "note": {
+    "zh": "服装店营业额小幅增长（约 1–2%），但 Shein、Temu 等中国平台直邮抢走低价份额。",
+    "en": "Clothing store sales growing slightly (~1–2%), but Chinese platforms like Shein and Temu take low-price share.",
+    "ja": "衣料品店の売上は小幅増（約1〜2%）だが、Shein・Temuなど中国系プラットフォームが低価格帯を奪う。"
+   },
+   "verified": false
+  },
+  "price_bands": [
+   {
+    "tier": "value",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "10–25 欧元",
+     "en": "EUR 10–25",
+     "ja": "10〜25ユーロ"
+    },
+    "examples": "Zeeman, HEMA, Primark",
+    "est": true
+   },
+   {
+    "tier": "mid",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "35–80 欧元",
+     "en": "EUR 35–80",
+     "ja": "35〜80ユーロ"
+    },
+    "examples": "WE Fashion, America Today, Expresso",
+    "est": true
+   },
+   {
+    "tier": "premium",
+    "item": {
+     "zh": "女装基础针织套衫",
+     "en": "Women's basic knit sweater",
+     "ja": "レディース ベーシックニットセーター"
+    },
+    "range": {
+     "zh": "100–200 欧元",
+     "en": "EUR 100–200",
+     "ja": "100〜200ユーロ"
+    },
+    "examples": "Scotch & Soda, G-Star RAW, Suitsupply",
+    "est": true
+   }
+  ],
+  "buyers": [
+   {
+    "type": {
+     "zh": "平价连锁",
+     "en": "Value chains",
+     "ja": "低価格チェーン"
+    },
+    "desc": {
+     "zh": "Zeeman、HEMA：基础 T 恤、内衣、童装量大，价格极低，要求 amfori BSCI 和稳定质量。",
+     "en": "Zeeman, HEMA: high-volume basic tees, underwear, kidswear; very low prices; amfori BSCI and steady quality.",
+     "ja": "Zeeman、HEMA：ベーシックT・インナー・子供服を大量に。価格は非常に低く、amfori BSCIと安定品質が条件。"
+    },
+    "moq": {
+     "zh": "3,000–10,000 件/款",
+     "en": "3,000–10,000 pcs/style",
+     "ja": "1型3,000〜10,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "荷兰本土品牌",
+     "en": "Dutch fashion brands",
+     "ja": "オランダのアパレルブランド"
+    },
+    "desc": {
+     "zh": "WE Fashion、America Today、Scotch & Soda、G-Star：给技术包，牛仔和针织多，重可持续面料。",
+     "en": "WE Fashion, America Today, Scotch & Soda, G-Star: tech packs, lots of denim and knits, focus on sustainable fabrics.",
+     "ja": "WE Fashion、America Today、Scotch & Soda、G-Star：仕様書発注、デニムとニットが多く、サステナブル素材を重視。"
+    },
+    "moq": {
+     "zh": "500–2,000 件/款",
+     "en": "500–2,000 pcs/style",
+     "ja": "1型500〜2,000枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "电商与自有品牌",
+     "en": "E-tailers & private labels",
+     "ja": "EC・プライベートブランド"
+    },
+    "desc": {
+     "zh": "Wehkamp 等电商自有品牌：按销售数据小批量翻单，要稳定尺码和快速补货。",
+     "en": "Wehkamp and other e-tailer private labels: small data-driven repeats, consistent sizing, fast replenishment.",
+     "ja": "Wehkamp等ECのPB：販売データに基づく小ロット追加、安定したサイズと迅速な補充。"
+    },
+    "moq": {
+     "zh": "500–1,500 件/款",
+     "en": "500–1,500 pcs/style",
+     "ja": "1型500〜1,500枚"
+    }
+   },
+   {
+    "type": {
+     "zh": "进口批发 / 欧洲分销商",
+     "en": "Importers / pan-EU distributors",
+     "ja": "輸入卸・欧州ディストリビューター"
+    },
+    "desc": {
+     "zh": "以鹿特丹港为枢纽，把货分销到比荷卢和德国；喜欢 FOB 鹿特丹报价、整柜出货。",
+     "en": "Use Rotterdam as a hub to distribute to Benelux and Germany; like FOB/CIF Rotterdam quotes and full containers.",
+     "ja": "ロッテルダム港を拠点にベネルクスやドイツへ配送。ロッテルダム建ての見積とコンテナ単位出荷を好む。"
+    },
+    "moq": {
+     "zh": "1,000–3,000 件/款",
+     "en": "1,000–3,000 pcs/style",
+     "ja": "1型1,000〜3,000枚"
+    }
+   }
+  ],
+  "channels": [
+   {
+    "name": {
+     "zh": "阿姆斯特丹 Modefabriek 时装展",
+     "en": "Modefabriek Amsterdam",
+     "ja": "モードファブリーク（アムステルダム）"
+    },
+    "url": "https://www.modefabriek.nl",
+    "note": {
+     "zh": "荷兰最大的时装贸易展（1 月、7 月左右），看本土品牌和买手店。",
+     "en": "The main Dutch fashion trade fair (around January and July); see local brands and boutiques.",
+     "ja": "オランダ最大のファッション見本市（1月・7月頃）。地元ブランドとセレクトショップを把握。"
+    }
+   },
+   {
+    "name": {
+     "zh": "荷兰服装纺织行业协会 Modint",
+     "en": "Modint (Dutch fashion & textile association)",
+     "ja": "Modint（オランダ衣料・繊維業界団体）"
+    },
+    "url": "https://www.modint.nl",
+    "note": {
+     "zh": "会员多是品牌和进口商，也推动可持续协议（IRBC），合规要求从这里来。",
+     "en": "Members are brands and importers; drives sustainability agreements, the source of compliance demands.",
+     "ja": "加盟は主にブランドと輸入業者。サステナビリティ協定を推進し、コンプライアンス要求の発信源。"
+    }
+   },
+   {
+    "name": {
+     "zh": "荷兰外交部 CBI 市场资料",
+     "en": "CBI market information (Dutch Ministry of Foreign Affairs)",
+     "ja": "CBI市場情報（オランダ外務省）"
+    },
+    "url": "https://www.cbi.eu/market-information/apparel/netherlands/market-potential",
+    "note": {
+     "zh": "免费的荷兰服装市场报告，讲买家结构和要求（扶持项目不面向中国，但资料可看）。",
+     "en": "Free Dutch apparel market reports on buyer structure and requirements (support programmes exclude China, but reports are open).",
+     "ja": "オランダ衣料市場の無料レポート。買い手構造と要件を解説（支援対象に中国は含まれないが閲覧は可能）。"
+    }
+   }
+  ],
+  "prefs": [
+   {
+    "zh": "休闲实用为主，骑车通勤，耐穿好洗",
+    "en": "Casual and practical; cycling commuters want durable, easy-care clothes",
+    "ja": "カジュアルで実用的、自転車通勤向けに丈夫で洗いやすい服"
+   },
+   {
+    "zh": "牛仔文化强，针织+牛仔搭配卖得好",
+    "en": "Strong denim culture; knits that pair with denim sell well",
+    "ja": "デニム文化が強く、デニムに合わせるニットが売れる"
+   },
+   {
+    "zh": "可持续意识强：有机棉、再生纤维、透明供应链",
+    "en": "Strong sustainability focus: organic cotton, recycled fibres, transparent supply chains",
+    "ja": "サステナ志向が強い：オーガニック・再生繊維・透明なサプライチェーン"
+   },
+   {
+    "zh": "颜色低调：灰、藏青、橄榄、白",
+    "en": "Muted colours: grey, navy, olive, white",
+    "ja": "落ち着いた色：グレー、ネイビー、オリーブ、白"
+   },
+   {
+    "zh": "精打细算，看性价比，打折敏感",
+    "en": "Thrifty, value-focused, responsive to discounts",
+    "ja": "倹約志向でコスパ重視、割引に敏感"
+   }
+  ],
+  "sizes": {
+   "zh": "用 EU/DE 码（女装 34–46）；荷兰人全球最高，衣长袖长、裤长要加长版（Tall 线）。",
+   "en": "Uses EU/DE sizes (women 34–46); the world's tallest people, so add length to body, sleeves and inseams (tall lines).",
+   "ja": "EU/独サイズ（婦人34〜46）。世界一背が高く、着丈・袖丈・股下を長くしたトール展開が必要。"
+  },
+  "quality": {
+   "level": 3,
+   "note": {
+    "zh": "重洗后尺寸稳定、色牢度和化学品合规；可持续宣称要能拿出证书，抽检按 AQL 2.5。",
+    "en": "Care about dimensional stability after washing, colourfastness and chemical compliance; sustainability claims need certificates; AQL 2.5 checks.",
+    "ja": "洗濯後の寸法安定性、染色堅牢度、化学物質規制を重視。サステナ表示には認証が必要、検品はAQL2.5。"
+   }
+  },
+  "lead": {
+   "zh": "总交期 75–110 天；秋冬 3–5 月下单、7–8 月到鹿特丹，春夏 9–11 月下单、次年 1–2 月到货。",
+   "en": "75–110 days; AW ordered Mar–May, landing in Rotterdam Jul–Aug; SS ordered Sep–Nov, landing Jan–Feb.",
+   "ja": "総納期75〜110日。秋冬は3〜5月発注・7〜8月ロッテルダム着、春夏は9〜11月発注・翌1〜2月着。"
+  },
+  "pay": {
+   "zh": "付款守信用：常见 30% 定金 + 见提单副本，或出货后 30–60 天 T/T。",
+   "en": "Reliable payers: usually 30% deposit + balance against B/L copy, or T/T 30–60 days after shipment.",
+   "ja": "支払いは堅実：前金30%＋B/Lコピーで残金、または出荷後30〜60日のT/T。"
+  },
+  "entry": {
+   "zh": "EU 标签法 + REACH；荷兰已推行纺织品生产者责任（EPR），品牌会要求回收和环保数据。",
+   "en": "EU labelling + REACH; the Netherlands has textile EPR, so brands ask for recycling and environmental data.",
+   "ja": "EU表示規則＋REACH。オランダは繊維の拡大生産者責任（EPR）を導入済みで、リサイクル・環境データを求められる。"
+  },
+  "china_fit": {
+   "zh": "中国产 MFN 约 12%，孟加拉、土耳其是主要对手；英语沟通顺、付款稳、鹿特丹分销辐射全欧，适合作为进欧第一站。",
+   "en": "~12% MFN for China; Bangladesh and Turkey are the main rivals. Fluent English, reliable payment and Rotterdam's reach across Europe make it a good first EU market.",
+   "ja": "中国製はMFN約12%、主な競合はバングラデシュとトルコ。英語が通じ、支払いが堅実で、ロッテルダムから欧州全域に届くため欧州進出の第一歩に向く。"
+  },
+  "scores": {
+   "size": 2,
+   "growth": 3,
+   "access": 3,
+   "fit": 3,
+   "distance": 2,
+   "lang": 5,
+   "payrisk": 5,
+   "policy": 3
+  },
+  "score_note": {
+   "size": {
+    "zh": "人口少，市场体量小",
+    "en": "Small population, small market",
+    "ja": "人口が少なく市場は小さい"
+   },
+   "growth": {
+    "zh": "服装店小幅增长",
+    "en": "Clothing stores growing slightly",
+    "ja": "衣料品店は小幅成長"
+   },
+   "access": {
+    "zh": "MFN 约 12%，对手零关税",
+    "en": "~12% MFN; rivals duty-free",
+    "ja": "MFN約12%、競合は無税"
+   },
+   "fit": {
+    "zh": "重休闲牛仔，针织需求中等",
+    "en": "Casual/denim-led; moderate knit demand",
+    "ja": "カジュアル・デニム中心、ニット需要は中程度"
+   },
+   "distance": {
+    "zh": "海运 30–35 天，鹿特丹直达",
+    "en": "30–35 days by sea, direct to Rotterdam",
+    "ja": "船便30〜35日、ロッテルダム直行"
+   },
+   "lang": {
+    "zh": "几乎人人英语流利",
+    "en": "Almost everyone speaks fluent English",
+    "ja": "ほぼ全員が英語に堪能"
+   },
+   "payrisk": {
+    "zh": "信用好，付款准时",
+    "en": "Strong credit, on-time payment",
+    "ja": "信用力が高く支払いが正確"
+   },
+   "policy": {
+    "zh": "随欧盟，环保 EPR 规则在加码",
+    "en": "Follows EU; EPR rules tightening",
+    "ja": "EUに準拠、EPR規制が強化中"
+   }
+  },
+  "talk": {
+   "scene": {
+    "zh": "要求可持续证明",
+    "en": "Asking for sustainability proof",
+    "ja": "サステナ証明の要求"
+   },
+   "who": "buyer",
+   "en": "Can you quote CIF Rotterdam, and include your GOTS transaction certificate for the organic cotton?",
+   "ja": "CIFロッテルダムで見積もりをお願いします。オーガニックコットンのGOTS取引証明書も付けてください。",
+   "zh": "能报 CIF 鹿特丹价吗？有机棉请附上 GOTS 交易证书。"
+  },
+  "sources": [],
+  "checked": "2026-12-27"
+ }
+]
