@@ -1,0 +1,74 @@
+{
+ "checked": "2026-12-28",
+ "rates": {
+  "cn": {
+   "forced301": 12.5,
+   "other": [
+    {
+     "name": "List 4A",
+     "rate": 7.5
+    }
+   ]
+  },
+  "vn": {
+   "forced301": 12.5,
+   "other": []
+  },
+  "bd": {
+   "forced301": 10,
+   "other": []
+  },
+  "kh": {
+   "forced301": 10,
+   "other": []
+  },
+  "id": {
+   "forced301": 10,
+   "other": []
+  },
+  "in": {
+   "forced301": 10,
+   "other": []
+  },
+  "mm": {
+   "forced301": 0,
+   "other": []
+  }
+ },
+ "sources": [
+  {
+   "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+   "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf"
+  },
+  {
+   "title": "CBP CSMS Section 301 List 4A 9903.88.15 7.5% (search result)",
+   "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/279d565"
+  }
+ ],
+ "notes": {
+  "zh": "只列今天真在收的附加税，不含正常税；与正常税相加。缅甸不在强迫劳动 301 的 60 个经济体里，所以是 0，不是没查到。List 4A 仍在收仅见搜索摘要。IEEPA 关税和 122 条已停收，不列。产能过剩 301 只是提案，不列。孟加拉、柬埔寨、印尼的美棉免税配额还没看到开始日，按 10% 算。",
+  "en": "Only add-on duties collected today, excluding base duty; add them to it. Myanmar is not among the 60 economies in the forced-labor action, so 0 is a finding, not a gap. That List 4A still applies was seen in search summaries only. IEEPA and Section 122 duties have ended and are left out, as is the proposed excess-capacity duty. No start date has been seen for the US-cotton quota for Bangladesh, Cambodia and Indonesia, so 10% applies.",
+  "ja": "本日実際に徴収中の追加関税のみ。基本関税は含まず、加算して使います。ミャンマーは強制労働301条の60の国・地域に含まれないため0であり、未調査ではありません。List 4Aの継続は検索要約のみで確認。IEEPA関税と122条は終了したため除外、過剰生産能力301条は提案段階のため除外。バングラデシュ・カンボジア・インドネシアの米綿枠は開始日が未確認のため10%で計算します。"
+ },
+ "proposed": {
+  "id": "us-301-excess-capacity",
+  "cap": {
+   "cn": 20,
+   "vn": 35,
+   "in": 25,
+   "bd": 18,
+   "kh": 18,
+   "id": 18,
+   "mm": 0
+  },
+  "net": {
+   "cn": 7.5,
+   "vn": 22.5,
+   "in": 15,
+   "bd": 8,
+   "kh": 8,
+   "id": 8,
+   "mm": 0
+  }
+ }
+}

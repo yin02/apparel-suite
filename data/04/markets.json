@@ -868,9 +868,9 @@
    "ja": "輸入 VAT 標準税率20%（Trade Tariff で衣類は20%、子供服など一部ゼロ税率）。B2B 大口は輸入時に納付、VAT 登録輸入者は控除可。"
   },
   "deminimis": {
-   "zh": "135 英镑规则（2021-01-01 起）：直接卖给英国消费者、一票货价值 135 英镑以下，VAT 不在进口时收，改由海外卖家/电商平台在销售时收，卖家要注册英国 VAT（海外卖家没有注册门槛）；135 英镑按整票算不是按单件。目前 135 英镑以下还免关税，但政府已宣布最晚 2029 年 3 月取消这项关税减免（2025-11 发起咨询，2026-07-13 发布回应）。",
-   "en": "The £135 rule (since 2021-01-01): for consignments of £135 or less sold directly to UK consumers, VAT is collected by the overseas seller/marketplace at the point of sale rather than at import; sellers must register for UK VAT (no threshold for overseas sellers); £135 is per consignment, not per item. Customs duty relief still applies under £135, but the government will remove it by March 2029 at the latest (consulted Nov 2025, response published 2026-07-13).",
-   "ja": "135ポンドルール（2021年1月1日～）：英国消費者への直接販売で1貨物135ポンド以下は、輸入時でなく販売時に海外売主・マーケットプレイスが VAT を徴収。売主は英国 VAT 登録が必要（海外売主に閾値なし）。135ポンドは貨物単位。135ポンド以下の関税免除は現存するが、遅くとも2029年3月までに廃止予定（2025年11月諮問、2026年7月13日回答公表）。"
+   "zh": "135 英镑规则（2021-01-01 起）：直接卖给英国消费者、一票货价值 135 英镑以下，VAT 不在进口时收，改由海外卖家/电商平台在销售时收，卖家要注册英国 VAT（海外卖家没有注册门槛）；135 英镑按整票算不是按单件。目前 135 英镑以下还免关税，但政府 2026-07-13 的咨询回应已定：最晚 2028 年 10 月取消这项关税减免（原计划 2029 年 3 月）。",
+   "en": "The £135 rule (since 2021-01-01): for consignments of £135 or less sold directly to UK consumers, VAT is collected by the overseas seller/marketplace at the point of sale rather than at import; sellers must register for UK VAT (no threshold for overseas sellers); £135 is per consignment, not per item. Customs duty relief still applies under £135, but the government will remove it by October 2028 at the latest (response of 2026-07-13; originally March 2029).",
+   "ja": "135ポンドルール（2021年1月1日～）：英国消費者への直接販売で1貨物135ポンド以下は、輸入時でなく販売時に海外売主・マーケットプレイスが VAT を徴収。売主は英国 VAT 登録が必要（海外売主に閾値なし）。135ポンドは貨物単位。135ポンド以下の関税免除は現存するが、遅くとも2028年10月までに廃止予定（2026年7月13日の政府回答。当初は2029年3月）。"
   },
   "docs": [
    {

@@ -1,0 +1,1475 @@
+[
+ {
+  "id": "jp-rcep-china-garment",
+  "market": "jp",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "RCEP 中国服装逐年降税",
+   "en": "RCEP duty cuts on Chinese garments",
+   "ja": "RCEP 中国製衣類の段階的引下げ"
+  },
+  "kana": "あーるせっぷ ちゅうごくせいいるいの だんかいてき ひきさげ",
+  "one": {
+   "zh": "每年 4 月 1 日降一档，现在多为 4.6%、5.7%、6.8%；大多数服装 2036 年 4 月到 0。",
+   "en": "Duty steps down every 1 April; now mostly 4.6%, 5.7% or 6.8%, reaching 0 for most garments in April 2036.",
+   "ja": "毎年4月1日に引下げ。現在は主に4.6%・5.7%・6.8%、大半の衣類は2036年4月に無税。"
+  },
+  "detail": {
+   "zh": "2022-01-01 对中日生效，之后每年 4 月 1 日降一档，分 16 次平均降完，大部分服装 2036-04-01 起到 0，少数 11 年档 2031-04-01 起到 0。素色棉针织 T 恤现在 4.6%（不用 RCEP 是 7.4%），棉梭织裤 5.7%（9.1%），印花 T 恤 6.8%（10.9%）。规则只要裁剪缝制一道工序，外国面料也行，但必须带原产地证明。",
+   "en": "RCEP took effect between Japan and China on 2022-01-01. Japan counts year 1 as ending 2022-03-31, then cuts again every 1 April in 16 equal steps. Most garments therefore reach 0 in year 16 (from 2036-04-01) and a few in year 11 (from 2031-04-01). Today a plain cotton knit T-shirt pays 4.6% (7.4% without RCEP), cotton woven trousers 5.7% (9.1%), and a printed T-shirt 6.8% (10.9%). The rule is one process: imported fabric cut and sewn in China qualifies, but proof of origin is required or the higher rate applies.",
+   "ja": "RCEPは2022年1月1日に日中間で発効。日本側は1年目を2022年3月31日までと数え、以後毎年4月1日に16回均等で引き下げる。大半の衣類は16年目（2036年4月1日～）、一部は11年目（2031年4月1日～）に無税となる。現在、無地の綿ニットTシャツは4.6%（RCEP不使用なら7.4%）、綿の布帛パンツは5.7%（同9.1%）、プリントTシャツは6.8%（同10.9%）。規則は縫製の1工程で、輸入生地でも中国で裁断・縫製すれば原産品になるが、原産地の証明がなければ高い税率になる。"
+  },
+  "rate": "4.6–6.8%",
+  "dates": [
+   {
+    "d": "2022-01-01",
+    "what": {
+     "zh": "对中日生效，第一次降税",
+     "en": "In force for Japan and China; first cut",
+     "ja": "日中間で発効、1回目の引下げ"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-04-01",
+    "what": {
+     "zh": "降到现行这一档（第 6 次）",
+     "en": "Current rate level began (6th cut)",
+     "ja": "現行税率に引下げ（6回目）"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2027-04-01",
+    "what": {
+     "zh": "下一次降税：推算 T 恤 4.6%→约 4.2%，棉裤 5.7%→约 5.1%",
+     "en": "Next cut: by our calculation T-shirts 4.6% to about 4.2%, cotton trousers 5.7% to about 5.1%",
+     "ja": "次の引下げ。当方試算でTシャツ4.6%→約4.2%、綿パンツ5.7%→約5.1%"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2031-04-01",
+    "what": {
+     "zh": "少数 11 年档的服装到 0（推算）",
+     "en": "The few 11-year garments reach 0 (calculated)",
+     "ja": "11年目撤廃の一部衣類が無税（計算上）"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2036-04-01",
+    "what": {
+     "zh": "16 年档的大多数服装到 0（推算）",
+     "en": "Most garments (16-year track) reach 0 (calculated)",
+     "ja": "16年目撤廃の大半の衣類が無税（計算上）"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 3,
+   "export": 0,
+   "why": {
+    "zh": "每张日本单都用得上，能替客户省 3–4 个点关税，是我们对抗东南亚零关税的主要筹码。",
+    "en": "It applies to every Japan order and saves the buyer 3–4 points of duty, our main answer to duty-free South-East Asia.",
+    "ja": "日本向け全受注で使え、客先の関税を3～4ポイント減らせる。東南アジアの無税に対抗する主な武器。"
+   }
+  },
+  "watch": {
+   "zh": "日本税关网站每年 4 月 1 日版税率表，看「RCEP(中国)」那一栏变成多少。",
+   "en": "The 1 April edition of Japan's tariff schedule: check the 'RCEP (China)' column.",
+   "ja": "毎年4月1日版の実行関税率表で「RCEP(中国)」欄の数字を確認。"
+  },
+  "actions": [
+   {
+    "zh": "每张日本单默认办 RCEP 原产地证，写进出货清单。",
+    "en": "Make an RCEP certificate a default item on every Japan shipment checklist.",
+    "ja": "日本向けは毎回RCEP原産地証明を取り、出荷チェック表に入れる。"
+   },
+   {
+    "zh": "报价单上加一行：用 RCEP 客户能省多少日元关税。",
+    "en": "Add a line to quotes showing the yen duty saved with RCEP.",
+    "ja": "見積書にRCEPで減る関税額（円）を1行加える。"
+   },
+   {
+    "zh": "3 月下旬的货，先问客户要不要 4 月 1 日后再报关。",
+    "en": "For late-March cargo, ask the buyer whether to clear after 1 April.",
+    "ja": "3月下旬の貨物は、4月1日以降の通関を希望するか客先に確認する。"
+   },
+   {
+    "zh": "印花和素色在发票上写清楚，两种税率差 2.2 个点。",
+    "en": "State printed or plain on the invoice; the rates differ by 2.2 points.",
+    "ja": "インボイスにプリントか無地かを明記。税率が2.2ポイント違う。"
+   }
+  ],
+  "docs": {
+   "zh": "RCEP 原产地证书（或日方自主申报用的资料）、面料辅料清单、裁剪缝制生产记录",
+   "en": "RCEP certificate of origin (or data for the importer's own declaration), material list, cutting and sewing records",
+   "ja": "RCEP原産地証明書（または輸入者自己申告用の資料）、生地・副資材の明細、裁断・縫製の記録"
+  },
+  "talk": {
+   "scene": {
+    "zh": "报价时主动提 RCEP",
+    "en": "Raising RCEP when quoting",
+    "ja": "見積時にRCEPを提案"
+   },
+   "who": "factory",
+   "en": "With our RCEP certificate, your duty on these cotton trousers drops from 9.1% to 5.7%, and it falls again next April.",
+   "ja": "弊社のRCEP原産地証明書をお使いいただければ、こちらの綿パンツの関税は9.1%から5.7%に下がり、来年4月にさらに下がります。",
+   "zh": "用我们的 RCEP 原产地证，这款棉裤关税从 9.1% 降到 5.7%，明年 4 月还会再降。"
+  },
+  "sources": [
+   {
+    "title": "財務省関税局 地域的な包括的経済連携（RCEP）協定【概要】（令和3年12月）",
+    "url": "https://www.customs.go.jp/kyotsu/kokusai/news/rcep/shiryou.pdf",
+    "note": null
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第61類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm",
+    "note": null
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第62類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm",
+    "note": null
+   },
+   {
+    "title": "税関 カスタムスアンサー4055 RCEP協定について",
+    "url": "https://www.customs.go.jp/tetsuzuki/c-answer/keizairenkei/4055_jr.htm",
+    "note": {
+     "zh": "沿用 04 号 app 的出处",
+     "en": "Carried over from app 04",
+     "ja": "04番アプリの出典を引用"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年以后的税率和到 0 的日期是按官方「16 次均等、每年 4 月 1 日」推算的（现行 4.6%/5.7%/6.8% 正好等于基准的 10/16），没有逐个税号打开协定附件核对。",
+    "en": "Rates after 2027 and zero dates are calculated from the official rule (16 equal cuts, every 1 April; today's rates equal exactly 10/16 of base), not checked line by line in the treaty annex.",
+    "ja": "2027年以降の税率と無税時期は「16回均等・毎年4月1日」からの計算値（現行税率は基準の10/16と一致）。品目別の譲許表は未照合。"
+   },
+   {
+    "zh": "具体哪些服装税号属于 11 年档没有查。",
+    "en": "Which garment codes are on the 11-year track was not checked.",
+    "ja": "11年目撤廃となる衣類の番号は未確認。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-ldc-duty-free",
+  "market": "jp",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "孟缅柬对日零关税",
+   "en": "LDC garments duty-free in Japan",
+   "ja": "LDC特恵で衣類は無税"
+  },
+  "kana": "えるでぃーしー とっけいで いるいは むぜい",
+  "one": {
+   "zh": "孟加拉原定 2026-11-24 毕业，联合国已推迟到 2029-11-24，对日零关税继续。",
+   "en": "Bangladesh's LDC graduation moved from 2026-11-24 to 2029-11-24, so its duty-free access to Japan continues.",
+   "ja": "バングラデシュのLDC卒業は2026年11月24日から2029年11月24日に延期。対日無税は継続。"
+  },
+  "detail": {
+   "zh": "日本给最不发达国家（LDC）单独一档「特别特惠」关税，2026-12-03 版税率表里 61、62 章服装这一栏都是 0。孟加拉原定 2026-11-24 脱离 LDC，联合国大会 10 月下旬通过决议，推迟三年到 2029-11-24，并表示不预期再支持延期。所以「11 月起孟加拉货要交税」没有发生。缅甸、柬埔寨仍列为 LDC 时走同一栏。跟我们比，同款素色 T 恤他们 0%，我们用 RCEP 是 4.6%。",
+   "en": "Japan gives least developed countries a separate 'LDC' rate, and in the 2026-12-03 schedule it is 0 for garments in Chapters 61 and 62. Bangladesh was due to leave LDC status on 2026-11-24. In late October the UN General Assembly postponed this three years to 2029-11-24 and said it did not foresee backing another extension; Nepal got the same. So Bangladeshi goods did not become dutiable in November and no post-graduation arrangement was needed. Myanmar and Cambodia use the same column while they remain LDCs. A plain T-shirt pays 0% from them and 4.6% from us under RCEP.",
+   "ja": "日本は後発開発途上国（LDC）に「特別特恵」税率を設け、2026年12月3日版の税率表では61・62類の衣類は無税。バングラデシュは2026年11月24日に卒業予定だったが、国連総会が10月下旬の決議で2029年11月24日へ3年延期し、再延期の支持は見込まないとした。ネパールも同様。よって「11月から課税」は起きておらず、卒業後の措置も不要だった。ミャンマーとカンボジアもLDCである間は同じ欄を使う。無地Tシャツは先方が0%、当社はRCEPで4.6%。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-10",
+    "what": {
+     "zh": "联合国大会通过推迟决议（10 月下旬）",
+     "en": "UN General Assembly adopted the deferral (late October)",
+     "ja": "国連総会が延期を決議（10月下旬）"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-11-24",
+    "what": {
+     "zh": "原定毕业日，没有毕业",
+     "en": "Original graduation date; did not happen",
+     "ja": "当初の卒業予定日。卒業せず"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2029-11-24",
+    "what": {
+     "zh": "孟加拉新的毕业日",
+     "en": "Bangladesh's new graduation date",
+     "ja": "バングラデシュの新たな卒業日"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 3,
+   "export": 0,
+   "why": {
+    "zh": "基本款大单继续以零关税流向孟加拉、缅甸、柬埔寨，至少到 2029 年指望不上他们涨税。",
+    "en": "Basic volume orders keep flowing duty-free to Bangladesh, Myanmar and Cambodia; no Bangladesh duty rise before 2029.",
+    "ja": "定番の大口は無税でバングラデシュ等へ流れ続け、少なくとも2029年まで先方の税負担増は期待できない。"
+   }
+  },
+  "watch": {
+   "zh": "日本税关公布特惠受益国名单变动，或日孟 EPA 公布生效日。",
+   "en": "Japan Customs changes its list of LDC beneficiaries, or the Japan–Bangladesh EPA start date is announced.",
+   "ja": "税関が特恵受益国の変更を公表、または日バングラEPAの発効日が公表されたとき。"
+  },
+  "actions": [
+   {
+    "zh": "别再用「孟加拉马上要交税」劝客户留单。",
+    "en": "Stop telling buyers that Bangladesh is about to become dutiable.",
+    "ja": "「バングラはもうすぐ課税」という説得はやめる。"
+   },
+   {
+    "zh": "素色 T 恤大单别硬拼价，主推 300–1000 件多款单。",
+    "en": "Do not fight on price for plain-tee volume; push 300–1,000 pc multi-style orders.",
+    "ja": "無地Tシャツの大口で価格競争せず、300～1000枚の多型を売り込む。"
+   },
+   {
+    "zh": "做一张对比表：关税差、交期、起订量、补单速度。",
+    "en": "Make a one-page comparison: duty gap, lead time, MOQ and repeat speed.",
+    "ja": "関税差・納期・最低数量・追加対応の比較表を1枚作る。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户拿孟加拉零关税压价",
+    "en": "Buyer uses duty-free Bangladesh to press price",
+    "ja": "バングラ無税を理由に値下げ要求"
+   },
+   "who": "factory",
+   "en": "Bangladesh is duty-free until at least 2029, but we can ship 500 pieces in several styles with much shorter lead time.",
+   "ja": "バングラデシュは少なくとも2029年まで無税ですが、弊社なら多型で合計500枚から、より短い納期で対応いたします。",
+   "zh": "孟加拉至少到 2029 年都零关税，但我们 500 件多款也能做，交期短得多。"
+  },
+  "sources": [
+   {
+    "title": "Bangladesh secures three-year LDC graduation deferment",
+    "url": "https://www.thedailystar.net/business/news/bangladesh-secures-three-year-ldc-graduation-deferment-4311036",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "The FE - Bangladesh’s LDC graduation deferred by three years",
+    "url": "https://thefinancialexpress.com.bd/economy/bangladeshs-ldc-graduation-deferred-by-three-years",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "日バングラEPA、参院本会議で承認 衣料品の輸入無関税が継続 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA021V40S6A201C2000000/",
+    "note": {
+     "zh": "打开了公开可见部分",
+     "en": "Read the publicly visible part",
+     "ja": "公開部分を確認"
+    }
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第61類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm",
+    "note": null
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "联合国决议原文没打开；日期来自多家孟加拉媒体的搜索摘要，日经 12 月报道也写 2029 年毕业。",
+    "en": "The UN resolution itself was not opened; the date comes from search summaries of several Bangladeshi outlets, and Nikkei's December report also says 2029.",
+    "ja": "国連決議の原文は未確認。複数の現地報道の検索要約によるもので、日経の12月記事も29年卒業とする。"
+   },
+   {
+    "zh": "缅甸、柬埔寨今天的 LDC 身份、各自毕业时间表和日本受益国名单没有单独核实。",
+    "en": "The current LDC status and timetable of Myanmar and Cambodia, and Japan's beneficiary list, were not separately checked.",
+    "ja": "ミャンマー・カンボジアの現在のLDC資格、卒業時期、日本の受益国一覧は個別に未確認。"
+   },
+   {
+    "zh": "日本特惠下服装的原产地规则（几道工序）没有核实。",
+    "en": "Japan's LDC origin rule for garments (number of processes) was not checked.",
+    "ja": "LDC特恵における衣類の原産地規則（工程数）は未確認。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-bangladesh-epa",
+  "market": "jp",
+  "kind": "origin",
+  "status": "upcoming",
+  "name": {
+   "zh": "日本—孟加拉 EPA",
+   "en": "Japan–Bangladesh EPA",
+   "ja": "日・バングラデシュEPA"
+  },
+  "kana": "にち ばんぐらでしゅ いーぴーえー",
+  "one": {
+   "zh": "2026-12-02 日本国会批准，最快 2027 年上半年生效，孟加拉服装零关税长期化。",
+   "en": "Approved by Japan's Diet on 2026-12-02; could start in early 2027 and lock in duty-free Bangladeshi garments.",
+   "ja": "2026年12月2日に国会承認。早ければ2027年前半に発効し、バングラ製衣類の無税が続く。"
+  },
+  "detail": {
+   "zh": "这是日本第一次和 LDC 签 EPA，2026 年 2 月签署，12 月 2 日参议院通过。两国互相通知国内手续办完后才生效，日经说孟加拉手续顺利的话 2027 年上半年可能生效。目的就是接住孟加拉 2029 年毕业：到时特惠没有了，服装仍按 EPA 免税。现在孟加拉货本来就是 0，所以生效当天价格不会突变；真正的变化是客户敢签长期单、敢在当地投厂。它只管孟加拉原产货，不影响中国货用 RCEP。",
+   "en": "This is Japan's first EPA with a least developed country. It was signed in February 2026 and passed the Upper House on 2 December. It takes effect after both sides notify completion of domestic procedures; Nikkei says this could be in the first half of 2027 if Bangladesh moves smoothly. It is designed to cover 2029, when LDC preferences end: garments stay duty-free under the EPA. Bangladeshi goods already pay 0, so prices will not jump on day one. The real change is that buyers can commit long-term. It covers only Bangladesh-origin goods and does not affect RCEP for Chinese goods.",
+   "ja": "日本がLDCと結ぶ初のEPA。2026年2月に署名、12月2日に参院本会議で承認された。両国が国内手続き完了を通告した後に発効し、日経はバングラ側の手続きが進めば2027年前半にも発効すると報じる。2029年の卒業でLDC特恵がなくなっても、衣類の無税を保つのが狙い。現在も無税なので発効日に価格が急変することはないが、客先が長期発注や現地投資を決めやすくなる。対象はバングラ原産品のみで、中国製品のRCEP利用には影響しない。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-02",
+    "what": {
+     "zh": "两国签署",
+     "en": "Signed by both countries",
+     "ja": "両国が署名"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-12-02",
+    "what": {
+     "zh": "日本参议院通过",
+     "en": "Approved by Japan's Upper House",
+     "ja": "参院本会議で承認"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-06",
+    "what": {
+     "zh": "最快上半年生效；日期未公布，暂记在 6 月",
+     "en": "May take effect in H1 2027; no date announced, parked at June",
+     "ja": "早ければ上半期に発効。日付は未公表のため6月に仮置き"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 2,
+   "export": 0,
+   "why": {
+    "zh": "短期税率不变，但客户把基本款长期放孟加拉的顾虑没了，我们的大货单会继续被分流。",
+    "en": "No immediate rate change, but it removes buyers' worry about placing basics in Bangladesh long-term.",
+    "ja": "当面の税率は不変だが、定番品を長期にバングラへ置く不安が消え、当社の量産受注は流出が続く。"
+   }
+  },
+  "watch": {
+   "zh": "日本外务省公布「两国已互换通知」和生效日。",
+   "en": "Japan's Foreign Ministry announces exchange of notifications and the start date.",
+   "ja": "外務省が通告の完了と発効日を公表したとき。"
+  },
+  "actions": [
+   {
+    "zh": "把孟加拉货和我们的货分开谈：他们做量，我们做快和难。",
+    "en": "Position clearly: Bangladesh for volume, us for speed and difficult styles.",
+    "ja": "量はバングラ、短納期と難しい型は当社と役割を分けて話す。"
+   },
+   {
+    "zh": "问老客户：明年哪些款会转孟加拉，哪些必须留中国。",
+    "en": "Ask regular buyers which styles will move to Bangladesh next year and which must stay.",
+    "ja": "既存客先に来年バングラへ移す型と中国に残す型を聞く。"
+   },
+   {
+    "zh": "给客户提供面料小样卡，争取给孟加拉厂供面料。",
+    "en": "Offer swatch cards and seek to supply fabric to Bangladeshi factories.",
+    "ja": "生地見本帳を渡し、バングラ工場への生地供給を狙う。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户说明年要增加孟加拉",
+    "en": "Buyer plans more Bangladesh production",
+    "ja": "来年バングラ生産を増やす話"
+   },
+   "who": "buyer",
+   "en": "We plan to move basic items to Bangladesh next year, so please focus on small-lot and quick-response styles.",
+   "ja": "来年は定番品をバングラデシュへ移す予定ですので、御社には小ロットと短納期の商品をお願いしたいと考えております。",
+   "zh": "明年基本款打算转到孟加拉，贵厂请重点做小批量和快单。"
+  },
+  "sources": [
+   {
+    "title": "日バングラEPA、参院本会議で承認 衣料品の輸入無関税が継続 - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA021V40S6A201C2000000/",
+    "note": {
+     "zh": "打开了公开可见部分",
+     "en": "Read the publicly visible part",
+     "ja": "公開部分を確認"
+    }
+   },
+   {
+    "title": "日本・バングラデシュEPAが大筋合意 衣類輸入の無関税維持",
+    "url": "https://senken.co.jp/posts/bangladesh-251223",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "生效日未公布；2 月签署只见搜索摘要，协定里服装的原产地规则（几道工序、中国面料能不能用）没查到。",
+    "en": "No start date yet; the February signing is from a search summary, and the garment origin rule (processes, use of Chinese fabric) was not found.",
+    "ja": "発効日は未公表。2月署名は検索要約のみ。衣類の原産地規則（工程数、中国製生地の可否）は確認できず。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-asean-one-vs-two-process",
+  "market": "jp",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "越南东盟货：两道与一道工序",
+   "en": "ASEAN garments: two vs one process",
+   "ja": "アセアン製衣類の2工程と1工程"
+  },
+  "kana": "あせあんせい いるいの にこうていと いちこうてい",
+  "one": {
+   "zh": "越南服装走日越、CPTPP、东盟协定是 0；中国面料在越南缝，可看 RCEP，常见款也是 0。",
+   "en": "Vietnam garments enter at 0 under several pacts; those sewn from Chinese fabric can look to RCEP, often also 0.",
+   "ja": "ベトナム製衣類は各協定で無税。中国生地を現地縫製した品もRCEPなら無税の型が多い。"
+  },
+  "detail": {
+   "zh": "2026-12-03 版日本税率表里，越南、东盟、CPTPP 各栏服装几乎都是 0。但东盟协定要「两道工序」：织布和缝制都要在成员国做，直接用中国面料通常不合格。RCEP 只要「缝制一道工序」，中国面料拿到越南裁剪缝制就能算越南原产；素色棉 T 恤、棉梭织女裤在 RCEP 东盟栏也是 0，不过有些刺绣、蕾丝、提花款是 6.8% 等税率。所以中国货 4.6–6.8%，越南货多为 0，这是客户「中国+1」的税务原因，也是我们卖面料的机会。",
+   "en": "In Japan's 2026-12-03 schedule, the Viet Nam, ASEAN and CPTPP columns are almost all 0 for garments. The ASEAN pact needs two processes: weaving and sewing both in member countries, so Chinese fabric normally fails. RCEP needs sewing only, so Chinese fabric cut and sewn in Vietnam can qualify. Plain cotton T-shirts and women's cotton woven trousers are also 0 in the RCEP ASEAN column, though some embroidered, lace or patterned styles pay rates such as 6.8%. China pays 4.6–6.8% and Vietnam mostly 0: that drives 'China plus one', and it is also our chance to sell fabric.",
+   "ja": "2026年12月3日版の税率表では、ベトナム・アセアン・CPTPP欄の衣類はほぼ無税。ただしアセアン協定は製織と縫製を締約国で行う「2工程」が必要で、中国生地をそのまま使うと通常は満たさない。RCEPは「縫製の1工程」でよく、中国生地をベトナムで裁断・縫製すれば原産品になり得る。無地の綿Tシャツや女子綿パンツはRCEPアセアン欄も無税だが、ししゅう・レース・模様編みなど6.8%等の型もある。中国製4.6～6.8%に対し多くが無税、これがチャイナプラスワンの一因で、生地販売の好機でもある。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2027-04-01",
+    "what": {
+     "zh": "RCEP 东盟栏里还没到 0 的款再降一档",
+     "en": "RCEP ASEAN-column styles not yet at 0 are cut again",
+     "ja": "RCEPアセアン欄で無税でない型がさらに引下げ"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 3,
+   "export": 0,
+   "why": {
+    "zh": "越南比我们便宜 4–7 个点关税；但一道工序规则让我们的面料能跟着订单过去。",
+    "en": "Vietnam beats us by 4–7 points of duty, but the one-process rule lets our fabric follow the order.",
+    "ja": "関税で4～7ポイント不利。ただし1工程規則により当社の生地は受注について行ける。"
+   }
+  },
+  "watch": {
+   "zh": "客户问面料产地、要求「2 工程」证明，或询我们只卖面料的价。",
+   "en": "Buyers ask where fabric is woven, want two-process proof, or ask for fabric-only prices.",
+   "ja": "客先が生地の産地や2工程の証明を求める、または生地のみの価格を聞くとき。"
+  },
+  "actions": [
+   {
+    "zh": "做一份「只供面料」报价单，给在越南缝制的客户。",
+    "en": "Prepare a fabric-only price list for buyers sewing in Vietnam.",
+    "ja": "ベトナム縫製の客先向けに生地のみの見積書を用意する。"
+   },
+   {
+    "zh": "客户转越南前，提醒他先定用哪个协定，再定面料。",
+    "en": "Before a move to Vietnam, remind buyers to choose the pact before the fabric.",
+    "ja": "移管前に、使う協定を決めてから生地を選ぶよう客先に伝える。"
+   },
+   {
+    "zh": "供面料时附织造地、成分、数量证明，方便对方办证。",
+    "en": "Supply weaving place, composition and quantity records with the fabric.",
+    "ja": "生地には製織地・組成・数量の証明を付ける。"
+   },
+   {
+    "zh": "中国缝的货绝不标越南产：这是违法，会被罚和扣货。",
+    "en": "Never label China-sewn goods as Vietnam-made: it is illegal and risks penalties and seizure.",
+    "ja": "中国縫製品をベトナム製と表示しない。違法で、処罰や差止めの対象となる。"
+   }
+  ],
+  "docs": {
+   "zh": "面料供应时：面料发票、织造证明、成分和克重资料；客户在当地另办原产地证",
+   "en": "For fabric supply: invoice, weaving record, composition and weight data; the origin certificate is obtained locally",
+   "ja": "生地供給時：インボイス、製織証明、組成・目付の資料。原産地証明は現地で別途取得"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户想用中国面料在越南缝",
+    "en": "Buyer wants Chinese fabric sewn in Vietnam",
+    "ja": "中国生地のベトナム縫製の相談"
+   },
+   "who": "factory",
+   "en": "If you sew our fabric in Vietnam, please check RCEP, because the ASEAN agreement usually requires two processes.",
+   "ja": "弊社の生地をベトナムで縫製される場合、アセアン協定は通常2工程が必要ですので、RCEPのご利用をご確認ください。",
+   "zh": "如果用我们的面料在越南缝，请确认走 RCEP，因为东盟协定一般要求两道工序。"
+  },
+  "sources": [
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第61類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm",
+    "note": null
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第62類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm",
+    "note": null
+   },
+   {
+    "title": "財務省関税局 地域的な包括的経済連携（RCEP）協定【概要】（令和3年12月）",
+    "url": "https://www.customs.go.jp/kyotsu/kokusai/news/rcep/shiryou.pdf",
+    "note": null
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "CPTPP 和日越协定的服装原产地规则原文没打开；两道工序的说明来自财务省资料里东盟协定 62.05 的例子。",
+    "en": "The garment rules of CPTPP and the Japan–Vietnam EPA were not opened; the two-process note comes from the ministry's ASEAN example for heading 62.05.",
+    "ja": "CPTPPと日越EPAの原文は未確認。2工程の説明は財務省資料のアセアン協定62.05項の例による。"
+   },
+   {
+    "zh": "RCEP 对少数品目有「税率差」特别规定，本次没核哪些服装受影响，出货前要让日方问税关。",
+    "en": "RCEP has special tariff-differential rules for some items; affected garments were not checked, so the importer should ask Customs.",
+    "ja": "RCEPには一部品目の税率差に関する特則がある。該当衣類は未確認のため、輸入者から税関への照会が必要。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-low-value-import-tax",
+  "market": "jp",
+  "kind": "minimis",
+  "status": "upcoming",
+  "name": {
+   "zh": "日本 1 万日元小包改收消费税",
+   "en": "Japan to tax parcels up to ¥10,000",
+   "ja": "1万円以下の通販に消費税"
+  },
+  "kana": "いちまんえん いかの つうはんに しょうひぜい",
+  "one": {
+   "zh": "2028-04-01 起，海外网店卖日本个人、税前 1 万日元以下的商品也收消费税。",
+   "en": "From 2028-04-01, overseas online sales to Japanese consumers of ¥10,000 or less (pre-tax) bear consumption tax.",
+   "ja": "2028年4月1日から、国外通販の税抜1万円以下の商品にも消費税がかかる。"
+  },
+  "detail": {
+   "zh": "现在一票货课税价格合计 1 万日元以下，关税和消费税免征；但 T 恤、毛衣等针织成衣不在免税范围，关税照收。2026 年税改已通过：2028-04-01 起，海外卖家通过网络卖给日本个人的单件税前 1 万日元以下商品要交消费税（税率 10%），卖家 2027-10-01 起可申请登记。这条管的是跨境电商小包，不管我们按大货出口给日本公司的单，那些本来就由进口商交关税和消费税。",
+   "en": "Today a shipment with total customs value of ¥10,000 or less is exempt from duty and consumption tax, but knitted clothing such as T-shirts and sweaters is excluded and still pays duty. Under the enacted FY2026 reform, from 2028-04-01 items of ¥10,000 or less (pre-tax) sold online by overseas sellers to Japanese consumers bear consumption tax (10%). Sellers can apply to register from 2027-10-01. This covers cross-border e-commerce parcels, not our bulk exports to Japanese companies, where the importer already pays duty and tax.",
+   "ja": "現在は課税価格の合計が1万円以下なら関税・消費税が免税。ただしTシャツやセーターなどの編物製衣類は対象外で、関税がかかる。令和8年度税制改正により、2028年4月1日から、国外事業者が日本の消費者へ通販で売る税抜1万円以下の商品にも消費税（10%）が課される。登録申請は2027年10月1日から。対象は越境ECの小口で、当社が日本企業へ出す量産貨物は従来どおり輸入者が関税と消費税を納める。"
+  },
+  "rate": "消費税 10%",
+  "dates": [
+   {
+    "d": "2027-10-01",
+    "what": {
+     "zh": "海外卖家开始申请登记",
+     "en": "Seller registration opens",
+     "ja": "販売者の登録申請開始"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2028-04-01",
+    "what": {
+     "zh": "开始征消费税",
+     "en": "Consumption tax starts to apply",
+     "ja": "消費税の課税開始"
+    },
+    "kind": "start"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 0,
+   "why": {
+    "zh": "大货单不受影响；中国低价网店的价差变小，对日本品牌客户略有利。",
+    "en": "Bulk orders are unaffected; low-price Chinese webshops lose some edge, slightly helping our brand buyers.",
+    "ja": "量産受注に影響なし。中国の格安通販との価格差が縮み、客先ブランドにはやや有利。"
+   }
+  },
+  "watch": {
+   "zh": "日本国税厅发布登记手册，或跨境平台通知卖家登记。",
+   "en": "Japan's tax agency issues registration guidance, or platforms tell sellers to register.",
+   "ja": "国税庁が登録手引きを公表、または越境ECが出店者に登録を通知したとき。"
+  },
+  "actions": [
+   {
+    "zh": "只做大货：不用动，跟客户说明这条不管 B2B 进口。",
+    "en": "Bulk only: do nothing; tell buyers this does not cover B2B imports.",
+    "ja": "量産のみなら対応不要。B2B輸入は対象外と客先に伝える。"
+   },
+   {
+    "zh": "如果自己开网店卖日本，2027 年 10 月前定好谁登记、谁交税。",
+    "en": "If you sell online to Japan, decide who registers and pays before October 2027.",
+    "ja": "日本向けに自社通販をするなら、2027年10月までに登録・納税者を決める。"
+   },
+   {
+    "zh": "寄样衣写真实价格；故意低报或拆单是违法的。",
+    "en": "Declare true values on samples; under-declaring or splitting to avoid tax is illegal.",
+    "ja": "サンプルは実際の価格で申告。過少申告や税逃れの分割は違法。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "日本品牌问新税制影响",
+    "en": "Brand asks about the new tax",
+    "ja": "新税制の影響を聞かれる"
+   },
+   "who": "factory",
+   "en": "The 2028 tax change covers online parcels from overseas, so it does not affect your bulk orders with us.",
+   "ja": "2028年の税制改正は海外通販の小口商品が対象ですので、御社の量産のご注文には影響ございません。",
+   "zh": "2028 年的税改管的是海外网购小包，不影响贵司跟我们下的大货单。"
+  },
+  "sources": [
+   {
+    "title": "財務省 令和8年度税制改正の大綱（消費税）",
+    "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2026/08taikou_04.htm",
+    "note": {
+     "zh": "沿用 04 号 app 的出处",
+     "en": "Carried over from app 04",
+     "ja": "04番アプリの出典を引用"
+    }
+   },
+   {
+    "title": "税関 カスタムスアンサー1006 課税価格の合計額が1万円以下の物品の免税適用について",
+    "url": "https://www.customs.go.jp/tetsuzuki/c-answer/imtsukan/1006_jr.htm",
+    "note": {
+     "zh": "沿用 04 号 app 的出处",
+     "en": "Carried over from app 04",
+     "ja": "04番アプリの出典を引用"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "内容沿用 04 号 app（2026-12-22 核对），今天没有重新打开原文。",
+    "en": "Carried over from app 04 (checked 2026-12-22); the originals were not reopened today.",
+    "ja": "04番アプリ（2026年12月22日確認）を引用。本日は原文を再確認していない。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "cn-dual-use-export-to-japan",
+  "market": "cn",
+  "kind": "politics",
+  "status": "active",
+  "name": {
+   "zh": "中国对日两用物项出口管制",
+   "en": "China's dual-use controls on Japan",
+   "ja": "中国の対日両用品目輸出規制"
+  },
+  "kana": "ちゅうごくの たいにち りょうよう ひんもく ゆしゅつきせい",
+  "one": {
+   "zh": "2026-01-06 起禁止两用物项卖给日本军事用户和用途；查到的资料里没有把服装列进去。",
+   "en": "Since 2026-01-06 dual-use items are banned for Japanese military users and uses; no source we found lists garments.",
+   "ja": "2026年1月6日から日本の軍事需要者・用途向け両用品目を禁止。確認した資料に衣類の記載はない。"
+  },
+  "detail": {
+   "zh": "商务部 2026 年第 1 号公告禁止向日本军事用户、军事用途等出口全部两用物项；2 月 24 日和 6 月 29 日又各列两批日本单位，管控名单禁止、关注名单从严审批，四次公告合计 80 家次。11 月 9 日公告延长暂停的是另外几个 2025 年措施，不含这些对日公告，所以仍要当它有效。讲的是半导体、稀土这类，不是「对日货物全禁」。普通衣服不在这个范围；要留意的是阻燃、防弹、碳纤维、军警制服这类特殊面料和用途。",
+   "en": "MOFCOM Notice No. 1 of 2026 bans all dual-use exports to Japanese military users and military end uses. Notices on 24 February and 29 June added Japanese entities: the control list means a ban, the watch list means stricter licensing, 80 entries in total. The 9 November notice extended a pause on other 2025 measures, not on these Japan notices, so treat them as in force. They concern things like chips and rare earths, not all goods for Japan. Ordinary clothing is outside that scope. Take care with special fabrics and uses such as flame-retardant, ballistic, carbon-fibre or military and police uniforms.",
+   "ja": "商務部2026年第1号公告は、日本の軍事需要者・軍事用途等への両用品目の輸出をすべて禁止した。2月24日と6月29日にも日本の団体を掲載し、管理リストは禁止、注視リストは審査を厳格化、延べ80団体。11月9日の公告が停止を延長したのは2025年の別の措置で、対日公告は含まれないため、有効とみて扱う。対象は半導体やレアアースなどで、日本向け全品の禁止ではない。普通の衣類はこの範囲外。難燃・防弾・炭素繊維や軍・警察の制服など特殊な生地と用途には注意する。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-01-06",
+    "what": {
+     "zh": "第 1 号公告：对日军事用户和用途全禁两用物项",
+     "en": "Notice No. 1: dual-use ban for Japanese military users and uses",
+     "ja": "第1号公告：軍事需要者・用途向け両用品目を禁止"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-02-24",
+    "what": {
+     "zh": "第 11、12 号公告：两份名单各 20 家",
+     "en": "Notices 11 and 12: 20 entities on each list",
+     "ja": "第11・12号公告：2種のリストに各20団体"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2026-06-29",
+    "what": {
+     "zh": "第 27、28 号公告：再各加 20 家",
+     "en": "Notices 27 and 28: 20 more on each list",
+     "ja": "第27・28号公告：さらに各20団体"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2027-01-10",
+    "what": {
+     "zh": "另外几项 2025 年管制的暂停期到期（不是对日公告）",
+     "en": "Pause on other 2025 controls ends (not the Japan notices)",
+     "ja": "2025年の別措置の停止期限（対日公告ではない）"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 0,
+   "why": {
+    "zh": "普通成衣没被管到；风险在特殊功能面料，以及客户怕出事而分散下单。",
+    "en": "Ordinary garments are not covered; risk lies in special technical fabrics and nervous buyers spreading orders.",
+    "ja": "普通の衣類は対象外。リスクは特殊機能生地と、不安を感じた客先の分散発注。"
+   }
+  },
+  "watch": {
+   "zh": "商务部新公告里出现纺织纤维、功能面料，或你的日本客户进了名单。",
+   "en": "A new MOFCOM notice names textile fibres or technical fabrics, or lists your Japanese buyer.",
+   "ja": "商務部の新公告に繊維や機能性生地、または自社の客先名が載ったとき。"
+  },
+  "actions": [
+   {
+    "zh": "把日本客户名和最终品牌，对照商务部两份名单查一遍。",
+    "en": "Check buyer and end-brand names against MOFCOM's two lists.",
+    "ja": "客先名と最終ブランド名を商務部の2リストと照合する。"
+   },
+   {
+    "zh": "特殊功能面料出货前，让报关行查两用物项目录。",
+    "en": "For technical fabrics, have your broker check the dual-use catalogue before shipping.",
+    "ja": "機能性生地は出荷前に通関業者へ両用品目の確認を依頼する。"
+   },
+   {
+    "zh": "接制服、防护服单，先要客户书面写明用途和使用单位。",
+    "en": "For uniforms or protective wear, get end use and end user in writing first.",
+    "ja": "制服・防護服の受注前に、用途と使用者を書面でもらう。"
+   }
+  ],
+  "docs": {
+   "zh": "一般服装没有；特殊面料或防护服可能要最终用户和用途说明",
+   "en": "None for ordinary garments; technical fabrics or protective wear may need an end-user and end-use statement",
+   "ja": "普通の衣類は不要。特殊生地や防護服は最終需要者・用途の説明書が必要になる場合あり"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户担心中国停止出货",
+    "en": "Buyer fears China may block shipments",
+    "ja": "中国の輸出停止を心配される"
+   },
+   "who": "factory",
+   "en": "The export controls cover dual-use items. We have found nothing listing ordinary garments, and we will tell you if that changes.",
+   "ja": "輸出規制の対象は両用品目で、通常の衣類の記載は確認しておりません。変更があればすぐにご連絡いたします。",
+   "zh": "出口管制管的是两用物项，我们没有查到把普通服装列进去的规定；有变化会马上告诉您。"
+  },
+  "sources": [
+   {
+    "title": "中国の対日輸出規制は何が対象か―レアアース・企業リストと規制停止の読み方（AI作成）",
+    "url": "https://yamanaka-bengoshi.jp/2026/11/24/china-japan-export-controls-guide/",
+    "note": {
+     "zh": "律师博客，注明 AI 辅助写成，已读正文；2026-12-26 更新",
+     "en": "Lawyer's blog marked as AI-written; text read; updated 2026-12-26",
+     "ja": "弁護士ブログ（AI作成と明記）。本文確認、2026年12月26日更新"
+    }
+   },
+   {
+    "title": "Ⓒ Nishimura & Asahi 2026 - 1 - NEWSLETTER 中国政府による日本向けの両用品目の輸出禁止措置について",
+    "url": "https://www.nishimura.com/sites/default/files/newsletters/file/china_competition_law_international_trade_260120_ja.pdf",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "中国商務部による対日輸出規制のさらなる強化（2026年11号、12号公告） - Lexology",
+    "url": "https://www.lexology.com/library/detail.aspx?g=85526cb5-48d6-4a06-ade8-fd48575ed4d4",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "商务部公告原文和两用物项目录没有逐条打开；「服装不在内」是根据律所解读和检索未见得出，不是官方明文。",
+    "en": "MOFCOM notices and the dual-use catalogue were not read line by line; 'garments not covered' rests on law-firm summaries and finding no mention, not an official statement.",
+    "ja": "商務部公告の原文と品目表は逐条確認していない。「衣類は対象外」は法律事務所の解説と検索で記載がないことに基づき、公式の明文ではない。"
+   },
+   {
+    "zh": "阻燃、碳纤维等具体面料是否在目录里没有核实。",
+    "en": "Whether specific flame-retardant or carbon-fibre fabrics are listed was not checked.",
+    "ja": "難燃・炭素繊維など個別の生地が品目表に載るかは未確認。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "cn-jp-political-tension",
+  "market": "cn",
+  "kind": "politics",
+  "status": "active",
+  "name": {
+   "zh": "中日摩擦：旅行提醒与水产",
+   "en": "China–Japan tension: travel, seafood",
+   "ja": "日中摩擦：渡航自粛と水産物"
+  },
+  "kana": "にっちゅう まさつ とこうじしゅくと すいさんぶつ",
+  "one": {
+   "zh": "2025-11 起中国提醒公民避免赴日并停日本水产；没查到针对服装的关税或禁令。",
+   "en": "Since 2025-11 China has advised against travel to Japan and halted its seafood; we found no garment tariff or ban.",
+   "ja": "2025年11月から中国は渡航自粛を要請し水産物輸入を停止。衣類への関税や禁止は確認できず。"
+  },
+  "detail": {
+   "zh": "2025 年 11 月起中日关系转冷：中国提醒公民避免前往日本，并以检测问题为由事实上停止进口日本水产品；2026 年 1 月又加强对日两用物项出口管制。这几条分别管人员往来、日本货进中国、军民两用货，都不是中国衣服出口日本。日本税率表（2026-12-03 版）里中国服装仍照常适用 RCEP 税率，没有看到对华附加税栏。实际影响在间接面：打样会改成线上、日本客户来厂次数变少、客户内部会问「中国停了怎么办」。",
+   "en": "Relations cooled from November 2025. China advised citizens to avoid travel to Japan and in effect stopped Japanese seafood imports, citing testing issues; in January 2026 it tightened dual-use exports to Japan. These measures concern travel, Japanese goods entering China, and dual-use items, not Chinese garments going to Japan. In Japan's 2026-12-03 schedule, Chinese garments still get RCEP rates and we saw no extra column of duty on China. The effects are indirect: sample meetings move online, buyers visit less, and their managers ask what happens if China stops.",
+   "ja": "2025年11月から日中関係が冷え込み、中国は日本への渡航自粛を呼びかけ、検査の不備を理由に日本産水産物の輸入を事実上停止した。2026年1月には対日両用品目の輸出管理も強化。いずれも人の往来、日本から中国への輸入、両用品目が対象で、中国製衣類の対日輸出ではない。日本の税率表（2026年12月3日版）でも中国製衣類は引き続きRCEP税率が使え、対中の追加税率欄は見当たらない。影響は間接的で、商談のオンライン化、来訪の減少、「中国が止まったら」という社内の懸念が生じる。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2025-11",
+    "what": {
+     "zh": "中国发赴日出行提醒，停日本水产进口",
+     "en": "China issues travel advice and halts Japanese seafood",
+     "ja": "中国が渡航自粛を要請、水産物の輸入を停止"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-01-06",
+    "what": {
+     "zh": "加强对日两用物项出口管制",
+     "en": "Dual-use export controls on Japan tightened",
+     "ja": "対日両用品目の輸出管理を強化"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 2,
+   "export": 0,
+   "why": {
+    "zh": "关税和通关没变，但客户会要求备用产地、压缩单一工厂的下单比例。",
+    "en": "Duty and clearance are unchanged, but buyers want backup sources and lower single-factory share.",
+    "ja": "関税と通関は不変。ただし客先は代替産地を求め、1工場への発注比率を下げる。"
+   }
+  },
+  "watch": {
+   "zh": "日本或中国公布对普通消费品加税、停止通关，或日本客户突然要求暂停下单。",
+   "en": "Either side announces duties or customs stops on consumer goods, or a buyer suddenly pauses orders.",
+   "ja": "どちらかが消費財の追加関税や通関停止を公表、または客先が急に発注を止めるとき。"
+  },
+  "actions": [
+   {
+    "zh": "写一页「不断供方案」：备用面料、备用缝制厂、提前备货天数。",
+    "en": "Write a one-page continuity plan: backup fabric, backup sewing plant, days of buffer stock.",
+    "ja": "代替生地・代替縫製工場・備蓄日数をまとめた供給継続計画を1枚作る。"
+   },
+   {
+    "zh": "合同加一条：政策原因延误时，谁出仓租、怎么改交期。",
+    "en": "Add a contract clause on storage cost and new dates if policy causes delay.",
+    "ja": "政策による遅延時の保管料負担と納期変更を契約に入れる。"
+   },
+   {
+    "zh": "固定每周一次视频看样，样衣用快递寄，不等见面。",
+    "en": "Hold a weekly video sample review and courier samples instead of waiting to meet.",
+    "ja": "毎週ビデオで見本を確認し、サンプルは宅配便で送る。"
+   },
+   {
+    "zh": "要去日本出差，先看中国外交部最新提醒再订票。",
+    "en": "Before a Japan trip, check the Chinese Foreign Ministry's latest advice, then book.",
+    "ja": "日本出張は中国外交部の最新の注意喚起を見てから予約する。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户问中日关系会不会影响交货",
+    "en": "Buyer asks if politics will affect delivery",
+    "ja": "日中関係による納期への影響を聞かれる"
+   },
+   "who": "buyer",
+   "en": "Our management is worried about China–Japan relations. Could you share your backup plan for on-time delivery?",
+   "ja": "日中関係について社内で心配の声が出ております。納期を守るための代替案をお聞かせいただけますでしょうか。",
+   "zh": "公司内部担心中日关系，能不能给我们看一下保证交期的备用方案？"
+  },
+  "sources": [
+   {
+    "title": "日中関係の現状と悪化の経緯、今後の日本企業への影響をわかりやすく解説",
+    "url": "https://www.digima-japan.com/knowhow/china/18906.php",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "日本産水産物の輸入、中国が事実上の再停止 高市首相答弁に反発か - 日本経済新聞",
+    "url": "https://www.nikkei.com/article/DGXZQOUA195E00Z11C25A1000000/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "税関 実行関税率表（2026年12月3日版）第61類",
+    "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm",
+    "note": null
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "旅行提醒和水产停止在 2026-12-28 是否还原样有效，没有查到当天的官方确认，最新依据是约 11 月下旬的报道摘要。",
+    "en": "No official confirmation was found that the travel advice and seafood halt stand unchanged on 2026-12-28; the latest basis is a summary from about late November.",
+    "ja": "渡航自粛と水産物停止が2026年12月28日時点で同じ内容か公式には未確認。最新の根拠は11月下旬頃の記事の要約。"
+   },
+   {
+    "zh": "「没有针对服装的措施」是多次检索未见，不等于官方声明没有。",
+    "en": "'No garment measure' means none found in our searches, not an official statement.",
+    "ja": "「衣類への措置なし」は検索で見つからなかったという意味で、公式見解ではない。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-human-rights-due-diligence",
+  "market": "jp",
+  "kind": "forced",
+  "status": "active",
+  "name": {
+   "zh": "日本人权尽调与中国+1",
+   "en": "Japan rights checks and China+1",
+   "ja": "人権DDとチャイナプラスワン"
+  },
+  "kana": "じんけん でぃーでぃーと ちゃいな ぷらす わん",
+  "one": {
+   "zh": "没查到日本强制人权尽调或强迫劳动进口禁令；要求多来自品牌自己和欧美规则。",
+   "en": "We found no mandatory due diligence law or forced-labour import ban in Japan; demands come from brands and US/EU rules.",
+   "ja": "日本で人権DDの義務化や強制労働品の輸入禁止は確認できず。要求は主にブランド自身と欧米の規則から。"
+  },
+  "detail": {
+   "zh": "日本政府的人权尽调指南是自愿性的，不是法律；本次检索也没查到日本已立法强制，或禁止进口强迫劳动产品。压力从外面传进来：欧盟强迫劳动产品禁令 2027 年 12 月开始适用，英国 2026-11-04 表示要立法强制大企业尽调，有欧美业务的日本品牌就把同一套问卷发给所有工厂。对我们就是：棉花产地、工时工资、外包车间都要能拿出记录。再加上关税差，客户会把一部分单移到第二个国家，也就是「中国+1」。",
+   "en": "Japan's government guidance on human rights due diligence is voluntary, not law, and our searches found no Japanese statute making it mandatory or banning forced-labour imports. Pressure comes from outside: the EU forced-labour product ban applies from December 2027, and on 2026-11-04 the UK said it would legislate mandatory checks for large firms. Japanese brands with Western business send the same questionnaire to every factory. For us that means records on cotton origin, hours and wages, and subcontractors. Together with the duty gap, this pushes some orders to a second country: 'China plus one'.",
+   "ja": "日本政府の人権DD指針は任意で法律ではない。今回の検索でも、義務化や強制労働製品の輸入禁止を定めた法律は見つからなかった。圧力は外から来る。EUの強制労働製品の禁止は2027年12月に適用開始、英国は2026年11月4日に大企業への義務化の立法方針を示した。欧米で事業をする日本ブランドは同じ調査票を全工場に送る。当社では綿の産地、労働時間と賃金、外注先の記録が必要になる。関税差も加わり、客先は一部を第二の国へ移す。これが「チャイナプラスワン」である。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-11-04",
+    "what": {
+     "zh": "英国表示要立法强制大企业人权尽调",
+     "en": "UK says it will legislate mandatory due diligence for large firms",
+     "ja": "英国が大企業への人権DD義務化の立法方針を表明"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-12",
+    "what": {
+     "zh": "欧盟强迫劳动产品禁令开始适用",
+     "en": "EU forced-labour product ban applies",
+     "ja": "EUの強制労働製品禁止が適用開始"
+    },
+    "kind": "start"
+   }
+  ],
+  "impact": {
+   "japan": 2,
+   "export": 3,
+   "why": {
+    "zh": "日本不会因此扣货，但答不出问卷会丢大品牌单；欧美单则直接要证据。",
+    "en": "Japan will not seize goods for this, but failing a questionnaire loses big brands; Western orders need proof.",
+    "ja": "日本で貨物は止まらないが、調査票に答えられないと大手を失う。欧米向けは証拠が必須。"
+   }
+  },
+  "watch": {
+   "zh": "日本经产省宣布立法强制尽调，或客户合同里新加人权条款。",
+   "en": "METI announces mandatory due diligence, or buyers add human rights clauses to contracts.",
+   "ja": "経産省が義務化を発表、または契約書に人権条項が加わったとき。"
+  },
+  "actions": [
+   {
+    "zh": "建一个文件夹：工资表、考勤、合同、消防证，按月更新。",
+    "en": "Keep one folder of payroll, attendance, contracts and fire permits, updated monthly.",
+    "ja": "賃金台帳・勤怠・契約書・消防証明を1か所にまとめ、毎月更新する。"
+   },
+   {
+    "zh": "列出全部外包车间，名字和地址告诉客户，不隐瞒。",
+    "en": "List every subcontractor and disclose names and addresses to buyers.",
+    "ja": "外注先をすべて一覧にし、名称と住所を客先に開示する。"
+   },
+   {
+    "zh": "棉料向纱厂要批号和产地单，按订单归档。",
+    "en": "Get lot numbers and origin papers for cotton from the mill and file by order.",
+    "ja": "綿素材は紡績工場から番号と産地書類をもらい、受注ごとに保管する。"
+   },
+   {
+    "zh": "回问卷只写真实情况；改善中的问题写明完成日期。",
+    "en": "Answer questionnaires truthfully; give completion dates for open issues.",
+    "ja": "調査票には事実だけを書き、改善中の点は完了日を示す。"
+   }
+  ],
+  "docs": {
+   "zh": "供应商问卷、行为准则签字页、验厂报告、外包清单、棉花产地资料",
+   "en": "Supplier questionnaire, signed code of conduct, audit report, subcontractor list, cotton origin papers",
+   "ja": "調査票、行動規範の署名、工場監査報告、外注先一覧、綿の産地資料"
+  },
+  "talk": {
+   "scene": {
+    "zh": "日本品牌发来人权问卷",
+    "en": "Brand sends a human rights questionnaire",
+    "ja": "人権調査票の依頼"
+   },
+   "who": "buyer",
+   "en": "Please complete this supplier questionnaire and list all subcontractors by the end of next month.",
+   "ja": "お手数ですが、来月末までに調査票へご記入のうえ、外注先の一覧もご提出いただけますでしょうか。",
+   "zh": "麻烦在下月底前填好这份供应商问卷，并附上全部外包厂名单。"
+  },
+  "sources": [
+   {
+    "title": "日本貿易振興機構（ジェトロ） 調査部 2026年3月 「サプライチェーンと人権」に関する法制化動向 （全世界編 第3版）",
+    "url": "https://www.jetro.go.jp/ext_images/_Reports/01/35a7f36d5712f4be/20250067.pdf",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "英国、人権デューディリジェンスの義務化と強制労働産品の市場排除制度導入へ(英国)",
+    "url": "https://www.jetro.go.jp/biznews/2026/11/024aa48fdc3e472e.html",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "日本政府指南的原文、发布日期和 2026 年有无修订没有打开核实；「自愿性」凭既有知识写。",
+    "en": "The Japanese guidance text, date and any 2026 revision were not opened; 'voluntary' is from prior knowledge.",
+    "ja": "日本政府の指針の原文、公表日、2026年の改訂の有無は未確認。「任意」は既存の知識による。"
+   },
+   {
+    "zh": "「日本没有强制法」是一次检索未见，不是官方确认。",
+    "en": "'No mandatory law in Japan' means none was found in one search, not official confirmation.",
+    "ja": "「日本に義務化の法律なし」は1回の検索で見つからなかったもので、公式確認ではない。"
+   },
+   {
+    "zh": "客户转移订单的比例没有查到统计数字。",
+    "en": "No statistics were found on how much sourcing has moved.",
+    "ja": "発注移転の割合を示す統計は見つからなかった。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "jp-weak-yen-pricing",
+  "market": "jp",
+  "kind": "money",
+  "status": "active",
+  "name": {
+   "zh": "日元走弱，客户压价",
+   "en": "Weak yen squeezes prices",
+   "ja": "円安による値下げ圧力"
+  },
+  "kana": "えんやすによる ねさげ あつりょく",
+  "one": {
+   "zh": "12 月下旬 1 美元约 162 日元，2025 年底是 156.8，客户用日元买美元货贵了约 3%。",
+   "en": "About ¥162 per US dollar in late December versus ¥156.8 at end-2025: dollar-priced goods cost buyers about 3% more.",
+   "ja": "12月下旬は1ドル約162円、2025年末は156円80銭。ドル建ての仕入れは約3%高くなった。"
+  },
+  "detail": {
+   "zh": "据 OANDA，最近一个交易日美元兑日元一度到 162.032，收 161.884；2025 年底是 156.80，一年贵了约 3.2%。举例：FOB 5 美元的衣服，去年底合 784 日元，现在合 809 日元，一件多 25 日元，1 万件多 25 万日元。日本零售价不好涨，客户就回头压我们 FOB，或把款转到零关税国家。RCEP 省下的 3–4 个点关税，差不多正好抵掉这一年的贬值，谈价时要一起算给客户看。",
+   "en": "According to OANDA, the dollar touched ¥162.032 in the latest session and closed at ¥161.884, against ¥156.80 at the end of 2025, about 3.2% more. For example, a USD 5.00 FOB garment cost ¥784 a year ago and ¥809 now: ¥25 more each, or ¥250,000 on 10,000 pieces. Retail prices in Japan are hard to raise, so buyers push down our FOB or move to duty-free countries. The 3–4 points of duty saved with RCEP roughly offset this year's fall, so show both figures together in price talks.",
+   "ja": "OANDAによると、直近の取引で1ドルは一時162円03銭、終値161円88銭。2025年末は156円80銭で、1年で約3.2%の円安。例えばFOB5ドルの服は昨年末784円、現在は809円で1枚25円高く、1万枚なら25万円の増加となる。小売価格は上げにくいため、客先はFOBの値下げを求めるか、無税の国へ移す。RCEPで減る3～4ポイントの関税は、この1年の円安分をほぼ相殺するので、価格交渉では両方を並べて示す。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2025-12-31",
+    "what": {
+     "zh": "年底约 156.80 日元/美元",
+     "en": "Year-end: about ¥156.80 per dollar",
+     "ja": "年末は約156円80銭"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 3,
+   "export": 0,
+   "why": {
+    "zh": "直接影响每次谈价；用日元报价的单，日元再跌就是我们自己亏。",
+    "en": "It hits every negotiation, and on yen-priced orders a further fall is our own loss.",
+    "ja": "毎回の価格交渉に直結。円建て受注では、さらなる円安がそのまま当社の損失になる。"
+   }
+  },
+  "watch": {
+   "zh": "一周内日元变动超过 3%，或客户要求改用日元、人民币报价。",
+   "en": "The yen moves over 3% within a week, or a buyer asks to switch to yen or yuan pricing.",
+   "ja": "1週間で3%超動く、または客先が円建て・人民元建てへの変更を求めるとき。"
+  },
+  "actions": [
+   {
+    "zh": "报价单写明汇率和有效期，例如「7 天有效，超 3% 重议」。",
+    "en": "State the rate and validity on quotes, e.g. 'valid 7 days, renegotiate beyond 3%'.",
+    "ja": "見積書に基準レートと期限を明記。例「7日間有効、3%超で再協議」。"
+   },
+   {
+    "zh": "日元报价的单，签单当天就找银行做远期结汇。",
+    "en": "For yen-priced orders, book a forward with the bank on signing day.",
+    "ja": "円建て受注は、契約当日に銀行で為替予約を取る。"
+   },
+   {
+    "zh": "客户压价时先给换面料、改工艺的方案，再谈降价。",
+    "en": "When pressed, offer fabric or construction changes before cutting price.",
+    "ja": "値下げ要求には、まず生地や仕様の変更案を出してから価格を話す。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户因日元贬值要求降价",
+    "en": "Buyer asks for a cut because of the yen",
+    "ja": "円安を理由に値下げを依頼される"
+   },
+   "who": "buyer",
+   "en": "The yen is weak and our costs have risen about three percent. Could you lower the FOB price?",
+   "ja": "円安で仕入れコストが約3%上がっております。FOB価格を少し下げていただけないでしょうか。",
+   "zh": "日元走弱，我们成本涨了 3% 左右，FOB 价能不能再降一点？"
+  },
+  "sources": [
+   {
+    "title": "ドル円見通し｜一時162円台に乗せるも定着せず、0.08円上昇（2026年12月28日）｜OANDAマーケットニュース",
+    "url": "https://www.oanda.jp/lab-education/market_news/report_usdjpy_20261228/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "来週・再来週の為替予想（米ドル/円）3年連続で米雇用統計の日に高値、年末の下値はどこまで？ ハロンズFX 2026/12/26 - 外為どっとコム Market NEXT",
+    "url": "https://www.gaitame.com/media/entry/2026/12/26/060200",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "只查到美元兑日元；人民币兑日元今天的牌价没查，用日元或人民币报价前看银行当天价。",
+    "en": "Only USD/JPY was found; today's CNY/JPY was not checked, so use the bank's rate before quoting.",
+    "ja": "確認したのはドル円のみ。人民元と円の本日のレートは未確認のため、見積前に銀行の当日値を見ること。"
+   },
+   {
+    "zh": "5 美元、1 万件的例子是我们自己算的；汇率每天变。",
+    "en": "The USD 5.00 and 10,000-piece example is our own arithmetic; rates change daily.",
+    "ja": "5ドル・1万枚の例は当方の計算。レートは毎日変わる。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "cn-garment-export-vat-refund",
+  "market": "cn",
+  "kind": "money",
+  "status": "active",
+  "name": {
+   "zh": "服装出口退税率 13%",
+   "en": "13% export VAT refund on garments",
+   "ja": "衣類の輸出増値税還付13%"
+  },
+  "kana": "いるいの ゆしゅつ ぞうちぜい かんぷ じゅうさん ぱーせんと",
+  "one": {
+   "zh": "服装多为 13%；2026 年 10 月的调整只动新能源汽车和电子烟等，没点到服装。",
+   "en": "Garments are mostly 13%; the October 2026 change covers EVs and e-cigarettes, not garments.",
+   "ja": "衣類は主に13%。2026年10月の調整は新エネ車と電子たばこ等が対象で、衣類は含まれない。"
+  },
+  "detail": {
+   "zh": "2019 年第 39 号公告把原 16% 的退税率降到 13%，服装多落在这一档，征 13% 退 13%。2026-10-12 财政部、税务总局第 29 号公告：2027-04-01 起新能源汽车退税率从 13% 降到 9%，电子烟设备等取消退税，正文没有服装。网上「服装退税下调 2–4 个点」等说法互相矛盾，也没找到对应公告，别拿来报价。准数以税务总局退税率文库按 10 位编码查到的为准，按报关单出口日期适用。",
+   "en": "Announcement No. 39 of 2019 cut the old 16% refund rate to 13%, and most garments sit there: taxed 13%, refunded 13%. Announcement No. 29 of 2026-10-12 lowers EVs from 13% to 9% from 2027-04-01 and ends refunds for e-cigarette devices; its text does not mention garments. Websites claim garment refunds fell 2–4 points or that premium fabrics rose from 11% to 13%. These contradict each other and no matching notice was found, so do not quote on them. The tax administration's refund-rate database, by 10-digit code and export date, is the final word.",
+   "ja": "2019年第39号公告で旧16%の還付率は13%に下がり、衣類の多くは課税13%・還付13%となる。2026年10月12日の第29号公告は、2027年4月1日から新エネ車を13%から9%に下げ、電子たばこ機器等の還付を廃止するもので、本文に衣類はない。ネット上には「衣類は2～4ポイント下げ」「高付加価値生地は11%から13%へ」との説があるが、互いに矛盾し、該当する公告も見つからない。見積に使わないこと。最終確認は税務総局の還付率データベースで、10桁番号と輸出日により行う。"
+  },
+  "rate": "13%",
+  "dates": [
+   {
+    "d": "2019-04-01",
+    "what": {
+     "zh": "原 16% 退税率降为 13%",
+     "en": "Old 16% refund rate cut to 13%",
+     "ja": "旧16%の還付率を13%に引下げ"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-10-12",
+    "what": {
+     "zh": "第 29 号公告：调整车和电子烟，无服装",
+     "en": "Announcement 29: EVs and e-cigarettes, no garments",
+     "ja": "第29号公告：車と電子たばこのみ、衣類なし"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-04-01",
+    "what": {
+     "zh": "第 29 号公告生效（不涉及服装）",
+     "en": "Announcement 29 takes effect (not garments)",
+     "ja": "第29号公告の施行（衣類は対象外）"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 3,
+   "export": 3,
+   "why": {
+    "zh": "退税直接在 FOB 价里；一旦降 2 个点，利润薄的单就没钱赚。",
+    "en": "The refund is built into FOB; a 2-point cut would wipe out thin-margin orders.",
+    "ja": "還付はFOB価格に織り込み済み。2ポイント下がれば薄利の受注は利益が消える。"
+   }
+  },
+  "watch": {
+   "zh": "财政部、税务总局再发「调整部分产品出口退税」公告，附件里出现 61、62 章。",
+   "en": "A new Finance Ministry and tax administration notice whose annex lists Chapters 61 or 62.",
+   "ja": "財政部・税務総局の新たな還付調整公告の別表に61・62類が載ったとき。"
+  },
+  "actions": [
+   {
+    "zh": "让会计按 10 位编码查一次退税率文库，截图存档。",
+    "en": "Have accounting look up each 10-digit code in the refund database and save a screenshot.",
+    "ja": "経理に10桁番号で還付率を調べさせ、画面を保存する。"
+   },
+   {
+    "zh": "长期报价加一条：退税率变动，价格重新谈。",
+    "en": "Add a clause to long-term quotes: price reopens if the refund rate changes.",
+    "ja": "長期見積に「還付率変更時は価格を再協議」と入れる。"
+   },
+   {
+    "zh": "算一张表：退税 13%、11%、9% 时每款还剩多少利润。",
+    "en": "Model each style's margin at 13%, 11% and 9% refund.",
+    "ja": "還付率13%・11%・9%の場合の型別利益を表にする。"
+   },
+   {
+    "zh": "次年 4 月 30 日前收齐外汇，过期已退的税要缴回。",
+    "en": "Collect payment by 30 April of the next year, or refunded tax must be repaid.",
+    "ja": "翌年4月30日までに代金を回収する。遅れると還付済みの税を返納する。"
+   }
+  ],
+  "docs": {
+   "zh": "报关单、出口发票、进项增值税发票、收汇水单（自己退税用，客户不要）",
+   "en": "Export declaration, export invoice, input VAT invoices, bank receipts (for our own refund, not the buyer)",
+   "ja": "輸出申告書、輸出インボイス、仕入の増値税発票、入金記録（自社の還付用。客先には不要）"
+  },
+  "talk": {
+   "scene": {
+    "zh": "解释为什么不能再降价",
+    "en": "Explaining why price cannot drop",
+    "ja": "これ以上下げられない理由の説明"
+   },
+   "who": "factory",
+   "en": "Our FOB price already includes the 13% VAT refund, so there is no hidden margin left to cut.",
+   "ja": "弊社のFOB価格には13%の輸出還付をすでに織り込んでおりますので、これ以上のお値引きは難しい状況でございます。",
+   "zh": "我们的 FOB 价已经把 13% 出口退税算进去了，没有藏着的利润可以再降。"
+  },
+  "sources": [
+   {
+    "title": "两部门：调整部分产品出口退税政策_公告_消费税_财政部",
+    "url": "https://www.sohu.com/a/1086786128_267106",
+    "note": {
+     "zh": "新华社稿搜狐转载，已读公告全文",
+     "en": "Xinhua text on Sohu; full notice read",
+     "ja": "新華社記事の転載。公告全文を確認"
+    }
+   },
+   {
+    "title": "财政部 税务总局 海关总署关于深化增值税改革有关政策的公告（2019年第39号，16%→13%）",
+    "url": "https://fgk.chinatax.gov.cn/zcfgk/c102416/c5202330/content.html",
+    "note": {
+     "zh": "沿用 04 号 app 的出处",
+     "en": "Carried over from app 04",
+     "ja": "04番アプリの出典を引用"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "服装现行 13% 没有在国家税务总局退税率文库里逐个编码核对，是按 2019 年第 39 号公告推断的。",
+    "en": "The current 13% for garments was not checked by code in the official database; it is inferred from Announcement 39 of 2019.",
+    "ja": "衣類の現行13%は公式データベースで番号別に照合しておらず、2019年第39号公告からの推定である。"
+   },
+   {
+    "zh": "2026 年除第 29 号外还有没有别的退税率调整，没有逐份排查。",
+    "en": "Other 2026 refund-rate notices besides No. 29 were not exhaustively checked.",
+    "ja": "第29号以外の2026年の還付率公告は網羅的に確認していない。"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "cn-trade-law-and-traceability",
+  "market": "cn",
+  "kind": "politics",
+  "status": "active",
+  "name": {
+   "zh": "中国反制法规与溯源问卷",
+   "en": "China's counter-rules vs tracing",
+   "ja": "中国の対抗法規と原産地調査"
+  },
+  "kana": "ちゅうごくの たいこう ほうきと げんさんち ちょうさ",
+  "one": {
+   "zh": "2026 年新外贸法等接连施行；帮外国按「强迫劳动」制裁中国企业的机构已被反制。",
+   "en": "New trade and countermeasure rules took effect in 2026; firms helping forced-labour sanctions on Chinese companies were hit.",
+   "ja": "2026年に新対外貿易法などが相次ぎ施行。強制労働を理由とする対中制裁に協力した機関は対抗措置の対象に。"
+  },
+  "detail": {
+   "zh": "新《对外贸易法》2026-03-01 施行，补强了反制措施；国务院第 834 号令管产业链供应链安全，第 835 号令 4 月 7 日施行，可把帮外国「不当域外管辖」的组织列入恶意实体清单。8 月 5 日商务部把 6 家美国实体列入反制清单，理由是协助美方以「强迫劳动」制裁涉疆企业，其中有应用 DNA 科学公司。做生意提供真实的面料产地、批号没有查到被禁；风险在两处：用了被反制的检测机构，或签字承诺「排除某地区供应商」。",
+   "en": "The revised Foreign Trade Law took effect on 2026-03-01 with stronger countermeasures. State Council Order 834 covers supply-chain security, and Order 835, in force 7 April, can list organisations that assist 'improper extraterritorial jurisdiction'. On 5 August MOFCOM put six US entities, including Applied DNA Sciences, on its countermeasure list for helping US forced-labour sanctions on Xinjiang-related firms. We found no ban on giving buyers true fabric origin and lot data. The risks are using a listed testing body, or signing a pledge to exclude suppliers from a certain region.",
+   "ja": "改正「対外貿易法」は2026年3月1日に施行され、対抗措置が強化された。国務院令第834号は供給網の安全を定め、4月7日施行の第835号は外国の「不当な域外管轄」に協力した組織をリストに載せられる。8月5日、商務部は米国の6団体を対抗リストに掲載した。強制労働を理由とする新疆関連企業への制裁に協力したとされ、Applied DNA Sciencesを含む。生地の産地や番号を事実どおり示すことを禁じる規定は確認していない。注意点は、掲載された検査機関の利用と「特定地域の仕入先を排除する」という誓約への署名である。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-03-01",
+    "what": {
+     "zh": "新修订《对外贸易法》施行",
+     "en": "Revised Foreign Trade Law in force",
+     "ja": "改正対外貿易法の施行"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-03-31",
+    "what": {
+     "zh": "第 834 号令（供应链安全）施行",
+     "en": "Order 834 on supply-chain security in force",
+     "ja": "第834号令（供給網の安全）の施行"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-04-07",
+    "what": {
+     "zh": "第 835 号令（反不当域外管辖）施行",
+     "en": "Order 835 against improper extraterritorial jurisdiction in force",
+     "ja": "第835号令（不当な域外管轄への対抗）の施行"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-08-05",
+    "what": {
+     "zh": "6 家美国实体列入反制清单",
+     "en": "Six US entities put on the countermeasure list",
+     "ja": "米国の6団体を対抗リストに掲載"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 3,
+   "why": {
+    "zh": "日本单多是普通产地资料；美国单要检测和承诺书，两边法律可能打架。",
+    "en": "Japan orders mostly need plain origin data; US orders need tests and pledges that may conflict with Chinese law.",
+    "ja": "日本向けは通常の産地資料が中心。米国向けは検査や誓約が必要で、両国の法律が衝突し得る。"
+   }
+  },
+  "watch": {
+   "zh": "商务部公布新的反制清单，或客户合同出现「不得使用某地区原料」条款。",
+   "en": "MOFCOM publishes a new list, or a contract bans materials from a named region.",
+   "ja": "商務部が新リストを公表、または契約に特定地域の原料を禁じる条項が出たとき。"
+  },
+  "actions": [
+   {
+    "zh": "只提供本订单的真实资料：面料产地、批号、发票。",
+    "en": "Provide true data for the order only: fabric origin, lot number, invoices.",
+    "ja": "その受注に関する事実（生地産地・番号・請求書）だけを提供する。"
+   },
+   {
+    "zh": "客户指定检测机构时，先查它在不在商务部反制清单。",
+    "en": "Before using a buyer's lab, check whether MOFCOM has listed it.",
+    "ja": "客先指定の検査機関は、商務部の対抗リストに載っていないか先に調べる。"
+   },
+   {
+    "zh": "看到「排除某地区」承诺书，先给律师看，不要直接签。",
+    "en": "If a pledge excludes a region, show it to a lawyer before signing.",
+    "ja": "「特定地域を除外」する誓約書は、署名前に弁護士へ見せる。"
+   },
+   {
+    "zh": "不改产地资料去迎合客户：造假两边都违法。",
+    "en": "Never alter origin papers to please a buyer; forgery is illegal on both sides.",
+    "ja": "客先に合わせて産地資料を改ざんしない。偽造は双方の国で違法となる。"
+   }
+  ],
+  "docs": {
+   "zh": "面料和纱线发票、批号、产地说明；承诺书类先过律师",
+   "en": "Fabric and yarn invoices, lot numbers, origin statement; pledges go to a lawyer first",
+   "ja": "生地・糸の請求書、番号、産地説明書。誓約書は先に弁護士が確認"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要签排除性承诺书",
+    "en": "Buyer asks for an exclusion pledge",
+    "ja": "除外誓約書への署名を求められる"
+   },
+   "who": "factory",
+   "en": "We can share true origin records for this order, but our lawyer must review the pledge before we sign.",
+   "ja": "本件の産地記録は事実どおりご提出いたします。誓約書につきましては、署名前に弁護士の確認が必要でございます。",
+   "zh": "这单的真实产地记录可以提供，但承诺书要先给律师看过才能签。"
+  },
+  "sources": [
+   {
+    "title": "中国出口管制与反制裁体系：2026年6–8月法律动态与执法实践 - 专业文章 - 上海市锦天城律师事务所",
+    "url": "https://www.allbrightlaw.com/CN/10475/af025ada8617f177.aspx",
+    "note": null
+   },
+   {
+    "title": "新修订的对外贸易法自2026年3月1日起施行__中国政府网",
+    "url": "https://www.gov.cn/yaowen/liebiao/202512/content_7052903.htm",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "第 834、835 号令和反制清单的原文没打开，内容来自一家律所文章；对供应链信息收集有没有具体限制没核到。",
+    "en": "Orders 834 and 835 and the countermeasure list were not opened; content comes from one law-firm article, and any limits on collecting supply-chain information were not checked.",
+    "ja": "第834・835号令と対抗リストの原文は未確認で、1つの法律事務所の記事による。供給網情報の収集に関する具体的な制限も確認していない。"
+   },
+   {
+    "zh": "不可靠实体清单里有没有服装品牌，本次没查。",
+    "en": "Whether apparel brands are on the Unreliable Entity List was not checked.",
+    "ja": "信頼できないエンティティ・リストに衣料ブランドがあるかは今回確認していない。"
+   }
+  ],
+  "checked": "2026-12-28"
+ }
+]

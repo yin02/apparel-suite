@@ -1,0 +1,501 @@
+{
+ "checked": "2026-12-28",
+ "origins": [
+  {
+   "id": "cn",
+   "iso": "CN",
+   "name": {
+    "zh": "中国",
+    "en": "China",
+    "ja": "中国"
+   },
+   "fob": 100,
+   "lead": 0,
+   "note": {
+    "zh": "面料辅料齐、小批量多款、打样快；美国单要叠加两层 301。",
+    "en": "Full fabric and trim supply, small lots, fast sampling; US orders carry two stacked Section 301 duties.",
+    "ja": "生地・副資材がそろい、小ロット多品番とサンプルの速さが強み。米国向けは301条関税が二重にかかる。"
+   }
+  },
+  {
+   "id": "vn",
+   "iso": "VN",
+   "name": {
+    "zh": "越南",
+    "en": "Vietnam",
+    "ja": "ベトナム"
+   },
+   "fob": 98,
+   "lead": 10,
+   "note": {
+    "zh": "品质接近中国、日系厂多；面料多靠中国进口，去欧洲要小心面料产地。",
+    "en": "Quality close to China, many Japanese-run plants; relies on Chinese fabric, so watch fabric origin for the EU.",
+    "ja": "品質は中国に近く日系工場も多い。生地は中国依存なので、EU向けは生地の原産地に注意。"
+   }
+  },
+  {
+   "id": "bd",
+   "iso": "BD",
+   "name": {
+    "zh": "孟加拉",
+    "en": "Bangladesh",
+    "ja": "バングラデシュ"
+   },
+   "fob": 82,
+   "lead": 30,
+   "note": {
+    "zh": "大批量基础款最便宜；起订量大、交期长，毕业后的税率要盯。",
+    "en": "Cheapest for big basic runs; high MOQ, long lead time, and duty status after LDC graduation needs watching.",
+    "ja": "大ロットの定番品は最安。最低ロットが大きく納期も長い。LDC卒業後の税率に注意。"
+   }
+  },
+  {
+   "id": "kh",
+   "iso": "KH",
+   "name": {
+    "zh": "柬埔寨",
+    "en": "Cambodia",
+    "ja": "カンボジア"
+   },
+   "fob": 88,
+   "lead": 20,
+   "note": {
+    "zh": "针织基础款多；欧盟对部分品类已取消零关税（棉 T 恤就是 12%）。",
+    "en": "Strong in knit basics; the EU has withdrawn duty-free status for some items (cotton T-shirts pay 12%).",
+    "ja": "ニットの定番品が多い。EUは一部品目の無税を停止済み（綿Tシャツは12%）。"
+   }
+  },
+  {
+   "id": "id",
+   "iso": "ID",
+   "name": {
+    "zh": "印尼",
+    "en": "Indonesia",
+    "ja": "インドネシア"
+   },
+   "fob": 96,
+   "lead": 20,
+   "note": {
+    "zh": "化纤和运动类强；欧洲有普惠但不是零。",
+    "en": "Strong in synthetics and activewear; EU preference exists but is not zero.",
+    "ja": "化繊とスポーツ系に強い。EUは特恵ありだが無税ではない。"
+   }
+  },
+  {
+   "id": "in",
+   "iso": "IN",
+   "name": {
+    "zh": "印度",
+    "en": "India",
+    "ja": "インド"
+   },
+   "fob": 92,
+   "lead": 25,
+   "note": {
+    "zh": "棉和印花、刺绣强；英国 2026-07 起零关税。",
+    "en": "Strong in cotton, prints and embroidery; duty-free into the UK since July 2026.",
+    "ja": "綿・プリント・刺しゅうに強い。英国向けは2026年7月から無税。"
+   }
+  },
+  {
+   "id": "mm",
+   "iso": "MM",
+   "name": {
+    "zh": "缅甸",
+    "en": "Myanmar",
+    "ja": "ミャンマー"
+   },
+   "fob": 84,
+   "lead": 25,
+   "note": {
+    "zh": "工费低，做过很多日本梭织单；政治、停电、汇款风险高，欧美客户多数不接受。",
+    "en": "Low labour cost and a history of Japanese woven orders; political, power and payment risk is high and many Western buyers refuse it.",
+    "ja": "工賃が安く、日本向け布帛の実績が多い。政情・停電・送金のリスクが高く、欧米の顧客の多くは避ける。"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "tee",
+   "name": {
+    "zh": "棉针织 T 恤（素色）",
+    "en": "Cotton knit T-shirt (plain)",
+    "ja": "綿ニットTシャツ（無地）"
+   },
+   "hs": {
+    "jp": "6109.10-020",
+    "us": "6109.10.00",
+    "eu": "6109.10.00.10",
+    "uk": "6109.10.00.10"
+   },
+   "fob": 3.2,
+   "freight": 0.2
+  },
+  {
+   "id": "sweater",
+   "name": {
+    "zh": "化纤针织套衫（涤纶）",
+    "en": "Man-made fibre knit pullover (polyester)",
+    "ja": "化繊ニットプルオーバー（ポリエステル）"
+   },
+   "hs": {
+    "jp": "6110.30-099",
+    "us": "6110.30.30",
+    "eu": "6110.30.91.00",
+    "uk": "6110.30.91.00"
+   },
+   "fob": 7.5,
+   "freight": 0.4
+  },
+  {
+   "id": "pants",
+   "name": {
+    "zh": "女式棉梭织长裤",
+    "en": "Women's cotton woven trousers",
+    "ja": "婦人用綿布帛パンツ"
+   },
+   "hs": {
+    "jp": "6204.62-200",
+    "us": "6204.62.80",
+    "eu": "6204.62.31.90",
+    "uk": "6204.62.31.90"
+   },
+   "fob": 8.5,
+   "freight": 0.45
+  }
+ ],
+ "mfn": {
+  "jp": {
+   "tee": 7.4,
+   "sweater": 10.9,
+   "pants": 9.1
+  },
+  "us": {
+   "tee": 16.5,
+   "sweater": 32,
+   "pants": 16.6
+  },
+  "eu": {
+   "tee": 12,
+   "sweater": 12,
+   "pants": 12
+  },
+  "uk": {
+   "tee": 12,
+   "sweater": 12,
+   "pants": 12
+  }
+ },
+ "pref": {
+  "jp": {
+   "cn": {
+    "scheme": {
+     "zh": "RCEP（中国）",
+     "en": "RCEP (China)",
+     "ja": "RCEP（中国）"
+    },
+    "rate": {
+     "tee": 4.6,
+     "sweater": 6.8,
+     "pants": 5.7
+    },
+    "fabric": "ok"
+   },
+   "vn": {
+    "scheme": {
+     "zh": "RCEP（东盟栏）/ CPTPP / 日越 EPA",
+     "en": "RCEP (ASEAN) / CPTPP / Japan–Vietnam EPA",
+     "ja": "RCEP（アセアン）・CPTPP・日越EPA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "kh": {
+    "scheme": {
+     "zh": "RCEP（东盟栏）/ 特别特惠",
+     "en": "RCEP (ASEAN) / LDC preference",
+     "ja": "RCEP（アセアン）・特別特恵"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "id": {
+    "scheme": {
+     "zh": "RCEP（东盟栏）/ 日印尼 EPA",
+     "en": "RCEP (ASEAN) / Japan–Indonesia EPA",
+     "ja": "RCEP（アセアン）・日尼EPA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "bd": {
+    "scheme": {
+     "zh": "特别特惠（LDC）",
+     "en": "LDC preference",
+     "ja": "特別特恵（LDC）"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "mm": {
+    "scheme": {
+     "zh": "特别特惠（LDC）",
+     "en": "LDC preference",
+     "ja": "特別特恵（LDC）"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "in": {
+    "scheme": {
+     "zh": "日印 EPA",
+     "en": "Japan–India EPA",
+     "ja": "日印EPA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   }
+  },
+  "us": {},
+  "eu": {
+   "vn": {
+    "scheme": {
+     "zh": "越欧自贸 EVFTA",
+     "en": "EU–Vietnam FTA",
+     "ja": "EU・ベトナムFTA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 1.5
+    },
+    "fabric": "no"
+   },
+   "bd": {
+    "scheme": {
+     "zh": "普惠 EBA",
+     "en": "GSP – EBA",
+     "ja": "GSP・EBA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "kh": {
+    "scheme": {
+     "zh": "普惠 EBA（部分品类已取消）",
+     "en": "GSP – EBA (partly withdrawn)",
+     "ja": "GSP・EBA（一部停止）"
+    },
+    "rate": {
+     "tee": null,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "mm": {
+    "scheme": {
+     "zh": "普惠 EBA",
+     "en": "GSP – EBA",
+     "ja": "GSP・EBA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "ok"
+   },
+   "id": {
+    "scheme": {
+     "zh": "普惠 GSP 一般",
+     "en": "GSP general",
+     "ja": "GSP一般"
+    },
+    "rate": {
+     "tee": 9.6,
+     "sweater": 9.6,
+     "pants": 9.6
+    },
+    "fabric": "unk"
+   },
+   "in": {
+    "scheme": {
+     "zh": "普惠 GSP 一般",
+     "en": "GSP general",
+     "ja": "GSP一般"
+    },
+    "rate": {
+     "tee": 9.6,
+     "sweater": 9.6,
+     "pants": 9.6
+    },
+    "fabric": "unk"
+   }
+  },
+  "uk": {
+   "vn": {
+    "scheme": {
+     "zh": "英越自贸 / CPTPP",
+     "en": "UK–Vietnam FTA / CPTPP",
+     "ja": "英越FTA・CPTPP"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   },
+   "bd": {
+    "scheme": {
+     "zh": "DCTS 全面优惠",
+     "en": "DCTS comprehensive",
+     "ja": "DCTS包括特恵"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   },
+   "kh": {
+    "scheme": {
+     "zh": "DCTS 全面优惠",
+     "en": "DCTS comprehensive",
+     "ja": "DCTS包括特恵"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   },
+   "mm": {
+    "scheme": {
+     "zh": "DCTS 全面优惠",
+     "en": "DCTS comprehensive",
+     "ja": "DCTS包括特恵"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   },
+   "id": {
+    "scheme": {
+     "zh": "DCTS 标准优惠",
+     "en": "DCTS standard",
+     "ja": "DCTS標準特恵"
+    },
+    "rate": {
+     "tee": 9.6,
+     "sweater": 9.6,
+     "pants": 9.6
+    },
+    "fabric": "unk"
+   },
+   "in": {
+    "scheme": {
+     "zh": "英印自贸 CETA",
+     "en": "UK–India CETA",
+     "ja": "英印CETA"
+    },
+    "rate": {
+     "tee": 0,
+     "sweater": 0,
+     "pants": 0
+    },
+    "fabric": "unk"
+   }
+  }
+ },
+ "fabric_notes": {
+  "jp": {
+   "zh": "RCEP 对 61/62 章是「章改变」（CC）：越南等东盟国用中国面料裁剪缝制也能算原产，日本零关税；孟加拉、缅甸走特别特惠，缝制一道工序即可。日印 EPA 没核实。",
+   "en": "RCEP uses change of chapter (CC) for Ch. 61/62, so garments cut and sewn in ASEAN from Chinese fabric can still qualify at zero duty. Bangladesh and Myanmar use the LDC scheme, where sewing alone is enough. Japan–India EPA not verified.",
+   "ja": "RCEPの61・62類は類変更（CC）なので、中国製生地をアセアンで裁断・縫製しても原産品になり得て無税。バングラデシュとミャンマーは特別特恵で縫製1工程が基準。日印EPAは未確認。"
+  },
+  "us": {
+   "zh": "美国对这些产地没有服装优惠税率，面料产地不影响基础税率；但中国棉会触发 UFLPA 溯源。",
+   "en": "The US gives none of these origins a garment preference, so fabric origin does not change the base rate — but Chinese cotton triggers UFLPA tracing.",
+   "ja": "米国はこれらの産地に衣類の特恵がなく、生地の原産地で基本税率は変わらない。ただし中国綿はUFLPAの追跡対象。"
+  },
+  "eu": {
+   "zh": "越南走 EVFTA 要「面料也在越南或欧盟做」，只有韩国面料可以例外累积；用中国面料就回到 12%。孟加拉等最不发达国家缝制一道工序即可（按惯例，未逐条核实）。",
+   "en": "Under EVFTA the fabric must also be made in Vietnam or the EU; only Korean fabric can be cumulated. Chinese fabric means 12%. LDCs such as Bangladesh qualify with sewing alone (general rule, not verified line by line).",
+   "ja": "EVFTAは生地もベトナムかEU製であることが必要で、累積できるのは韓国製生地のみ。中国製生地なら12%。バングラデシュ等のLDCは縫製1工程で可（一般則、品目別は未確認）。"
+  },
+  "uk": {
+   "zh": "英国各协定对中国面料的规则没逐条核实，页面标「待核」；接单前让英国客户的报关行确认。",
+   "en": "UK rules on Chinese fabric were not verified agreement by agreement and are marked “to check”; have the UK buyer's broker confirm before you commit.",
+   "ja": "英国の各協定での中国製生地の扱いは個別に未確認のため「要確認」と表示。受注前に英国側の通関業者に確認してもらう。"
+  }
+ },
+ "sources": [
+  {
+   "title": "税関 実行関税率表（2026年12月3日版）第61類",
+   "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_61.htm"
+  },
+  {
+   "title": "税関 実行関税率表（2026年12月3日版）第62類",
+   "url": "https://www.customs.go.jp/tariff/2026_12_03/data/j_62.htm"
+  },
+  {
+   "title": "GOV.UK Trade Tariff API: commodity 6109100010",
+   "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/6109100010"
+  },
+  {
+   "title": "UK Trade Tariff (Northern Ireland/XI, EU tariff) 6109100010",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6109100010"
+  },
+  {
+   "title": "UK Trade Tariff (Northern Ireland/XI, EU tariff) 6204623190",
+   "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6204623190"
+  },
+  {
+   "title": "USITC HTS (rates checked 2026-12-22, see app 04)",
+   "url": "https://hts.usitc.gov/"
+  },
+  {
+   "title": "Access2Markets: EU-Vietnam Free Trade Agreement (origin, Korean fabric cumulation)",
+   "url": "https://trade.ec.europa.eu/access-to-markets/en/content/eu-vietnam-free-trade-agreement"
+  },
+  {
+   "title": "JETRO 一般特恵関税制度と特別特恵関税制度：日本",
+   "url": "https://www.jetro.go.jp/world/qa/04A-001007.html"
+  }
+ ]
+}

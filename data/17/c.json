@@ -1,0 +1,1553 @@
+[
+ {
+  "id": "eu-mfn-vn-bd",
+  "market": "eu",
+  "kind": "tariff",
+  "status": "active",
+  "name": {
+   "zh": "欧盟关税：中越孟差 12 点",
+   "en": "EU duty: China 12%, VN/BD 0%",
+   "ja": "EU関税：中国12％と越・バ0％"
+  },
+  "kana": "いーゆーかんぜい ちゅうごく じゅうに ぱーせんと と えつ ば ぜろ ぱーせんと",
+  "one": {
+   "zh": "中国棉 T 恤进欧盟交 12%，越南、孟加拉合规货 0%；孟加拉毕业已推到 2029-11-24。",
+   "en": "Chinese cotton tees pay 12% in the EU; qualifying Vietnam and Bangladesh goods pay 0%. Bangladesh's LDC graduation moved to 24 Nov 2029.",
+   "ja": "中国製綿Tシャツは EU で12%、要件を満たすベトナム・バングラデシュ製は0%。バングラデシュの LDC 卒業は2029年11月24日に延期。"
+  },
+  "detail": {
+   "zh": "中欧没有自贸协定，服装按 12% 最惠国税率交。同一个税号 6109.10，越南走欧越协定、孟加拉走最不发达国家免税（EBA），都是 0%。联合国大会 2026-10-29 把孟加拉毕业从 2026 年推迟到 2029-11-24。欧盟新普惠制条例 2027-01-01 起用，毕业后有 3 年过渡，推算到 2032 年 11 月前后，但欧盟还没正式公布这个日期。过渡期后服装要「纱→布→衣」两道工序，还可能因份额太大被取消优惠。",
+   "en": "China has no EU trade deal, so apparel pays the 12% MFN duty. Under the same code, 6109.10, Vietnam (EVFTA) and Bangladesh (Everything But Arms, EBA) both show 0%. On 29 October 2026 the UN General Assembly moved Bangladesh's graduation from 2026 to 24 November 2029. The EU's new GSP regulation applies from 1 January 2027 and gives graduates a three-year transition, which would run to about November 2032, though the EU has not announced that date. After that, garments would need double transformation (yarn to fabric to garment) and could lose preferences under a market-share safeguard.",
+   "ja": "中国と EU の間に FTA はなく、衣類には MFN 税率12%がかかる。同じ6109.10でも、ベトナム（EVFTA）とバングラデシュ（後発開発途上国向け無税枠 EBA）は0%。国連総会は2026年10月29日、バングラデシュの卒業を2026年から2029年11月24日へ延期した。EU の新 GSP 規則は2027年1月1日から適用され、卒業後3年の移行期間がある。計算上は2032年11月ごろまでだが、EU はこの日付を公表していない。その後は糸→生地→製品の二工程が必要になり、輸入シェアが大きいと優遇を外される可能性もある。"
+  },
+  "rate": "12%",
+  "dates": [
+   {
+    "d": "2026-10-29",
+    "what": {
+     "zh": "联合国大会同意孟加拉推迟 3 年毕业",
+     "en": "UN General Assembly approves a three-year deferral for Bangladesh",
+     "ja": "国連総会がバングラデシュの卒業3年延期を承認"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-01-01",
+    "what": {
+     "zh": "欧盟新普惠制条例开始适用",
+     "en": "New EU GSP regulation starts to apply",
+     "ja": "EU の新 GSP 規則が適用開始"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2029-11-24",
+    "what": {
+     "zh": "孟加拉从最不发达国家毕业，欧盟 3 年过渡从此起算",
+     "en": "Bangladesh graduates from LDC status; the EU three-year transition runs from here",
+     "ja": "バングラデシュが LDC を卒業、EU の3年の移行期間が始まる"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 3,
+   "why": {
+    "zh": "只影响欧盟单。跟孟加拉、越南比，我们先天贵 12 个点，基本款很难拼价，只能靠面料、小单和交期。",
+    "en": "EU orders only. We start 12 points behind Bangladesh and Vietnam, so basics are hard to win on price; compete on fabric, small runs and lead time.",
+    "ja": "影響するのは EU 向けだけ。バングラデシュ・ベトナムより12ポイント不利で、定番品の価格勝負は難しい。生地・小ロット・納期で勝負する。"
+   }
+  },
+  "watch": {
+   "zh": "欧盟公布孟加拉过渡期截止日，或启动对孟加拉服装的保障措施。",
+   "en": "The EU publishes an end date for Bangladesh's transition, or starts a safeguard on its garments.",
+   "ja": "EU がバングラデシュの移行期限を公表する、または同国製衣類へのセーフガードを始める。"
+  },
+  "actions": [
+   {
+    "zh": "报欧盟单时把 12% 单列一行，让客户看到到岸成本。",
+    "en": "Show the 12% duty as its own line in every EU quote.",
+    "ja": "EU 向け見積では関税12%を別行で示す。"
+   },
+   {
+    "zh": "基本款不硬拼，主推自家面料、小批量和快翻单。",
+    "en": "Skip price fights on basics; lead with our own fabrics, small runs and fast repeats.",
+    "ja": "定番品で無理に競わず、自社生地・小ロット・短納期の追加生産を売り込む。"
+   },
+   {
+    "zh": "列出能卖给越南、孟加拉缝制厂的面料，按卖面料报价。",
+    "en": "List fabrics we can sell to sewing factories in Vietnam and Bangladesh, and quote them as fabric.",
+    "ja": "ベトナム・バングラデシュの縫製工場に売れる生地を一覧にし、生地として見積もる。"
+   },
+   {
+    "zh": "客户要求中国做、写越南产地，直接拒绝：这是伪报，会被补税罚款。",
+    "en": "Refuse to label China-made goods as Vietnamese: it is false declaration and brings back duties and fines.",
+    "ja": "中国製をベトナム製とする依頼は断る。虚偽申告となり、追徴や罰金の対象になる。"
+   }
+  ],
+  "docs": {
+   "zh": "商业发票、装箱单、中国原产地证（客户要时）、面料成分和针织/梭织说明。",
+   "en": "Commercial invoice, packing list, China certificate of origin if asked, fibre content and knit/woven description.",
+   "ja": "商業送り状、梱包明細書、中国の原産地証明書（求められた場合）、混率と編物・織物の別の説明。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户拿孟加拉的价格来压价",
+    "en": "A European buyer pushes with a Bangladesh price",
+    "ja": "欧州の顧客がバングラデシュの価格を引き合いに値下げを求める"
+   },
+   "who": "factory",
+   "en": "Our price excludes the 12% EU duty. We can't match Bangladesh on basics, but we can deliver smaller runs faster.",
+   "ja": "こちらの価格に EU の関税12%は含まれておりません。定番品ではバングラデシュの価格に及びませんが、小ロットを短納期でお納めできます。",
+   "zh": "我们的价格不含欧盟 12% 关税。基本款拼不过孟加拉，但小批量我们交得更快。"
+  },
+  "sources": [
+   {
+    "title": "UK Trade Tariff (Northern Ireland/XI, EU tariff) 6109100010",
+    "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6109100010",
+    "note": {
+     "zh": "本次打开，照搬欧盟税则的英国官方接口",
+     "en": "Opened this time; official UK feed mirroring the EU tariff",
+     "ja": "今回データを確認。EU 税率を反映した英国の公式サイト"
+    }
+   },
+   {
+    "title": "Bangladesh's LDC Graduation Moves to 2029: What It Means for European Brands",
+    "url": "https://collectivestudioltd.com/journal/bangladesh-ldc-graduation-2029-europe",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "1 The EU’s Trade Offer for Developing Countries 25 years of Everything But Arms",
+    "url": "https://gsphub.eu/sites/default/files/2026-11/Event_Booklet_Digital_Final29.10.2026.pdf",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Bangladesh LDC graduation and the EU's 37% apparel threshold",
+    "url": "https://valuechainasia.com/articles/supply-chain-and-manufacturing/bangladesh-ldc-graduation-garment-exports-eu-gsp",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "孟加拉过渡到 2032 年 11 月是按 3 年规则推算，欧盟未公布",
+    "en": "The November 2032 end of Bangladesh's transition is calculated from the three-year rule, not announced by the EU",
+    "ja": "移行期間が2032年11月までというのは3年ルールからの計算で、EU の公表ではない"
+   },
+   {
+    "zh": "联合国决议、欧盟条例 (EU) 2026/1395 原文没打开",
+    "en": "The UN resolution and Regulation (EU) 2026/1395 were not opened",
+    "ja": "国連決議と規則 (EU) 2026/1395 の原文は未確認"
+   },
+   {
+    "zh": "0% 只核了 6109.10 一个税号，其它税号越南税率可能不同",
+    "en": "The 0% was checked only for 6109.10; Vietnam's rate may differ on other codes",
+    "ja": "0%を確認したのは6109.10のみ。他のコードではベトナムの税率が異なる可能性がある"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-small-parcel-fees",
+  "market": "eu",
+  "kind": "minimis",
+  "status": "active",
+  "name": {
+   "zh": "欧盟小包 €3 关税＋€2 费",
+   "en": "EU parcels: €3 duty + €2 fee",
+   "ja": "EU小口：関税3ユーロ＋手数料2ユーロ"
+  },
+  "kana": "いーゆー こぐち かんぜい さん ゆーろ ぷらす てすうりょう に ゆーろ",
+  "one": {
+   "zh": "欧盟小包免税已取消：150 欧元以下每项收 3 欧元，2026-11-01 起网购再加 2 欧元。",
+   "en": "The EU's duty-free parcel limit is gone: €3 per item up to €150, plus €2 on distance sales since 1 Nov 2026.",
+   "ja": "EU の小口免税は廃止。150ユーロ以下は1品目3ユーロ、2026年11月1日から通販に2ユーロの手数料も加わる。"
+  },
+  "detail": {
+   "zh": "2026-07-01 起，卖给欧盟消费者、总值 150 欧元以下的包裹，按每个税号一项收 3 欧元，到 2028-07-01 为止，之后改按正常税率。2026-11-01 起，跨境网购再收每项 2 欧元处理费，不管包裹多贵都收，两笔会叠加。税则上还要求小包申报时带商品识别码。服装算在内。整柜卖给进口商的大货不属于网购，不收这两笔，照交 12%。",
+   "en": "Since 1 July 2026, parcels worth up to €150 sold to EU consumers pay €3 per item, counted per tariff code, until 1 July 2028, when normal rates take over. Since 1 November 2026, cross-border distance sales also pay a €2 handling fee per item whatever the parcel's value, and the two stack. The tariff now also asks for product identifiers on these parcels. Apparel is covered. Bulk shipments sold to an importer are not distance sales: they pay neither charge, just the normal 12%.",
+   "ja": "2026年7月1日から、EU の消費者向けで総額150ユーロ以下の荷物には、税番ごとに1品目3ユーロの関税がかかる。期限は2028年7月1日で、その後は通常税率になる。2026年11月1日からは越境通販に1品目2ユーロの手数料も加わる。こちらは荷物の金額を問わず、両方が重なる。申告には商品識別コードも求められる。衣類も対象。輸入者に売る大口貨物は通販ではないため、どちらもかからず通常の12%を払う。"
+  },
+  "rate": "€3＋€2/项",
+  "dates": [
+   {
+    "d": "2026-07-01",
+    "what": {
+     "zh": "150 欧元以下包裹每项收 3 欧元",
+     "en": "€3 per item starts on parcels up to €150",
+     "ja": "150ユーロ以下の荷物に1品目3ユーロを課税開始"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-11-01",
+    "what": {
+     "zh": "网购商品每项加收 2 欧元处理费",
+     "en": "€2 per item handling fee starts on distance sales",
+     "ja": "通販商品に1品目2ユーロの手数料を開始"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2028-07-01",
+    "what": {
+     "zh": "3 欧元临时关税结束，改按正常税率",
+     "en": "The temporary €3 duty ends; normal rates apply",
+     "ja": "3ユーロの暫定関税が終了し通常税率へ"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 1,
+   "why": {
+    "zh": "我们做大货，不直接寄给欧洲消费者，基本不受影响；客户做跨境直发的，会要更便宜的单件成本。",
+    "en": "We ship bulk, not parcels to consumers, so little changes. Buyers who ship direct may push for a lower unit cost.",
+    "ja": "当社は大口出荷で欧州の消費者へ直送しないため影響は小さい。直送型の顧客からは単価引き下げの要望が出やすい。"
+   }
+  },
+  "watch": {
+   "zh": "欧盟调整 2 欧元费额，或公布 2028 年 7 月后的小包税率做法。",
+   "en": "The EU changes the €2 fee or publishes how parcels will be taxed after July 2028.",
+   "ja": "EU が2ユーロの額を見直す、または2028年7月以降の小口課税の方法を公表する。"
+  },
+  "actions": [
+   {
+    "zh": "问清客户是整柜进口还是直发消费者，两种成本分开算。",
+    "en": "Ask whether the buyer imports in bulk or ships direct to consumers, and cost the two separately.",
+    "ja": "顧客が大口輸入か消費者直送かを確認し、費用を分けて計算する。"
+   },
+   {
+    "zh": "给做直发的客户报「整批进欧盟仓」的方案，比单件寄划算时推荐。",
+    "en": "Offer direct-ship buyers a bulk-to-EU-warehouse option and recommend it when it costs less.",
+    "ja": "直送型の顧客には EU 倉庫へのまとめ輸送も見積もり、安くなる場合に勧める。"
+   },
+   {
+    "zh": "每个款号固定一个商品编码，客户报关要时能马上给。",
+    "en": "Give every style one fixed product code so buyers can use it at customs.",
+    "ja": "品番ごとに商品コードを固定し、通関で求められたらすぐ渡せるようにする。"
+   }
+  ],
+  "docs": {
+   "zh": "款号与商品识别码对照表、成分、欧盟商品编码（直发客户才要）。",
+   "en": "Style-to-product-identifier list, fibre content and EU commodity code (direct-ship buyers only).",
+   "ja": "品番と商品識別コードの対照表、混率、EU の税番（直送型の顧客のみ）。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户问单件直发欧洲消费者划不划算",
+    "en": "The buyer asks about shipping single pieces to EU consumers",
+    "ja": "顧客が欧州の消費者への1点直送について相談する"
+   },
+   "who": "factory",
+   "en": "Small parcels now pay three euros duty plus a two-euro fee per item. Bulk shipment to your EU warehouse may cost less.",
+   "ja": "小口の荷物には、1品目につき関税3ユーロと手数料2ユーロがかかります。EU の倉庫へまとめてお送りするほうがお安くなる場合がございます。",
+   "zh": "现在小包每项要交 3 欧元关税加 2 欧元处理费，整批发到你们欧盟仓可能更省。"
+  },
+  "sources": [
+   {
+    "title": "UK Trade Tariff (Northern Ireland/XI, EU tariff) 6109100010",
+    "url": "https://www.trade-tariff.service.gov.uk/xi/api/v2/commodities/6109100010",
+    "note": {
+     "zh": "本次打开，照搬欧盟税则的英国官方接口",
+     "en": "Opened this time; official UK feed mirroring the EU tariff",
+     "ja": "今回データを確認。EU 税率を反映した英国の公式サイト"
+    }
+   },
+   {
+    "title": "Council Regulation (EU) 2026/382 (€3 duty on low-value consignments)",
+    "url": "https://eur-lex.europa.eu/eli/reg/2026/382/oj",
+    "note": {
+     "zh": "沿用 04 号 app 2026-12-22 的核对",
+     "en": "Carried over from app 04's 22 Dec 2026 check",
+     "ja": "04番アプリの2026年12月22日の確認結果を引用"
+    }
+   },
+   {
+    "title": "EUR 2 per item from 1 November: what the EU handling fee means for online sellers",
+    "url": "https://www.lhr-law.de/en/magazine-en/competition-law-antitrust-law/eu-handling-fee-2-euro-online-sellers/amp/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "授权条例 (EU) 2026/2152 原文没打开，2 欧元范围来自税则脚注和律所文章摘要",
+    "en": "Delegated Regulation (EU) 2026/2152 was not opened; the €2 scope comes from the tariff footnote and a law-firm summary",
+    "ja": "委任規則 (EU) 2026/2152 の原文は未確認。2ユーロの対象範囲は税率表の脚注と法律事務所記事の要約による"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-forced-labour",
+  "market": "eu",
+  "kind": "forced",
+  "status": "upcoming",
+  "name": {
+   "zh": "欧盟强迫劳动产品禁令",
+   "en": "EU forced labour product ban",
+   "ja": "EU強制労働製品の禁止規則"
+  },
+  "kana": "いーゆー きょうせいろうどう せいひん の きんしきそく",
+  "one": {
+   "zh": "2027-12-14 起，查实用强迫劳动做的产品不许在欧盟卖、也不许出口。",
+   "en": "From 14 Dec 2027, products found to be made with forced labour cannot be sold in or exported from the EU.",
+   "ja": "2027年12月14日から、強制労働で作られたと認定された製品は EU での販売も輸出もできない。"
+  },
+  "detail": {
+   "zh": "条例 (EU) 2024/3015 管所有产品、所有产地，服装和它用的棉花、纱线、面料都算，公司大小不豁免。欧委会指南 2026-06-26 通过、2026-09-03 登上官方公报，本身没有法律约束力，但会影响客户怎么查供应链。它跟美国 UFLPA 不同：没有把某个地区一律推定为违规，要主管机关调查后认定；认定后要停售、撤回和处置。它和 12% 关税是两回事，不能靠交钱解决。",
+   "en": "Regulation (EU) 2024/3015 covers every product from every origin, including garments and the cotton, yarn and fabric in them, with no exemption for small firms. The Commission adopted guidelines on 26 June 2026 and published them in the Official Journal on 3 September 2026. They are not binding but will shape how buyers check supply chains. Unlike the US UFLPA, it presumes no region guilty: authorities must investigate and decide. A finding means no sales, withdrawal and disposal. It is separate from the 12% duty and cannot be settled by paying.",
+   "ja": "規則 (EU) 2024/3015 は全製品・全原産地が対象で、衣類も、使われる綿・糸・生地も含まれる。企業規模による免除はない。欧州委員会の指針は2026年6月26日に採択、9月3日に官報掲載。法的拘束力はないが、顧客の調査方法に影響する。米国の UFLPA と違い、特定地域を一律に違反と推定せず、当局が調査して認定する。認定されれば販売停止、回収、処分となる。12%の関税とは別の制度で、お金を払って済むものではない。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-06-26",
+    "what": {
+     "zh": "欧委会通过实施指南",
+     "en": "Commission adopts the guidelines",
+     "ja": "欧州委員会が指針を採択"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-09-03",
+    "what": {
+     "zh": "指南登上欧盟官方公报",
+     "en": "Guidelines published in the Official Journal",
+     "ja": "指針が EU 官報に掲載"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-12-14",
+    "what": {
+     "zh": "禁令开始适用",
+     "en": "The ban starts to apply",
+     "ja": "禁止規則の適用開始"
+    },
+    "kind": "start"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 3,
+   "why": {
+    "zh": "欧盟客户会提前要棉花到成衣的溯源，拿不出就换厂；日本品牌若在欧洲有店，也会把同样的问卷发给我们。",
+    "en": "EU buyers will ask early for cotton-to-garment tracing and switch if we have none. Japanese brands with EU shops may send us the same forms.",
+    "ja": "EU の顧客は綿花から製品までの追跡資料を早めに求め、出せなければ工場を替える。欧州に店を持つ日本ブランドからも同じ調査票が来る。"
+   }
+  },
+  "watch": {
+   "zh": "欧委会风险数据库把棉花、纺织或某地区列为高风险。",
+   "en": "The Commission's risk database lists cotton, textiles or a specific region as high risk.",
+   "ja": "欧州委員会のリスクデータベースに綿・繊維や特定の地域が載る。"
+  },
+  "actions": [
+   {
+    "zh": "每个订单建一个文件夹：棉花、纱、布、辅料的发票和批号。",
+    "en": "Keep one folder per order: invoices and lot numbers for cotton, yarn, fabric and trims.",
+    "ja": "注文ごとに綿・糸・生地・副資材の請求書とロット番号をまとめる。"
+   },
+   {
+    "zh": "让纱厂、布厂书面说明棉花产地，说不清的不用在欧盟单上。",
+    "en": "Get cotton origin in writing from mills; keep unclear lots off EU orders.",
+    "ja": "紡績・生地工場から綿の産地を書面でもらい、不明な物は EU 向けに使わない。"
+   },
+   {
+    "zh": "整理工资表、考勤、合同，工人自愿离职和证件自管要能证明。",
+    "en": "File payroll, time records and contracts, and be able to show workers can quit and hold their own ID.",
+    "ja": "賃金台帳・勤怠・契約書を整え、退職の自由と身分証の本人保管を示せるようにする。"
+   },
+   {
+    "zh": "签溯源承诺前先请律师看，确认不违反国内规定。",
+    "en": "Have a lawyer check any tracing pledge against Chinese law before signing.",
+    "ja": "追跡に関する誓約書は、署名前に国内法に反しないか弁護士に確認してもらう。"
+   }
+  ],
+  "docs": {
+   "zh": "棉花产地说明、纱布采购发票、生产流程表、社会责任审核报告（BSCI、SMETA 等）。",
+   "en": "Cotton origin statement, yarn and fabric invoices, production flow chart, social audit report (BSCI, SMETA etc.).",
+   "ja": "綿の産地説明書、糸・生地の仕入請求書、生産工程表、社会的責任の監査報告書（BSCI、SMETA など）。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户下单前要供应链资料",
+    "en": "A European buyer asks for supply-chain records before ordering",
+    "ja": "欧州の顧客が発注前にサプライチェーン資料を求める"
+   },
+   "who": "buyer",
+   "en": "Please send purchase records for the cotton, yarn and fabric, plus your latest social audit report, before we place the order.",
+   "ja": "発注の前に、綿・糸・生地の仕入記録と、直近の監査報告書をお送りいただけますでしょうか。",
+   "zh": "下单前，请把棉花、纱线、面料的采购记录和最近一次社会责任审核报告发给我们。"
+  },
+  "sources": [
+   {
+    "title": "Commission Notice Guidelines on the application of Regulation (EU) 2024/3015 on prohibiting products made with forced labour on the Union market",
+    "url": "https://op.europa.eu/en/publication-detail/-/publication/0b5269bd-7472-11f1-9800-01aa75ed71a1/language-en",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "EUR-Lex - 52026XC04637 - EN - EUR-Lex",
+    "url": "https://eur-lex.europa.eu/eli/C/2026/4637/oj/eng",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "REGULATION (EU) 2024/3015 OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL",
+    "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32024R3015",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Guidelines on the EU Forced Labour Regulation - AGRINFO Platform",
+    "url": "https://agrinfo.eu/book-of-reports/guidelines-on-the-eu-forced-labour-regulation/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "风险数据库法定期限是 2026-06-14，是否已上线、棉花是否在列没查到",
+    "en": "The risk database was due by 14 June 2026; whether it is live, and whether cotton is listed, was not confirmed",
+    "ja": "リスクデータベースの法定期限は2026年6月14日。公開済みか、綿が載っているかは未確認"
+   },
+   {
+    "zh": "不推定地区违规、不按规模豁免这两点，来自我们对条例的了解，本次没逐条看原文",
+    "en": "The points on no regional presumption and no size exemption come from prior knowledge of the Regulation; the articles were not re-read this time",
+    "ja": "地域による推定がない点と規模による免除がない点は規則に関する既存の知識で、今回は条文を読み直していない"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-espr-unsold-ban",
+  "market": "eu",
+  "kind": "green",
+  "status": "active",
+  "name": {
+   "zh": "欧盟禁止销毁未售服装",
+   "en": "EU ban on destroying unsold clothes",
+   "ja": "EU売れ残り衣類の廃棄禁止"
+  },
+  "kana": "いーゆー うれのこり いるい の はいききんし",
+  "one": {
+   "zh": "2026-07-19 起，欧盟大公司不许销毁没卖掉的衣服鞋子；中型公司 2030-07-19 起。",
+   "en": "Since 19 Jul 2026 large companies in the EU may not destroy unsold clothes and shoes; medium-sized firms follow on 19 Jul 2030.",
+   "ja": "2026年7月19日から、EU の大企業は売れ残りの衣類・靴を廃棄できない。中規模企業は2030年7月19日から。"
+  },
+  "detail": {
+   "zh": "这是欧盟生态设计条例（ESPR）里已经生效的一条。管的是在欧盟卖货的公司，不是缝制厂；服装、服饰配件和鞋都算。安全问题、损坏等情况有例外，由授权条例 (EU) 2026/296 列出，销毁要留记录 5 年。小微企业目前不在内。它不加税，也不影响清关，但会让品牌怕压库存：下单更少、更分批、更看重补单，对尺码和次品的要求也会更细。",
+   "en": "This is the part of the EU's Ecodesign Regulation (ESPR) already in force. It binds companies selling in the EU, not sewing factories, and covers clothing, accessories and footwear. Delegated Regulation (EU) 2026/296 lists exceptions such as safety problems and damage, and records of destruction must be kept for five years. Micro and small firms are outside it for now. It adds no duty and does not affect clearance, but brands will fear overstock: smaller first orders, split deliveries, more repeats and stricter terms on sizing and defects.",
+   "ja": "EU のエコデザイン規則（ESPR）のうち、すでに適用されている部分。対象は EU で販売する企業で、縫製工場ではない。衣類・服飾品・靴が含まれる。安全上の問題や破損などの例外は委任規則 (EU) 2026/296 が定め、廃棄の記録は5年間保存する。小規模・零細企業は今のところ対象外。関税も通関も変わらないが、ブランドは過剰在庫を避けるため、初回数量を減らし、分納や追加発注を増やし、サイズや不良品の条件を細かくしてくる。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-07-19",
+    "what": {
+     "zh": "大公司开始禁止销毁",
+     "en": "Ban starts for large companies",
+     "ja": "大企業への禁止が開始"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2030-07-19",
+    "what": {
+     "zh": "扩大到中型公司",
+     "en": "Extends to medium-sized companies",
+     "ja": "中規模企業にも拡大"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "不直接管我们，但欧盟大客户会压首单数量、多补单，次品和超量出货更难让对方收下。",
+    "en": "It does not bind us, but big EU buyers will cut first orders, reorder more and resist defects and over-shipments.",
+    "ja": "当社に直接の義務はないが、EU の大手は初回数量を減らし追加発注を増やす。不良品や数量超過の受け取りも厳しくなる。"
+   }
+  },
+  "watch": {
+   "zh": "客户合同里新增「余货退回工厂」或「超量不收」条款。",
+   "en": "Buyer contracts add clauses on returning leftovers or refusing over-shipment.",
+   "ja": "契約書に「残品は工場へ返品」「数量超過は受領しない」といった条項が加わる。"
+  },
+  "actions": [
+   {
+    "zh": "给欧盟客户报「首单小量＋备好面料快速补单」的价格和天数。",
+    "en": "Quote EU buyers a small first run plus fast repeats from reserved fabric, with price and days.",
+    "ja": "EU の顧客に「初回少量＋生地を備蓄して短納期で追加」の価格と日数を示す。"
+   },
+   {
+    "zh": "合同写清溢短装比例，欧盟大单建议控制在 ±3% 内。",
+    "en": "State the over/under-shipment tolerance in the contract; aim for ±3% on large EU orders.",
+    "ja": "契約書に数量過不足の許容幅を明記し、EU の大口は±3%以内を目安にする。"
+   },
+   {
+    "zh": "余货退回、改标转卖谁出钱，签约前写进合同。",
+    "en": "Agree in the contract who pays for returned or relabelled leftovers before signing.",
+    "ja": "残品の返品やラベル変更・転売の費用負担を、契約前に書面で決める。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户想减少首单数量",
+    "en": "A European buyer wants a smaller first order",
+    "ja": "欧州の顧客が初回の発注数を減らしたいと言う"
+   },
+   "who": "factory",
+   "en": "We can start with a small run and hold fabric for repeats, so you won't be left with unsold stock.",
+   "ja": "初回は少量でお作りし、追加分の生地を確保しておくことが可能です。売れ残りのリスクを抑えていただけます。",
+   "zh": "首单可以先做小量，补单的面料我们先留着，这样您不会压库存。"
+  },
+  "sources": [
+   {
+    "title": "Digital Product Passport: Fashion and Textiles",
+    "url": "https://www.bdemerson.com/article/digital-product-passport-textiles",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "ESPR: Ecodesign for Sustainable Products Regulation Explained",
+    "url": "https://www.usetappr.com/regulation/espr/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Digital Product Passport Timeline: EU Dates & Law Tree",
+    "url": "https://dpplive.com/espr-timeline",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "日期来自多家二手资料，欧委会原文和授权条例 (EU) 2026/296 没打开",
+    "en": "Dates come from several secondary sources; the Commission text and Delegated Regulation (EU) 2026/296 were not opened",
+    "ja": "日付は複数の二次資料による。欧州委員会の原文と委任規則 (EU) 2026/296 は未確認"
+   },
+   {
+    "zh": "±3% 溢短装是我们的建议值，不是法规要求",
+    "en": "The ±3% tolerance is our suggestion, not a legal requirement",
+    "ja": "±3%の許容幅は当方の提案で、法令上の要件ではない"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-textile-dpp",
+  "market": "eu",
+  "kind": "green",
+  "status": "proposed",
+  "name": {
+   "zh": "欧盟纺织品数字护照",
+   "en": "EU digital passport for textiles",
+   "ja": "EU繊維製品デジタルパスポート"
+  },
+  "kana": "いーゆー せんいせいひん でじたる ぱすぽーと",
+  "one": {
+   "zh": "服装的数字产品护照还没强制；欧盟计划 2027 年下半年出细则，之后至少再过 18 个月才执行。",
+   "en": "Digital passports for clothing are not mandatory yet. The EU plans the detailed rules for late 2027, with at least 18 months before they apply.",
+   "ja": "衣類のデジタル製品パスポートはまだ義務ではない。EU は2027年後半に細則を予定し、適用までさらに18か月以上ある。"
+  },
+  "detail": {
+   "zh": "生态设计条例（ESPR）要求以后产品带一个可扫码的「数字护照」，但每类产品要等欧委会单独出授权法案才开始。纺织服装这份还没通过，欧委会工作计划写的是 2027 年第三到第四季度，日期只是指示性的。通过后至少留 18 个月准备，所以最早也要 2028 年以后。具体填哪些数据还没定，市面上「必填几十项」的清单都不是法律。它跟关税无关，是能不能在欧盟上市的问题。",
+   "en": "The Ecodesign Regulation (ESPR) will require a scannable digital passport, but each product group starts only when the Commission adopts its own delegated act. The textile act has not been adopted; the Commission's plan points to Q3–Q4 2027 and is indicative. At least 18 months must follow, so nothing can be mandatory before 2028. The data fields are undecided, and the long lists of required items sold online are not law. This is not about duty; it decides whether goods may be sold in the EU.",
+   "ja": "エコデザイン規則（ESPR）は将来、読み取り可能なデジタルパスポートを求めるが、製品群ごとに欧州委員会の委任法が必要になる。繊維・衣類の委任法は未採択で、計画では2027年第3～第4四半期、日付は目安にすぎない。採択後は18か月以上の準備期間があるため、義務化は早くても2028年以降。記載項目は未定で、出回っている「必須項目リスト」は法律ではない。関税ではなく、EU で販売できるかどうかの問題である。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2027-12",
+    "what": {
+     "zh": "欧委会计划在 2027 年第三到第四季度通过纺织品细则（指示性）",
+     "en": "Commission's indicative plan: adopt the textile act in Q3–Q4 2027",
+     "ja": "欧州委員会の計画では2027年第3～第4四半期に繊維の委任法を採択（目安）"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 2,
+   "why": {
+    "zh": "现在不用做，但数据只有工厂有：成分、面料来源、染整。欧盟客户和有欧洲业务的日本品牌会提前来要。",
+    "en": "Nothing is due yet, but only factories hold the data: fibre, fabric source, dyeing. EU buyers and Japanese brands selling there will ask early.",
+    "ja": "今すぐの義務はないが、混率・生地の仕入先・染色加工の情報は工場にしかない。EU の顧客や欧州で売る日本ブランドが先に求めてくる。"
+   }
+  },
+  "watch": {
+   "zh": "欧委会公布纺织品授权法案草案，里面会列出必填数据。",
+   "en": "The Commission publishes a draft textile delegated act listing the required data.",
+   "ja": "欧州委員会が繊維の委任法案を公表し、必須データが示される。"
+  },
+  "actions": [
+   {
+    "zh": "建一张款号表：成分、克重、面料厂、染厂、辅料，每款填一行。",
+    "en": "Keep one table: fibre, weight, fabric mill, dye house and trims, one row per style.",
+    "ja": "品番ごとに混率・目付・生地工場・染工場・副資材を1行で記録する表を作る。"
+   },
+   {
+    "zh": "新下单的面料开始要成分检测和染整厂名称地址。",
+    "en": "Start asking for fibre test reports and the dye house's name and address on new fabric orders.",
+    "ja": "新規の生地発注から、混率の試験報告書と染工場の名称・住所をもらう。"
+   },
+   {
+    "zh": "别急着买「数字护照」软件，等法案公布数据项再定。",
+    "en": "Don't buy passport software yet; wait until the act sets the data fields.",
+    "ja": "パスポート用ソフトは急いで買わず、委任法で項目が決まってから選ぶ。"
+   }
+  ],
+  "docs": {
+   "zh": "目前没有法定格式；客户多半会要成分检测、面料和染整来源表。",
+   "en": "No legal format yet; buyers will likely ask for fibre tests and a fabric and dyeing source list.",
+   "ja": "法定書式はまだない。混率の試験報告書や、生地・染色加工の仕入先一覧を求められることが多い。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "欧洲客户发来数字护照数据表",
+    "en": "A European buyer sends a passport data form",
+    "ja": "欧州の顧客からパスポート用のデータ表が届く"
+   },
+   "who": "factory",
+   "en": "We can share fibre content and fabric sources now. Which other fields do you need, and by when?",
+   "ja": "混率と生地の仕入先は、今すぐお出しできます。ほかに必要な項目と期限を教えていただけますでしょうか。",
+   "zh": "成分和面料来源现在就能给。另外还需要哪些项目，什么时候要？"
+  },
+  "sources": [
+   {
+    "title": "Textile Digital Product Passport: Dates and What's Decided",
+    "url": "https://www.textileschool.com/42401/textile-digital-product-passport/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Digital Product Passport for Textiles: ESPR Rules",
+    "url": "https://www.usetappr.com/regulation/espr-textiles/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Textiles Digital Product Passport: Timeline & 49 Data Points",
+    "url": "https://www.dpp.cloud/blog-en/digital-product-passport-textiles",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "欧委会数字护照页面的时间表没亲自打开，各家说法有 2027 年三季度到四季度之差",
+    "en": "The Commission's own timeline page was not opened; sources range from Q3 to Q4 2027",
+    "ja": "欧州委員会の日程ページは未確認。資料により2027年第3～第4四半期と幅がある"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-textile-epr",
+  "market": "eu",
+  "kind": "green",
+  "status": "upcoming",
+  "name": {
+   "zh": "欧盟纺织品回收费（EPR）",
+   "en": "EU textile producer fees (EPR)",
+   "ja": "EU繊維製品の回収費用負担（EPR）"
+  },
+  "kana": "いーゆー せんいせいひん の かいしゅうひようふたん いーぴーあーる",
+  "one": {
+   "zh": "欧盟各国最晚 2028-04-17 要让卖衣服的公司付回收费，法国、荷兰已经在收。",
+   "en": "By 17 Apr 2028 every EU country must make clothing sellers pay for collection and recycling. France and the Netherlands already do.",
+   "ja": "EU 各国は遅くとも2028年4月17日までに、衣類の販売企業に回収・リサイクル費用を負担させる。仏・蘭は実施済み。"
+  },
+  "detail": {
+   "zh": "修订后的废弃物框架指令 (EU) 2025/1892 于 2025-10-16 生效，各国要在 2027-06-17 前转成国内法，2028-04-17 前把收费制度建起来，微型企业再宽一年到 2029-04-17。服装、鞋和家纺都算。付钱的是第一个把货投放到该国市场的公司，通常是品牌或进口商，不是中国工厂；但我们自己在网上直接卖给欧盟消费者，就可能变成付钱的人。费用按件或按重量，跟关税、VAT 分开交。",
+   "en": "The revised Waste Framework Directive (EU) 2025/1892 took effect on 16 October 2025. Countries must write it into law by 17 June 2027 and have fee schemes running by 17 April 2028; micro-enterprises get until 17 April 2029. It covers clothing, footwear and home textiles. The payer is whoever first puts goods on that country's market, usually the brand or importer, not a factory in China. But if we sell online straight to EU consumers, that could be us. Fees are charged by piece or weight, separately from duty and VAT.",
+   "ja": "改正廃棄物枠組み指令 (EU) 2025/1892 は2025年10月16日に発効。各国は2027年6月17日までに国内法化し、2028年4月17日までに費用負担制度を整える。零細企業は2029年4月17日まで。衣類・靴・家庭用繊維製品が対象。支払うのはその国の市場に最初に商品を出す企業で、通常はブランドか輸入者であり中国の工場ではない。ただし当社が EU の消費者にネットで直接売れば、支払う側になり得る。費用は点数や重量で決まり、関税や VAT とは別に払う。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2025-10-16",
+    "what": {
+     "zh": "指令生效",
+     "en": "Directive enters into force",
+     "ja": "指令が発効"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2027-06-17",
+    "what": {
+     "zh": "各国转成国内法的期限",
+     "en": "Deadline for national laws",
+     "ja": "各国の国内法化の期限"
+    },
+    "kind": "deadline"
+   },
+   {
+    "d": "2028-04-17",
+    "what": {
+     "zh": "各国收费制度必须运行",
+     "en": "National fee schemes must be running",
+     "ja": "各国の費用負担制度の運用期限"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2029-04-17",
+    "what": {
+     "zh": "微型企业也要纳入",
+     "en": "Micro-enterprises are included",
+     "ja": "零細企業も対象に"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 1,
+   "why": {
+    "zh": "钱由欧盟品牌或进口商交，我们不直接付；但他们会算进成本来压价，也会问成分和能不能回收。",
+    "en": "EU brands or importers pay, not us. They will build it into cost, push on price and ask about fibre and recyclability.",
+    "ja": "支払うのは EU のブランドや輸入者で当社ではない。ただし原価に織り込んで値下げを求め、混率やリサイクル性も聞いてくる。"
+   }
+  },
+  "watch": {
+   "zh": "主要客户所在国公布收费表，看混纺、难回收的是否更贵。",
+   "en": "The buyer's country publishes its fee table; check whether blends or hard-to-recycle items cost more.",
+   "ja": "主要顧客の国が料金表を公表する。混紡やリサイクルしにくい製品が高いかを見る。"
+  },
+  "actions": [
+   {
+    "zh": "报价单加上每件净重和成分比例，客户算回收费要用。",
+    "en": "Add net weight per piece and fibre percentages to quotes; buyers need them for the fee.",
+    "ja": "見積書に1点あたりの正味重量と混率を載せる。顧客が費用計算に使う。"
+   },
+   {
+    "zh": "合同写明：欧盟回收费由进口方承担。",
+    "en": "State in the contract that EU recycling fees are the importer's cost.",
+    "ja": "契約書に「EU の回収費用は輸入者負担」と明記する。"
+   },
+   {
+    "zh": "开发样时多备一个单一成分版本，给客户比较。",
+    "en": "Offer a single-fibre version alongside the blend at development stage.",
+    "ja": "開発段階で単一素材の案も用意し、顧客に比べてもらう。"
+   }
+  ],
+  "docs": {
+   "zh": "每款净重、成分比例、包装重量。",
+   "en": "Net weight, fibre percentages and packaging weight per style.",
+   "ja": "品番ごとの正味重量、混率、包装重量。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户想把回收费转给工厂",
+    "en": "The buyer tries to pass the recycling fee to the factory",
+    "ja": "顧客が回収費用を工場に負担させようとする"
+   },
+   "who": "factory",
+   "en": "The recycling fee is paid by the company placing goods on the EU market. We'll provide weights and fibre content for your filing.",
+   "ja": "回収費用は、EU 市場に商品を出される企業様のご負担となります。申告に必要な重量と混率は当社からお出しいたします。",
+   "zh": "回收费由在欧盟投放商品的公司承担，申报要用的重量和成分我们来提供。"
+  },
+  "sources": [
+   {
+    "title": "Transposing textiles EPR: the EU state of play in 2025 Factsheet December 2025",
+    "url": "https://zerowasteeurope.eu/wp-content/uploads/2025/12/zwe_Dec25_transposing-textiles-EPR_report.pdf",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "EU Waste Framework Directive: 2025 textiles EPR, SCIP status, HP 1 to HP 15 and End-of-Waste",
+    "url": "https://www.useforesight.io/guides/eu-waste-framework-directive",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "EU Textile EPR for Clothing Brands: Who Pays, When It Starts, and What to Ask Your Factory",
+    "url": "https://collectivestudioltd.com/journal/eu-textile-epr-for-clothing-brands",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "指令原文没打开；各国收费金额没查",
+    "en": "The directive text was not opened; national fee amounts were not checked",
+    "ja": "指令の原文は未確認。各国の料金額も調べていない"
+   },
+   {
+    "zh": "海外网店直接卖时，要不要在当地找授权代表没核实",
+    "en": "Whether overseas online sellers must appoint a local authorised representative was not verified",
+    "ja": "海外の通販事業者が現地の代理人を置く必要があるかは未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "eu-csddd-csrd-omnibus",
+  "market": "eu",
+  "kind": "forced",
+  "status": "upcoming",
+  "name": {
+   "zh": "欧盟尽调与可持续报告瘦身",
+   "en": "EU due diligence rules cut back",
+   "ja": "EU人権・環境調査義務の縮小"
+  },
+  "kana": "いーゆー じんけん かんきょう ちょうさぎむ の しゅくしょう",
+  "one": {
+   "zh": "欧盟大幅缩小范围：供应链尽调只管超大公司，2029 年 7 月起履行；报告只管千人以上。",
+   "en": "The EU narrowed its rules: due diligence covers only very large firms from July 2029; reporting covers firms with over 1,000 staff.",
+   "ja": "EU は対象を大幅に縮小。供給網の調査義務は超大企業のみで2029年7月から、報告義務は従業員1,000人超が対象。"
+  },
+  "detail": {
+   "zh": "修订指令 (EU) 2026/470 于 2026-02-26 公布、2026-03-18 生效。供应链尽调（CSDDD）现在只管员工超 5,000 人且营业额超 15 亿欧元的欧盟公司，以及在欧盟营业额超 15 亿欧元的外国公司。可持续报告（CSRD）改为员工超 1,000 人且营业额超 4.5 亿欧元。我们这样的工厂不直接受管，但大品牌仍会把调查往下传。它不管关税，也不取代 2027 年的强迫劳动产品禁令，那条没有规模门槛。",
+   "en": "Directive (EU) 2026/470 was published on 26 February 2026 and took effect on 18 March 2026. Supply-chain due diligence (CSDDD) now covers only EU companies with over 5,000 staff and €1.5 billion turnover, and foreign companies with over €1.5 billion turnover in the EU. Sustainability reporting (CSRD) covers firms with over 1,000 staff and €450 million turnover. A factory like ours is not directly bound, but big brands will still pass checks down. It does not touch duty or replace the 2027 forced labour product ban, which has no size threshold.",
+   "ja": "改正指令 (EU) 2026/470 は2026年2月26日に公布、3月18日に発効。供給網の調査義務（CSDDD）の対象は、従業員5,000人超かつ売上高15億ユーロ超の EU 企業と、EU 域内売上高が15億ユーロ超の域外企業だけになった。サステナビリティ報告（CSRD）は従業員1,000人超かつ売上高4.5億ユーロ超。当社のような工場に直接の義務はないが、大手ブランドからの調査は続く。関税とは無関係で、規模の基準がない2027年の強制労働製品の禁止に代わるものでもない。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-02-26",
+    "what": {
+     "zh": "修订指令在官方公报公布",
+     "en": "Amending directive published in the Official Journal",
+     "ja": "改正指令を官報に掲載"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-03-18",
+    "what": {
+     "zh": "修订指令生效",
+     "en": "Amending directive enters into force",
+     "ja": "改正指令が発効"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2027-03-19",
+    "what": {
+     "zh": "各国转化报告部分的期限",
+     "en": "National deadline for the reporting rules",
+     "ja": "報告部分の国内法化期限"
+    },
+    "kind": "deadline"
+   },
+   {
+    "d": "2028-07-26",
+    "what": {
+     "zh": "各国转化尽调部分的期限",
+     "en": "National deadline for the due diligence rules",
+     "ja": "調査義務部分の国内法化期限"
+    },
+    "kind": "deadline"
+   },
+   {
+    "d": "2029-07",
+    "what": {
+     "zh": "范围内公司开始履行尽调义务",
+     "en": "In-scope companies must comply with due diligence",
+     "ja": "対象企業の調査義務が開始"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 2,
+   "why": {
+    "zh": "我们不直接受管。欧洲超大品牌和在欧洲生意很大的日本集团还会发问卷、做验厂，中小客户的要求会松一些。",
+    "en": "We are not bound directly. Giant EU brands and Japanese groups with large EU sales will still send forms and audits; smaller buyers may ease off.",
+    "ja": "直接の義務はない。欧州の超大手や、欧州売上の大きい日本企業は調査票や工場監査を続ける。中小の顧客の要求は緩む可能性がある。"
+   }
+  },
+  "watch": {
+   "zh": "客户更新供应商行为准则，或欧委会发布尽调指南。",
+   "en": "A buyer updates its supplier code of conduct, or the Commission issues due diligence guidelines.",
+   "ja": "顧客が取引先行動規範を改定する、または欧州委員会が調査の指針を出す。"
+  },
+  "actions": [
+   {
+    "zh": "做一份通用资料包：营业执照、工人数、审核报告、环保许可。",
+    "en": "Prepare one standard pack: business licence, headcount, audit report and environmental permits.",
+    "ja": "営業許可証・従業員数・監査報告書・環境関連の許可証をまとめた共通資料を作る。"
+   },
+   {
+    "zh": "收到长问卷先问：是法律要求还是公司政策，哪些项必填。",
+    "en": "When a long form arrives, ask whether it is law or company policy and which items are required.",
+    "ja": "長い調査票が届いたら、法的義務か社内方針か、必須項目はどれかを確認する。"
+   },
+   {
+    "zh": "一份有效的审核报告给多家客户用，少做重复验厂。",
+    "en": "Share one valid audit report with several buyers to avoid repeat audits.",
+    "ja": "有効な監査報告書を複数の顧客に使い、重複監査を減らす。"
+   }
+  ],
+  "docs": {
+   "zh": "供应商问卷、行为准则签字页、社会责任审核报告、用工和环保证明。",
+   "en": "Supplier questionnaire, signed code of conduct, social audit report, labour and environmental records.",
+   "ja": "取引先調査票、行動規範の署名ページ、監査報告書、雇用・環境関連の証明書類。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户发来几十页的供应商问卷",
+    "en": "A buyer sends a very long supplier questionnaire",
+    "ja": "顧客から長い取引先調査票が届く"
+   },
+   "who": "factory",
+   "en": "Could you mark which questions are required? We have a valid audit report that may already answer most of them.",
+   "ja": "必須の項目に印を付けていただけますでしょうか。有効な監査報告書がございますので、多くはそちらでご確認いただけるかと存じます。",
+   "zh": "能标一下哪些是必填吗？我们有有效的审核报告，大部分问题里面应该已经有答案了。"
+  },
+  "sources": [
+   {
+    "title": "EU Omnibus I Directive published in the Official Journal of the EU, Julia Voskoboinikova",
+    "url": "https://sustainablefutures.linklaters.com/post/102mkjf/eu-omnibus-i-directive-published-in-the-official-journal-of-the-eu",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "EU CSDDD/CSRD Omnibus Published in Official Journal: Transposition, Delegated Acts, and Guidelines Are Next",
+    "url": "https://www.cov.com/en/news-and-insights/insights/2026/02/eu-csddd-csrd-omnibus-published-in-official-journal-transposition-delegated-acts-and-guidelines-are-next",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Omnibus I Directive published: Revised scope and reduced obligations under CSRD and CSDDD",
+    "url": "https://www.arthurcox.com/insights/omnibus-i-directive-published-revised-scope-and-reduced-obligations-under-csrd-and-csddd/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "指令 (EU) 2026/470 原文没打开，门槛和日期来自律所简报摘要",
+    "en": "Directive (EU) 2026/470 was not opened; thresholds and dates come from law-firm summaries",
+    "ja": "指令 (EU) 2026/470 の原文は未確認。基準と日付は法律事務所の解説の要約による"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "uk-low-value-135",
+  "market": "uk",
+  "kind": "minimis",
+  "status": "upcoming",
+  "name": {
+   "zh": "英国取消 £135 小包免税",
+   "en": "UK ends £135 duty relief",
+   "ja": "英国135ポンド免税の廃止"
+  },
+  "kana": "えいこく ひゃくさんじゅうご ぽんど めんぜい の はいし",
+  "one": {
+   "zh": "英国最晚 2028 年 10 月取消 135 英镑以下免关税，比原计划早半年，服装按正常税率交。",
+   "en": "The UK will end duty relief on goods up to £135 by October 2028 at the latest, six months early. Clothing will pay normal rates.",
+   "ja": "英国は遅くとも2028年10月に135ポンド以下の関税免除を廃止する。当初より半年早く、衣類は通常税率になる。"
+  },
+  "detail": {
+   "zh": "现在一票 135 英镑以下进英国不交关税，只收 VAT。政府 2026 年 7 月的咨询回应定了：最晚 2028 年 10 月取消，原来说的是 2029 年 3 月。取消后不设简易税率，按英国正常税则收，中国服装多为 12%；另外还要加一笔费用，金额未定。私人之间 39 英镑以下的礼物继续免。整柜大货现在就交 12%，不受影响；低价值的商业货，包括寄样，以后可能要交税。",
+   "en": "Today a consignment worth £135 or less enters the UK free of duty, with VAT only. The government's July 2026 consultation response set the end at October 2028 at the latest; the earlier plan was March 2029. There will be no simplified rate: the normal UK tariff applies, mostly 12% for Chinese clothing, plus an extra fee not yet set. Gifts up to £39 between private individuals stay exempt. Bulk orders already pay 12% and are unaffected. Low-value commercial consignments, including samples, may become dutiable.",
+   "ja": "現在、135ポンド以下の貨物は英国で関税がかからず、VAT のみ。政府は2026年7月の意見公募への回答で、遅くとも2028年10月に廃止すると決めた。以前の予定は2029年3月だった。簡易税率は設けず通常税率を適用し、中国製衣類は多くが12%。別途手数料も加わるが金額は未定。個人間の39ポンド以下の贈り物は免税のまま。大口貨物はすでに12%を払っており影響はない。サンプルを含む少額の商業貨物は課税対象になる可能性がある。"
+  },
+  "rate": "取消后 12%",
+  "dates": [
+   {
+    "d": "2026-07",
+    "what": {
+     "zh": "政府公布咨询回应，提前半年",
+     "en": "Government response published; timetable moved up six months",
+     "ja": "政府が意見公募への回答を公表し、半年前倒し"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2028-10",
+    "what": {
+     "zh": "135 英镑免关税最晚到此为止",
+     "en": "Latest end of the £135 duty relief",
+     "ja": "135ポンド免税の廃止期限"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 1,
+   "why": {
+    "zh": "我们做大货，本来就按 12% 交；只有寄样和客户的跨境直发会变贵。",
+    "en": "Our bulk orders already pay 12%. Only samples and buyers' direct-to-consumer parcels get dearer.",
+    "ja": "大口貨物はもともと12%。高くなるのはサンプル送付と、顧客の消費者直送だけ。"
+   }
+  },
+  "watch": {
+   "zh": "英国公布附加费金额和正式开始日期。",
+   "en": "The UK announces the fee amount and the exact start date.",
+   "ja": "英国が手数料の額と正式な開始日を発表する。"
+  },
+  "actions": [
+   {
+    "zh": "寄英国样品时写真实价值和税号，跟客户约好税费谁付。",
+    "en": "Declare true value and code on UK samples, and agree who pays any charges.",
+    "ja": "英国向けサンプルは実際の価格と税番を書き、税金の負担者を決めておく。"
+   },
+   {
+    "zh": "英国直发客户问起，给他算一版整批进英国仓的成本。",
+    "en": "For UK direct-ship buyers, cost a bulk shipment to a UK warehouse.",
+    "ja": "英国へ直送する顧客には、英国倉庫へまとめて送る場合の費用も計算して示す。"
+   },
+   {
+    "zh": "绝不把样品或货值写低，也不为避税拆成小包，这是虚假申报。",
+    "en": "Never under-declare samples or split goods to avoid duty: that is a false declaration.",
+    "ja": "価格を低く書いたり、関税逃れで小分けにしたりしない。虚偽申告になる。"
+   }
+  ],
+  "docs": {
+   "zh": "样品发票（真实价值、成分、税号、标明样品）。",
+   "en": "Sample invoice with true value, fibre content, code and marked as samples.",
+   "ja": "サンプル用インボイス（実際の価格、混率、税番、サンプルである旨）。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "给英国客户寄样前确认税费",
+    "en": "Confirming charges before sending UK samples",
+    "ja": "英国の顧客にサンプルを送る前に税費用を確認する"
+   },
+   "who": "factory",
+   "en": "We'll declare the samples at their real value. If any duty or VAT is charged, could you use your courier account?",
+   "ja": "サンプルは実際の価格で申告いたします。関税や VAT がかかる場合は、御社の宅配便アカウントでご負担いただけますでしょうか。",
+   "zh": "样品我们按真实价值申报。如果要交关税或 VAT，可以走贵司的快递账号吗？"
+  },
+  "sources": [
+   {
+    "title": "July 2026 OFFICIAL Reforming the customs treatment of low value",
+    "url": "https://assets.publishing.service.gov.uk/media/6a511a7b1228eb26a4cab7c6/LVI_Consultation_Response.pdf",
+    "note": {
+     "zh": "本次打开原文：第 3.11、4.22、5.13 段",
+     "en": "Original opened: paragraphs 3.11, 4.22 and 5.13",
+     "ja": "原文を確認：3.11、4.22、5.13段落"
+    }
+   },
+   {
+    "title": "Low value imports consultation response",
+    "url": "https://www.crowe.com/uk/insights/low-value-imports-consultation",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "GOV.UK Trade Tariff API: commodity 6109100010",
+    "url": "https://www.trade-tariff.service.gov.uk/api/v2/commodities/6109100010",
+    "note": {
+     "zh": "12% 沿用 04 号 app 2026-12-22 的核对",
+     "en": "12% carried over from app 04's 22 Dec 2026 check",
+     "ja": "12%は04番アプリの2026年12月22日の確認結果を引用"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "附加费金额、正式开始日未公布",
+    "en": "The fee amount and exact start date have not been announced",
+    "ja": "手数料の額と正式な開始日は未公表"
+   },
+   {
+    "zh": "样品以后要交税是二手资料的说法，没在原文里找到",
+    "en": "That samples will be dutiable comes from a secondary source; it was not found in the original text",
+    "ja": "サンプルが課税対象になるというのは二次資料の説明で、原文では見つかっていない"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "uk-dcts-garment-origin",
+  "market": "uk",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "英国普惠放宽服装产地规则",
+   "en": "UK DCTS eases garment origin",
+   "ja": "英国DCTS衣類の原産地規則緩和"
+  },
+  "kana": "えいこく でぃーしーてぃーえす いるい の げんさんちきそく かんわ",
+  "one": {
+   "zh": "2026-01-01 起，英国放宽发展中国家服装的产地规则，更多进口面料也能免税；中国货仍交 12%。",
+   "en": "Since 1 Jan 2026 the UK lets developing countries use more imported fabric and stay duty-free. Chinese garments still pay 12%.",
+   "ja": "2026年1月1日から英国は途上国製衣類の原産地規則を緩和し、輸入生地を使っても無税にしやすくした。中国製は12%のまま。"
+  },
+  "detail": {
+   "zh": "DCTS 是英国给发展中国家的优惠关税。孟加拉服装现在进英国是 0%，中国没有优惠，照交 12%。2026-01-01 起，「加强优惠」这一档的国家做服装，不再要求布和衣两道工序都在当地，视品类可用 47.5% 到 100% 的外来材料。孟加拉就算毕业，也先有 3 年过渡，再转到这一档，服装产地规则不变。对我们来说，成衣更难跟这些国家拼价，但卖面料给他们的机会变多。",
+   "en": "The Developing Countries Trading Scheme (DCTS) is the UK's preferential tariff. Garments from Bangladesh enter at 0%; China gets no preference and pays 12%. Since 1 January 2026, countries in the Enhanced Preferences tier no longer need both fabric-making and sewing at home, and may use 47.5% to 100% outside inputs depending on the item. After graduation Bangladesh would keep today's access for three years, then join this tier with the same garment rules. For us, finished garments face tougher price rivals, but fabric sales to those countries become easier.",
+   "ja": "DCTS は英国の途上国向け特恵関税制度。バングラデシュ製衣類は現在0%、中国には特恵がなく12%。2026年1月1日から「拡充特恵」区分の国では、生地作りと縫製の両方を国内で行う必要がなくなり、品目により47.5～100%の域外材料を使える。バングラデシュは卒業しても3年間は現行の待遇が続き、その後この区分に移るが、衣類の原産地規則は変わらない。当社にとって製品の価格競争は厳しくなるが、これらの国へ生地を売る機会は増える。"
+  },
+  "rate": "12%",
+  "dates": [
+   {
+    "d": "2026-01-01",
+    "what": {
+     "zh": "加强优惠国家的服装产地规则放宽",
+     "en": "Garment origin rules eased for Enhanced Preferences countries",
+     "ja": "拡充特恵国の衣類の原産地規則を緩和"
+    },
+    "kind": "start"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "英国成衣单我们比孟加拉等国贵 12 个点，差距会长期在；好处是这些国家可以买中国面料来做。",
+    "en": "On UK garment orders we stay 12 points above Bangladesh and others. The upside: those countries can sew with Chinese fabric.",
+    "ja": "英国向け製品ではバングラデシュなどより12ポイント不利な状態が続く。一方、これらの国は中国の生地で縫製しやすくなる。"
+   }
+  },
+  "watch": {
+   "zh": "英国公告孟加拉毕业推迟后的安排，或改动产地比例。",
+   "en": "The UK issues a notice on Bangladesh after the deferral, or changes the input limits.",
+   "ja": "英国がバングラデシュの卒業延期後の扱いを告示する、または材料比率を変える。"
+  },
+  "actions": [
+   {
+    "zh": "整理 10 款主力面料的样卡、价格、起订量，发给海外缝制厂。",
+    "en": "Send overseas sewing factories swatches, prices and minimums for ten core fabrics.",
+    "ja": "主力生地10点の見本・価格・最低数量をまとめ、海外の縫製工場に送る。"
+   },
+   {
+    "zh": "英国客户嫌贵时，提议面料我们出、在免税国家真实缝制。",
+    "en": "If a UK buyer finds us costly, offer our fabric with genuine sewing in a duty-free country.",
+    "ja": "英国の顧客に高いと言われたら、当社の生地を無税国で実際に縫製する案を出す。"
+   },
+   {
+    "zh": "让当地工厂或报关行确认产地规则后再报「免税」。",
+    "en": "Have the local factory or a customs broker confirm the origin rule before quoting duty-free.",
+    "ja": "「無税」と見積もる前に、現地工場か通関業者に原産地規則を確認してもらう。"
+   }
+  ],
+  "docs": {
+   "zh": "面料发票、成分和工序说明，供缝制国工厂办产地声明。",
+   "en": "Fabric invoice, fibre content and process description so the sewing factory can make its origin declaration.",
+   "ja": "縫製国の工場が原産地申告に使う生地の請求書、混率、工程の説明。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "英国客户想用我们的面料在免税国家生产",
+    "en": "A UK buyer wants our fabric sewn in a duty-free country",
+    "ja": "英国の顧客が当社の生地を無税国で縫製したいと言う"
+   },
+   "who": "factory",
+   "en": "We can supply the fabric to your factory there. Please ask your broker to confirm the garment still qualifies for zero duty.",
+   "ja": "現地の工場様へ生地をお納めすることは可能です。無税の対象になるかどうかは、通関業者様にご確認をお願いいたします。",
+   "zh": "面料我们可以供到当地工厂。做出来的衣服还能不能免税，请让您的报关行确认一下。"
+  },
+  "sources": [
+   {
+    "title": "Boost for British consumers and Developing Countries - GOV.UK",
+    "url": "https://www.gov.uk/government/news/boost-for-british-consumers-and-developing-countries",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Bangladesh to get continued UK trade preferences after LDC graduation - Fibre2Fashion",
+    "url": "https://www.fibre2fashion.com/news/textile-news/bangladesh-to-get-continued-uk-trade-preferences-after-ldc-graduation-312847-newsdetails.htm",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "How to Import Clothing into the UK: Duty, VAT, EORI",
+    "url": "https://collectivestudioltd.com/journal/how-to-import-clothing-into-the-uk",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "GOV.UK 的 DCTS 产地规则原文没打开，47.5%–100% 是转述",
+    "en": "The GOV.UK DCTS origin rules were not opened; the 47.5%–100% range is second-hand",
+    "ja": "GOV.UK の DCTS 原産地規則の原文は未確認。47.5～100%は二次資料による"
+   },
+   {
+    "zh": "中国面料有没有额外限制没查到，按「外来材料」理解",
+    "en": "No source addressed Chinese fabric specifically; it is treated here as an outside input",
+    "ja": "中国製生地に別の制限があるかは確認できず、「域外材料」として扱った"
+   },
+   {
+    "zh": "孟加拉推迟到 2029 年毕业后，英国是否已更新公告没核实",
+    "en": "Whether the UK has updated its notice after Bangladesh's deferral to 2029 was not verified",
+    "ja": "バングラデシュの2029年への延期を受けて英国が告示を更新したかは未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "kr-china-fta-rcep",
+  "market": "kr",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "韩国：中韩协定与 RCEP",
+   "en": "Korea: China FTA and RCEP",
+   "ja": "韓国：中韓FTAとRCEP"
+  },
+  "kana": "かんこく ちゅうかん えふてぃーえー と あーるせっぷ",
+  "one": {
+   "zh": "中国服装进韩国基本税率 13%；2026 年中韩协定从 0% 到 13% 都有，要按 10 位税号查。",
+   "en": "Korea's base duty on clothing is 13%. Under the China–Korea FTA, 2026 rates run from 0% to 13%, so check the 10-digit code.",
+   "ja": "韓国の衣類の基本税率は13%。中韓FTA の2026年税率は0～13%と幅があり、10桁の税番で確認が必要。"
+  },
+  "detail": {
+   "zh": "两个协定可以选低的用，但不是「有协定就免税」。2026 年中韩协定：棉针织 T 恤 2.6%，棉背心类 0%，棉毛衫 5.2%，女牛仔裤 11.7%；化纤毛衫、化纤连衣裙、棉针织长裤、棉衬衫还是 13%，等于没优惠。男棉衬衫走 RCEP 是 6.5%，比中韩协定低。要用低税率，必须有对应的原产地证，还要符合直接运输。另收 10% 增值税。个人自用 150 美元以下才免税，大货不适用。",
+   "en": "Buyers can pick the lower of two agreements, but an agreement does not mean duty-free. Under the China–Korea FTA in 2026: cotton knit T-shirts 2.6%, cotton camisoles 0%, cotton sweaters 5.2%, women's denim trousers 11.7%. Synthetic sweaters and dresses, cotton knit trousers and cotton shirts stay at 13%, so no benefit. Men's cotton shirts are 6.5% under RCEP, lower than the FTA. The matching certificate of origin and direct transport are required. VAT of 10% is extra. The US$150 exemption is for personal use, not bulk orders.",
+   "ja": "二つの協定のうち低いほうを使えるが、「協定があれば無税」ではない。2026年の中韓FTA税率は、綿ニットTシャツ2.6%、綿キャミソール類0%、綿セーター5.2%、女性用デニムパンツ11.7%。合繊のセーターとワンピース、綿ニットの長ズボン、綿シャツは13%のままで優遇がない。男性用綿シャツは RCEP なら6.5%と、中韓FTA より低い。該当する原産地証明書と直接運送が必要。ほかに付加価値税10%がかかる。150ドル以下の免税は個人使用に限られ、大口貨物には使えない。"
+  },
+  "rate": "0–13%",
+  "dates": [
+   {
+    "d": "2015-12",
+    "what": {
+     "zh": "中韩自贸协定生效",
+     "en": "China–Korea FTA enters into force",
+     "ja": "中韓FTAが発効"
+    },
+    "kind": "start"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "接韩国单时，选对税号和协定能省 0 到 13 个点；棉针织 T 恤最划算，化纤款没有优势。",
+    "en": "On Korean orders the right code and agreement can save up to 13 points. Cotton knit tees gain most; synthetics gain little.",
+    "ja": "韓国向けでは税番と協定の選び方で最大13ポイント下がる。綿ニットTシャツは有利だが、合繊品の利点は小さい。"
+   }
+  },
+  "watch": {
+   "zh": "新一年的韩国税率表公布，看我们主力税号有没有再降。",
+   "en": "Korea's new-year tariff table comes out; check whether our main codes fell again.",
+   "ja": "韓国の新年度の税率表が出る。主力の税番がさらに下がったかを見る。"
+  },
+  "actions": [
+   {
+    "zh": "让韩方报关师按 10 位税号给出中韩协定和 RCEP 两个税率。",
+    "en": "Ask the Korean broker for both FTA and RCEP rates on the 10-digit code.",
+    "ja": "韓国側の通関士に、10桁の税番で中韓FTAと RCEP の両方の税率を出してもらう。"
+   },
+   {
+    "zh": "选定协定后再办对应的原产地证，两种证不能混用。",
+    "en": "Choose the agreement first, then get its certificate; the two are not interchangeable.",
+    "ja": "協定を決めてから該当する原産地証明書を取る。二つの証明書は代用できない。"
+   },
+   {
+    "zh": "元旦后出货的报价，先重查一次税率再发。",
+    "en": "Recheck rates before sending quotes for shipments after New Year.",
+    "ja": "年明け以降に出荷する見積は、税率を調べ直してから送る。"
+   },
+   {
+    "zh": "走直达韩国的船，保留提单，别在第三地换单。",
+    "en": "Ship direct to Korea and keep the bill of lading; do not swap documents en route.",
+    "ja": "韓国への直行便を使い船荷証券を保管する。第三国で書類を差し替えない。"
+   }
+  ],
+  "docs": {
+   "zh": "中韩 FTA 原产地证或 RCEP 原产地证、发票、装箱单、直达提单。",
+   "en": "China–Korea FTA or RCEP certificate of origin, invoice, packing list, direct bill of lading.",
+   "ja": "中韓FTAまたは RCEP の原産地証明書、インボイス、梱包明細書、直行の船荷証券。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "跟韩国客户确认用哪个协定",
+    "en": "Agreeing with a Korean buyer which agreement to use",
+    "ja": "韓国の顧客とどちらの協定を使うか確認する"
+   },
+   "who": "factory",
+   "en": "Please check the ten-digit code with your broker. We'll issue whichever certificate gives the lower rate, FTA or RCEP.",
+   "ja": "10桁の税番を通関士の方にご確認いただけますでしょうか。中韓FTAと RCEP のうち、税率の低いほうの原産地証明書をご用意いたします。",
+   "zh": "请让报关师确认 10 位税号。中韩协定和 RCEP 哪个税率低，我们就办哪个原产地证。"
+  },
+  "sources": [
+   {
+    "title": "중국 의류 수입 완전 가이드 — 1688 구매부터 한국 통관까지",
+    "url": "https://www.duly.co.kr/guide/industry/fashion",
+    "note": {
+     "zh": "本次打开；民间报关代理的页面，注明税率查自韩国关税厅 CLIP（2026-12-22）",
+     "en": "Opened this time; a private import agent's page citing Korea Customs' CLIP database (22 Dec 2026)",
+     "ja": "今回確認。民間の輸入代行業者のページで、税率は韓国関税庁 CLIP（2026年12月22日）によると記載"
+    }
+   },
+   {
+    "title": "Korea Customs Service — List declaration (USD 150 / 200)",
+    "url": "https://www.customs.go.kr/english/cm/cntnts/cntntsView.do?cntntsId=2733",
+    "note": {
+     "zh": "沿用 04 号 app 2026-12-22 的核对",
+     "en": "Carried over from app 04's 22 Dec 2026 check",
+     "ja": "04番アプリの2026年12月22日の確認結果を引用"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "税率是民间页面转引，没在韩国关税厅系统里亲自查",
+    "en": "Rates are quoted by a private site; they were not looked up in the Korea Customs system",
+    "ja": "税率は民間サイトの引用で、韓国関税庁のシステムでは直接確認していない"
+   },
+   {
+    "zh": "2027 年 1 月 1 日后的新税率没查到",
+    "en": "Rates from 1 January 2027 were not found",
+    "ja": "2027年1月1日以降の税率は確認できていない"
+   },
+   {
+    "zh": "韩国对中国跨境电商平台的新监管这次没查",
+    "en": "Korea's newer rules on Chinese e-commerce platforms were not researched",
+    "ja": "中国系越境 EC プラットフォームに対する韓国の新しい規制は今回調べていない"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "mx-nonfta-tariff-2026",
+  "market": "other",
+  "kind": "tariff",
+  "status": "active",
+  "name": {
+   "zh": "墨西哥对华服装加税",
+   "en": "Mexico raises apparel duty",
+   "ja": "メキシコの衣類関税引き上げ"
+  },
+  "kana": "めきしこ の いるい かんぜい ひきあげ",
+  "one": {
+   "zh": "2026-01-01 起，墨西哥对没有自贸协定的国家加税，中国服装多为 25%–35%。",
+   "en": "Since 1 Jan 2026 Mexico charges higher duties on countries without a trade deal; Chinese clothing mostly pays 25%–35%.",
+   "ja": "2026年1月1日からメキシコは FTA のない国への関税を引き上げた。中国製衣類は多くが25～35%。"
+  },
+  "detail": {
+   "zh": "墨西哥国会 2025-12-10 通过，2025-12-29 登官方公报，2026-01-01 起执行，涉及 1,463 个税号，服装、纺织、鞋都在内。只对没有自贸协定的国家，中国在内；跟墨西哥有协定的国家，货物符合原产地规则就不受影响。服装多数从 25% 提到 35%，纺织品也有上调，具体看 8 位税号。2026 年 4 月又有一份法令加了 185 个税号，是否含服装没查到。这是墨西哥自己的正常关税，另外还要交 VAT。",
+   "en": "Mexico's Congress approved the change on 10 December 2025; it was gazetted on 29 December and took effect on 1 January 2026. It covers 1,463 tariff codes, including apparel, textiles and footwear, and applies only to countries without a trade agreement, China among them. Goods from agreement countries are unaffected if they meet origin rules. Many garments went from 25% to 35%, and textiles rose too; check the 8-digit code. An April 2026 decree added 185 codes, and we could not confirm whether clothing is included. This is Mexico's ordinary duty; VAT is extra.",
+   "ja": "メキシコ議会が2025年12月10日に可決、12月29日に官報掲載、2026年1月1日に施行。対象は1,463品目で、衣類・繊維・靴を含む。中国など FTA のない国だけに適用され、協定国の製品は原産地規則を満たせば影響を受けない。衣類の多くは25%から35%に上がり、繊維品も上昇した。正確な税率は8桁の税番で確認する。2026年4月の政令で185品目が追加されたが、衣類を含むかは確認できなかった。これはメキシコの通常の関税で、別に VAT がかかる。"
+  },
+  "rate": "25–35%",
+  "dates": [
+   {
+    "d": "2025-12-29",
+    "what": {
+     "zh": "法令登上墨西哥官方公报",
+     "en": "Decree published in Mexico's Official Gazette",
+     "ja": "政令をメキシコ官報に掲載"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-01-01",
+    "what": {
+     "zh": "加税开始执行",
+     "en": "Higher duties take effect",
+     "ja": "関税引き上げを施行"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-04",
+    "what": {
+     "zh": "又一份法令增加 185 个税号",
+     "en": "A further decree adds 185 codes",
+     "ja": "追加の政令で185品目を追加"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "只在接墨西哥单，或客户要把货发去墨西哥门店时有影响；到岸成本一下高很多，低价款基本做不成。",
+    "en": "Matters only for Mexican orders or shipments to a buyer's Mexican stores. Landed cost jumps, so cheap styles rarely work.",
+    "ja": "影響はメキシコ向けの受注か、顧客のメキシコ店舗へ送る場合だけ。現地着の費用が大きく上がり、低価格品は成り立ちにくい。"
+   }
+  },
+  "watch": {
+   "zh": "墨西哥官方公报再改服装税号，或这轮加税到期、延长。",
+   "en": "Mexico's gazette changes apparel codes again, or this round of increases expires or is extended.",
+   "ja": "メキシコ官報で衣類の税番が再び変わる、または今回の引き上げが終了・延長される。"
+  },
+  "actions": [
+   {
+    "zh": "接单前让墨西哥客户的报关行按 8 位税号书面确认税率。",
+    "en": "Before accepting, get the 8-digit rate in writing from the buyer's Mexican broker.",
+    "ja": "受注前に、メキシコ側の通関業者から8桁の税番の税率を書面でもらう。"
+   },
+   {
+    "zh": "墨西哥单报 FOB，合同写明关税由进口方承担。",
+    "en": "Quote Mexico orders FOB and state that the importer bears duty.",
+    "ja": "メキシコ向けは FOB で見積もり、関税は輸入者負担と契約書に明記する。"
+   },
+   {
+    "zh": "客户要分货去墨西哥时，单独报价，别跟美国、日本单混一个价。",
+    "en": "Price Mexico shipments separately from US and Japan orders.",
+    "ja": "一部をメキシコへ送る依頼は、米国・日本向けと分けて見積もる。"
+   },
+   {
+    "zh": "不接受换第三国产地证的要求：会被追税罚款，还可能扣货。",
+    "en": "Refuse requests for a third-country origin certificate: it risks back duty, fines and seizure.",
+    "ja": "第三国の原産地証明書に替える依頼は断る。追徴・罰金・差し押さえの恐れがある。"
+   }
+  ],
+  "docs": {
+   "zh": "商业发票、装箱单、提单、中国原产地证、成分说明。",
+   "en": "Commercial invoice, packing list, bill of lading, China certificate of origin, fibre content.",
+   "ja": "商業送り状、梱包明細書、船荷証券、中国の原産地証明書、混率の説明。"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要求把部分货发到墨西哥",
+    "en": "The buyer wants part of the order shipped to Mexico",
+    "ja": "顧客が一部をメキシコへ送るよう求める"
+   },
+   "who": "factory",
+   "en": "Mexico raised duties on Chinese clothing this year. Please confirm the rate with your broker; our price is FOB, duty excluded.",
+   "ja": "メキシコでは今年、中国製衣類の関税が引き上げられました。税率は通関業者様にご確認をお願いいたします。当社の価格は FOB で、関税は含まれておりません。",
+   "zh": "墨西哥今年提高了中国服装的关税，税率请跟您的报关行确认。我们报的是 FOB 价，不含关税。"
+  },
+  "sources": [
+   {
+    "title": "Mexico Approves Significant Tariff Increases on Imports from Non-FTA Countries",
+    "url": "https://www.clarkhill.com/news-events/news/mexico-approves-significant-tariff-increases-on-imports-from-non-fta-countries/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Mexico’s 2026 Tariff Reform: What Importers Must Know",
+    "url": "https://www.craneww.com/knowledge-center/trade-advisory-notices/mexicos-2026-tariff-reform/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "2026 Trade And Customs Updates: Tariff Increases And New Compliance Requirements",
+    "url": "https://www.legal500.com/intelligence/mexico/international-law/2026-trade-and-customs-updates-tariff-increases-and-new-compliance-requirements",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   },
+   {
+    "title": "Tariffs on Countries Without a Treaty: Importing from Asia",
+    "url": "https://moz.com.mx/en/2026/10/28/tariffs-on-imports-from-non-treaty-countries-in-asia/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only; page not opened",
+     "ja": "検索結果の要約のみ確認（本文は未確認）"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "墨西哥官方公报原文和 61/62 章逐个税号没打开，25%–35% 是摘要里的范围",
+    "en": "The gazette text and individual codes in chapters 61/62 were not opened; 25%–35% is a range from summaries",
+    "ja": "官報の原文と61・62類の個別税番は未確認。25～35%は要約にある範囲"
+   },
+   {
+    "zh": "2026 年 4 月新增的 185 个税号是否含服装没核实",
+    "en": "Whether the 185 codes added in April 2026 include clothing was not verified",
+    "ja": "2026年4月に追加された185品目に衣類が含まれるかは未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ }
+]

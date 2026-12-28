@@ -1,0 +1,1348 @@
+[
+ {
+  "id": "us-mfn-apparel",
+  "market": "us",
+  "kind": "tariff",
+  "status": "active",
+  "name": {
+   "zh": "美国服装基本关税",
+   "en": "US base duty on apparel",
+   "ja": "米国の衣類基本関税"
+  },
+  "kana": "べいこくのいるいきほんかんぜい",
+  "one": {
+   "zh": "美国服装正常税本来就高：棉 T 恤 16.5%，化纤毛衫 32%，附加税再往上加。",
+   "en": "US base duty is already high: cotton T-shirts 16.5%, man-made-fibre sweaters 32%; add-on duties come on top.",
+   "ja": "米国の基本関税はもともと高く、綿Tシャツ16.5%、合繊セーター32%。追加関税はその上に乗ります。"
+  },
+  "detail": {
+   "zh": "这是所有没有自贸协定的产地都要交的底税（HTS 第 1 栏 General）。棉 T 恤和棉套衫 16.5%，女式棉长裤 16.6%，化纤女衬衫 26.9%，化纤套衫 32%。同一款衣服，棉和化纤可能差一倍，主成分按重量算。中国货在底税上再加 301 List 4A 7.5% 和强迫劳动 301 12.5%，所以棉 T 恤合计约 36.5%，化纤毛衫约 52%。关税由美国进口人交，但会算进给我们的目标价里。",
+   "en": "This is the base duty (HTS column 1 General) for every origin without a trade agreement. Cotton T-shirts and pullovers pay 16.5%, women's cotton trousers 16.6%, man-made-fibre blouses 26.9%, man-made-fibre pullovers 32%. Cotton versus synthetic can double the rate; the chief fibre is judged by weight. Chinese goods then add Section 301 List 4A 7.5% and forced-labor Section 301 12.5%, so a cotton T-shirt totals about 36.5% and a synthetic sweater about 52%. The US importer pays, but it is priced into the target we are given.",
+   "ja": "FTAのない全ての原産国が払う基本関税（HTS第1欄General）です。綿Tシャツと綿セーター16.5%、婦人綿パンツ16.6%、合繊ブラウス26.9%、合繊セーター32%。綿か合繊かで税率が倍近く変わり、主素材は重量で判定します。中国製はこれに301条List 4Aの7.5%と強制労働301条の12.5%が加わり、綿Tシャツは合計約36.5%、合繊セーターは約52%。納税者は米国の輸入者ですが、当社への目標価格に織り込まれます。"
+  },
+  "rate": "16.5%–32%",
+  "dates": [
+   {
+    "d": "2026-12-22",
+    "what": {
+     "zh": "HTS 税率核对日",
+     "en": "HTS rates checked",
+     "ja": "HTS税率の確認日"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 3,
+   "why": {
+    "zh": "日本单不进美国，不受影响；美国单的目标价从一开始就被这层税压低。",
+    "en": "Japan orders never touch it; on US orders it squeezes the target price from day one.",
+    "ja": "日本向けは無関係。米国向けは最初から目標価格が圧縮されます。"
+   }
+  },
+  "watch": {
+   "zh": "USITC 每次更新 HTS 版本，或客户改了成分比例、款式归类。",
+   "en": "A new USITC HTS revision, or the buyer changes fibre ratio or style classification.",
+   "ja": "USITCがHTSを改訂したとき、または客先が混率や品目分類を変えたとき。"
+  },
+  "actions": [
+   {
+    "zh": "报美国单前，先要客户给 8 位或 10 位 HTS 编码。",
+    "en": "Get the 8- or 10-digit HTS code from the buyer before quoting.",
+    "ja": "見積前に8桁か10桁のHTSコードを客先からもらう。"
+   },
+   {
+    "zh": "报价单写清成分重量百分比、针织还是梭织、男款女款。",
+    "en": "State fibre % by weight, knit or woven, and gender on the quote.",
+    "ja": "見積書に混率（重量%）、ニット／布帛、男女の別を明記する。"
+   },
+   {
+    "zh": "报 FOB 价时注明「不含美国进口关税」。",
+    "en": "Mark FOB quotes as excluding US import duty.",
+    "ja": "FOB見積に「米国輸入関税は含まず」と明記する。"
+   }
+  ],
+  "docs": {
+   "zh": "商业发票（写明成分、织法、男女款、制造商名址）、成分检测报告",
+   "en": "Commercial invoice (composition, construction, gender, maker's name and address), fibre test report",
+   "ja": "インボイス（混率・編織・男女別・製造者名と住所）、混率試験報告書"
+  },
+  "talk": {
+   "scene": {
+    "zh": "美国客户问价",
+    "en": "US buyer asks for a price",
+    "ja": "米国客先からの価格照会"
+   },
+   "who": "factory",
+   "en": "Our FOB price excludes US duty. Could you confirm the HTS code so we both calculate from the same rate?",
+   "ja": "FOB価格に米国関税は含まれておりません。同じ税率で計算できるよう、HTSコードをご確認いただけますでしょうか。",
+   "zh": "我们的 FOB 价不含美国关税。请确认 HTS 编码，这样双方按同一个税率算。"
+  },
+  "sources": [
+   {
+    "title": "USITC HTS REST 查询 6109.10.00 / 6110.20.20 / 6110.30.30 / 6204.62.80 / 6206.40.30",
+    "url": "https://hts.usitc.gov/reststop/search?keyword=6109.10.00",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "税率沿用 04 号 app 2026-12-22 的 HTS 查询，今天没有重新查",
+    "en": "Rates reused from app 04's HTS lookup of 2026-12-22; not re-queried today",
+    "ja": "税率は04番アプリの2026-12-22のHTS照会を流用、本日は再照会せず"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-301-list-4a",
+  "market": "us",
+  "kind": "tariff",
+  "status": "active",
+  "name": {
+   "zh": "对华 301 List 4A 加税",
+   "en": "China Sec. 301 List 4A",
+   "ja": "対中301条 List 4A"
+  },
+  "kana": "たいちゅうさんびゃくいちじょう りすとふぉーえー",
+  "one": {
+   "zh": "2020 年起的老 301：中国产多数针织、梭织服装加 7.5%，现在还在收。",
+   "en": "The older Section 301: most Chinese knit and woven apparel pays an extra 7.5%, still collected today.",
+   "ja": "以前からの301条。中国製のニット・布帛衣類の大半に7.5%を加算、現在も徴収中。"
+  },
+  "detail": {
+   "zh": "这是针对「技术转让、知识产权」调查的对华关税，只管中国产，越南、孟加拉等地没有。服装大多在 List 4A 里，报关时加报 9903.88.15，税率 7.5%。它的法律依据不同，没随 IEEPA 关税一起作废。2026 年 7 月的强迫劳动 301 是另一项措施，官方附注写明两者叠加收。搜索摘要显示，最高法院 2026 年 6 月没有受理针对 List 3 和 4A 的上诉，USTR 也已开始第二次四年复审，所以要按「继续收」来算价。",
+   "en": "This duty comes from the technology-transfer and IP investigation and covers China only; Vietnam, Bangladesh and others do not pay it. Most apparel sits on List 4A, declared under 9903.88.15 at 7.5%. It survived the ruling against the IEEPA tariffs because it rests on a different law. The July 2026 forced-labor Section 301 is a separate measure, and its official note says the two stack. Search summaries say the Supreme Court declined in June 2026 to hear a challenge to Lists 3 and 4A, and USTR has begun a second four-year review. Price on the basis that it stays.",
+   "ja": "技術移転・知的財産の調査に基づく対中関税で、対象は中国製のみ。ベトナムやバングラデシュ製にはかかりません。衣類の大半はList 4Aに入り、9903.88.15を併記して7.5%を納めます。IEEPA関税とは法的根拠が違うため、無効判決後も残りました。2026年7月の強制労働301条は別の措置で、公式注記に両方を重ねて課すとあります。検索要約によれば、最高裁は2026年6月にList 3・4Aへの上訴を受理せず、USTRは2回目の4年見直しを開始。継続を前提に計算してください。"
+  },
+  "rate": "＋7.5%",
+  "dates": [
+   {
+    "d": "2020-02-14",
+    "what": {
+     "zh": "List 4A 税率定为 7.5%",
+     "en": "List 4A rate set at 7.5%",
+     "ja": "List 4Aの税率が7.5%に"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2026-06",
+    "what": {
+     "zh": "最高法院未受理对 List 3/4A 的上诉（见摘要）",
+     "en": "Supreme Court declines challenge to Lists 3/4A (per summary)",
+     "ja": "最高裁がList 3・4Aへの上訴を不受理（要約による）"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "日本单无关。美国单上，这 7.5% 是中国独有的，越南、孟加拉都不用交。",
+    "en": "No effect on Japan orders. On US orders this 7.5% hits China alone, not Vietnam or Bangladesh.",
+    "ja": "日本向けは無関係。米国向けでは中国製だけの7.5%で、ベトナムやバングラデシュにはありません。"
+   }
+  },
+  "watch": {
+   "zh": "USTR 公布四年复审结论，或 HTS 里 9903.88.15 的税率改了。",
+   "en": "USTR publishes its four-year review result, or the 9903.88.15 rate changes in the HTS.",
+   "ja": "USTRが4年見直しの結論を公表、またはHTSの9903.88.15の税率が変更。"
+  },
+  "actions": [
+   {
+    "zh": "请客户的报关行确认这个款的编码在不在 List 4A。",
+    "en": "Ask the buyer's broker whether this style's code is on List 4A.",
+    "ja": "該当品番のコードがList 4Aに入るか、客先の通関業者に確認してもらう。"
+   },
+   {
+    "zh": "成本对比表里单列「仅中国 7.5%」一行。",
+    "en": "Show a separate \"China-only 7.5%\" line in cost comparisons.",
+    "ja": "コスト比較表に「中国のみ7.5%」の行を分けて載せる。"
+   },
+   {
+    "zh": "客户拿越南价来压时，先扣掉税差再比工缴。",
+    "en": "When shown a Vietnam price, strip out the duty gap, then compare making cost.",
+    "ja": "ベトナム価格を示されたら、関税差を除いて工賃を比べる。"
+   }
+  ],
+  "docs": {
+   "zh": "商业发票写明中国原产和 HTS 编码",
+   "en": "Commercial invoice showing Chinese origin and HTS code",
+   "ja": "中国原産とHTSコードを記載したインボイス"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户以为老关税已经取消",
+    "en": "Buyer thinks the old tariff is gone",
+    "ja": "客先が旧関税は撤廃済みと誤解"
+   },
+   "who": "factory",
+   "en": "The IEEPA tariffs ended, but List 4A still applies. Please keep the 7.5% in your landed cost.",
+   "ja": "IEEPA関税は終了しましたが、List 4Aは継続しております。着地コストには7.5%をお含みおきください。",
+   "zh": "IEEPA 关税没了，但 List 4A 还在收，到岸成本里请保留这 7.5%。"
+  },
+  "sources": [
+   {
+    "title": "CBP CSMS Section 301 List 4A 9903.88.15 7.5% (search result)",
+    "url": "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/279d565",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   },
+   {
+    "title": "Section 301 China Tariffs: Current Rates, Tariff Lists, HTS Codes & Status",
+    "url": "https://ecovadis.com/blog/section-301-china-tariffs/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "ustr second four year review china section 301 tariffs",
+    "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/05/ustr-second-four-year-review-china-section-301-tariffs.html",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "7.5% 仍在收只见搜索摘要，没打开 HTS 9903.88.15 当前条文",
+    "en": "That 7.5% is still collected comes from search summaries; the current HTS 9903.88.15 text was not opened",
+    "ja": "7.5%の継続は検索要約のみで確認。HTS 9903.88.15の現行条文は未確認"
+   },
+   {
+    "zh": "2020-02-14 这个日期来自已有知识，这次没查到原文",
+    "en": "The 2020-02-14 date is from background knowledge, not checked this time",
+    "ja": "2020-02-14の日付は既存知識によるもので今回は未確認"
+   },
+   {
+    "zh": "没有逐个税号核对服装是否都在 List 4A",
+    "en": "Not checked code by code whether all apparel is on List 4A",
+    "ja": "全ての衣類コードがList 4Aに入るかは個別に未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-301-forced-labor",
+  "market": "us",
+  "kind": "tariff",
+  "status": "active",
+  "name": {
+   "zh": "强迫劳动 301 加税",
+   "en": "Forced-labor Sec. 301 duty",
+   "ja": "強制労働301条の追加関税"
+  },
+  "kana": "きょうせいろうどうさんびゃくいちじょうのついかかんぜい",
+  "one": {
+   "zh": "2026-07-24 起：中国、越南加 12.5%；孟加拉、柬埔寨、印尼、印度加 10%。",
+   "en": "From 2026-07-24: China and Vietnam +12.5%; Bangladesh, Cambodia, Indonesia and India +10%.",
+   "ja": "2026年7月24日から中国・ベトナム＋12.5%、バングラデシュ・カンボジア・インドネシア・インド＋10%。"
+  },
+  "detail": {
+   "zh": "USTR 认为 60 个经济体没有有效禁止强迫劳动产品进口，因此分别加税。承诺或已经立法禁止的，收 10%，包括孟加拉、柬埔寨、印尼、印度；其余收 12.5%，包括中国和越南。缅甸不在这 60 个里，这一项不收。日本是把正常税补足到 12.5%，正常税已达 12.5% 的不再加。服装不在通用豁免里。官方附注写明，它与正常税和其它附加税叠加。它是按国家收的，工厂自己合规也不能免。",
+   "en": "USTR found that 60 economies fail to ban imports made with forced labor and set a duty for each. Those that adopted or promised a ban pay 10%, including Bangladesh, Cambodia, Indonesia and India. The rest pay 12.5%, including China and Vietnam. Myanmar is not among the 60, so this duty does not apply there. Japan is topped up to 12.5% including base duty, with nothing added where base duty already reaches that. Apparel is not in the general exemptions. The official note says it stacks on base duty and other add-ons. It is charged by country, so a compliant factory still pays.",
+   "ja": "USTRは60の国・地域が強制労働製品の輸入を有効に禁じていないと判断し、国別に課税しました。禁止を導入・約束した国は10%で、バングラデシュ、カンボジア、インドネシア、インドが該当。その他は12.5%で、中国とベトナムが入ります。ミャンマーは60に含まれず対象外。日本は基本関税と合わせて12.5%までで、基本関税が12.5%以上なら加算なし。衣類は共通の免除品目に入っていません。公式注記では基本関税や他の追加関税と重ねて課されます。国単位の課税なので、工場が適正でも免除されません。"
+  },
+  "rate": "＋12.5%",
+  "dates": [
+   {
+    "d": "2026-06-02",
+    "what": {
+     "zh": "USTR 认定 60 个经济体的做法可诉",
+     "en": "USTR finds the practices of 60 economies actionable",
+     "ja": "USTRが60の国・地域の慣行を措置対象と認定"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-07-24",
+    "what": {
+     "zh": "附加税生效",
+     "en": "Additional duties take effect",
+     "ja": "追加関税が発効"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-07-28",
+    "what": {
+     "zh": "已装船在途货的过渡期结束",
+     "en": "Grace period for goods already in transit ends",
+     "ja": "輸送中貨物の経過措置が終了"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 3,
+   "why": {
+    "zh": "美国单直接加 12.5%。跟越南同率，但比孟加拉、印度、印尼、柬埔寨多 2.5 点。",
+    "en": "US orders carry 12.5% more: same as Vietnam, 2.5 points above Bangladesh, India, Indonesia and Cambodia.",
+    "ja": "米国向けは12.5%増。ベトナムと同率ですが、バングラデシュ・インド・インドネシア・カンボジアより2.5ポイント高い。"
+   }
+  },
+  "watch": {
+   "zh": "USTR 公告把某国从 12.5% 降到 10%，或公布美棉配额的生效日。",
+   "en": "USTR moves a country from 12.5% to 10%, or announces a start date for the US-cotton quota.",
+   "ja": "USTRが特定国を12.5%から10%へ下げる、または米綿枠の開始日を公告。"
+  },
+  "actions": [
+   {
+    "zh": "给美国客户的到岸价表，中国和越南都按 12.5% 算。",
+    "en": "Use 12.5% for both China and Vietnam in landed-cost tables.",
+    "ja": "着地価格表は中国もベトナムも12.5%で計算する。"
+   },
+   {
+    "zh": "跟客户讲清：这税按国家收，换一家中国工厂也一样。",
+    "en": "Explain that the duty is by country; another Chinese factory pays the same.",
+    "ja": "国単位の課税で、中国の別工場に替えても同じと説明する。"
+   },
+   {
+    "zh": "旧报价如果写了含税价，马上按新税率重算。",
+    "en": "Re-quote any old duty-paid price at the new rate now.",
+    "ja": "関税込みの旧見積は、すぐ新税率で再計算する。"
+   }
+  ],
+  "docs": {
+   "zh": "原产地声明、商业发票；另有 UFLPA 溯源文件（那是另一套要求）",
+   "en": "Origin statement and commercial invoice; UFLPA tracing files are a separate requirement",
+   "ja": "原産地申告書、インボイス。UFLPAの追跡書類は別途必要"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户想转去越南省关税",
+    "en": "Buyer wants to move to Vietnam to save duty",
+    "ja": "客先が関税節約でベトナム移管を検討"
+   },
+   "who": "factory",
+   "en": "Vietnam also pays the 12.5% forced-labor duty. Today's tariff gap with China is only the 7.5% List 4A.",
+   "ja": "ベトナム製にも強制労働301条の12.5%がかかります。現在の中国との関税差は、List 4Aの7.5%分のみでございます。",
+   "zh": "越南也要交 12.5% 的强迫劳动关税，现在跟中国的税差只有 List 4A 那 7.5%。"
+  },
+  "sources": [
+   {
+    "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "Fact Sheet: USTR Section 301 Action in Response to the Failure of 60 Economies to Ban Imports Produced with Forced Labor",
+    "url": "https://ustr.gov/about/policy-offices/press-office/fact-sheets/2026/july/fact-sheet-ustr-section-301-action-response-failure-60-economies-ban-imports-produced-forced-labor",
+    "note": null
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "7 月之后有没有公告改过个别国家税率，没有逐份查；11 月的产能过剩公告仍引用这项措施",
+    "en": "Later notices changing single-country rates were not searched one by one; the November excess-capacity notices still cite this action",
+    "ja": "7月以降に個別国の税率を変えた公告の有無は逐一未確認。11月の過剰生産能力の公告は本措置を引用"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-301-excess-capacity",
+  "market": "us",
+  "kind": "tariff",
+  "status": "proposed",
+  "name": {
+   "zh": "产能过剩 301 提案",
+   "en": "Excess-capacity Sec. 301 plan",
+   "ja": "過剰生産能力301条（案）"
+  },
+  "kana": "かじょうせいさんのうりょくさんびゃくいちじょう あん",
+  "one": {
+   "zh": "还没生效。提议上限：中国 20%、越南 35%、印度 25%，孟柬印尼 18%。",
+   "en": "Not in force. Proposed caps: China 20%, Vietnam 35%, India 25%, Bangladesh, Cambodia and Indonesia 18%.",
+   "ja": "未発効。上限案は中国20%、ベトナム35%、インド25%、バングラデシュ・カンボジア・インドネシア18%。"
+  },
+  "detail": {
+   "zh": "USTR 对 14 个经济体提议再加一层 301，数字都是上限，而且要扣掉强迫劳动 301 已收的部分。所以按上限算，净增最多是：中国 7.5 点、越南 22.5 点、印度 15 点、孟加拉、柬埔寨、印尼各 8 点。公告还列了备选：中国 40%，柬埔寨和印尼 25%，孟加拉 20%；越南、印度若达成协议，考虑按 20% 和 17% 调整。中国附件里有部分商品按 10%，我们扫描识别后没看到服装。缅甸不在名单里。",
+   "en": "USTR proposes another Section 301 layer on 14 economies. All figures are caps, net of the forced-labor duty already paid. At the cap, the net increase is at most 7.5 points for China, 22.5 for Vietnam, 15 for India, and 8 each for Bangladesh, Cambodia and Indonesia. The notices also float alternatives: China 40%, Cambodia and Indonesia 25%, Bangladesh 20%; for Vietnam and India, adjustment toward 20% and 17% if agreements are reached. China's annex lists some goods at 10%; our text scan found no apparel there. Myanmar is not on the list.",
+   "ja": "USTRは14の国・地域に301条をもう一層加える案を公表。数字はいずれも上限で、徴収済みの強制労働301条分を差し引きます。上限どおりなら純増は最大で中国7.5、ベトナム22.5、インド15、バングラデシュ・カンボジア・インドネシア各8ポイント。代替案として中国40%、カンボジア・インドネシア25%、バングラデシュ20%も提示。ベトナムとインドは協定が成立すれば20%、17%への調整を検討。中国の附属書には10%の品目がありますが、文字認識で調べた範囲に衣類はありません。ミャンマーは対象外です。"
+  },
+  "rate": "提案 ≤20%（扣 12.5%）",
+  "dates": [
+   {
+    "d": "2026-12-03",
+    "what": {
+     "zh": "提案登上联邦公报",
+     "en": "Proposals published in the Federal Register",
+     "ja": "連邦官報に提案を掲載"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2027-01-05",
+    "what": {
+     "zh": "书面评论截止",
+     "en": "Written comments due",
+     "ja": "意見書の提出締切"
+    },
+    "kind": "deadline"
+   },
+   {
+    "d": "2027-01-25",
+    "what": {
+     "zh": "听证会开始",
+     "en": "Public hearings begin",
+     "ja": "公聴会開始"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 3,
+   "why": {
+    "zh": "还没收。若按上限落地，中国棉 T 恤约 44%，越南约 51.5%，中越差距会反过来。",
+    "en": "Not collected yet. At the caps, a Chinese cotton T-shirt pays about 44% and a Vietnamese one about 51.5%, reversing the gap.",
+    "ja": "未徴収。上限どおりなら綿Tシャツは中国約44%、ベトナム約51.5%となり、差が逆転します。"
+   }
+  },
+  "watch": {
+   "zh": "USTR 发「最终行动」公告，写出实际税率和生效日。",
+   "en": "USTR issues a \"final action\" notice with actual rates and a start date.",
+   "ja": "USTRが実際の税率と発効日を記した「最終措置」を公告。"
+  },
+  "actions": [
+   {
+    "zh": "2027 年美国单报价有效期缩到 30 天。",
+    "en": "Limit 2027 US quotes to 30 days' validity.",
+    "ja": "2027年の米国向け見積は有効期限を30日にする。"
+   },
+   {
+    "zh": "合同写明：装船后新增的关税由进口方承担。",
+    "en": "Write into contracts that new duties after shipment are for the importer.",
+    "ja": "船積み後の新たな関税は輸入者負担と契約に明記する。"
+   },
+   {
+    "zh": "做两张价表：现行税率一张，提案上限一张。",
+    "en": "Prepare two price tables: current duty and proposed cap.",
+    "ja": "現行税率と提案上限の2種類の価格表を用意する。"
+   },
+   {
+    "zh": "有意见可请商会在 1 月 5 日前提交书面评论。",
+    "en": "If you have a view, ask your trade association to file by January 5.",
+    "ja": "意見があれば業界団体を通じ1月5日までに提出する。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户问明年税率",
+    "en": "Buyer asks about next year's duty",
+    "ja": "客先が来年の税率を質問"
+   },
+   "who": "factory",
+   "en": "This is still a proposal, so we quote on today's duty. If it changes, let's review the price together.",
+   "ja": "まだ提案段階ですので、現行税率でお見積りいたします。変更がございましたら、価格を改めてご相談させてください。",
+   "zh": "这还只是提案，我们按现行税率报价；真有变化，再一起重新谈价。"
+  },
+  "sources": [
+   {
+    "title": "USTR Makes Determinations and Proposes Actions in 14 Section 301 Investigations Relating to Structural Excess Capacity",
+    "url": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ustr-makes-determinations-and-proposes-actions-14-section-301-investigations-relating-structural",
+    "note": null
+   },
+   {
+    "title": "USTR Federal Register Notice – China structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/ChinaFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "USTR Federal Register Notice – Vietnam structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/VietnamFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "USTR Federal Register Notice – Bangladesh structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/BangladeshFRN.pdf",
+    "note": {
+     "zh": "已打开；柬埔寨、印尼、印度的公告在同一目录，也已核对",
+     "en": "Opened; the Cambodia, Indonesia and India notices sit in the same folder and were also checked",
+     "ja": "確認済み。カンボジア・インドネシア・インドの公告も同じ場所にあり確認済み"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "公告附件是图片，用文字识别查的，没逐页人工看服装税号",
+    "en": "The annexes are images searched by OCR; apparel codes were not checked page by page by eye",
+    "ja": "附属書は画像のため文字認識で検索。衣類コードを目視で全ページ確認してはいない"
+   },
+   {
+    "zh": "中国 20% 只写明扣强迫劳动 301，没提 List 4A；44% 是我们按 4A 继续叠加推算的",
+    "en": "China's 20% is stated as net of the forced-labor duty only, with no mention of List 4A; our 44% assumes 4A still stacks",
+    "ja": "中国の20%は強制労働301条分の控除のみ明記、List 4Aへの言及なし。44%は4A継続を前提とした当方の試算"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-textile-trq",
+  "market": "us",
+  "kind": "origin",
+  "status": "upcoming",
+  "name": {
+   "zh": "孟柬印尼用美棉免附加税",
+   "en": "US-cotton quota for rivals",
+   "ja": "米綿使用による免税枠"
+  },
+  "kana": "べいめんしようによるめんぜいわく",
+  "one": {
+   "zh": "孟加拉、柬埔寨、印尼、马来西亚用美国棉和面料，将有一定配额免 301；开始日未定。",
+   "en": "Bangladesh, Cambodia, Indonesia and Malaysia will get a Section 301-free quota tied to US cotton and textiles; no start date yet.",
+   "ja": "バングラデシュ・カンボジア・インドネシア・マレーシアは米国産綿・生地の使用に応じ301条免除枠。開始日未定。"
+  },
+  "detail": {
+   "zh": "2026 年 7 月的强迫劳动 301 公告同时定了一个纺织配额：这四国多买美国棉花和纺织品，就能换到一定数量的服装，不交那 10%。首期 3 年，具体数量和开始日要等 USTR 另发公告，在那之前照收 10%。孟加拉（2026-02-09）和柬埔寨（2025-10-26）已与美国有对等贸易协定；越南 2025-10-26 只有框架声明，12 月的公告仍写「若达成协议」。中国和越南不在这个配额里，正常税也不因配额免除。",
+   "en": "The July 2026 forced-labor notice also set up a textile quota. If these four countries buy more US cotton and textiles, a matching volume of their apparel enters without the 10%. It runs three years at first. Volumes and the start date await a separate USTR notice, and the 10% is charged until then. Bangladesh (2026-02-09) and Cambodia (2025-10-26) have reciprocal trade agreements with the US. Vietnam has only a framework statement of 2025-10-26, and the December notice still says \"were Vietnam to reach an agreement\". China and Vietnam are outside the quota, and base duty still applies within it.",
+   "ja": "2026年7月の強制労働301条の公告は繊維の関税割当も定めました。この4か国が米国産の綿花や繊維品を多く買えば、それに応じた数量の衣類は10%が免除されます。当初3年間で、数量と開始日はUSTRの別途公告待ち、それまでは10%を徴収。バングラデシュ（2026-02-09）とカンボジア（2025-10-26）は米国と相互貿易協定があります。ベトナムは2025-10-26の枠組み声明のみで、12月の公告も「合意に至れば」という表現です。中国とベトナムは枠の対象外で、枠内でも基本関税はかかります。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2025-10-26",
+    "what": {
+     "zh": "美柬协定、美越框架声明公布",
+     "en": "US-Cambodia agreement and US-Vietnam framework announced",
+     "ja": "米カンボジア協定、米ベトナム枠組み声明を公表"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-02-09",
+    "what": {
+     "zh": "美孟对等贸易协定",
+     "en": "US-Bangladesh reciprocal trade agreement",
+     "ja": "米バングラデシュ相互貿易協定"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-07-23",
+    "what": {
+     "zh": "USTR 决定设纺织配额，开始日另行公告",
+     "en": "USTR decides on the textile quota; start date to follow",
+     "ja": "USTRが繊維の関税割当を決定、開始日は別途公告"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "一旦开始，这四国的基础棉款会比我们再便宜 10 点，低价棉 T 恤单最容易走。",
+    "en": "Once live, basic cotton styles from these countries gain another 10 points; low-price cotton T-shirts go first.",
+    "ja": "始まればこの4か国の定番綿製品はさらに10ポイント有利に。低価格の綿Tシャツから流出しやすい。"
+   }
+  },
+  "watch": {
+   "zh": "联邦公报出现 textile TRQ 的数量和生效日公告。",
+   "en": "A Federal Register notice giving textile TRQ volumes and a start date.",
+   "ja": "連邦官報に繊維TRQの数量と発効日の公告が出たとき。"
+  },
+  "actions": [
+   {
+    "zh": "美国单少接纯棉基础款，主推有面料开发、工艺难的款。",
+    "en": "For the US, push styles needing fabric development over basic cotton.",
+    "ja": "米国向けは綿の定番より、生地開発や難しい縫製の品番を提案する。"
+   },
+   {
+    "zh": "客户提「美棉」时，问清只是溯源要求还是要换产地。",
+    "en": "If a buyer raises US cotton, ask if it is for tracing or a sourcing move.",
+    "ja": "「米綿」の話が出たら、追跡目的か産地変更かを確認する。"
+   },
+   {
+    "zh": "保留美棉的采购发票和产地证，溯源时用得上。",
+    "en": "Keep US-cotton invoices and origin certificates for tracing.",
+    "ja": "米綿の仕入請求書と原産地証明を保管し、追跡に使う。"
+   }
+  ],
+  "docs": {
+   "zh": "棉花原产地证明、棉花和纱线采购发票",
+   "en": "Cotton origin certificate, cotton and yarn purchase invoices",
+   "ja": "綿花の原産地証明、綿花・糸の仕入請求書"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户说孟加拉用美棉可以免税",
+    "en": "Buyer says Bangladesh is duty-free with US cotton",
+    "ja": "米綿ならバングラデシュ製は無税と言われる"
+   },
+   "who": "factory",
+   "en": "That quota has no start date yet, and base duty still applies. Shall we compare today's landed cost?",
+   "ja": "その枠はまだ開始日が決まっておらず、基本関税も残ります。現時点の着地コストで比較させていただけますでしょうか。",
+   "zh": "那个配额还没定开始日，正常税也照交。我们先按今天的到岸成本比一下？"
+  },
+  "sources": [
+   {
+    "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "USTR Federal Register Notice – Bangladesh structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/BangladeshFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "USTR Federal Register Notice – Cambodia structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/CambodiaFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   },
+   {
+    "title": "USTR Federal Register Notice – Vietnam structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/VietnamFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "12-03 公告里还没看到配额已设立；12 月之后没有另查",
+    "en": "The Dec 3 notices do not show the quota as set up; nothing after that was checked",
+    "ja": "12月3日の公告では枠の設立は確認できず。それ以降は未確認"
+   },
+   {
+    "zh": "各协定是否已正式生效没核实",
+    "en": "Whether each agreement has formally entered into force was not checked",
+    "ja": "各協定が正式に発効したかは未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-ieepa-refund",
+  "market": "us",
+  "kind": "tariff",
+  "status": "ended",
+  "name": {
+   "zh": "IEEPA 关税作废与退税",
+   "en": "IEEPA tariffs void, refunds",
+   "ja": "IEEPA関税の無効と還付"
+  },
+  "kana": "あいいーいーぴーえーかんぜいのむこうとかんぷ",
+  "one": {
+   "zh": "芬太尼关税和对等关税 2026-02-20 被判无效，02-24 起停收，已交的可以申请退。",
+   "en": "The fentanyl and reciprocal tariffs were struck down on 2026-02-20, stopped on 02-24, and are refundable.",
+   "ja": "フェンタニル関税と相互関税は2026年2月20日に無効判決、2月24日に徴収停止、納付分は還付申請可。"
+  },
+  "detail": {
+   "zh": "2025 年对中国加的「芬太尼」关税和「对等关税」，依据的是紧急权力法 IEEPA。最高法院 2026-02-20 判决后，海关从 02-24 起停收。退税由海关的 CAPE 系统办理，只有进口记录人或当时报关的报关行能申请，工厂不能申请。海关说，受理后一般 60 到 90 天退款，含利息；对退税金额不服，要在清关核定后 180 天内提出异议。如果 2025 年我们为客户分担过这笔关税而降价，可以去谈，但能不能分到要看合同怎么写。",
+   "en": "The 2025 \"fentanyl\" and \"reciprocal\" tariffs rested on the emergency powers act, IEEPA. After the Supreme Court ruling of 2026-02-20, CBP stopped collecting from 02-24. Refunds run through CBP's CAPE system. Only the importer of record or the broker who filed the entry can apply; a factory cannot. CBP says refunds, with interest, usually arrive 60 to 90 days after acceptance, and a protest over the amount must be filed within 180 days of liquidation. If we cut prices in 2025 to share this duty, we can raise it, but any share depends on the contract.",
+   "ja": "2025年に中国製へ課された「フェンタニル」関税と「相互関税」は、緊急権限法IEEPAが根拠でした。2026年2月20日の最高裁判決を受け、CBPは2月24日から徴収を停止。還付はCBPのCAPEで行い、申請できるのは輸入者（IOR）か申告した通関業者だけで、工場は申請できません。受理後おおむね60～90日で利息付きで還付され、金額への異議は清算後180日以内。2025年に関税分担のため値引きしていれば相談はできますが、分配の有無は契約次第です。"
+  },
+  "rate": "已停收",
+  "dates": [
+   {
+    "d": "2026-02-20",
+    "what": {
+     "zh": "最高法院判决",
+     "en": "Supreme Court ruling",
+     "ja": "最高裁判決"
+    },
+    "kind": "event"
+   },
+   {
+    "d": "2026-02-24",
+    "what": {
+     "zh": "海关停收 IEEPA 关税",
+     "en": "CBP stops collecting IEEPA duties",
+     "ja": "CBPがIEEPA関税の徴収を停止"
+    },
+    "kind": "end"
+   },
+   {
+    "d": "2026-04-20",
+    "what": {
+     "zh": "CAPE 退税申请第一阶段开通",
+     "en": "CAPE refund filing opens, phase 1",
+     "ja": "CAPE還付申請の第1段階を開始"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "现在不再收。对我们有用的是：2025 年替客户降过的价，有理由重新谈。",
+    "en": "No longer charged. What matters: price cuts we gave in 2025 for this duty can be reopened.",
+    "ja": "現在は徴収なし。2025年に関税を理由に行った値引きを見直す根拠になります。"
+   }
+  },
+  "watch": {
+   "zh": "海关退税页面新增阶段，或客户说收到了退税款。",
+   "en": "CBP's refund page adds a phase, or a buyer says the refund has arrived.",
+   "ja": "CBPの還付ページに新段階が追加、または客先が還付を受けたと連絡。"
+  },
+  "actions": [
+   {
+    "zh": "翻出 2025 年美国单，列出因关税降价的订单和金额。",
+    "en": "List 2025 US orders where we cut price for tariffs, with amounts.",
+    "ja": "2025年の米国向けで関税を理由に値引きした注文と金額を一覧にする。"
+   },
+   {
+    "zh": "对照当时的邮件和合同，看有没有写退税怎么分。",
+    "en": "Check those emails and contracts for any refund-sharing terms.",
+    "ja": "当時のメールと契約に還付の分配条項があるか確認する。"
+   },
+   {
+    "zh": "客户还没申请的，提醒他找报关行走 CAPE。",
+    "en": "If the buyer has not filed, point them to their broker and CAPE.",
+    "ja": "未申請の客先には、通関業者を通じたCAPE申請を案内する。"
+   },
+   {
+    "zh": "收到「代办退税」邮件别点，海关已提示有诈骗。",
+    "en": "Ignore \"we file your refund\" emails; CBP warns of scams.",
+    "ja": "「還付代行」メールは開かない。CBPが詐欺を警告している。"
+   }
+  ],
+  "docs": {
+   "zh": "客户申请退税时可能要：当时的商业发票、装箱单副本",
+   "en": "For the buyer's claim: copies of the original invoices and packing lists",
+   "ja": "客先の申請用に当時のインボイスとパッキングリストの写し"
+  },
+  "talk": {
+   "scene": {
+    "zh": "去年分担过关税，想重新谈",
+    "en": "We shared the tariff last year and want to revisit",
+    "ja": "昨年の関税分担を見直したい"
+   },
+   "who": "factory",
+   "en": "In 2025 we lowered our price to share the tariff. If you receive a refund, could we discuss our portion?",
+   "ja": "2025年に関税分担のため値引きをいたしました。還付を受けられましたら、弊社分についてご相談させていただけますでしょうか。",
+   "zh": "2025 年我们为分担关税降了价。如果您收到退税，能不能谈谈我们那一份？"
+  },
+  "sources": [
+   {
+    "title": "International Emergency Economic Powers Act (IEEPA) Duty Refunds",
+    "url": "https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds",
+    "note": {
+     "zh": "已打开原文",
+     "en": "Page opened",
+     "ja": "ページを確認済み"
+    }
+   },
+   {
+    "title": "CBP Customs Bulletin Vol 60 No 16 (2026-06-24) – IEEPA ruling, refunds, Sec. 122",
+    "url": "https://www.cbp.gov/sites/default/files/2026-06/vol_60_no_16_complete.pdf",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   },
+   {
+    "title": "ABA: IEEPA Tariffs Struck Down, Replacement Tariffs Expired (Fall 2026)",
+    "url": "https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   },
+   {
+    "title": "CAPE Has Arrived: A Guide to Navigating the Next Phase of IEEPA Duty Refunds",
+    "url": "https://www.hklaw.com/en/insights/publications/2026/04/cape-has-arrived-navigating-the-next-phase-of-ieepa-duty-refunds",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "没查到 CAPE 申请的统一截止日；早已核定完的旧单能不能退，没查清",
+    "en": "No overall CAPE filing deadline found; whether long-finalized entries qualify is unclear",
+    "ja": "CAPE申請の一律の期限は見つからず。確定済みの古い申告が対象かは未確認"
+   },
+   {
+    "zh": "CAPE 2026-04-20 开通日期仅见搜索摘要",
+    "en": "The 2026-04-20 CAPE launch date comes from a search summary only",
+    "ja": "CAPEの2026-04-20開始は検索要約のみで確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-section-122",
+  "market": "us",
+  "kind": "tariff",
+  "status": "ended",
+  "name": {
+   "zh": "122 条 10% 附加税到期",
+   "en": "Sec. 122 10% surcharge ended",
+   "ja": "122条10%付加税の失効"
+  },
+  "kana": "ひゃくにじゅうにじょう じゅっぱーせんとふかぜいのしっこう",
+  "one": {
+   "zh": "接替 IEEPA 的全球 10% 附加税，2026-02-24 起收，07-24 到期，现在不收。",
+   "en": "The 10% global surcharge that replaced IEEPA ran from 2026-02-24 and expired on 07-24; it is no longer charged.",
+   "ja": "IEEPAに代わる全世界一律10%の付加税。2026年2月24日開始、7月24日失効、現在は徴収なし。"
+  },
+  "detail": {
+   "zh": "IEEPA 关税被判无效后，美国改用 1974 年贸易法第 122 条，对各国货物临时加 10%。这一条法律最长只能用 150 天，所以 2026-07-24 到期。同一天，强迫劳动 301 接上，中国从 10% 变成 12.5%。所以 2026 年美国单的附加税分三段：2 月 24 日前是 IEEPA，2 月 24 日到 7 月 24 日是 122 条，之后是强迫劳动 301。核对旧订单成本时，要看货物报关进口的日期，不是下单日期。",
+   "en": "After the IEEPA tariffs fell, the US used Section 122 of the Trade Act of 1974 for a temporary 10% on goods from all countries. That law allows at most 150 days, so it lapsed on 2026-07-24. The forced-labor Section 301 took over the same day, moving China from 10% to 12.5%. Add-on duty on 2026 US orders therefore has three periods: IEEPA before February 24, Section 122 from February 24 to July 24, and forced-labor Section 301 after that. When checking old costs, go by the customs entry date, not the order date.",
+   "ja": "IEEPA関税の無効後、米国は1974年通商法122条により各国の貨物へ暫定的に10%を課しました。同条は最長150日のため2026年7月24日に失効。同じ日に強制労働301条が始まり、中国製は10%から12.5%になりました。2026年の米国向けの追加関税は3期に分かれます。2月24日より前はIEEPA、2月24日～7月24日は122条、その後は強制労働301条。過去の原価を確認するときは、発注日ではなく輸入申告日で見てください。"
+  },
+  "rate": "已到期（原 10%）",
+  "dates": [
+   {
+    "d": "2026-02-24",
+    "what": {
+     "zh": "10% 附加税开始",
+     "en": "10% surcharge starts",
+     "ja": "10%の付加税を開始"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-07-24",
+    "what": {
+     "zh": "150 天到期失效",
+     "en": "Expires after 150 days",
+     "ja": "150日で失効"
+    },
+    "kind": "end"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 1,
+   "why": {
+    "zh": "已经不收。只在核对 2026 年 2 到 7 月的旧单成本时用得上。",
+    "en": "No longer charged. It matters only when checking costs on Feb–Jul 2026 shipments.",
+    "ja": "徴収は終了。2026年2～7月の過去注文の原価確認にだけ関係します。"
+   }
+  },
+  "watch": {
+   "zh": "白宫再次引用 122 条，或国会通过延长。",
+   "en": "The White House invokes Section 122 again, or Congress extends it.",
+   "ja": "ホワイトハウスが122条を再び発動、または議会が延長を可決。"
+  },
+  "actions": [
+   {
+    "zh": "报价模板里删掉 122 条 10%，换成 301 的 12.5%。",
+    "en": "Remove the Section 122 10% from quote templates; use 12.5% for Section 301.",
+    "ja": "見積書式から122条の10%を外し、301条の12.5%に替える。"
+   },
+   {
+    "zh": "核旧单时按进口报关日期套税率。",
+    "en": "Match old orders to the rate on their customs entry date.",
+    "ja": "過去注文は輸入申告日の税率で確認する。"
+   }
+  ],
+  "docs": null,
+  "talk": {
+   "scene": {
+    "zh": "客户的成本表还留着 122 条",
+    "en": "Buyer's cost sheet still shows Section 122",
+    "ja": "客先の原価表に122条が残っている"
+   },
+   "who": "factory",
+   "en": "Your sheet still includes the 10% Section 122 duty. It expired on July 24; please replace it with 12.5%.",
+   "ja": "原価表に122条の10%が残っているようです。7月24日に失効しておりますので、12.5%へのご修正をお願いいたします。",
+   "zh": "您的成本表里还有 122 条的 10%，7 月 24 日已到期，请改成 12.5%。"
+  },
+  "sources": [
+   {
+    "title": "ABA: IEEPA Tariffs Struck Down, Replacement Tariffs Expired (Fall 2026)",
+    "url": "https://www.americanbar.org/groups/public_contract_law/resources/procurement-lawyer/2026-fall/ieepa-tariffs-struck-down-replacement-tariffs-expired/",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   },
+   {
+    "title": "Breaking Down the US-China Trade Tariffs: What’s in Effect Now?",
+    "url": "https://www.china-briefing.com/news/us-china-tariff-rates-2025/?rand=35414",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "USTR Forced Labor Section 301 Final Action FRN (2026-07-23)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/FLIP%20301%20Investigation%20Final%20Action%20FRN%207-23-26%20FINAL.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "没看到海关的到期公告原文；有搜索摘要写税率曾「10%→15%」，与 04 号 app 的 10% 不同，没查清",
+    "en": "CBP's own expiry notice not seen; one search summary says the rate went \"10%→15%\", unlike app 04's 10%, and this is unresolved",
+    "ja": "CBPの失効公告の原文は未確認。検索要約に「10%→15%」との記載があり、04番アプリの10%と異なるが未解明"
+   },
+   {
+    "zh": "150 天上限来自已有知识，没打开法条",
+    "en": "The 150-day limit is background knowledge; the statute was not opened",
+    "ja": "150日の上限は既存知識で、条文は未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-de-minimis",
+  "market": "us",
+  "kind": "minimis",
+  "status": "active",
+  "name": {
+   "zh": "800 美元小包免税取消",
+   "en": "$800 de minimis ended",
+   "ja": "800ドル免税の停止"
+  },
+  "kana": "はっぴゃくどるめんぜいのていし",
+  "one": {
+   "zh": "小包直发美国也要报关交税：中国 2025-05-02 起，全球 2025-08-29 起。",
+   "en": "Small parcels to the US now need entry and duty: China since 2025-05-02, all countries since 2025-08-29.",
+   "ja": "米国向け小口貨物も通関・課税対象。中国発は2025年5月2日、全世界は2025年8月29日から。"
+  },
+  "detail": {
+   "zh": "以前 800 美元以下的包裹进美国不交税，跨境小单和样衣都靠它。中国内地和香港从 2025-05-02 起取消，2025-08-29 起扩大到所有国家，不看金额也不看运输方式。2026-06-24 海关把邮政渠道的暂停改成无限期，法律上的正式废止日是 2027-07-01。所以寄一件棉 T 恤去美国，也要按正常税加 7.5% 加 12.5% 算。拆成几个小包并不能免税；故意拆单或低报属于违法，会被扣货、补税和罚款。",
+   "en": "Parcels under $800 used to enter the US duty free, which small cross-border orders and samples relied on. That ended for mainland China and Hong Kong on 2025-05-02 and for every country on 2025-08-29, whatever the value or transport. On 2026-06-24 CBP made the postal suspension indefinite, and the legal repeal date is 2027-07-01. One cotton T-shirt mailed to the US therefore pays base duty plus 7.5% plus 12.5%. Splitting into small parcels gives no exemption, and deliberate splitting or undervaluing is illegal, risking seizure, back duty and fines.",
+   "ja": "以前は800ドル以下の小包が無税で、越境の小口注文やサンプルはこれを利用していました。中国本土・香港発は2025年5月2日に停止、2025年8月29日からは金額や輸送方法を問わず全ての国に拡大。2026年6月24日にCBPが郵便の停止を無期限とし、法律上の廃止日は2027年7月1日です。綿Tシャツ1枚の発送でも基本関税＋7.5%＋12.5%。小分けにしても免税にはならず、意図的な分割や過少申告は違法で、差押え・追徴・罰金の対象です。"
+  },
+  "rate": "免税取消",
+  "dates": [
+   {
+    "d": "2025-05-02",
+    "what": {
+     "zh": "中国内地和香港取消免税",
+     "en": "Exemption ends for mainland China and Hong Kong",
+     "ja": "中国本土・香港発の免税停止"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2025-08-29",
+    "what": {
+     "zh": "扩大到所有国家",
+     "en": "Extended to all countries",
+     "ja": "全ての国に拡大"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2026-06-24",
+    "what": {
+     "zh": "邮政渠道改为无限期暂停",
+     "en": "Postal suspension made indefinite",
+     "ja": "郵便の停止を無期限化"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2027-07-01",
+    "what": {
+     "zh": "法律上正式废止",
+     "en": "Repealed by statute",
+     "ja": "法律上の廃止"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 1,
+   "why": {
+    "zh": "我们是整批走货，影响小；主要是寄样衣多了关税和报关费。",
+    "en": "We ship in bulk, so the effect is small: mainly duty and clearance fees on samples.",
+    "ja": "当社はまとめて出荷するため影響は小さく、主にサンプル発送の関税と通関費用が増えます。"
+   }
+  },
+  "watch": {
+   "zh": "快递公司更新美国件的清关费和所需资料。",
+   "en": "Couriers change US clearance fees or data requirements.",
+   "ja": "宅配会社が米国向けの通関手数料や必要情報を変更。"
+  },
+  "actions": [
+   {
+    "zh": "寄美国样衣，用客户的快递到付账号，并写明谁付关税。",
+    "en": "Send US samples on the buyer's courier account and state who pays duty.",
+    "ja": "米国向けサンプルは客先の着払い口座で送り、関税負担者を明記する。"
+   },
+   {
+    "zh": "样衣发票写真实价值、成分、HTS 编码和原产地。",
+    "en": "Show true value, composition, HTS code and origin on sample invoices.",
+    "ja": "サンプルのインボイスに実際の価格・混率・HTS・原産地を書く。"
+   },
+   {
+    "zh": "几件样衣合成一箱寄，省重复的清关费。",
+    "en": "Combine samples in one box to avoid repeat clearance fees.",
+    "ja": "サンプルは1箱にまとめ、通関手数料の重複を避ける。"
+   }
+  ],
+  "docs": {
+   "zh": "样衣商业发票：真实价值、成分、HTS 编码、原产地",
+   "en": "Sample invoice with true value, composition, HTS code and origin",
+   "ja": "サンプル用インボイス（実際の価格・混率・HTS・原産地）"
+  },
+  "talk": {
+   "scene": {
+    "zh": "寄样衣前确认谁付关税",
+    "en": "Agree who pays duty before sending samples",
+    "ja": "サンプル発送前に関税負担を確認"
+   },
+   "who": "factory",
+   "en": "Samples to the US now need duty. May we ship on your courier account, with duty paid by you?",
+   "ja": "米国向けサンプルにも関税がかかるようになりました。御社の宅配口座で、関税も御社ご負担にて発送してよろしいでしょうか。",
+   "zh": "现在寄美国的样衣也要交关税。能用贵司的快递账号寄、关税由贵司付吗？"
+  },
+  "sources": [
+   {
+    "title": "CBP collects $1 billion since end of de minimis loophole",
+    "url": "https://www.cbp.gov/newsroom/national-media-release/cbp-collects-1-billion-end-de-minimis-loophole",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2026-06-24 和 2027-07-01 两个日期沿用 04 号 app，当时也只见摘要",
+    "en": "The 2026-06-24 and 2027-07-01 dates come from app 04, which saw only summaries",
+    "ja": "2026-06-24と2027-07-01の日付は04番アプリの流用で、当時も要約のみ確認"
+   },
+   {
+    "zh": "样衣有没有别的免税办法没查",
+    "en": "Other duty relief for samples was not checked",
+    "ja": "サンプルに使える別の免税制度は未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-uflpa",
+  "market": "us",
+  "kind": "forced",
+  "status": "active",
+  "name": {
+   "zh": "UFLPA 涉疆进口禁令",
+   "en": "UFLPA Xinjiang import ban",
+   "ja": "ウイグル強制労働防止法"
+  },
+  "kana": "ういぐるきょうせいろうどうぼうしほう",
+  "one": {
+   "zh": "货里有新疆棉或清单企业的料，美国推定禁止进口；清单已到约 190 家。",
+   "en": "Goods with Xinjiang cotton or listed-firm inputs are presumed banned from the US; the list has about 190 entities.",
+   "ja": "新疆綿やリスト掲載企業の材料を含む貨物は米国輸入を原則禁止。掲載は約190社。"
+  },
+  "detail": {
+   "zh": "这不是加税，是不让进。只要原料全部或部分来自新疆，或者来自实体清单上的企业，就推定为强迫劳动产品，进口人要拿出清楚有力的证据才能放行。服装要从棉花、纱线、面料一路证明到成衣，混纺和辅料也算。实体清单 2026-08-03 一次加了 43 家，到 187 家，涉及棉花和服装；搜索摘要说 10 月又到 190 家。日本客户的货如果会再卖到美国，也会来要同样的文件。交了强迫劳动 301 的税，不等于免了这项检查。",
+   "en": "This is a ban, not a duty. If any input comes from Xinjiang or from a firm on the Entity List, the goods are presumed made with forced labor, and the importer needs clear and convincing evidence to release them. Apparel must be traced from cotton through yarn and fabric to garment, blends and trims included. On 2026-08-03 the list grew by 43 firms to 187, covering cotton and apparel; search summaries put it at 190 after October. Japanese buyers who resell into the US will ask for the same files. Paying the forced-labor Section 301 duty does not waive this check.",
+   "ja": "関税ではなく輸入禁止の制度です。原料の一部でも新疆産、またはエンティティリスト掲載企業のものなら強制労働品と推定され、輸入者が明白で説得力ある証拠を示さない限り通関できません。衣類は綿花・糸・生地から製品まで証明が必要で、混紡や副資材も対象。リストは2026年8月3日に43社増の187社となり、綿花・衣類の企業も含みます。検索要約では10月に190社。米国へ再販する日本の客先からも同じ書類を求められます。強制労働301条の関税を払っても、この審査は免除されません。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2022-06-21",
+    "what": {
+     "zh": "法律开始执行",
+     "en": "Law takes effect",
+     "ja": "法律の施行"
+    },
+    "kind": "start"
+   },
+   {
+    "d": "2026-08-03",
+    "what": {
+     "zh": "实体清单加 43 家，共 187 家",
+     "en": "Entity List adds 43, total 187",
+     "ja": "リストに43社追加、計187社"
+    },
+    "kind": "step"
+   },
+   {
+    "d": "2026-10",
+    "what": {
+     "zh": "再加 3 家，约 190 家（见摘要）",
+     "en": "Three more, about 190 (per summary)",
+     "ja": "さらに3社追加、約190社（要約による）"
+    },
+    "kind": "step"
+   }
+  ],
+  "impact": {
+   "japan": 1,
+   "export": 3,
+   "why": {
+    "zh": "美国单拿不出棉花来源就会被扣货；日本品牌如果也卖美国，会要同样的溯源文件。",
+    "en": "US orders without cotton-origin proof can be detained; Japanese brands that also sell in the US ask for the same tracing.",
+    "ja": "米国向けは綿の出所を示せないと留置の恐れ。米国でも売る日本ブランドは同じ追跡書類を求めます。"
+   }
+  },
+  "watch": {
+   "zh": "联邦公报公布新增实体，或供应商的名字出现在清单上。",
+   "en": "The Federal Register adds entities, or a supplier's name appears on the list.",
+   "ja": "連邦官報でリスト企業が追加、または仕入先の名前が掲載されたとき。"
+  },
+  "actions": [
+   {
+    "zh": "把纱厂、布厂、辅料厂的中英文全名，逐个对照实体清单。",
+    "en": "Check every yarn, fabric and trim supplier's full name against the Entity List.",
+    "ja": "糸・生地・副資材の仕入先の正式名を1社ずつリストと照合する。"
+   },
+   {
+    "zh": "美国单买纱时，就要棉花产地证和批号，别等出货再补。",
+    "en": "For US orders, get cotton origin papers and lot numbers when buying yarn.",
+    "ja": "米国向けは糸の購入時に綿花の原産地証明とロット番号をもらう。"
+   },
+   {
+    "zh": "按订单建文件夹：棉花、纱、布、裁剪、缝制单据连成一条线。",
+    "en": "Keep one folder per order linking cotton, yarn, fabric, cutting and sewing records.",
+    "ja": "注文ごとに綿花・糸・生地・裁断・縫製の書類を一続きで保管する。"
+   },
+   {
+    "zh": "给外国客户交供应链资料前，先问律师中国法律上能不能交。",
+    "en": "Before giving supply-chain data to foreign buyers, ask a lawyer what Chinese law allows.",
+    "ja": "海外客先へ供給網の情報を渡す前に、中国法上の可否を弁護士に確認する。"
+   }
+  ],
+  "docs": {
+   "zh": "棉花产地证、纱线和面料采购发票与批号、生产记录、供应商名单",
+   "en": "Cotton origin certificate, yarn and fabric invoices with lot numbers, production records, supplier list",
+   "ja": "綿花の原産地証明、糸・生地の請求書とロット番号、生産記録、仕入先一覧"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户要棉花溯源文件",
+    "en": "Buyer asks for cotton tracing",
+    "ja": "客先が綿花の追跡書類を要求"
+   },
+   "who": "buyer",
+   "en": "Please send cotton origin, yarn and fabric invoices with lot numbers for this order before we book the vessel.",
+   "ja": "船積み予約の前に、本注文の綿花原産地証明と、ロット番号入りの糸・生地の請求書をお送りいただけますでしょうか。",
+   "zh": "订舱前，请把这张单的棉花产地证明，以及带批号的纱线、面料发票发给我们。"
+  },
+  "sources": [
+   {
+    "title": "CBP Uyghur Forced Labor Prevention Act",
+    "url": "https://www.cbp.gov/trade/forced-labor/UFLPA",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   },
+   {
+    "title": "DHS updates UFLPA Entity List: 43 new entities added",
+    "url": "https://www.thomsonreuters.com/en-us/help/onesource-global-trade/regulatory-insights/2026/august-4th/dhs-updates-uflpa-entity-list-43-new-entities",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "DHS Adds Three Chinese Companies to UFLPA Entity List as China Threatens Retaliation",
+    "url": "https://www.bhfs.com/insight/dhs-adds-three-chinese-companies-to-uflpa-entity-list-as-china-threatens-retaliation/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "CBP Forced Labor Enforcement Operational Guidance for Importers (2026-06)",
+    "url": "https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf",
+    "note": {
+     "zh": "沿用 04 号 app 12-22 核对的出处，这次未重开",
+     "en": "Reused from app 04 (checked 12-22); not reopened this time",
+     "ja": "04番アプリ（12-22確認）の出典を流用、今回は再確認せず"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "187 家和 190 家都仅见搜索摘要；11 月、12 月有没有再加没查到",
+    "en": "Both 187 and 190 come from search summaries; no information found on November or December additions",
+    "ja": "187社・190社は検索要約のみ。11～12月の追加の有無は不明"
+   },
+   {
+    "zh": "棉检（同位素、DNA）的现行要求没查；2022-06-21 执行日来自已有知识",
+    "en": "Current cotton isotope or DNA testing rules were not checked; the 2022-06-21 date is background knowledge",
+    "ja": "綿の同位体・DNA検査の現行要件は未確認。2022-06-21の施行日は既存知識"
+   }
+  ],
+  "checked": "2026-12-28"
+ },
+ {
+  "id": "us-origin-transshipment",
+  "market": "us",
+  "kind": "origin",
+  "status": "active",
+  "name": {
+   "zh": "转口与原产地严查",
+   "en": "Origin and transshipment checks",
+   "ja": "迂回輸出と原産地の審査"
+  },
+  "kana": "うかいゆしゅつとげんさんちのしんさ",
+  "one": {
+   "zh": "中国货经越南等地换标进美国是违法的；2026-12 美方公告再次点名越南转口。",
+   "en": "Relabelling Chinese goods via Vietnam is illegal; a US notice in December 2026 again cited transshipment there.",
+   "ja": "中国製品をベトナム等で付け替えて米国へ送るのは違法。2026年12月の米公告もベトナム経由を指摘。"
+  },
+  "detail": {
+   "zh": "产地不同，税率不同，所以美国查得更严。USTR 在 2026-12-03 的越南公告里写，经越南转口的中国货带来经济安全风险，可能占越南对美出口增长的 21.1%。服装原产地一般看在哪里缝制成衣，用中国面料在越南真正缝制，一般算越南产；只在当地换标、换包装，仍是中国产。故意报错产地，进口人会被补税、罚款，严重的要负刑事责任，出单据的工厂也会失去客户。用了中国面料，还要照样过 UFLPA 的溯源检查。",
+   "en": "Duty differs by origin, so the US checks harder. USTR's Vietnam notice of 2026-12-03 says transshipped Chinese goods create economic security risks and may account for up to 21.1% of Vietnam's export growth to the US. Apparel origin generally follows where the garment is sewn: Chinese fabric truly sewn in Vietnam is usually Vietnamese, while a change of label or carton leaves it Chinese. A knowingly false origin exposes the importer to back duty, fines and, in serious cases, criminal charges, and the factory that issued the papers loses the customer. Chinese fabric still faces UFLPA tracing.",
+   "ja": "原産地で税率が変わるため、米国の審査は厳しくなっています。USTRは2026年12月3日のベトナム公告で、同国経由の中国製品が経済安全保障上のリスクを生み、対米輸出増加分の最大21.1%を占める可能性があると記しました。衣類の原産地は原則として縫製地で決まり、中国生地をベトナムで実際に縫製すれば通常はベトナム産。ラベルや箱の交換だけなら中国産のままです。故意の虚偽申告は輸入者に追徴・罰金、重い場合は刑事責任が及び、書類を出した工場も取引を失います。中国生地にはUFLPAの追跡審査も及びます。"
+  },
+  "rate": "",
+  "dates": [
+   {
+    "d": "2026-12-03",
+    "what": {
+     "zh": "USTR 越南公告写入转口问题",
+     "en": "USTR's Vietnam notice raises transshipment",
+     "ja": "USTRのベトナム公告が迂回輸出に言及"
+    },
+    "kind": "event"
+   }
+  ],
+  "impact": {
+   "japan": 0,
+   "export": 2,
+   "why": {
+    "zh": "老实报中国产就没事；要是有人叫我们配合换标，风险比税差大得多。",
+    "en": "Declaring Chinese origin honestly is safe; helping anyone relabel costs far more than the duty saved.",
+    "ja": "正しく中国産と申告すれば問題なし。付け替えへの協力は関税差よりはるかに危険です。"
+   }
+  },
+  "watch": {
+   "zh": "客户突然要空白标、要求不写产地，或让货先发第三国。",
+   "en": "A buyer suddenly wants blank labels, no origin shown, or shipment via a third country.",
+   "ja": "客先が急に無地ラベル、産地の省略、第三国経由の出荷を求めたとき。"
+  },
+  "actions": [
+   {
+    "zh": "有人要求换产地标或改单据，书面拒绝并留底。",
+    "en": "Refuse any request to change origin labels or papers in writing, and keep a copy.",
+    "ja": "産地ラベルや書類の変更依頼は書面で断り、控えを残す。"
+   },
+   {
+    "zh": "只卖面料给越南厂时，发票写清是面料、中国产、数量。",
+    "en": "When selling fabric to a Vietnamese factory, invoice it as Chinese fabric with quantity.",
+    "ja": "ベトナム工場への生地販売は「生地・中国産・数量」を請求書に明記する。"
+   },
+   {
+    "zh": "真要在海外缝制，保留当地裁剪、缝制、工时记录和照片。",
+    "en": "If sewing abroad for real, keep local cutting, sewing and labour records with photos.",
+    "ja": "実際に海外で縫製するなら、裁断・縫製・工数の記録と写真を残す。"
+   }
+  ],
+  "docs": {
+   "zh": "原产地声明、裁剪和缝制记录、面料采购发票、出口报关单",
+   "en": "Origin statement, cutting and sewing records, fabric invoices, export declaration",
+   "ja": "原産地申告書、裁断・縫製記録、生地の請求書、輸出申告書"
+  },
+  "talk": {
+   "scene": {
+    "zh": "客户暗示换个产地标",
+    "en": "Buyer hints at changing the origin label",
+    "ja": "客先が産地表示の変更をほのめかす"
+   },
+   "who": "factory",
+   "en": "We can't change the origin label. These garments are sewn in China, so they must be declared as made in China.",
+   "ja": "原産地表示の変更はお受けいたしかねます。中国で縫製しておりますので、中国製としての申告が必要でございます。",
+   "zh": "产地标我们不能改。衣服是在中国缝的，必须按中国制造申报。"
+  },
+  "sources": [
+   {
+    "title": "USTR Federal Register Notice – Vietnam structural excess capacity Section 301 (2026-12-03)",
+    "url": "https://ustr.gov/sites/default/files/files/Press/Releases/2026/VietnamFRN.pdf",
+    "note": {
+     "zh": "已打开原文 PDF 核对",
+     "en": "Original PDF opened and checked",
+     "ja": "原文PDFを確認済み"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "服装按缝制地定产地、虚报产地的处罚，来自已有知识，这次没打开法规原文",
+    "en": "The sewing-based origin rule and the penalties are background knowledge; the regulations were not opened this time",
+    "ja": "縫製地基準と虚偽申告の罰則は既存知識で、今回は法令原文を未確認"
+   },
+   {
+    "zh": "2025 年针对转口的 40% 惩罚税依附于 IEEPA，应已随之失效，但没单独查证",
+    "en": "The 40% transshipment penalty of 2025 rested on IEEPA and should have lapsed with it; not separately checked",
+    "ja": "2025年の迂回輸出への40%関税はIEEPAが根拠で失効したはずですが、個別には未確認"
+   }
+  ],
+  "checked": "2026-12-28"
+ }
+]
