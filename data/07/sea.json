@@ -1,0 +1,2173 @@
+[
+ {
+  "id": "hcmc",
+  "country": "vn",
+  "lat": 10.8,
+  "lon": 106.7,
+  "types": [
+   "factory",
+   "trim"
+  ],
+  "name": {
+   "zh": "胡志明市周边",
+   "en": "Ho Chi Minh City area",
+   "ja": "ホーチミン周辺"
+  },
+  "kana": "ほーちみんしゅうへん",
+  "place": {
+   "zh": "越南南部，含平阳、同奈一带",
+   "en": "Southern Vietnam, including the Binh Duong and Dong Nai areas",
+   "ja": "ベトナム南部（ビンズオン、ドンナイ一帯を含む）"
+  },
+  "one": {
+   "zh": "越南南部的成衣集中地，日本客户转产常先看越南。",
+   "en": "Southern Vietnam's garment hub; Vietnam is often the first place Japanese buyers look when moving orders.",
+   "ja": "ベトナム南部の縫製集積地。日本の顧客が生産移管でまず検討することが多い国。"
+  },
+  "products": [
+   {
+    "zh": "梭织休闲裤",
+    "en": "Woven casual trousers",
+    "ja": "布帛カジュアルパンツ"
+   },
+   {
+    "zh": "衬衫",
+    "en": "Shirts",
+    "ja": "シャツ"
+   },
+   {
+    "zh": "运动服",
+    "en": "Sportswear",
+    "ja": "スポーツウェア"
+   },
+   {
+    "zh": "夹克外套",
+    "en": "Jackets and outerwear",
+    "ja": "ジャケット・アウター"
+   },
+   {
+    "zh": "针织 T 恤",
+    "en": "Knit T-shirts",
+    "ja": "Tシャツ"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "polyester-functional",
+   "tc-poly-cotton",
+   "single-jersey",
+   "cotton-spandex"
+  ],
+  "good_for": {
+   "zh": "日本客户点名要中国以外产地、款式稳定、单量够排一条线时，用我们的面料拿去越南缝。",
+   "en": "When a Japanese buyer asks for a non-China origin and the style is stable enough to fill a line: sew there with our fabric.",
+   "ja": "日本の顧客が中国以外の産地を希望し、型が安定して1ラインを埋める数量があるとき。生地は当社支給で縫製を委託。"
+  },
+  "not_for": {
+   "zh": "几十到两三百件的多款小单、当季急补单别去，欧美大单会排在前面。",
+   "en": "Many styles at 50–300 pieces each, or in-season rush refills: big US and EU orders go first.",
+   "ja": "1型数十～300枚の多品番小ロットや期中の急ぎの追加。欧米の大口注文が優先されやすい。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 800–3,000 件；对日小批量厂可谈到 300–500 件",
+    "en": "About 800–3,000 pcs per style per colour; small-lot plants serving Japan may accept 300–500",
+    "ja": "1型1色あたり約800～3,000枚。日本向け小ロット工場なら300～500枚も相談可"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "面料到厂后约 30–50 天，另加面料船期和清关",
+    "en": "About 30–50 days after fabric arrives, plus fabric shipping and customs",
+    "ja": "生地到着後 約30～50日。別途、生地の輸送と通関の日数"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 5,
+  "how": [
+   {
+    "zh": "先问在做哪几个日本客户的单、占产能几成，要看线上正在做的日本单。",
+    "en": "Ask what share of capacity is Japanese orders, and look at one running on the line.",
+    "ja": "日本向けの比率を聞き、ライン上で流れている日本向け製品を実際に見る。"
+   },
+   {
+    "zh": "拿自己的样衣和工艺单请对方报工缴，要求把裁、缝、整烫、检针分开报。",
+    "en": "Give them your sample and tech pack and ask for CMT split into cutting, sewing, pressing and needle detection.",
+    "ja": "サンプルと仕様書を渡し、裁断・縫製・プレス・検針を分けた工賃見積もりを依頼する。"
+   },
+   {
+    "zh": "在 SaigonTex 这类展会或越南纺织服装协会（VITAS）的名录里先筛，再约看厂。",
+    "en": "Shortlist at fairs such as SaigonTex or through the VITAS association, then book factory visits.",
+    "ja": "SaigonTex などの展示会や業界団体 VITAS を通じて候補を絞り、工場訪問を予約する。"
+   },
+   {
+    "zh": "问清日本线有没有懂日文的管理和驻厂检品，谁签出货。",
+    "en": "Ask whether the Japan line has Japanese-speaking staff and in-house inspection, and who signs off shipments.",
+    "ja": "日本向けラインに日本語の分かる担当と社内検品があるか、出荷承認者は誰かを確認する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "以为在越南缝就一定免税：用哪国面料、走哪个协定，结果不同，下单前先定产地证（见 17）。",
+    "en": "Assuming sewing in Vietnam always means duty-free: fabric origin and the chosen agreement matter, so settle the origin certificate first (see 17).",
+    "ja": "ベトナム縫製なら必ず無税と思い込むこと。生地の原産国と使う協定で変わるため、発注前に原産地証明を決める（17を参照）。"
+   },
+   {
+    "zh": "面辅料从中国发，少一包辅料整条线就停；辅料要一次配齐多备一点。",
+    "en": "Fabric and trims ship from China; one missing trim bag stops the line, so send complete kits with spares.",
+    "ja": "生地・副資材は中国から送るため、付属が一つ欠けるだけでラインが止まる。予備込みで一括送付する。"
+   },
+   {
+    "zh": "旺季小单被大单往后挤，合同里写明上线日期。",
+    "en": "Small orders get pushed back in peak season; write the line-start date into the contract.",
+    "ja": "繁忙期は小口が後回しになる。契約書に投入日を明記する。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "越南服装出口中日本所占比例",
+     "en": "Japan's share of Vietnam's garment exports",
+     "ja": "ベトナムの衣類輸出に占める日本の割合"
+    },
+    "v": "12.4%",
+    "year": "2023",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "越南全国纺织服装出口额（协会年底预计）",
+     "en": "Vietnam's national textile and garment exports (association's year-end forecast)",
+     "ja": "ベトナム全国の繊維・衣類輸出額（業界団体の年末見込み）"
+    },
+    "v": "≈US$46 bn",
+    "year": "2025",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "第一次联系越南工厂，问能不能做日本小批量",
+    "en": "First contact: asking if the plant takes small Japanese orders",
+    "ja": "初回連絡で、日本向け小ロットの可否を聞く"
+   },
+   "who": "factory",
+   "zh": "面料我们从中国发，日本客户的单，一款五百件，你们能排线吗？",
+   "en": "We ship the fabric from China. The order is for Japan, 500 pieces per style. Can you fit it into your line?",
+   "ja": "生地は弊社が中国よりお送りします。日本向けで1型500枚ですが、ラインに入れていただくことは可能でしょうか。"
+  },
+  "sources": [
+   {
+    "title": "縫製輸出で台頭、裾野拡充とFTAが繊維産業の追い風に（JETRO）",
+    "url": "https://www.jetro.go.jp/biz/areareports/special/2025/1001/361a0072cc0d4df8.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Vietnam's textile exports expected to top $46 bln in 2025 (ITPC, Ho Chi Minh City)",
+    "url": "https://itpc.hochiminhcity.gov.vn/web/en/-/vietnam-s-textile-exports-expected-to-top-46-bln-in-2025",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "460 亿美元是 2025 年底的预计，不是最终统计；胡志明周边单独的厂数和产值没查到。",
+    "en": "The US$46 bn is a late-2025 forecast, not a final figure; no factory count or output for the city area was found.",
+    "ja": "460億ドルは2025年末時点の見込みで確定値ではない。ホーチミン周辺だけの工場数・生産額は確認できず。"
+   },
+   {
+    "zh": "「日本客户常先看越南」是行业判断，没有统计出处。",
+    "en": "\"Often the first place Japanese buyers look\" is our trade judgement, not a statistic.",
+    "ja": "「日本の顧客がまず検討することが多い」は業界としての見方で、統計の裏付けはない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "hanoi-north",
+  "country": "vn",
+  "lat": 21.0,
+  "lon": 105.9,
+  "types": [
+   "factory",
+   "dye"
+  ],
+  "name": {
+   "zh": "河内与越南北部",
+   "en": "Hanoi and northern Vietnam",
+   "ja": "ハノイ・ベトナム北部"
+  },
+  "kana": "はのい・べとなむほくぶ",
+  "place": {
+   "zh": "越南北部，含兴安、南定（现属宁平省）一带",
+   "en": "Northern Vietnam, including Hung Yen and Nam Dinh (now part of Ninh Binh)",
+   "ja": "ベトナム北部（フンイエン、旧ナムディン＝現ニンビン省の一帯を含む）"
+  },
+  "one": {
+   "zh": "兴安、南定一带有纺织工业园，日资织染厂也进来了。",
+   "en": "Hung Yen and Nam Dinh have textile parks, now with Japanese-invested weaving and dyeing.",
+   "ja": "フンイエンや旧ナムディンに繊維工業団地があり、日系の織布・染色工場も進出。"
+  },
+  "products": [
+   {
+    "zh": "西装和正装裤",
+    "en": "Suits and dress trousers",
+    "ja": "スーツ・スラックス"
+   },
+   {
+    "zh": "衬衫",
+    "en": "Shirts",
+    "ja": "シャツ"
+   },
+   {
+    "zh": "夹克和羽绒服",
+    "en": "Jackets and down coats",
+    "ja": "ジャケット・ダウン"
+   },
+   {
+    "zh": "工装制服",
+    "en": "Workwear and uniforms",
+    "ja": "ワークウェア・ユニフォーム"
+   },
+   {
+    "zh": "针织衫",
+    "en": "Knit tops",
+    "ja": "カットソー"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "polyester-functional",
+   "tc-poly-cotton",
+   "wool-poly",
+   "down"
+  ],
+  "good_for": {
+   "zh": "我们在华南或华东出面料，想走陆路或短船期到越南；或客户要在越南本地织染的面料。",
+   "en": "When our fabric can go overland or by short sea to Vietnam, or the buyer wants fabric woven and dyed in Vietnam.",
+   "ja": "中国から陸路や短い航海で生地を送りたいとき、または顧客がベトナム国内で織り・染めた生地を求めるとき。"
+  },
+  "not_for": {
+   "zh": "只想做几百件试单，或要现货面料当场挑，别专程去。",
+   "en": "Trial orders of a few hundred pieces, or picking stock fabric on the spot.",
+   "ja": "数百枚のテスト発注や、現物生地をその場で選びたい場合。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 800–3,000 件；本地订染面料每色约 1,000–3,000 米",
+    "en": "Garments about 800–3,000 pcs per style per colour; local dyed-to-order fabric about 1,000–3,000 m per colour",
+    "ja": "製品は1型1色 約800～3,000枚。現地での別注染めは1色 約1,000～3,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "面料到厂后约 30–50 天；本地订织订染另加约 30–45 天",
+    "en": "About 30–50 days after fabric arrives; add 30–45 days for fabric made locally",
+    "ja": "生地到着後 約30～50日。現地で織り・染めする場合は約30～45日追加"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 4,
+  "how": [
+   {
+    "zh": "按工业园找：先列兴安、南定的纺织园区，再向园区管理方要企业名单。",
+    "en": "Search by park: list the textile parks in Hung Yen and Nam Dinh, then ask park management for tenant lists.",
+    "ja": "工業団地から探す。フンイエンや旧ナムディンの繊維団地を挙げ、管理会社に入居企業の一覧をもらう。"
+   },
+   {
+    "zh": "想用本地面料，就问坯布、纱线从哪国来，要对方拿出产地文件。",
+    "en": "For local fabric, ask where the greige and yarn come from and request origin papers.",
+    "ja": "現地生地を使うなら、生機と糸の原産国を聞き、証明書類を出してもらう。"
+   },
+   {
+    "zh": "同一件样衣让南北各报一次，把运费和天数算进去再比。",
+    "en": "Quote the same sample in the north and the south, and compare with freight and days included.",
+    "ja": "同じサンプルを南部と北部の両方で見積もり、運賃と日数も含めて比較する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "园区写「可以染」不等于对外接单，有的只供自家或指定客户。",
+    "en": "A mill that can dye may not take outside orders; some supply only their own group or named buyers.",
+    "ja": "染色設備があっても外部受注するとは限らない。自社グループや指定客のみの場合もある。"
+   },
+   {
+    "zh": "陆路口岸遇检查或节假日会堵，交期别按最快的一次算。",
+    "en": "Land borders jam during checks and holidays; do not plan on the fastest trip you ever had.",
+    "ja": "陸路の国境は検査や連休で滞る。最速だったときの日数で納期を組まない。"
+   },
+   {
+    "zh": "春节前后工人返乡，节后两周产量低。",
+    "en": "Workers go home for Lunar New Year; output is low for about two weeks after.",
+    "ja": "旧正月は工員が帰省し、明け2週間ほどは生産量が落ちる。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "越南进口纺织原料中来自中国的比例",
+     "en": "China's share of Vietnam's textile material imports",
+     "ja": "ベトナムの繊維原料輸入に占める中国の割合"
+    },
+    "v": "54.3%",
+    "year": "2023",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "南定一家日资织染厂的年产能（2024-07 投产）",
+     "en": "Annual capacity of a Japanese-invested fabric mill in Nam Dinh (opened July 2024)",
+     "ja": "旧ナムディンの日系織布・染色工場の年産能力（2024年7月開業）"
+    },
+    "v": "60 million m",
+    "year": "2024",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "问本地面料的纱线来源，准备产地证",
+    "en": "Asking about yarn origin before preparing the certificate",
+    "ja": "原産地証明の準備で、糸の由来を確認する"
+   },
+   "who": "factory",
+   "zh": "这块面料的纱是哪国的？我们要给日本客户办产地证，能提供文件吗？",
+   "en": "Which country is the yarn from? We need a certificate of origin for our Japanese buyer. Can you provide the documents?",
+   "ja": "こちらの生地の糸はどちらの国のものでしょうか。日本のお客様向けに原産地証明が必要ですので、書類をご提供いただけますか。"
+  },
+  "sources": [
+   {
+    "title": "縫製輸出で台頭、裾野拡充とFTAが繊維産業の追い風に（JETRO）",
+    "url": "https://www.jetro.go.jp/biz/areareports/special/2025/1001/361a0072cc0d4df8.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Japanese-invested textile and dyeing factory opens in Nam Dinh",
+    "url": "https://en.vneconomy.vn/japanese-invested-textile-and-dyeing-factory-opens-in-nam-dinh.htm",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Pho Noi Textile and Garment Industrial Park",
+    "url": "https://investvietnam.gov.vn/en/industrial-zones.pd/pho-noi-textile-and-garment-industrial-park.html",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "北部主打品类是行业经验，没查到分地区的官方统计。",
+    "en": "The product mix for the north is trade experience; no official regional breakdown was found.",
+    "ja": "北部の主力品目は業界の経験則で、地域別の公式統計は確認できず。"
+   },
+   {
+    "zh": "54.3% 是全部纺织原料（HS50–60），不只是面料。",
+    "en": "The 54.3% covers all textile materials (HS 50–60), not fabric alone.",
+    "ja": "54.3%は繊維原料全体（HS50～60）の値で、生地だけではない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "dhaka-gazipur",
+  "country": "bd",
+  "lat": 23.9,
+  "lon": 90.4,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "达卡·加济布尔",
+   "en": "Dhaka and Gazipur",
+   "ja": "ダッカ・ガジプール"
+  },
+  "kana": "だっか・がじぷーる",
+  "place": {
+   "zh": "孟加拉国中部",
+   "en": "Central Bangladesh",
+   "ja": "バングラデシュ中部"
+  },
+  "one": {
+   "zh": "孟加拉的成衣中心，靠大批量基础款；对日出口在增长。",
+   "en": "Bangladesh's garment centre, built on large basic runs; exports to Japan are growing.",
+   "ja": "大ロットの定番品で知られるバングラデシュの縫製中心地。日本向け輸出も伸びている。"
+  },
+  "products": [
+   {
+    "zh": "棉 T 恤",
+    "en": "Cotton T-shirts",
+    "ja": "綿Tシャツ"
+   },
+   {
+    "zh": "Polo 衫",
+    "en": "Polo shirts",
+    "ja": "ポロシャツ"
+   },
+   {
+    "zh": "卫衣",
+    "en": "Sweatshirts",
+    "ja": "スウェット"
+   },
+   {
+    "zh": "牛仔裤",
+    "en": "Jeans",
+    "ja": "ジーンズ"
+   },
+   {
+    "zh": "棉布裤和衬衫",
+    "en": "Cotton trousers and shirts",
+    "ja": "綿パンツ・シャツ"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "single-jersey",
+   "pique",
+   "french-terry",
+   "denim"
+  ],
+  "good_for": {
+   "zh": "日本量贩客户要基础款，一款上万件、价格卡得紧、能等三四个月时去。",
+   "en": "When a Japanese volume retailer wants basics: 10,000+ pieces per style, tight price, and three to four months to wait.",
+   "ja": "量販向けの定番品で、1型1万枚以上、価格が厳しく、3～4か月待てるとき。"
+  },
+  "not_for": {
+   "zh": "小批量多款、花样复杂、要赶当季上架的单别去。",
+   "en": "Small multi-style lots, complicated designs or in-season launches.",
+   "ja": "小ロット多品番、凝ったデザイン、期中投入の案件。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 3,000–10,000 件；接日本单的厂可谈到约 1,000–2,000 件",
+    "en": "About 3,000–10,000 pcs per style per colour; plants serving Japan may go to 1,000–2,000",
+    "ja": "1型1色 約3,000～10,000枚。日本向け対応工場なら約1,000～2,000枚も相談可"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "约 90–120 天；面料要进口的更长",
+    "en": "About 90–120 days; longer when fabric is imported",
+    "ja": "約90～120日。生地を輸入する場合はさらに長い"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "从孟加拉服装制造商和出口商协会（BGMEA）的会员名录筛，先看有没有日本客户经验。",
+    "en": "Shortlist from the BGMEA member directory, checking first for experience with Japanese buyers.",
+    "ja": "業界団体 BGMEA の会員名簿から絞り、まず日本向けの実績を確認する。"
+   },
+   {
+    "zh": "问针织布是自己织染还是外买；棉针织本地配套较全，化纤和梭织多要进口。",
+    "en": "Ask if knit fabric is made in-house or bought; cotton knits are well supported locally, synthetics and wovens are often imported.",
+    "ja": "ニット生地が自社編立・染色か外部購入かを聞く。綿ニットは現地調達しやすく、合繊や布帛は輸入が多い。"
+   },
+   {
+    "zh": "要最近的建筑、消防安全和社会责任验厂报告，核对厂名地址。",
+    "en": "Request recent building, fire-safety and social audit reports, and match the plant name and address.",
+    "ja": "直近の建物・防火の安全報告書と社会監査報告書を求め、工場名と住所を照合する。"
+   },
+   {
+    "zh": "首单派人或请第三方驻厂，按日本标准做中期和出货前检验。",
+    "en": "On the first order, post your own staff or a third party for in-line and pre-shipment checks to Japanese standards.",
+    "ja": "初回は自社または第三者を常駐させ、日本基準で中間検品と出荷前検品を行う。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "只看低单价，没算返工、空运补救和返检的钱。",
+    "en": "Looking only at the low price and forgetting rework, air-freight rescue and re-inspection costs.",
+    "ja": "単価の安さだけを見て、手直し、航空便での挽回、再検品の費用を見落とす。"
+   },
+   {
+    "zh": "罢工、停电、港口拥堵都可能拖期，要留出缓冲。",
+    "en": "Strikes, power cuts and port congestion can all delay shipment; build in a buffer.",
+    "ja": "ストライキ、停電、港の混雑で遅れることがある。余裕日数を確保する。"
+   },
+   {
+    "zh": "没同意就转包给小厂，合同要写明禁止。",
+    "en": "Unapproved subcontracting to small workshops; ban it in the contract.",
+    "ja": "無断で小規模工場へ再委託されること。契約書で禁止を明記する。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "孟加拉成衣对日出口额（2024-07 至 2025-06）",
+     "en": "Bangladesh garment exports to Japan (July 2024–June 2025)",
+     "ja": "バングラデシュの対日衣類輸出額（2024年7月～2025年6月）"
+    },
+    "v": "≈US$1.18 bn",
+    "year": "FY2024-25",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "向孟加拉工厂确认日本单经验和转包",
+    "en": "Checking Japan experience and subcontracting",
+    "ja": "日本向け実績と再委託の有無を確認する"
+   },
+   "who": "factory",
+   "zh": "你们做过日本客户吗？这张单不能转包，全部要在你们自己厂里做。",
+   "en": "Have you worked with Japanese buyers? This order cannot be subcontracted. Everything must be made in your own factory.",
+   "ja": "日本のお客様とのお取引実績はございますか。本件は再委託不可とし、すべて貴社工場内での生産をお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "Bangladesh's garment exports to Japan rise 15.6%, highlighting untapped potential",
+    "url": "https://apparelresources.com/business-news/trade/bangladeshs-garment-exports-japan-rise-15-6-highlighting-untapped-potential/",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "BGMEA Highlights Japan Market Potential for Bangladesh RMG",
+    "url": "https://bgmea.com.bd/page/BGMEA_Highlights_Japan_Market_Potential_for_Bangladesh_RMG",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "对日出口额各家口径不同：11.8 亿、11.9 亿、14.1 亿美元都有报道，14.1 亿可能含非服装。",
+    "en": "Reports differ on exports to Japan: US$1.18, 1.19 and 1.41 bn; the last may include non-garments.",
+    "ja": "対日輸出額は報道により11.8億、11.9億、14.1億ドルと異なる。14.1億ドルは衣類以外を含む可能性がある。"
+   },
+   {
+    "zh": "达卡、加济布尔单独的厂数没查到。",
+    "en": "No separate factory count for Dhaka or Gazipur was found.",
+    "ja": "ダッカ、ガジプール単独の工場数は確認できず。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "chattogram",
+  "country": "bd",
+  "lat": 22.3,
+  "lon": 91.8,
+  "types": [
+   "factory"
+  ],
+  "name": {
+   "zh": "吉大港",
+   "en": "Chattogram (Chittagong)",
+   "ja": "チッタゴン（チャットグラム）"
+  },
+  "kana": "ちったごん（ちゃっとぐらむ）",
+  "place": {
+   "zh": "孟加拉国东南部港口城市",
+   "en": "Port city in south-east Bangladesh",
+   "ja": "バングラデシュ南東部の港湾都市"
+  },
+  "one": {
+   "zh": "孟加拉的港口城市，厂比达卡少，约占成衣出口一成。",
+   "en": "Bangladesh's port city: fewer plants than Dhaka, roughly a tenth of garment exports.",
+   "ja": "バングラデシュの港湾都市。工場数はダッカより少なく、衣類輸出の約1割を担う。"
+  },
+  "products": [
+   {
+    "zh": "梭织裤",
+    "en": "Woven trousers",
+    "ja": "布帛パンツ"
+   },
+   {
+    "zh": "衬衫",
+    "en": "Shirts",
+    "ja": "シャツ"
+   },
+   {
+    "zh": "外套夹克",
+    "en": "Jackets",
+    "ja": "ジャケット"
+   },
+   {
+    "zh": "运动服",
+    "en": "Sportswear",
+    "ja": "スポーツウェア"
+   },
+   {
+    "zh": "棉针织衫",
+    "en": "Cotton knit tops",
+    "ja": "綿カットソー"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "twill",
+   "polyester",
+   "canvas",
+   "single-jersey"
+  ],
+  "good_for": {
+   "zh": "面料要从中国海运进孟加拉、成衣再海运出去，想省掉达卡到港口那段内陆运输时去。",
+   "en": "When fabric comes by sea from China and garments leave by sea, and you want to skip the Dhaka–port road leg.",
+   "ja": "中国から生地を海上輸送し製品も船で出す場合に、ダッカと港の間の内陸輸送を省きたいとき。"
+  },
+  "not_for": {
+   "zh": "要在当地大量挑工厂和针织布，或小批量快单，别去。",
+   "en": "If you need a wide choice of plants and local knit fabric, or small quick orders.",
+   "ja": "多くの工場や現地ニット生地から選びたい場合、小口の短納期案件。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 2,000–8,000 件",
+    "en": "About 2,000–8,000 pcs per style per colour",
+    "ja": "1型1色 約2,000～8,000枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "约 80–110 天；面料已到港的可短一些",
+    "en": "About 80–110 days; shorter if fabric is already at the port",
+    "ja": "約80～110日。生地が港に着いていれば短縮可"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "分清厂在出口加工区里还是区外，两边的手续和管理机构不同。",
+    "en": "Check whether the plant is inside an export processing zone; paperwork and the authority differ.",
+    "ja": "工場が輸出加工区の内か外かを確認する。手続きと管轄機関が異なる。"
+   },
+   {
+    "zh": "问工厂现在是不是真的在开工，当天去看在做的单。",
+    "en": "Ask if the plant is actually running, and see live orders on the day you visit.",
+    "ja": "工場が実際に稼働しているかを聞き、訪問当日に流れている注文を見る。"
+   },
+   {
+    "zh": "请对方按「面料到港日」倒排一张进度表给你。",
+    "en": "Ask for a schedule counted from the day the fabric reaches the port.",
+    "ja": "「生地の入港日」を起点にした工程表を出してもらう。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "名录上有名字不等于在生产，停产的厂不少。",
+    "en": "Being on a list does not mean it is producing; many plants are idle.",
+    "ja": "名簿に載っていても稼働しているとは限らない。休止中の工場も多い。"
+   },
+   {
+    "zh": "离港口近不等于清关快，单据不对照样卡住。",
+    "en": "Near the port does not mean fast customs; wrong papers still hold the goods.",
+    "ja": "港に近くても通関が速いとは限らない。書類の不備があれば止まる。"
+   },
+   {
+    "zh": "主做美国单的厂不熟日本的检针和吊牌要求，要先培训。",
+    "en": "Plants focused on US orders may not know Japan's needle-detection and labelling rules; train them first.",
+    "ja": "米国向け中心の工場は日本の検針や下げ札・表示の要求に不慣れ。事前の指導が必要。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "吉大港占孟加拉成衣出口的比例（媒体估计）",
+     "en": "Chattogram's share of Bangladesh garment exports (press estimate)",
+     "ja": "バングラデシュの衣類輸出に占める割合（報道による推計）"
+    },
+    "v": "≈9–10%",
+    "year": "2024",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "协会登记的吉大港会员厂／其中在生产的",
+     "en": "Association-registered plants in Chattogram / actually producing",
+     "ja": "業界団体に登録のチッタゴンの工場数／うち生産中"
+    },
+    "v": "699 / 348",
+    "year": "2025",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "看厂前确认工厂是否真的在开工",
+    "en": "Confirming the plant is running before a visit",
+    "ja": "訪問前に工場の稼働状況を確認する"
+   },
+   "who": "factory",
+   "zh": "你们现在开几条线？下周我们去看厂，想看正在做的单。",
+   "en": "How many lines are running now? We will visit next week and would like to see orders in production.",
+   "ja": "現在、何ライン稼働されていますか。来週お伺いする際に、生産中の製品を拝見できますでしょうか。"
+  },
+  "sources": [
+   {
+    "title": "Ctg RMG sees surge in orders as Dhaka reels under labour unrest (TBS)",
+    "url": "https://www.tbsnews.net/economy/rmg/ctg-rmg-sees-surge-orders-dhaka-reels-under-labour-unrest-991601",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "bdnews24.com: Chattogram garment factories (October 2025)",
+    "url": "https://bdnews24.com/business/fa947714e7cb",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "厂数各家报道差别大（在产 300 多到 446 家），口径和时间不同。",
+    "en": "Factory counts vary widely (from 300-odd to 446 running) with date and definition.",
+    "ja": "工場数は報道により差が大きい（稼働300余り～446）。時期と定義が異なる。"
+   },
+   {
+    "zh": "主打品类是行业经验，没查到官方分类。",
+    "en": "The product mix is trade experience; no official breakdown was found.",
+    "ja": "主力品目は業界の経験則で、公式な内訳は確認できず。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "tiruppur",
+  "country": "in",
+  "lat": 11.1,
+  "lon": 77.3,
+  "types": [
+   "factory",
+   "fabric",
+   "dye"
+  ],
+  "name": {
+   "zh": "蒂鲁巴",
+   "en": "Tiruppur",
+   "ja": "ティルプール"
+  },
+  "kana": "てぃるぷーる",
+  "place": {
+   "zh": "印度南部泰米尔纳德邦",
+   "en": "Tamil Nadu, southern India",
+   "ja": "インド南部タミル・ナードゥ州"
+  },
+  "one": {
+   "zh": "印度的针织之都，据当地协会约占全国针织出口六成。",
+   "en": "India's knitwear capital, with nearly 60% of its knitwear exports, says the local association.",
+   "ja": "インドのニット製品の中心地。地元団体によると同国ニット輸出の約6割を占める。"
+  },
+  "products": [
+   {
+    "zh": "棉 T 恤",
+    "en": "Cotton T-shirts",
+    "ja": "綿Tシャツ"
+   },
+   {
+    "zh": "童装和婴儿装",
+    "en": "Kids' and baby wear",
+    "ja": "子供服・ベビー服"
+   },
+   {
+    "zh": "内衣和家居服",
+    "en": "Underwear and loungewear",
+    "ja": "肌着・ルームウェア"
+   },
+   {
+    "zh": "Polo 衫",
+    "en": "Polo shirts",
+    "ja": "ポロシャツ"
+   },
+   {
+    "zh": "有机棉针织",
+    "en": "Organic cotton knits",
+    "ja": "オーガニックコットンのニット"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "organic-cotton",
+   "single-jersey",
+   "rib",
+   "interlock"
+  ],
+  "good_for": {
+   "zh": "客户要印度棉、有机棉针织，要一条龙从纱到成衣，并能给出认证和溯源文件时去。",
+   "en": "When the buyer wants Indian or organic cotton knits made from yarn to garment, with certificates and traceability papers.",
+   "ja": "インド綿やオーガニックコットンのニットを糸から製品まで一貫で求められ、認証や追跡書類も必要なとき。"
+  },
+  "not_for": {
+   "zh": "化纤运动面料、复杂梭织、要很快交货的单别去，这里以棉针织为主。",
+   "en": "Synthetic sportswear, complex wovens or rush orders; cotton knits dominate here.",
+   "ja": "合繊のスポーツ素材、複雑な布帛、短納期の案件。ここは綿ニットが中心。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 500–3,000 件；定染针织布每色约 300–500 公斤",
+    "en": "About 500–3,000 pcs per style per colour; dyed-to-order knit fabric about 300–500 kg per colour",
+    "ja": "1型1色 約500～3,000枚。別注染めのニット生地は1色 約300～500kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "约 75–110 天，含织布染色",
+    "en": "About 75–110 days, including knitting and dyeing",
+    "ja": "約75～110日（編立・染色を含む）"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "通过蒂鲁巴出口商协会（TEA）找会员厂，说清对日、数量和认证要求。",
+    "en": "Go through the Tiruppur Exporters' Association (TEA) and state Japan, quantity and certificates needed.",
+    "ja": "ティルプール輸出業者協会（TEA）を通じて会員工場を探し、日本向け・数量・必要な認証を伝える。"
+   },
+   {
+    "zh": "要有机棉就让对方给证书编号，自己去发证方的公开库查。",
+    "en": "For organic cotton, get the certificate number and check it in the issuer's public database.",
+    "ja": "オーガニックコットンは認証番号をもらい、認証団体の公開データベースで自分で確認する。"
+   },
+   {
+    "zh": "先做缩水、扭斜、色牢度三项测试，再谈大货。",
+    "en": "Test shrinkage, spirality and colour fastness before talking bulk.",
+    "ja": "本生産の前に、収縮・斜行・染色堅ろう度の3項目を試験する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "把「厂里有证」当成「这批货有证」；每批要单独的交易证书。",
+    "en": "Taking a factory certificate as proof for your goods; each shipment needs its own transaction certificate.",
+    "ja": "工場の認証を「この商品の認証」と思い込むこと。出荷ごとに取引証明書が必要。"
+   },
+   {
+    "zh": "缩水和扭斜标准没写进合同，到日本检品才被退。",
+    "en": "Leaving shrinkage and spirality limits out of the contract, then failing inspection in Japan.",
+    "ja": "収縮と斜行の基準を契約に入れず、日本での検品で不合格になる。"
+   },
+   {
+    "zh": "印染、绣花常在外面做，要问清在哪家做。",
+    "en": "Printing and embroidery are often done outside; ask exactly where.",
+    "ja": "プリントや刺繍は外注が多い。どこで行うかを必ず確認する。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "蒂鲁巴服装出口额（2024-04 至 2025-03）",
+     "en": "Tiruppur garment exports (April 2024–March 2025)",
+     "ja": "ティルプールの衣類輸出額（2024年4月～2025年3月）"
+    },
+    "v": "≈₹44,747 crore",
+    "year": "FY2024-25",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "占印度针织出口的比例（协会说法）",
+     "en": "Share of India's knitwear exports (association's figure)",
+     "ja": "インドのニット輸出に占める割合（協会発表）"
+    },
+    "v": "≈60%",
+    "year": "FY2025-26",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "询有机棉针织，要证书编号",
+    "en": "Asking for organic cotton certificate details",
+    "ja": "オーガニックコットンの認証番号を尋ねる"
+   },
+   "who": "factory",
+   "zh": "这批有机棉请给我证书编号，出货时要附交易证书。",
+   "en": "Please send the organic certificate number. We also need a transaction certificate with the shipment.",
+   "ja": "オーガニックコットンの認証番号をお知らせください。出荷時には取引証明書の添付もお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "Tirupur garment exports surpass US$ 4.45 billion despite global headwinds",
+    "url": "https://apparelresources.com/business-news/trade-business-news/tirupur-garment-exports-surpass-us-4-45-billion-despite-global-headwinds/",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Tiruppur Posts Record Rs 460 bn Exports In FY26",
+    "url": "https://www.constructionworld.in/policy-updates-and-economic-news/tiruppur-posts-record-rs-460-bn-exports-in-fy26/93856",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2025-26 年度出口额两种说法打架：约 4,600 亿卢比（增长）和约 4,254 亿卢比（下降 4.9%），所以只写了上一年度。",
+    "en": "FY2025-26 exports are reported both as about ₹460 bn (up) and ₹425 bn (down 4.9%), so only the prior year is shown.",
+    "ja": "2025-26年度の輸出額は約4,600億ルピー（増加）と約4,254億ルピー（4.9%減）の両説があり、前年度のみ記載。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "surat",
+  "country": "in",
+  "lat": 21.2,
+  "lon": 72.8,
+  "types": [
+   "fabric",
+   "dye",
+   "yarn"
+  ],
+  "name": {
+   "zh": "苏拉特",
+   "en": "Surat",
+   "ja": "スーラト"
+  },
+  "kana": "すーらと",
+  "place": {
+   "zh": "印度西部古吉拉特邦",
+   "en": "Gujarat, western India",
+   "ja": "インド西部グジャラート州"
+  },
+  "one": {
+   "zh": "印度的化纤面料重镇，涤纶织物多，历来以内销为主。",
+   "en": "India's man-made fabric hub, strong in polyester and long focused on the home market.",
+   "ja": "インドの合繊織物の一大産地。ポリエステルが多く、伝統的に国内向けが中心。"
+  },
+  "products": [
+   {
+    "zh": "涤纶仿真丝",
+    "en": "Polyester silk-look fabric",
+    "ja": "ポリエステルのシルク調生地"
+   },
+   {
+    "zh": "雪纺和乔其",
+    "en": "Chiffon and georgette",
+    "ja": "シフォン・ジョーゼット"
+   },
+   {
+    "zh": "印花布",
+    "en": "Printed fabric",
+    "ja": "プリント生地"
+   },
+   {
+    "zh": "纱丽和民族服装面料",
+    "en": "Sari and ethnic-wear fabric",
+    "ja": "サリー・民族衣装用生地"
+   },
+   {
+    "zh": "绣花面料",
+    "en": "Embroidered fabric",
+    "ja": "刺繍生地"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "chiffon",
+   "satin",
+   "jacquard-woven",
+   "viscose-rayon"
+  ],
+  "good_for": {
+   "zh": "要印度风印花、绣花面料，或成衣在印度缝、客户希望用当地化纤布时去。",
+   "en": "For Indian-style prints and embroidery, or when sewing in India and the buyer wants local synthetic fabric.",
+   "ja": "インド調のプリントや刺繍生地が欲しいとき、またはインド縫製で現地の合繊生地を求められたとき。"
+  },
+  "not_for": {
+   "zh": "普通涤纶布国内柯桥、盛泽更齐更快，别为省一点单价跑来。",
+   "en": "For ordinary polyester, Keqiao and Shengze are faster with more choice; a small saving is not worth it.",
+   "ja": "一般的なポリエステル生地は中国の柯橋・盛沢の方が品ぞろえも納期も有利。わずかな単価差では割に合わない。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货约 100–500 米；订染订印每色约 1,000–3,000 米",
+    "en": "Stock about 100–500 m; dyed or printed to order about 1,000–3,000 m per colour",
+    "ja": "現物 約100～500m。別注染め・プリントは1色 約1,000～3,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货约 1–2 周；订染订印约 30–60 天，海运另算",
+    "en": "Stock about 1–2 weeks; made to order about 30–60 days, plus sea freight",
+    "ja": "現物 約1～2週間。別注は約30～60日、海上輸送は別"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 1,
+  "how": [
+   {
+    "zh": "先分清对方是织厂、印染厂还是批发商，再问价。",
+    "en": "Find out if you are talking to a weaver, a dye-printer or a wholesaler before asking price.",
+    "ja": "相手が織布工場、染色・プリント工場、卸のどれかを確認してから価格を聞く。"
+   },
+   {
+    "zh": "按出口标准问：幅宽、克重公差、色牢度，要书面回复。",
+    "en": "Ask to export standard: width, weight tolerance and colour fastness, answered in writing.",
+    "ja": "輸出基準で幅、目付の許容差、染色堅ろう度を尋ね、書面で回答をもらう。"
+   },
+   {
+    "zh": "首单要船样，按缸号剪布封样后再放行。",
+    "en": "On the first order, get shipment samples and seal a cutting per dye lot before release.",
+    "ja": "初回は船積み前サンプルを取り寄せ、染めロットごとに見本を封印してから出荷を許可する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "内销布的疵点标准较松，要先谈好按几分制验布。",
+    "en": "Domestic-market fabric has looser defect limits; agree the point system for inspection first.",
+    "ja": "国内向け生地は欠点基準が緩い。何点法で検反するかを先に決める。"
+   },
+   {
+    "zh": "图案可能来自别人的版权，要对方书面保证花型来源。",
+    "en": "Prints may copy someone else's design; get written assurance of the artwork's source.",
+    "ja": "柄が他者の著作物の可能性がある。図案の出所を書面で保証してもらう。"
+   },
+   {
+    "zh": "排灯节前后工厂停工，交期要避开。",
+    "en": "Mills close around Diwali; plan delivery around it.",
+    "ja": "ディワリ前後は工場が休業する。納期はこの時期を避ける。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "占印度化纤面料产量的比例（业界估计）",
+     "en": "Share of India's man-made fabric (industry estimate)",
+     "ja": "インドの化学繊維織物に占める割合（業界推計）"
+    },
+    "v": "≈40%",
+    "year": "2026",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "首单前谈验布标准",
+    "en": "Agreeing inspection standards before the first order",
+    "ja": "初回発注前に検反基準を取り決める"
+   },
+   "who": "factory",
+   "zh": "我们按四分制验布，超标的不收。请先寄船样，确认后再发货。",
+   "en": "We inspect by the four-point system and reject anything over the limit. Please send shipment samples before you ship.",
+   "ja": "検反は4ポイント法で行い、基準超過分はお受けできません。船積み前サンプルをお送りいただき、確認後の出荷をお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "MANTRA enters 50th year as Surat's textile industry moves towards technical textiles",
+    "url": "https://www.outlookbusiness.com/spotlight/news-wire/mantra-enters-50th-year-as-surats-textile-industry-moves-towards-technical-textiles",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上；企业供稿，不是官方统计",
+     "en": "Opened on 29 Dec; figures match; company-supplied text, not official statistics",
+     "ja": "12月29日に原文で数値を確認。企業提供記事で公式統計ではない"
+    }
+   },
+   {
+    "title": "Cyclical downturns lead Surat textile industry to stitch export dreams (Business Standard, 2022)",
+    "url": "https://www.business-standard.com/article/economy-policy/cyclical-downturns-lead-surat-textile-industry-to-stitch-export-dreams-122040100398_1.html",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "占比各家说法从 40% 到 65% 都有，口径不同，40% 只当量级看。",
+    "en": "Share estimates run from 40% to 65% on different definitions; treat 40% as a rough scale only.",
+    "ja": "割合は40～65%と諸説あり定義も異なる。40%はおおよその規模感として扱う。"
+   },
+   {
+    "zh": "「内销为主」的依据是 2022 年前后的报道，近两年变化没查到。",
+    "en": "\"Home-market focus\" rests on reporting from around 2022; recent change was not checked.",
+    "ja": "「国内向け中心」は2022年頃の報道に基づく。近年の変化は未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "istanbul-bursa",
+  "country": "tr",
+  "lat": 41.0,
+  "lon": 29.0,
+  "types": [
+   "factory",
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "伊斯坦布尔·布尔萨",
+   "en": "Istanbul and Bursa",
+   "ja": "イスタンブール・ブルサ"
+  },
+  "kana": "いすたんぶーる・ぶるさ",
+  "place": {
+   "zh": "土耳其西北部",
+   "en": "North-western Türkiye",
+   "ja": "トルコ北西部"
+  },
+  "one": {
+   "zh": "土耳其服装面料的核心一带，离欧洲近，主做欧洲单。",
+   "en": "The heart of Turkish apparel and textiles, close to Europe and mainly serving it.",
+   "ja": "トルコの衣類・生地産業の中核地域。欧州に近く、欧州向けが主力。"
+  },
+  "products": [
+   {
+    "zh": "牛仔服装",
+    "en": "Denim garments",
+    "ja": "デニム製品"
+   },
+   {
+    "zh": "针织时装",
+    "en": "Fashion knitwear",
+    "ja": "ファッションカットソー"
+   },
+   {
+    "zh": "女装",
+    "en": "Womenswear",
+    "ja": "婦人服"
+   },
+   {
+    "zh": "衬衫面料",
+    "en": "Shirting fabric",
+    "ja": "シャツ地"
+   },
+   {
+    "zh": "家纺窗帘布",
+    "en": "Curtain and home fabric",
+    "ja": "カーテン・インテリア生地"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "denim",
+   "jacquard-woven",
+   "polyester",
+   "viscose-rayon"
+  ],
+  "good_for": {
+   "zh": "客户在欧洲有店、要快补货，或指定要土耳其面料和牛仔时去。",
+   "en": "When the buyer has stores in Europe and needs quick refills, or asks for Turkish fabric or denim by name.",
+   "ja": "顧客が欧州に店舗を持ち素早い追加が必要なとき、またはトルコ製の生地やデニムを指定されたとき。"
+  },
+  "not_for": {
+   "zh": "只卖日本的普通款别去，运距远、价格不占优势。",
+   "en": "Ordinary styles sold only in Japan: long freight and no price advantage.",
+   "ja": "日本でのみ販売する一般的な商品。輸送距離が長く、価格面の利点もない。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 300–1,000 件；面料订织约 500–1,000 米",
+    "en": "Garments about 300–1,000 pcs per style per colour; fabric to order about 500–1,000 m",
+    "ja": "製品は1型1色 約300～1,000枚。別注生地は約500～1,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "成衣约 30–60 天；到日本海运另加约 5–7 周",
+    "en": "Garments about 30–60 days; add about 5–7 weeks by sea to Japan",
+    "ja": "製品は約30～60日。日本までの海上輸送に約5～7週間追加"
+   },
+   "est": true
+  },
+  "price": 3,
+  "japan": 1,
+  "how": [
+   {
+    "zh": "报价要问用哪种货币、有效几天，通胀和汇率波动大。",
+    "en": "Ask which currency and how many days a quote holds; inflation and exchange rates swing.",
+    "ja": "見積もりの通貨と有効日数を確認する。物価と為替の変動が大きい。"
+   },
+   {
+    "zh": "欧洲单问清面料产地和流转单证，由客户的报关行确认能不能享受优惠（见 17）。",
+    "en": "For EU orders, check fabric origin and movement documents, and let the buyer's broker confirm any preference (see 17).",
+    "ja": "EU向けは生地の原産地と移動証明書類を確認し、優遇の可否は顧客の通関業者に確認してもらう（17を参照）。"
+   },
+   {
+    "zh": "同时向布尔萨问面料、向伊斯坦布尔问成衣，再让两边对接。",
+    "en": "Source fabric in Bursa and garments in Istanbul, then connect the two.",
+    "ja": "ブルサで生地、イスタンブールで縫製を並行して探し、両者をつなぐ。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "近两年行业承压，有企业申请破产保护，付定金前要查对方经营状况。",
+    "en": "The industry is under strain and some firms sought creditor protection; check finances before paying a deposit.",
+    "ja": "業界は厳しく、債権者保護を申請した企業もある。前払いの前に経営状況を調べる。"
+   },
+   {
+    "zh": "按欧洲尺码打版，日本码要重新做版。",
+    "en": "Patterns follow European sizing; Japanese sizes need new patterns.",
+    "ja": "パターンは欧州サイズ基準。日本サイズは作り直しが必要。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "伊斯坦布尔纺织品出口额（2025 年 1–9 月）",
+     "en": "Istanbul textile exports (Jan–Sep 2025)",
+     "ja": "イスタンブールの繊維輸出額（2025年1～9月）"
+    },
+    "v": "≈US$2.77 bn",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "布尔萨纺织品出口额（2025 年 1–9 月）",
+     "en": "Bursa textile exports (Jan–Sep 2025)",
+     "ja": "ブルサの繊維輸出額（2025年1～9月）"
+    },
+    "v": "≈US$0.91 bn",
+    "year": "2025",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "询价时锁定货币和有效期",
+    "en": "Fixing currency and validity in a quote",
+    "ja": "見積もりの通貨と有効期限を確認する"
+   },
+   "who": "factory",
+   "zh": "请用美元报价，注明有效到哪天，面料价和加工费分开写。",
+   "en": "Please quote in US dollars, state the validity date, and separate the fabric price from the making cost.",
+   "ja": "米ドル建てでお見積りいただき、有効期限を明記のうえ、生地代と加工賃を分けてご提示ください。"
+  },
+  "sources": [
+   {
+    "title": "Textile sector exports surpass $7 billion in nine months (Hürriyet Daily News)",
+    "url": "https://www.hurriyetdailynews.com/textile-sector-exports-surpass-7-billion-in-nine-months-215068",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Turkish textile outlook dims as 300 firms seek protection, 300,000 jobs vanish",
+    "url": "https://www.turkiyetoday.com/business/turkish-textile-outlook-dims-as-300-firms-seek-protection-300000-jobs-vanish-3211340",
+    "note": {
+     "zh": "仅见搜索结果标题。",
+     "en": "Only the headline was seen in search results.",
+     "ja": "検索結果の見出しのみ確認。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "两个城市的数字是纺织品（纱、布等），不含成衣；伊斯坦布尔成衣出口占比没查到。",
+    "en": "City figures are textiles (yarn, fabric), not garments; Istanbul's garment share was not found.",
+    "ja": "都市別の数値は繊維品（糸・生地等）で衣類は含まない。イスタンブールの衣類輸出の割合は確認できず。"
+   },
+   {
+    "zh": "布尔萨的窗帘布、涤纶专长是行业常识，这次没查到出处。",
+    "en": "Bursa's strength in curtain fabric and polyester is trade knowledge; no source was found this time.",
+    "ja": "ブルサがカーテン地やポリエステルに強い点は業界の通説で、今回は出典を確認できず。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "phnom-penh",
+  "country": "kh",
+  "lat": 11.6,
+  "lon": 104.9,
+  "types": [
+   "factory"
+  ],
+  "name": {
+   "zh": "金边周边",
+   "en": "Phnom Penh area",
+   "ja": "プノンペン周辺"
+  },
+  "kana": "ぷのんぺんしゅうへん",
+  "place": {
+   "zh": "柬埔寨金边及周边省份",
+   "en": "Phnom Penh and nearby provinces, Cambodia",
+   "ja": "カンボジア・プノンペンと近隣州"
+  },
+  "one": {
+   "zh": "以来料缝制为主的成衣基地，服装鞋包是全国第一出口。",
+   "en": "A cut-and-sew base using imported fabric; garments, shoes and bags are Cambodia's top export.",
+   "ja": "輸入生地の縫製が中心の生産拠点。衣類・靴・かばんは同国最大の輸出品目。"
+  },
+  "products": [
+   {
+    "zh": "针织 T 恤",
+    "en": "Knit T-shirts",
+    "ja": "Tシャツ"
+   },
+   {
+    "zh": "运动裤和卫衣",
+    "en": "Sweatpants and sweatshirts",
+    "ja": "スウェット上下"
+   },
+   {
+    "zh": "内衣家居服",
+    "en": "Underwear and loungewear",
+    "ja": "肌着・ルームウェア"
+   },
+   {
+    "zh": "休闲裤",
+    "en": "Casual trousers",
+    "ja": "カジュアルパンツ"
+   },
+   {
+    "zh": "箱包",
+    "en": "Bags and travel goods",
+    "ja": "バッグ・旅行用品"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "single-jersey",
+   "french-terry",
+   "fleece",
+   "polyester"
+  ],
+  "good_for": {
+   "zh": "面料我们供、款式简单、一款几千件，客户要中国以外的产地而越南排不进时去。",
+   "en": "When we supply fabric, the style is simple, runs are in the thousands, and Vietnam has no space for a non-China order.",
+   "ja": "生地は当社支給、簡単な型で1型数千枚、中国以外の産地を求められ、ベトナムの枠が取れないとき。"
+  },
+  "not_for": {
+   "zh": "要当地面料辅料、复杂西装外套、几百件小单，别去。",
+   "en": "Local fabric or trims, complex tailoring, or orders of a few hundred pieces.",
+   "ja": "現地で生地・副資材を調達したい場合、複雑な仕立て物、数百枚の小口。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 1,500–5,000 件；日系厂可谈到约 500–1,000 件",
+    "en": "About 1,500–5,000 pcs per style per colour; Japanese-run plants may go to 500–1,000",
+    "ja": "1型1色 約1,500～5,000枚。日系工場なら約500～1,000枚も相談可"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "面料到厂后约 40–60 天；面料从中国过去另加约 2–3 周",
+    "en": "About 40–60 days after fabric arrives; add about 2–3 weeks to ship fabric from China",
+    "ja": "生地到着後 約40～60日。中国からの生地輸送に約2～3週間追加"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "问柬埔寨纺织服装鞋类箱包协会（TAFTAC）要会员厂线索，优先找做过日本单的。",
+    "en": "Ask the industry association TAFTAC for member leads, starting with plants that have made Japanese orders.",
+    "ja": "業界団体 TAFTAC に会員工場を照会し、日本向けの経験がある工場を優先する。"
+   },
+   {
+    "zh": "面料辅料、纸样、排料图、确认样一起寄，缺一样都会停。",
+    "en": "Send fabric, trims, patterns, markers and the approved sample together; one missing item stops work.",
+    "ja": "生地・副資材・型紙・マーカー・承認サンプルをまとめて送る。一つでも欠けると止まる。"
+   },
+   {
+    "zh": "确认货走西哈努克港还是经越南出，把天数写进排期。",
+    "en": "Confirm if goods leave via Sihanoukville or through Vietnam, and put the days in the schedule.",
+    "ja": "出荷がシアヌークビル港経由かベトナム経由かを確認し、日数を工程表に入れる。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "以为缝在柬埔寨就算当地产，协定不同要求不同，先对规则（见 17）。",
+    "en": "Assuming sewing in Cambodia always gives local origin; rules differ by agreement, so check first (see 17).",
+    "ja": "カンボジア縫製なら必ず現地原産と思い込むこと。協定ごとに条件が違うため先に確認する（17を参照）。"
+   },
+   {
+    "zh": "4 月高棉新年和 9–10 月亡人节工人返乡，产量会掉。",
+    "en": "Output falls at Khmer New Year in April and Pchum Ben in September–October.",
+    "ja": "4月のクメール正月と9～10月のプチュン・バン（盆）は帰省で生産量が落ちる。"
+   },
+   {
+    "zh": "泰柬边境不太平时，别依赖经泰国的陆路。",
+    "en": "When the Thai–Cambodian border is tense, do not rely on the land route via Thailand.",
+    "ja": "タイ国境の情勢が不安定なときは、タイ経由の陸路に頼らない。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "柬埔寨服装出口额",
+     "en": "Cambodia's garment exports",
+     "ja": "カンボジアの衣類輸出額"
+    },
+    "v": "≈US$11.4 bn",
+    "year": "2025",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "寄料前确认收料清单",
+    "en": "Confirming the materials list before shipping",
+    "ja": "資材発送前に受領リストを確認する"
+   },
+   "who": "factory",
+   "zh": "面料和辅料下周发出。请到货当天点数，缺的马上告诉我们。",
+   "en": "Fabric and trims ship next week. Please count everything on arrival and tell us at once if anything is missing.",
+   "ja": "生地と副資材は来週発送いたします。到着当日に数量をご確認いただき、不足があれば至急ご連絡をお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "Cambodia makes US$15.5bil from exports of garments, shoes, travel goods in 2025 (The Star)",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/01/20/cambodia-makes-us155bil-from-exports-of-garments-shoes-travel-goods-in-2025",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "Assessing the impact of tariff uncertainty (ILO)",
+    "url": "https://researchrepository.ilo.org/esploro/outputs/encyclopediaEntry/Assessing-the-impact-of-tariff-uncertainty/995691973002676",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "企业数是全国的，金边周边占多少没查到；对日出口额也没查到。",
+    "en": "Firm count is national; the Phnom Penh share and the export value to Japan were not found.",
+    "ja": "企業数は全国の値。プノンペン周辺の割合と対日輸出額は確認できず。"
+   },
+   {
+    "zh": "泰柬边境现在能不能通货车，这次没查，走之前要问货代。",
+    "en": "Whether trucks can now cross the Thai border was not checked; ask a forwarder first.",
+    "ja": "タイ国境の貨物通行の現状は今回未確認。利用前に貨物業者へ確認が必要。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bandung-central-java",
+  "country": "id",
+  "lat": -6.9,
+  "lon": 107.6,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "万隆·中爪哇",
+   "en": "Bandung and Central Java",
+   "ja": "バンドン・中部ジャワ"
+  },
+  "kana": "ばんどん・ちゅうぶじゃわ",
+  "place": {
+   "zh": "印度尼西亚爪哇岛（万隆在西爪哇，三宝垄在中爪哇）",
+   "en": "Java, Indonesia (Bandung in West Java, Semarang in Central Java)",
+   "ja": "インドネシア・ジャワ島（バンドンは西ジャワ、スマランは中部ジャワ）"
+  },
+  "one": {
+   "zh": "万隆是老牌纺织城；为省工资，不少缝制厂移到中爪哇。",
+   "en": "Bandung is an old textile city; many sewing plants moved to Central Java for lower wages.",
+   "ja": "バンドンは古くからの繊維の街。賃金の安い中部ジャワへ移った縫製工場も多い。"
+  },
+  "products": [
+   {
+    "zh": "化纤面料",
+    "en": "Synthetic fabric",
+    "ja": "合繊生地"
+   },
+   {
+    "zh": "人棉面料",
+    "en": "Viscose fabric",
+    "ja": "レーヨン生地"
+   },
+   {
+    "zh": "运动服",
+    "en": "Sportswear",
+    "ja": "スポーツウェア"
+   },
+   {
+    "zh": "衬衫",
+    "en": "Shirts",
+    "ja": "シャツ"
+   },
+   {
+    "zh": "制服",
+    "en": "Uniforms",
+    "ja": "ユニフォーム"
+   }
+  ],
+  "fabrics": [
+   "viscose-rayon",
+   "polyester",
+   "polyester-functional",
+   "tc-poly-cotton",
+   "single-jersey"
+  ],
+  "good_for": {
+   "zh": "客户要分散越南风险，运动服、制服、人棉类一款几千件、交期不赶时去。",
+   "en": "When the buyer wants a second base besides Vietnam: sportswear, uniforms or viscose, thousands per style, no rush.",
+   "ja": "ベトナム以外の分散先として、スポーツウェア・制服・レーヨン製品を1型数千枚、納期に余裕があるとき。"
+  },
+  "not_for": {
+   "zh": "急单、小单、要频繁去看厂的单别去，海运和路上都费时间。",
+   "en": "Rush or small orders, or ones needing frequent visits; shipping and travel both take time.",
+   "ja": "急ぎや小口、頻繁な工場訪問が必要な案件。輸送も移動も時間がかかる。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 1,000–5,000 件；订染面料每色约 1,000–3,000 米",
+    "en": "Garments about 1,000–5,000 pcs per style per colour; dyed-to-order fabric about 1,000–3,000 m per colour",
+    "ja": "製品は1型1色 約1,000～5,000枚。別注染め生地は1色 約1,000～3,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "约 60–100 天；用当地面料可短一些",
+    "en": "About 60–100 days; shorter with local fabric",
+    "ja": "約60～100日。現地生地を使えば短縮可"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "面料在万隆一带问，成衣到三宝垄等中爪哇城市问，分两段比价。",
+    "en": "Ask for fabric around Bandung and sewing around Semarang, and compare the two stages separately.",
+    "ja": "生地はバンドン周辺、縫製はスマランなど中部ジャワで探し、2段階に分けて比較する。"
+   },
+   {
+    "zh": "问厂是不是保税工厂、进口面料要多少天清关。",
+    "en": "Ask if the plant has bonded status and how long imported fabric takes to clear.",
+    "ja": "保税工場かどうか、輸入生地の通関に何日かかるかを確認する。"
+   },
+   {
+    "zh": "通过印尼纺织协会（API）或服装展会找名单，再逐家核执照。",
+    "en": "Get leads from the Indonesian Textile Association (API) or trade fairs, then check each licence.",
+    "ja": "インドネシア繊維協会（API）や展示会で候補を集め、各社の許可証を確認する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "大厂也可能停产裁员，付定金前要查近况。",
+    "en": "Even large plants may halt or lay off staff; check recent news before paying a deposit.",
+    "ja": "大手でも操業停止や人員削減がありうる。前払いの前に近況を調べる。"
+   },
+   {
+    "zh": "开斋节前后停工一到两周，日期每年往前移。",
+    "en": "Plants stop for one to two weeks around Eid, and the date moves earlier each year.",
+    "ja": "レバラン（断食明け）前後は1～2週間休業。時期は毎年早まる。"
+   },
+   {
+    "zh": "进口面料受许可和配额管理，没拿到批文前别先发船。",
+    "en": "Fabric imports may need permits; do not ship before approval is in hand.",
+    "ja": "生地の輸入に許可が要る場合がある。承認前に船積みしない。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "问进口面料清关和保税资格",
+    "en": "Asking about bonded status and fabric clearance",
+    "ja": "保税資格と生地通関について尋ねる"
+   },
+   "who": "factory",
+   "zh": "你们是保税工厂吗？我们的面料从中国进来，清关一般要几天？",
+   "en": "Are you a bonded factory? Our fabric comes from China. How many days does customs clearance usually take?",
+   "ja": "貴社は保税工場でしょうか。生地は中国から送りますが、通関には通常何日ほどかかりますか。"
+  },
+  "sources": [
+   {
+    "title": "Why Does The Factory Relocation Trend To Central Java Continue? (VOI)",
+    "url": "https://voi.id/en/amp/533443",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   },
+   {
+    "title": "60 textile firms shift from Jakarta over wage rise: API (Fibre2Fashion)",
+    "url": "https://www.fibre2fashion.com/news/textile-news/60-textile-firms-shift-from-jakarta-over-wage-rise-api-151875-newsdetails.htm",
+    "note": {
+     "zh": "仅见搜索摘要，是约十年前的旧报道。",
+     "en": "Search summary only; the report is about ten years old.",
+     "ja": "検索要約のみで確認。約10年前の古い記事。"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "工厂为省工资从西爪哇移到中爪哇有报道，但多为 2013–2019 年，没查到 2026 年的情况。",
+    "en": "The move from West to Central Java for lower wages is reported, but mostly from 2013–2019; no 2026 data was found.",
+    "ja": "賃金を理由とする西ジャワから中部ジャワへの移転は報道があるが、多くは2013～2019年。2026年の状況は確認できず。"
+   },
+   {
+    "zh": "万隆的纺织地位、主打品类、进口许可的现行规定，这次都没查到出处。",
+    "en": "Bandung's textile role, the product mix and current import-permit rules were not sourced this time.",
+    "ja": "バンドンの繊維産地としての位置づけ、主力品目、輸入許可の現行規則は、今回出典を確認できず。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "faisalabad",
+  "country": "pk",
+  "lat": 31.4,
+  "lon": 73.1,
+  "types": [
+   "fabric",
+   "yarn",
+   "factory"
+  ],
+  "name": {
+   "zh": "费萨拉巴德",
+   "en": "Faisalabad",
+   "ja": "ファイサラーバード"
+  },
+  "kana": "ふぁいさらーばーど",
+  "place": {
+   "zh": "巴基斯坦旁遮普省",
+   "en": "Punjab, Pakistan",
+   "ja": "パキスタン・パンジャーブ州"
+  },
+  "one": {
+   "zh": "巴基斯坦的棉纺织大城，纱、坯布、床品和针织都强。",
+   "en": "Pakistan's big cotton textile city, strong in yarn, greige cloth, bed linen and knitwear.",
+   "ja": "パキスタン有数の綿紡織都市。糸、生機、寝具、ニット製品に強い。"
+  },
+  "products": [
+   {
+    "zh": "棉纱",
+    "en": "Cotton yarn",
+    "ja": "綿糸"
+   },
+   {
+    "zh": "棉坯布",
+    "en": "Cotton greige fabric",
+    "ja": "綿の生機"
+   },
+   {
+    "zh": "床品",
+    "en": "Bed linen",
+    "ja": "寝具（シーツ・カバー類）"
+   },
+   {
+    "zh": "毛圈卫衣",
+    "en": "Terry sweatshirts",
+    "ja": "裏毛スウェット"
+   },
+   {
+    "zh": "工装布",
+    "en": "Workwear fabric",
+    "ja": "ワークウェア用生地"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "twill",
+   "canvas",
+   "french-terry",
+   "tc-poly-cotton"
+  ],
+  "good_for": {
+   "zh": "要大批量厚棉布、棉坯布、床品或卫衣，价格第一、交期能等时去。",
+   "en": "For large volumes of heavy cotton cloth, greige, bed linen or sweatshirts when price comes first and you can wait.",
+   "ja": "厚手綿布、綿の生機、寝具、スウェットを大量に、価格優先で納期に余裕をもって調達するとき。"
+  },
+  "not_for": {
+   "zh": "细支高档棉、小批量多色、赶时间的日本单别去。",
+   "en": "Fine high-end cotton, small multi-colour lots or urgent orders for Japan.",
+   "ja": "細番手の高級綿、小ロット多色、急ぎの日本向け案件。"
+  },
+  "moq": {
+   "v": {
+    "zh": "坯布约 5,000–10,000 米；成衣每款每色约 2,000–5,000 件",
+    "en": "Greige about 5,000–10,000 m; garments about 2,000–5,000 pcs per style per colour",
+    "ja": "生機 約5,000～10,000m。製品は1型1色 約2,000～5,000枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "面料约 45–75 天；成衣约 90–120 天",
+    "en": "Fabric about 45–75 days; garments about 90–120 days",
+    "ja": "生地 約45～75日。製品 約90～120日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "先买坯布回国染整，质量比直接要成品布好控制。",
+    "en": "Start with greige and finish it in China; quality is easier to control than buying finished cloth.",
+    "ja": "まず生機を買い、中国で染色加工する。加工済み生地を買うより品質を管理しやすい。"
+   },
+   {
+    "zh": "问棉花是哪国的、有没有混用进口棉，要整套产地单据。",
+    "en": "Ask which country the cotton is from and if imported cotton is blended, with full origin papers.",
+    "ja": "綿花の原産国と輸入綿の混用の有無を聞き、原産地書類一式をもらう。"
+   },
+   {
+    "zh": "要求每卷标明缸号、米数、疵点分，抽 10% 验布。",
+    "en": "Ask for lot number, length and defect points on each roll, and inspect 10%.",
+    "ja": "反ごとにロット番号、長さ、欠点数を表示してもらい、10%を抜き取り検反する。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "棉结、异纤、纬斜偏多，浅色布最容易露出来。",
+    "en": "Neps, foreign fibres and skewed weft are common and show most on pale colours.",
+    "ja": "ネップ、異繊維混入、緯糸の斜行が出やすく、淡色で特に目立つ。"
+   },
+   {
+    "zh": "停电、缺气会拖期，合同要写迟交怎么赔。",
+    "en": "Power and gas shortages cause delays; write late-delivery terms into the contract.",
+    "ja": "停電やガス不足で遅れることがある。契約書に遅延時の補償を明記する。"
+   },
+   {
+    "zh": "当地假期和斋月工时短，排期要留出来。",
+    "en": "Working hours shorten in Ramadan and stop at Eid; leave room in the schedule.",
+    "ja": "断食月は労働時間が短く、祭日は休業する。日程に余裕を持たせる。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "询坯布，问棉花产地和疵点标准",
+    "en": "Asking about cotton origin and defects in greige",
+    "ja": "生機の綿花原産地と欠点基準を尋ねる"
+   },
+   "who": "factory",
+   "zh": "这批坯布的棉花是哪国的？请提供产地单据，并注明每卷的疵点分。",
+   "en": "Which country is the cotton in this greige from? Please send origin documents and mark defect points on every roll.",
+   "ja": "この生機の綿花の原産国はどちらでしょうか。原産地書類のご提供と、反ごとの欠点数の表示をお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "Exploring Faisalabad's textile industry (DHL Discover Pakistan)",
+    "url": "https://www.dhl.com/discover/en-pk/small-business-advice/growing-your-business/exploring-faisalabad-textile-industry-textile-manufacturing",
+    "note": {
+     "zh": "仅见搜索摘要；二手资料，引自当地规划文件。",
+     "en": "Search summary only; secondary source citing a local plan.",
+     "ja": "検索要約のみで確認。現地計画書を引用した二次資料。"
+    }
+   },
+   {
+    "title": "11M textile exports rise 1.83pc to USD16.665bn YoY (Business Recorder)",
+    "url": "https://www.brecorder.com/news/amp/40425918",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "30–40% 是二手估计，年份按被引规划文件的发布年标，原文件没打开核对。",
+    "en": "The 30–40% is a second-hand estimate; the year is that of the cited plan, which was not opened.",
+    "ja": "30～40%は二次資料の推計。年は引用元の計画書の公表年で、原文は未確認。"
+   },
+   {
+    "zh": "费萨拉巴德单独的床品、针织出口额没查到。",
+    "en": "Faisalabad's own bed-linen and knitwear export values were not found.",
+    "ja": "ファイサラーバード単独の寝具・ニット輸出額は確認できず。"
+   },
+   {
+    "zh": "出处网页这次打不开原文，网上流传的规模数字没有采用。",
+    "en": "The source page could not be opened, so circulated size figures are left out.",
+    "ja": "出典ページの原文を開けなかったため、規模の数値は掲載していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bishu",
+  "country": "jp",
+  "lat": 35.3,
+  "lon": 136.8,
+  "types": [
+   "fabric",
+   "yarn",
+   "dye"
+  ],
+  "name": {
+   "zh": "尾州（一宫）",
+   "en": "Bishu (Ichinomiya)",
+   "ja": "尾州（一宮）"
+  },
+  "kana": "びしゅう（いちのみや）",
+  "place": {
+   "zh": "日本爱知县西部到岐阜县西部，以一宫市为中心",
+   "en": "Western Aichi to western Gifu, Japan, centred on Ichinomiya",
+   "ja": "愛知県尾張西部から岐阜県西濃、一宮市が中心"
+  },
+  "one": {
+   "zh": "日本最大的毛织物产区，纺、织、染整分工协作。",
+   "en": "Japan's largest wool fabric district, with spinning, weaving and finishing split among specialists.",
+   "ja": "日本最大の毛織物産地。紡績・撚糸・製織・染色整理を分業で担う。"
+  },
+  "products": [
+   {
+    "zh": "精纺西装料",
+    "en": "Worsted suiting",
+    "ja": "梳毛スーツ地"
+   },
+   {
+    "zh": "粗纺大衣呢",
+    "en": "Woollen coating",
+    "ja": "紡毛コート地"
+   },
+   {
+    "zh": "花式纱面料",
+    "en": "Fancy-yarn fabric",
+    "ja": "意匠糸使いの生地"
+   },
+   {
+    "zh": "羊毛混纺",
+    "en": "Wool blends",
+    "ja": "ウール混紡"
+   },
+   {
+    "zh": "毛针织布",
+    "en": "Wool jersey",
+    "ja": "ウールジャージー"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "merino",
+   "cashmere",
+   "mohair",
+   "wool-poly"
+  ],
+  "good_for": {
+   "zh": "日本客户指定要尾州面料，或高价大衣、西装要讲「日本产面料」的故事时去。",
+   "en": "When the Japanese buyer names Bishu cloth, or a high-priced coat or suit needs a \"fabric made in Japan\" story.",
+   "ja": "顧客から尾州生地の指定があるとき、または高価格帯のコートやスーツで「日本製生地」を打ち出したいとき。"
+  },
+  "not_for": {
+   "zh": "低价走量的大衣别用；要便宜毛呢先比江阴、张家港。",
+   "en": "Low-price volume coats; for cheaper wool cloth, compare Jiangyin and Zhangjiagang first.",
+   "ja": "低価格の量販コート。安価なウール地はまず中国の江陰・張家港と比較する。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货样布可从几米起；订织约 50–300 米每色",
+    "en": "Stock cuts from a few metres; woven to order about 50–300 m per colour",
+    "ja": "現物は数mから。別注は1色 約50～300m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货约 1–2 周；订织约 60–90 天",
+    "en": "Stock about 1–2 weeks; woven to order about 60–90 days",
+    "ja": "現物 約1～2週間。別注 約60～90日"
+   },
+   "est": true
+  },
+  "price": 3,
+  "japan": 5,
+  "how": [
+   {
+    "zh": "先问日本客户有没有熟的面料商，由客户介绍比我们直接敲门快。",
+    "en": "Ask the Japanese buyer which fabric house they use; an introduction works faster than a cold call.",
+    "ja": "まず顧客に取引のある生地商を尋ねる。直接訪ねるより紹介の方が早い。"
+   },
+   {
+    "zh": "到一宫的产地展和面料展看样卡，记下品番、幅宽、克重、价格。",
+    "en": "See swatches at district and fabric shows around Ichinomiya; note article number, width, weight and price.",
+    "ja": "一宮周辺の産地展や生地展で見本帳を見て、品番・幅・目付・価格を控える。"
+   },
+   {
+    "zh": "问清是商社、产地批发还是织厂，谁对交期和品质负责。",
+    "en": "Find out if it is a trading firm, converter or mill, and who answers for delivery and quality.",
+    "ja": "商社、産元、機屋のどれかを確認し、納期と品質の責任者をはっきりさせる。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "分工细，一道工序排队，整单就晚；淡季提前订。",
+    "en": "Work is split finely; one queue delays everything, so book in the quiet season.",
+    "ja": "分業のため一工程が詰まると全体が遅れる。閑散期に早めに発注する。"
+   },
+   {
+    "zh": "日本面料寄来中国做成衣，进口手续和税要先问报关行，别漏算。",
+    "en": "Bringing Japanese cloth to China for sewing involves import formalities and duty; ask your broker and cost it in.",
+    "ja": "日本の生地を中国に送って縫製する場合、輸入手続きと税を通関業者に確認し、原価に入れる。"
+   },
+   {
+    "zh": "面料是日本产，成衣在中国缝，吊牌不能让人误会成整件日本制。",
+    "en": "If the fabric is Japanese but sewn in China, labels must not suggest the garment is made in Japan.",
+    "ja": "生地が日本製でも縫製が中国なら、製品全体が日本製と誤解される表示をしない。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "第一次向尾州面料商要样卡",
+    "en": "First request for swatches from a Bishu supplier",
+    "ja": "尾州の生地メーカーに初めて見本を依頼する"
+   },
+   "who": "factory",
+   "zh": "我们是中国的服装工厂，想看冬季大衣料的样卡，也请告诉我们起订量。",
+   "en": "We are a garment factory in China. May we see swatches for winter coating, and what is your minimum order?",
+   "ja": "中国の縫製工場でございます。冬物コート地の見本帳を拝見できますでしょうか。あわせて最低発注数量もお教えいただけますと幸いです。"
+  },
+  "sources": [
+   {
+    "title": "尾州毛織（愛知県）",
+    "url": "https://www.pref.aichi.jp/sangyoshinko/jibasangyo/industry/_bishukeori.html",
+    "note": {
+     "zh": "仅见搜索摘要；标题是我们按页面内容写的。",
+     "en": "Search summary only; title written by us from the page's topic.",
+     "ja": "検索要約のみで確認。題名は内容に基づき当方で記載。"
+    }
+   },
+   {
+    "title": "産地が抱える課題と活路は（JETRO）",
+    "url": "https://www.jetro.go.jp/biz/areareports/2024/99915d7eee4e9b1b.html",
+    "note": {
+     "zh": "仅见搜索摘要，未打开原文。",
+     "en": "Seen in search summary only; the page was not opened.",
+     "ja": "検索要約のみで確認。原文は未閲覧。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "尾州占日本毛织物产量的百分比没查到，所以没写。",
+    "en": "Bishu's percentage of Japan's wool output was not found, so none is given.",
+    "ja": "日本の毛織物生産に占める尾州の割合は確認できず、記載していない。"
+   },
+   {
+    "zh": "产地展的名称和下一次日期没查。",
+    "en": "Names and next dates of the district shows were not checked.",
+    "ja": "産地展の名称と次回日程は未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "kojima",
+  "country": "jp",
+  "lat": 34.5,
+  "lon": 133.8,
+  "types": [
+   "factory",
+   "fabric",
+   "dye"
+  ],
+  "name": {
+   "zh": "冈山儿岛（牛仔）",
+   "en": "Kojima, Okayama (denim)",
+   "ja": "岡山・児島（デニム）"
+  },
+  "kana": "おかやま・こじま（でにむ）",
+  "place": {
+   "zh": "日本冈山县仓敷市儿岛，牛仔布产地井原在同县",
+   "en": "Kojima in Kurashiki, Okayama, Japan; denim-weaving Ibara is in the same prefecture",
+   "ja": "岡山県倉敷市児島。デニム生地の産地・井原も同県内"
+  },
+  "one": {
+   "zh": "日本国产牛仔裤的发祥地，缝制和水洗有名；牛仔布看井原。",
+   "en": "The birthplace of Japanese-made jeans, known for sewing and washing; nearby Ibara weaves denim.",
+   "ja": "国産ジーンズ発祥の地。縫製と洗い加工で知られ、生地は井原が産地。"
+  },
+  "products": [
+   {
+    "zh": "赤耳牛仔布",
+    "en": "Selvedge denim",
+    "ja": "セルビッジデニム"
+   },
+   {
+    "zh": "高档牛仔裤",
+    "en": "Premium jeans",
+    "ja": "高級ジーンズ"
+   },
+   {
+    "zh": "水洗加工",
+    "en": "Garment washing",
+    "ja": "洗い加工"
+   },
+   {
+    "zh": "制服工装",
+    "en": "Uniforms and workwear",
+    "ja": "制服・ワークウェア"
+   },
+   {
+    "zh": "帆布",
+    "en": "Canvas",
+    "ja": "帆布"
+   }
+  ],
+  "fabrics": [
+   "denim",
+   "cotton",
+   "canvas",
+   "twill"
+  ],
+  "good_for": {
+   "zh": "客户做高价牛仔、指定日本牛仔布或日本水洗，或我们想学水洗效果时去。",
+   "en": "For high-priced jeans, a request for Japanese denim or washing, or when we want to study wash effects.",
+   "ja": "高価格帯のジーンズで日本製デニムや国内の洗い加工を指定されたとき、または洗いの表現を研究したいとき。"
+  },
+  "not_for": {
+   "zh": "量贩价位的牛仔裤别去，工缴和布价都压不下来。",
+   "en": "Mass-market jeans; neither sewing nor fabric cost will come down enough.",
+   "ja": "量販価格帯のジーンズ。縫製工賃も生地代も下げきれない。"
+  },
+  "moq": {
+   "v": {
+    "zh": "面料现货约 1 反（50 米左右）起；成衣约 50–300 件",
+    "en": "Stock denim from about one roll (around 50 m); garments about 50–300 pcs",
+    "ja": "生地は現物 約1反（50m前後）から。製品は約50～300枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货布约 1–2 周；成衣含水洗约 60–90 天",
+    "en": "Stock fabric about 1–2 weeks; garments with washing about 60–90 days",
+    "ja": "現物生地 約1～2週間。製品は洗い込みで約60～90日"
+   },
+   "est": true
+  },
+  "price": 3,
+  "japan": 5,
+  "how": [
+   {
+    "zh": "去儿岛牛仔街看成品和水洗效果，拍下吊牌信息再回来对标（先问店家能不能拍）。",
+    "en": "Visit Kojima Jeans Street to study products and washes; ask the shop before taking photos.",
+    "ja": "児島ジーンズストリートで製品と洗いを見て参考にする。撮影は店の許可を得てから。"
+   },
+   {
+    "zh": "买布先问：盎司、缩率、是否防缩、是不是赤耳、幅宽。",
+    "en": "When buying denim ask: ounces, shrinkage, sanforised or not, selvedge or not, and width.",
+    "ja": "生地はオンス、収縮率、防縮加工の有無、セルビッジかどうか、幅を確認する。"
+   },
+   {
+    "zh": "只想用日本布，就让客户指定品番，面料寄中国，我们缝和洗。",
+    "en": "If only the fabric must be Japanese, have the buyer name the article, ship it to China, and we sew and wash.",
+    "ja": "生地だけ日本製でよければ顧客に品番を指定してもらい、中国へ送って当社で縫製・洗いを行う。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "赤耳布幅窄，按宽幅算用料会不够。",
+    "en": "Selvedge denim is narrow; costing on wide fabric leaves you short.",
+    "ja": "セルビッジは幅が狭い。広幅の用尺で計算すると生地が足りなくなる。"
+   },
+   {
+    "zh": "没先洗布测缩率就开裁，洗后尺寸全跑。",
+    "en": "Cutting before a wash test for shrinkage throws every size off after washing.",
+    "ja": "洗い試験で収縮率を測らずに裁断すると、洗い後に寸法が全て狂う。"
+   },
+   {
+    "zh": "靛蓝会沾色，要提前和客户谈好牢度标准和注意标签。",
+    "en": "Indigo rubs off; agree fastness limits and a care warning with the buyer in advance.",
+    "ja": "インディゴは色移りする。堅ろう度の基準と注意表示を事前に顧客と決めておく。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "向日本牛仔布厂询布",
+    "en": "Asking a Japanese denim mill about fabric",
+    "ja": "日本のデニム生地メーカーに問い合わせる"
+   },
+   "who": "factory",
+   "zh": "这款赤耳牛仔布洗后缩多少？幅宽多少，有现货吗？",
+   "en": "How much does this selvedge denim shrink after washing? What is the width, and do you have it in stock?",
+   "ja": "こちらのセルビッジデニムの洗い後の収縮率と生地幅をお教えください。また、現物の在庫はございますか。"
+  },
+  "sources": [
+   {
+    "title": "児島デニムの紹介記事（nippon.com）",
+    "url": "https://www.nippon.com/ja/views/b00602/",
+    "note": {
+     "zh": "仅见搜索摘要；标题是我们写的说明。",
+     "en": "Search summary only; the title is our description.",
+     "ja": "検索要約のみで確認。題名は当方による説明。"
+    }
+   },
+   {
+    "title": "岡山県の繊維産業資料（岡山県）",
+    "url": "https://www.pref.okayama.jp/uploaded/life/94418_5286503_misc.pdf",
+    "note": {
+     "zh": "仅见搜索摘要；标题是我们写的说明。",
+     "en": "Search summary only; the title is our description.",
+     "ja": "検索要約のみで確認。題名は当方による説明。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "第一条国产牛仔裤的年份，有 1960 年代初和 1965 年两种说法，所以没写年份。",
+    "en": "Sources date the first Japanese jeans to the early 1960s or 1965, so no year is given.",
+    "ja": "国産ジーンズ誕生の年は1960年代初めと1965年の両説があり、年は記載していない。"
+   },
+   {
+    "zh": "网上流传的「国内占比 90%」没有可靠出处，不采用；产量数字没查到。",
+    "en": "The \"90% share\" seen online has no reliable source and is not used; no output figures were found.",
+    "ja": "ネット上の「国内シェア90%」は信頼できる出典がなく不採用。生産量も確認できず。"
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

@@ -1,0 +1,2905 @@
+[
+ {
+  "id": "keqiao",
+  "country": "cn",
+  "lat": 30.08,
+  "lon": 120.49,
+  "types": [
+   "fabric",
+   "dye"
+  ],
+  "name": {
+   "zh": "柯桥",
+   "en": "Keqiao",
+   "ja": "柯橋"
+  },
+  "kana": "かきょう",
+  "place": {
+   "zh": "浙江省绍兴市柯桥区",
+   "en": "Keqiao District, Shaoxing, Zhejiang",
+   "ja": "浙江省紹興市柯橋区"
+  },
+  "one": {
+   "zh": "全国最大的面料集散地之一，中国轻纺城就在这里，什么布都能先来找一遍。",
+   "en": "One of China's largest fabric hubs, home to China Textile City; a good first stop for almost any cloth.",
+   "ja": "中国最大級の生地集散地。「中国軽紡城」があり、どんな生地でもまず探してみる価値があります。"
+  },
+  "products": [
+   {
+    "zh": "涤纶女装面料",
+    "en": "polyester womenswear fabric",
+    "ja": "婦人服向けポリエステル生地"
+   },
+   {
+    "zh": "人棉、天丝类面料",
+    "en": "viscose and lyocell fabric",
+    "ja": "レーヨン・リヨセル生地"
+   },
+   {
+    "zh": "针织布",
+    "en": "knit fabric",
+    "ja": "ニット生地"
+   },
+   {
+    "zh": "印花布",
+    "en": "printed fabric",
+    "ja": "プリント生地"
+   },
+   {
+    "zh": "窗帘家纺布",
+    "en": "curtain and home fabric",
+    "ja": "カーテン・インテリア生地"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "viscose-rayon",
+   "lyocell-tencel",
+   "chiffon",
+   "single-jersey"
+  ],
+  "good_for": {
+   "zh": "客户只给一块样布或一张图、还没定面料时；一天内要多看几十种同类布时。",
+   "en": "When the buyer gives only a swatch or photo, or when you need to compare dozens of similar fabrics in one day.",
+   "ja": "お客様から見本布や写真だけを渡されたとき、似た生地を一日で数多く見比べたいときに向いています。"
+  },
+  "not_for": {
+   "zh": "要高支纯棉衬衫布、精纺毛料时，去专门产区更直接。",
+   "en": "Fine-count cotton shirting or worsted wool; go straight to the specialist areas.",
+   "ja": "高番手の綿シャツ地や梳毛ウールは、専門産地へ直接行くほうが早いです。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货一匹起（约 50–100 米）；订染每色约 500–1,500 米；订织约 1,000–3,000 米",
+    "en": "Stock: from one roll (about 50–100 m); piece-dye: about 500–1,500 m per color; custom weave: about 1,000–3,000 m",
+    "ja": "在庫は1反（約50～100m）から、別注染めは1色約500～1,500m、別注織りは約1,000～3,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货 1–3 天；订染约 10–20 天；订织加染约 25–40 天",
+    "en": "Stock 1–3 days; dyeing about 10–20 days; weaving plus dyeing about 25–40 days",
+    "ja": "在庫は1～3日、染めは約10～20日、織りから染めまでは約25～40日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 4,
+  "how": [
+   {
+    "zh": "先按布的类别选市场区，别从头逛；带样布剪成小块，每家留一块并写上克重、幅宽。",
+    "en": "Pick the market section by fabric type first. Cut your swatch into pieces and leave one at each stall with weight and width written on it.",
+    "ja": "まず生地の種類で売り場を絞ります。見本布を小さく切り、目付と生地幅を書いて各店に渡します。"
+   },
+   {
+    "zh": "问三句：现货还是订织？染厂是哪类、缸差能控几级？开票价多少？",
+    "en": "Ask three things: stock or made to order, how shade variation between lots is controlled, and the price with a VAT invoice.",
+    "ja": "「在庫か受注生産か」「染めロット間の色差は何級か」「増値税発票込みの価格はいくらか」の3点を聞きます。"
+   },
+   {
+    "zh": "看中的先买 3–5 米做缩水和色牢度，再谈大货。",
+    "en": "Buy 3–5 m to test shrinkage and colorfastness before discussing bulk.",
+    "ja": "気に入った生地はまず3～5m買い、縮率と染色堅牢度を試験してから量産の話をします。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "门市多是贸易商，同一块布几家价格不同；要问清是不是自己的织机、自己的坯布。",
+    "en": "Many stalls are traders and prices for the same cloth differ. Ask whether they own the looms or the greige.",
+    "ja": "店の多くは商社で、同じ生地でも価格が違います。自社の織機や生機かどうかを確認します。"
+   },
+   {
+    "zh": "现货卖完就没有，返单可能换坯布换缸；确认前先锁量并留封样。",
+    "en": "Stock can run out and repeats may use different greige or dye lots. Reserve quantity and keep a sealed sample.",
+    "ja": "在庫は売り切れると終わりで、追加分は生機や染めロットが変わることがあります。数量を押さえ、承認見本を保管します。"
+   },
+   {
+    "zh": "便宜布克重常偏轻，到货要称重量幅宽。",
+    "en": "Cheap fabric often runs under weight; weigh it and check the width on arrival.",
+    "ja": "安い生地は目付が不足しがちなので、入荷時に重さと幅を測ります。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "中国轻纺城成交额",
+     "en": "China Textile City turnover",
+     "ja": "中国軽紡城の取引額"
+    },
+    "v": "> 4,400 亿元 / RMB 440 bn+",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "市场面积",
+     "en": "Market floor area",
+     "ja": "市場面積"
+    },
+    "v": "390 万㎡ / 3.9 million m²",
+    "year": "2026",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "在门市拿着样布问",
+    "en": "At a fabric stall, holding a swatch",
+    "ja": "生地店で見本布を見せながら"
+   },
+   "who": "factory",
+   "zh": "这块布有现货吗？每色能不能先拿 3 米做测试？返单还是同一个坯布吗？",
+   "en": "Is this in stock? Can I take three meters per color for testing, and will repeat orders use the same greige?",
+   "ja": "こちらの生地は在庫がございますか。試験用に各色3メートルずつ頂けますでしょうか。追加発注の際も同じ生機でしょうか。"
+  },
+  "sources": [
+   {
+    "title": "民生周刊（人民网电子报 2026-08-31）",
+    "url": "https://paper.people.com.cn/mszk/pc/content/202608/31/content_30181196.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2025 年成交额没找到轻纺城官方公布的精确数；只看到搜索摘要，没打开原文。",
+    "en": "No exact official 2025 turnover was found; only the search summary was seen.",
+    "ja": "2025年の公式な確定値は見つからず、検索要約のみの確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "shengze",
+  "country": "cn",
+  "lat": 30.9,
+  "lon": 120.65,
+  "types": [
+   "fabric",
+   "yarn",
+   "dye"
+  ],
+  "name": {
+   "zh": "盛泽",
+   "en": "Shengze",
+   "ja": "盛沢"
+  },
+  "kana": "せいたく",
+  "place": {
+   "zh": "江苏省苏州市吴江区盛泽镇",
+   "en": "Shengze Town, Wujiang, Suzhou, Jiangsu",
+   "ja": "江蘇省蘇州市呉江区盛沢鎮"
+  },
+  "one": {
+   "zh": "有“绸都”之称，化纤长丝梭织布和里布、户外布集中。",
+   "en": "Known as the \"silk capital\"; a center for filament wovens, linings and outdoor fabric.",
+   "ja": "「絹の都」と呼ばれ、合繊長繊維の織物、裏地、アウトドア用生地が集まる産地です。"
+  },
+  "products": [
+   {
+    "zh": "春亚纺、塔夫绸",
+    "en": "pongee and taffeta",
+    "ja": "ポンジー・タフタ"
+   },
+   {
+    "zh": "尼龙户外布",
+    "en": "nylon outdoor fabric",
+    "ja": "ナイロンのアウトドア生地"
+   },
+   {
+    "zh": "仿真丝、缎面",
+    "en": "silk-like fabric and satin",
+    "ja": "シルク調生地・サテン"
+   },
+   {
+    "zh": "里布",
+    "en": "lining",
+    "ja": "裏地"
+   },
+   {
+    "zh": "真丝绸",
+    "en": "silk fabric",
+    "ja": "絹織物"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "nylon",
+   "satin",
+   "chiffon",
+   "mulberry-silk"
+  ],
+  "good_for": {
+   "zh": "做羽绒服、风衣、夹克、连衣裙和里布时；要防泼水、防绒、涂层这类后整理时。",
+   "en": "For down jackets, windbreakers, dresses and linings, or finishes such as water repellent, downproof and coating.",
+   "ja": "ダウン、ウインドブレーカー、ワンピース、裏地のほか、撥水・ダウンプルーフ・コーティング加工を探すときに。"
+  },
+  "not_for": {
+   "zh": "要棉布、针织汗布、毛料时不对口。",
+   "en": "Not the place for cotton wovens, jersey or wool.",
+   "ja": "綿織物、天竺、ウールを探すには向きません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货一匹起；订染每色约 800–2,000 米；订织约 2,000–5,000 米",
+    "en": "Stock from one roll; dyeing about 800–2,000 m per color; custom weave about 2,000–5,000 m",
+    "ja": "在庫は1反から、染めは1色約800～2,000m、別注織りは約2,000～5,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货 1–3 天；染色约 10–20 天；加涂层或复合再加 5–10 天",
+    "en": "Stock 1–3 days; dyeing about 10–20 days; add 5–10 days for coating or lamination",
+    "ja": "在庫は1～3日、染めは約10～20日、コーティングやラミネートはさらに5～10日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 4,
+  "how": [
+   {
+    "zh": "去东方丝绸市场，直接报规格：纱支（如 20D、50D）、密度、克重、后整理。",
+    "en": "At the Eastern Silk Market, quote the spec directly: denier (20D, 50D), density, weight and finish.",
+    "ja": "東方絹市場で、糸の太さ（20D、50Dなど）、密度、目付、加工を具体的に伝えます。"
+   },
+   {
+    "zh": "羽绒服面料要问防绒做法（压光还是涂层），并要防绒和防泼水的检测报告。",
+    "en": "For down shells, ask how it is made downproof (calendering or coating) and request test reports.",
+    "ja": "ダウン用はダウンプルーフの方法（カレンダーかコーティングか）を聞き、試験報告書をもらいます。"
+   },
+   {
+    "zh": "把日本客户的色牢度标准先发过去，再让对方报价。",
+    "en": "Send the Japanese buyer's colorfastness standard before asking for a quote.",
+    "ja": "見積もり前に、日本のお客様の染色堅牢度基準を送ります。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "深色涤纶加涂层容易色迁移，浅色拼深色前先做试验。",
+    "en": "Dark coated polyester can suffer dye migration; test before combining it with light colors.",
+    "ja": "濃色ポリエステルのコーティング品は移染しやすいので、淡色と組み合わせる前に試験します。"
+   },
+   {
+    "zh": "防泼水洗后会掉，要问清洗几次后几级。",
+    "en": "Water repellency drops after washing; ask for the grade after a stated number of washes.",
+    "ja": "撥水性は洗濯で落ちるため、何回洗濯後に何級かを確認します。"
+   },
+   {
+    "zh": "旺季染厂排单长，交期要写到染厂出缸日。",
+    "en": "Dyehouses fill up in peak season; put the dyeing completion date in writing.",
+    "ja": "繁忙期は染工場が混むため、染め上がり日まで書面にします。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "询户外布价格",
+    "en": "Asking for a quote on shell fabric",
+    "ja": "アウター用生地の見積もり依頼"
+   },
+   "who": "factory",
+   "zh": "我们做日本客户的羽绒服，请报 20D 尼龙防绒布的价格，防泼水洗后要几级也请写上。",
+   "en": "Please quote 20D downproof nylon for a Japanese down jacket, and state the water-repellency grade after washing.",
+   "ja": "日本のお客様向けダウンジャケット用に、20Dナイロンのダウンプルーフ生地のお見積もりをお願いいたします。洗濯後の撥水等級もご記載ください。"
+  },
+  "sources": [
+   {
+    "title": "从2000万元跃升至2000亿元!绸都盛泽怎么做到的?",
+    "url": "https://wap.eastmoney.com/a/202610113892005222.html",
+    "note": {
+     "zh": "仅见标题和摘要",
+     "en": "Title and search summary only",
+     "ja": "見出しと検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "产值、织机数、市场交易额没查到可靠数字；标题里的 2000 亿元口径不明，没采用。",
+    "en": "No reliable output, loom or turnover figures; the RMB 200 bn in the headline has unclear scope and is not used.",
+    "ja": "生産額・織機数・取引額の確かな数字は未確認。見出しの2,000億元は基準が不明なため採用していません。"
+   },
+   {
+    "zh": "主打产品和后整理能力是行业常识，没有逐项核对。",
+    "en": "Products and finishing capabilities are trade knowledge, not checked item by item.",
+    "ja": "主力製品と加工内容は業界の一般知識で、個別には未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "humen",
+  "country": "cn",
+  "lat": 22.82,
+  "lon": 113.67,
+  "types": [
+   "factory",
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "虎门",
+   "en": "Humen",
+   "ja": "虎門"
+  },
+  "kana": "こもん",
+  "place": {
+   "zh": "广东省东莞市虎门镇",
+   "en": "Humen Town, Dongguan, Guangdong",
+   "ja": "広東省東莞市虎門鎮"
+  },
+  "one": {
+   "zh": "女装、童装、休闲装出名，成衣厂和面辅料市场挨着，出货快。",
+   "en": "Known for womenswear, childrenswear and casualwear, with factories and material markets close together.",
+   "ja": "婦人服、子ども服、カジュアル服で有名。縫製工場と生地・副資材市場が近く、動きが速い産地です。"
+  },
+  "products": [
+   {
+    "zh": "时尚女装",
+    "en": "fashion womenswear",
+    "ja": "婦人服"
+   },
+   {
+    "zh": "休闲装",
+    "en": "casualwear",
+    "ja": "カジュアル服"
+   },
+   {
+    "zh": "童装",
+    "en": "childrenswear",
+    "ja": "子ども服"
+   },
+   {
+    "zh": "牛仔裤",
+    "en": "jeans",
+    "ja": "ジーンズ"
+   },
+   {
+    "zh": "面辅料",
+    "en": "fabrics and trims",
+    "ja": "生地・副資材"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "chiffon",
+   "denim",
+   "cotton-spandex"
+  ],
+  "good_for": {
+   "zh": "款多量小、要快出样的女装；一个地方配齐布、花边、扣子时。",
+   "en": "For many styles in small runs, fast samples, or sourcing cloth, lace and buttons in one place.",
+   "ja": "多品種小ロットでサンプルを急ぐ婦人服や、生地・レース・ボタンを一か所でそろえたいときに。"
+  },
+  "not_for": {
+   "zh": "日本客户要求严格检针、长期稳定基本款时，要另外严选工厂。",
+   "en": "For strict needle control and steady basics for Japan, screen factories much harder.",
+   "ja": "厳しい検針や長期安定の定番品が必要な日本向けでは、工場を特に厳しく選ぶ必要があります。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款约 100–500 件；现货面料一匹起",
+    "en": "Garments about 100–500 pcs per style; stock fabric from one roll",
+    "ja": "製品は1型約100～500枚、在庫生地は1反から"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 3–7 天；大货约 15–30 天",
+    "en": "Samples about 3–7 days; bulk about 15–30 days",
+    "ja": "サンプルは約3～7日、量産は約15～30日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "先逛成衣批发市场看工艺，再去面辅料市场配料。",
+    "en": "Look at workmanship in the garment markets first, then source materials nearby.",
+    "ja": "まず製品市場で縫製の水準を見てから、生地・副資材市場で材料を探します。"
+   },
+   {
+    "zh": "问工厂主要做内销还是出口，请对方拿出近期出口单的检验报告（可遮客户名）。",
+    "en": "Ask whether the factory serves domestic or export buyers, and see a recent inspection report with the buyer's name covered.",
+    "ja": "国内向けか輸出向けかを聞き、最近の輸出品の検査報告書を、取引先名を伏せて見せてもらいます。"
+   },
+   {
+    "zh": "首单只放一两款，过程中去车间看一次。",
+    "en": "Start with one or two styles and visit the line during production.",
+    "ja": "初回は1～2型に絞り、生産中に一度現場を見ます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "打样好、大货外发小作坊，合同要写不准转包。",
+    "en": "Samples may be good while bulk goes to small workshops; prohibit subcontracting in the contract.",
+    "ja": "サンプルは良くても量産を小さな作業場に回すことがあります。契約に再委託禁止を明記します。"
+   },
+   {
+    "zh": "市场爆款可能有版权或商标问题，不要照抄。",
+    "en": "Market best sellers may carry design or trademark risk; do not copy them.",
+    "ja": "売れ筋には意匠や商標の問題があり得るため、そのまま模倣しません。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "第一次去工厂谈",
+    "en": "First factory visit",
+    "ja": "初めての工場訪問で"
+   },
+   "who": "factory",
+   "zh": "这单是日本客户，要全数检针。你们大货都在自己车间做，不外发，可以吗？",
+   "en": "This order is for Japan and needs full needle detection. Can you keep all bulk production in your own workshop?",
+   "ja": "日本のお客様向けで、全数検針が必要です。量産はすべて自社工場で、外注なしでお願いできますでしょうか。"
+  },
+  "sources": [
+   {
+    "title": "科技赋能、创意加持!全球服装行业盛会即将在东莞虎门举行",
+    "url": "https://news.qq.com/rain/a/20251103A057DW00",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "企业数、产值没查到可靠数字；牛仔和面辅料部分是行业常识。",
+    "en": "No reliable company count or output; the denim and trims notes are trade knowledge.",
+    "ja": "企業数と生産額は未確認。デニムと副資材の記述は業界の一般知識です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "guangzhou-zhongda",
+  "country": "cn",
+  "lat": 23.09,
+  "lon": 113.3,
+  "types": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "广州中大",
+   "en": "Zhongda, Guangzhou",
+   "ja": "広州・中大"
+  },
+  "kana": "こうしゅう・ちゅうだい",
+  "place": {
+   "zh": "广东省广州市海珠区",
+   "en": "Haizhu District, Guangzhou, Guangdong",
+   "ja": "広東省広州市海珠区"
+  },
+  "one": {
+   "zh": "华南最集中的面辅料现货市场，时装布和辅料当天就能配齐。",
+   "en": "South China's densest cluster of stock fabric and trims; most fashion materials can be matched in a day.",
+   "ja": "華南で最も集積した生地・副資材の在庫市場。ファッション素材を一日でそろえやすい場所です。"
+  },
+  "products": [
+   {
+    "zh": "时装面料",
+    "en": "fashion fabric",
+    "ja": "ファッション生地"
+   },
+   {
+    "zh": "针织布",
+    "en": "knit fabric",
+    "ja": "ニット生地"
+   },
+   {
+    "zh": "蕾丝花边",
+    "en": "lace",
+    "ja": "レース"
+   },
+   {
+    "zh": "钮扣拉链",
+    "en": "buttons and zippers",
+    "ja": "ボタン・ファスナー"
+   },
+   {
+    "zh": "牛仔布",
+    "en": "denim",
+    "ja": "デニム生地"
+   }
+  ],
+  "fabrics": [
+   "polyester",
+   "single-jersey",
+   "rib",
+   "denim",
+   "jacquard-woven"
+  ],
+  "good_for": {
+   "zh": "赶样衣、配颜色、找新花型和特别辅料时；一两匹就能买。",
+   "en": "For urgent samples, color matching, new patterns and unusual trims, with purchases of one or two rolls.",
+   "ja": "サンプルを急ぐとき、色合わせ、新しい柄や珍しい副資材探しに。1～2反から買えます。"
+  },
+  "not_for": {
+   "zh": "大货要压价、要连续几季返单时，应找到背后的织厂。",
+   "en": "For price-sensitive bulk or repeats across seasons, find the mill behind the stall.",
+   "ja": "価格重視の量産や数シーズン続く追加発注では、元の織り・編み工場を探すべきです。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货几米到一匹；订染每色约 300–1,000 米或 100–300 公斤",
+    "en": "Stock from a few meters to one roll; dyeing about 300–1,000 m or 100–300 kg per color",
+    "ja": "在庫は数mから1反、染めは1色約300～1,000mまたは100～300kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货当天到 3 天；订染约 7–20 天",
+    "en": "Stock same day to 3 days; dyeing about 7–20 days",
+    "ja": "在庫は当日～3日、染めは約7～20日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "布和辅料分在不同市场楼，先列清单再按楼走。",
+    "en": "Fabric and trims are in different buildings; make a list and go building by building.",
+    "ja": "生地と副資材は建物が分かれているので、リストを作って建物ごとに回ります。"
+   },
+   {
+    "zh": "拿色卡时让店家写上货号、成分、克重、含税价和库存米数。",
+    "en": "On each color card, have the stall write the item number, composition, weight, tax-inclusive price and stock.",
+    "ja": "色見本帳には品番、混率、目付、税込価格、在庫数量を書いてもらいます。"
+   },
+   {
+    "zh": "零剪布只做样衣，大货前重新拿大货缸样确认。",
+    "en": "Use cut lengths for samples only and approve a bulk lot sample before production.",
+    "ja": "カット売りはサンプル用だけにし、量産前に量産ロットの見本を改めて承認します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "口头说的成分常不准，要送检再写洗标。",
+    "en": "Spoken composition is often wrong; test before printing care labels.",
+    "ja": "口頭の混率は不正確なことが多いので、検査してから品質表示を作ります。"
+   },
+   {
+    "zh": "样布和大货不是同一缸，色差要提前说好几级可接受。",
+    "en": "Sample and bulk come from different lots; agree the acceptable shade grade first.",
+    "ja": "見本と量産は染めロットが違うため、許容する色差の等級を先に決めます。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "商铺数",
+     "en": "Shop units",
+     "ja": "店舗数"
+    },
+    "v": "约 2.3 万间 / about 23,000",
+    "year": "2022",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "在档口拿色卡",
+    "en": "Collecting a color card at a stall",
+    "ja": "店で色見本帳をもらうとき"
+   },
+   "who": "factory",
+   "zh": "请在色卡上写成分、克重、含税价和现有库存。大货前我要先看缸样。",
+   "en": "Please write composition, weight, taxed price and stock on the card. I need a lot sample before bulk.",
+   "ja": "色見本帳に混率、目付、税込価格、現在庫をご記入いただけますか。量産前にロット見本を確認させてください。"
+  },
+  "sources": [
+   {
+    "title": "中大纺织商圈全面复市",
+    "url": "https://www.gz.gov.cn/zt/qlyfdyyqfkyz/gzzxd/content/post_8710649.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "摘要里还有较新的数（近 1.6 万户、年交易额超 3000 亿元），没能对上具体是哪一页，没采用。店铺可能搬迁，去之前先确认地址。",
+    "en": "Newer figures (about 16,000 merchants, over RMB 300 bn) could not be matched to a page and are not used. Stalls may move; confirm a stall's address first.",
+    "ja": "より新しい数字（約1.6万店、年間取引額3,000億元超）は掲載ページを特定できず不採用。移転の可能性があるため、訪問前に所在地をご確認ください。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "foshan",
+  "country": "cn",
+  "lat": 23.0,
+  "lon": 113.1,
+  "types": [
+   "fabric",
+   "yarn",
+   "dye"
+  ],
+  "name": {
+   "zh": "佛山（张槎、西樵）",
+   "en": "Foshan (Zhangcha, Xiqiao)",
+   "ja": "仏山（張槎・西樵）"
+  },
+  "kana": "ぶっさん（ちょうさ・せいしょう）",
+  "place": {
+   "zh": "广东省佛山市禅城区、南海区",
+   "en": "Chancheng and Nanhai Districts, Foshan, Guangdong",
+   "ja": "広東省仏山市禅城区・南海区"
+  },
+  "one": {
+   "zh": "张槎是全国最大的针织面料基地之一，西樵做梭织布。",
+   "en": "Zhangcha is one of China's largest knit fabric bases; Xiqiao makes wovens.",
+   "ja": "張槎は中国最大級のニット生地産地の一つで、西樵は織物の産地です。"
+  },
+  "products": [
+   {
+    "zh": "汗布",
+    "en": "single jersey",
+    "ja": "天竺"
+   },
+   {
+    "zh": "罗纹、双面布",
+    "en": "rib and interlock",
+    "ja": "リブ・スムース"
+   },
+   {
+    "zh": "卫衣布",
+    "en": "sweatshirt fleece",
+    "ja": "裏毛"
+   },
+   {
+    "zh": "珠地布",
+    "en": "pique",
+    "ja": "鹿の子"
+   },
+   {
+    "zh": "棉纱",
+    "en": "cotton yarn",
+    "ja": "綿糸"
+   }
+  ],
+  "fabrics": [
+   "single-jersey",
+   "rib",
+   "interlock",
+   "french-terry",
+   "cotton-spandex"
+  ],
+  "good_for": {
+   "zh": "做 T 恤、卫衣、打底衫，要棉和棉混纺针织布，颜色多、单色量不大时。",
+   "en": "For T-shirts, sweats and base layers in cotton or cotton-blend knits with many colors in modest runs.",
+   "ja": "Tシャツ、スウェット、インナー用の綿・綿混ニットで、色数が多く1色の量が少ないときに。"
+  },
+  "not_for": {
+   "zh": "要户外梭织、羽绒服面料时不对口。",
+   "en": "Not suited to outdoor wovens or down-jacket shells.",
+   "ja": "アウトドア用織物やダウン用生地には向きません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货一匹起（约 20–25 公斤）；订染每色约 200–500 公斤",
+    "en": "Stock from one roll (about 20–25 kg); dyeing about 200–500 kg per color",
+    "ja": "在庫は1反（約20～25kg）から、染めは1色約200～500kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货 1–3 天；织加染约 15–25 天",
+    "en": "Stock 1–3 days; knitting plus dyeing about 15–25 days",
+    "ja": "在庫は1～3日、編みから染めまで約15～25日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "报需求时用纱支、克重、幅宽、成分四项，例如 40 支、180 克。",
+    "en": "State four things: yarn count, weight, width and composition, such as 40s and 180 gsm.",
+    "ja": "糸番手、目付、生地幅、混率の4点（例：40番手、180g/㎡）で伝えます。"
+   },
+   {
+    "zh": "问清是环锭纺还是气流纺，有没有预缩，扭度多少。",
+    "en": "Ask whether the yarn is ring-spun or open-end, whether it is pre-shrunk, and the spirality.",
+    "ja": "リング糸かOE糸か、防縮加工の有無、斜行率を確認します。"
+   },
+   {
+    "zh": "要求先出头缸样，洗三次再量缩水和扭度。",
+    "en": "Request a first-lot sample, wash it three times, then measure shrinkage and spirality.",
+    "ja": "初回ロット見本を3回洗い、縮率と斜行を測ります。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "针织按公斤卖，克重偏重就等于少出衣服，要按实际出米数算价。",
+    "en": "Knits are sold by weight, so heavier cloth yields fewer garments; compare the price per meter.",
+    "ja": "ニットは重量売りなので、目付が重いと取れる枚数が減ります。1m当たりの価格で比べます。"
+   },
+   {
+    "zh": "大身和罗纹不同缸会有色差，要配套同染。",
+    "en": "Body and rib from different lots will not match; dye them as a set.",
+    "ja": "身頃とリブを別ロットで染めると色が合わないので、同時に染めます。"
+   },
+   {
+    "zh": "棉布出美国时客户会要棉花产地单据，下单前先问能不能给。",
+    "en": "US-bound cotton needs origin records; ask whether they can be supplied before ordering.",
+    "ja": "米国向けの綿は原産地の書類を求められるため、発注前に提出できるか確認します。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "订卫衣布",
+    "en": "Ordering sweatshirt fabric",
+    "ja": "裏毛生地の発注相談"
+   },
+   "who": "factory",
+   "zh": "大身和罗纹要同一缸配套染。洗三次缩水控制在 5% 以内，能做到吗？",
+   "en": "Please dye body and rib as a matched set. Can you keep shrinkage within five percent after three washes?",
+   "ja": "身頃とリブは色を合わせて一緒に染めていただけますか。3回洗濯後の縮率を5％以内に抑えることは可能でしょうか。"
+  },
+  "sources": [
+   {
+    "title": "澎湃新闻：张槎中国服装定制展示中心相关报道",
+    "url": "https://www.thepaper.cn/newsDetail_forward_30536367",
+    "note": {
+     "zh": "仅见摘要；标题为转述",
+     "en": "Search summary only; title paraphrased",
+     "ja": "検索要約のみ確認。題名は要約"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "“全国最大之一”是媒体说法；西樵的情况没查到资料，按行业常识写。",
+    "en": "\"One of the largest\" is a media description; nothing was found on Xiqiao, so that part is trade knowledge.",
+    "ja": "「最大級の一つ」は報道の表現です。西樵の資料は見つからず、業界の一般知識で書いています。"
+   },
+   {
+    "zh": "企业 5800 余家等数字没对上具体出处，没采用。",
+    "en": "Figures such as 5,800 companies could not be matched to a source and are not used.",
+    "ja": "企業5,800社余りなどの数字は出典を特定できず、採用していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "chaoyang",
+  "country": "cn",
+  "lat": 23.4,
+  "lon": 116.4,
+  "types": [
+   "factory",
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "汕头潮阳（谷饶）",
+   "en": "Chaoyang (Gurao), Shantou",
+   "ja": "汕頭・潮陽（谷饒）"
+  },
+  "kana": "すわとう・ちょうよう（こくじょう）",
+  "place": {
+   "zh": "广东省汕头市潮阳区",
+   "en": "Chaoyang District, Shantou, Guangdong",
+   "ja": "広東省汕頭市潮陽区"
+  },
+  "one": {
+   "zh": "内衣、家居服和针织内裤的集中产区，花边、肩带等配件也近。",
+   "en": "A cluster for underwear, loungewear and knit briefs, with lace and strap suppliers nearby.",
+   "ja": "下着、部屋着、ニットショーツが集まる産地。レースや肩ひもなどの副資材も近くで探せます。"
+  },
+  "products": [
+   {
+    "zh": "文胸",
+    "en": "bras",
+    "ja": "ブラジャー"
+   },
+   {
+    "zh": "内裤",
+    "en": "briefs",
+    "ja": "ショーツ"
+   },
+   {
+    "zh": "家居服、睡衣",
+    "en": "loungewear and pajamas",
+    "ja": "部屋着・パジャマ"
+   },
+   {
+    "zh": "保暖内衣",
+    "en": "thermal underwear",
+    "ja": "保温インナー"
+   },
+   {
+    "zh": "蕾丝、松紧带",
+    "en": "lace and elastic",
+    "ja": "レース・ゴムテープ"
+   }
+  ],
+  "fabrics": [
+   "nylon",
+   "spandex",
+   "modal",
+   "cotton-spandex",
+   "rib"
+  ],
+  "good_for": {
+   "zh": "客户要内衣裤、无缝内衣、家居服，或要找花边、肩带、松紧带时。",
+   "en": "For underwear, seamless items and loungewear, or for lace, straps and elastic.",
+   "ja": "下着、シームレスインナー、部屋着のほか、レース・肩ひも・ゴムテープを探すときに。"
+  },
+  "not_for": {
+   "zh": "外套、衬衫、西裤这类梭织成衣不要来。",
+   "en": "Not for woven garments such as coats, shirts or trousers.",
+   "ja": "コート、シャツ、スラックスなどの織物製品には向きません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "内裤每色约 1,000–3,000 件；文胸每款约 500–2,000 件",
+    "en": "Briefs about 1,000–3,000 pcs per color; bras about 500–2,000 pcs per style",
+    "ja": "ショーツは1色約1,000～3,000枚、ブラジャーは1型約500～2,000枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 7–15 天；大货约 30–50 天",
+    "en": "Samples about 7–15 days; bulk about 30–50 days",
+    "ja": "サンプルは約7～15日、量産は約30～50日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "先分清要有缝还是无缝，两种机器和工厂不同。",
+    "en": "Decide between cut-and-sew and seamless first; they use different machines and factories.",
+    "ja": "まず縫製品かシームレスかを決めます。機械も工場も異なります。"
+   },
+   {
+    "zh": "带日本尺码表，请对方按日本杯型打样并试穿。",
+    "en": "Bring a Japanese size chart and have samples made and fitted to Japanese cup shapes.",
+    "ja": "日本のサイズ表を持参し、日本のカップ形状でサンプルを作り、試着で確認します。"
+   },
+   {
+    "zh": "问有没有检针机、单独包装间和出口日本的记录。",
+    "en": "Ask about needle detectors, a separate packing room and past exports to Japan.",
+    "ja": "検針機、独立した包装室、日本向け輸出の実績を確認します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "贴身产品对甲醛、偶氮要求严，婴幼儿更严，每种布都要送检。",
+    "en": "Skin-contact goods face strict formaldehyde and azo limits, tighter for babies; test every fabric.",
+    "ja": "肌着はホルムアルデヒドやアゾ染料の基準が厳しく、乳幼児用はさらに厳格です。生地ごとに検査します。"
+   },
+   {
+    "zh": "松紧带洗后变松、发黄，要单独做耐洗和黄变测试。",
+    "en": "Elastic can loosen or yellow; test it separately for washing and yellowing.",
+    "ja": "ゴムテープは洗濯で伸びたり黄変したりするため、単体で試験します。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "问内衣工厂经验",
+    "en": "Checking an underwear factory's experience",
+    "ja": "下着工場の実績確認"
+   },
+   "who": "factory",
+   "zh": "你们做过日本内衣单吗？甲醛检测报告和检针记录可以给我看看吗？",
+   "en": "Have you made underwear for Japan before? May I see your formaldehyde test reports and needle-detection records?",
+   "ja": "日本向けの下着を生産されたご経験はございますか。ホルムアルデヒドの試験報告書と検針記録を拝見できますでしょうか。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "这次搜索没查到潮阳、谷饶的可引用资料，整条按行业常识写，所以没有出处。",
+    "en": "No citable material on Chaoyang or Gurao was found; the whole entry is trade knowledge, so no source is listed.",
+    "ja": "潮陽・谷饒について引用できる資料は見つからず、全体が業界の一般知識のため出典はありません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "shishi",
+  "country": "cn",
+  "lat": 24.7,
+  "lon": 118.6,
+  "types": [
+   "factory",
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "石狮、晋江",
+   "en": "Shishi and Jinjiang",
+   "ja": "石獅・晋江"
+  },
+  "kana": "せきし・しんこう",
+  "place": {
+   "zh": "福建省泉州市",
+   "en": "Quanzhou, Fujian",
+   "ja": "福建省泉州市"
+  },
+  "one": {
+   "zh": "休闲装、运动服集中，石狮休闲服装是国家级特色产业集群。",
+   "en": "A center for casual and sportswear; Shishi casualwear is a nationally recognized specialty cluster.",
+   "ja": "カジュアル服とスポーツウェアの産地。石獅のカジュアル服は国の特色産業クラスターに認定されています。"
+  },
+  "products": [
+   {
+    "zh": "运动服",
+    "en": "sportswear",
+    "ja": "スポーツウェア"
+   },
+   {
+    "zh": "夹克、休闲裤",
+    "en": "jackets and casual pants",
+    "ja": "ジャケット・カジュアルパンツ"
+   },
+   {
+    "zh": "校服、工作服",
+    "en": "school uniforms and workwear",
+    "ja": "学生服・ワークウェア"
+   },
+   {
+    "zh": "功能针织布",
+    "en": "performance knits",
+    "ja": "機能性ニット生地"
+   },
+   {
+    "zh": "童装",
+    "en": "childrenswear",
+    "ja": "子ども服"
+   }
+  ],
+  "fabrics": [
+   "polyester-functional",
+   "polyester",
+   "nylon",
+   "mesh",
+   "spandex"
+  ],
+  "good_for": {
+   "zh": "做运动服、速干 T 恤、夹克、校服，要压胶、热转印这类工艺时。",
+   "en": "For sportswear, quick-dry tees, jackets and uniforms, or bonding and heat-transfer work.",
+   "ja": "スポーツウェア、速乾Tシャツ、ジャケット、学生服や、圧着・熱転写などの加工が必要なときに。"
+  },
+  "not_for": {
+   "zh": "精细女装、正装和很小的单不合适，工厂多按大批量排线。",
+   "en": "Not ideal for delicate womenswear, tailoring or tiny orders; many lines are set up for volume.",
+   "ja": "繊細な婦人服や正装、ごく小ロットには不向き。量産向けのラインが多い産地です。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 500–2,000 件；功能布订染每色约 300–500 公斤",
+    "en": "Garments about 500–2,000 pcs per style and color; performance fabric about 300–500 kg per color",
+    "ja": "製品は1型1色約500～2,000枚、機能性生地の染めは1色約300～500kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 7–12 天；大货约 30–50 天",
+    "en": "Samples about 7–12 days; bulk about 30–50 days",
+    "ja": "サンプルは約7～12日、量産は約30～50日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "先看工厂有没有四针六线、压胶、激光裁这些设备，再谈款式。",
+    "en": "Check for flatlock, bonding and laser-cutting machines before discussing styles.",
+    "ja": "型の話の前に、フラットシーマ、圧着機、レーザー裁断機があるか確認します。"
+   },
+   {
+    "zh": "功能布要对方给吸湿速干、防晒的检测报告，写明洗前还是洗后。",
+    "en": "Ask for wicking and UV reports that state whether tests were before or after washing.",
+    "ja": "吸汗速乾やUVカットの試験報告書をもらい、洗濯前か洗濯後かを確認します。"
+   },
+   {
+    "zh": "问淡季在几月，小单放在淡季更容易排进去。",
+    "en": "Ask which months are slow; small orders fit more easily then.",
+    "ja": "閑散期を聞き、小ロットはその時期に入れてもらいます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "工厂习惯内销品牌大单，小单容易被往后排，交期要写罚则。",
+    "en": "Factories used to large domestic brands may push small orders back; put delay penalties in writing.",
+    "ja": "国内ブランドの大口に慣れた工場では小ロットが後回しにされがちです。遅延時の取り決めを書面にします。"
+   },
+   {
+    "zh": "热转印、压胶洗后会起泡脱落，要做多次水洗测试。",
+    "en": "Heat transfers and bonding may bubble or peel; run repeated wash tests.",
+    "ja": "熱転写や圧着は洗濯で浮いたり剥がれたりするため、繰り返し洗濯試験をします。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "泉州全市纺织鞋服产值（不只石狮晋江）",
+     "en": "Quanzhou textile, footwear and apparel output (whole city)",
+     "ja": "泉州市全体の繊維・靴・アパレル生産額"
+    },
+    "v": "> 7,000 亿元 / RMB 700 bn+",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "泉州纺织鞋服企业数",
+     "en": "Textile, footwear and apparel firms in Quanzhou",
+     "ja": "泉州市の繊維・靴・アパレル企業数"
+    },
+    "v": "1.3 万家 / 13,000",
+    "year": "2026",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "谈运动服小单",
+    "en": "Discussing a small sportswear order",
+    "ja": "スポーツウェアの小ロット相談"
+   },
+   "who": "factory",
+   "zh": "这款每色 500 件，可以放在淡季做。压胶洗 20 次不能开，能先做测试样吗？",
+   "en": "It's 500 pieces per color, and off-season is fine. Can you make a bonding sample that survives twenty washes?",
+   "ja": "1色500枚で、閑散期の生産でも構いません。圧着部分が20回の洗濯に耐えるか、先に試験用サンプルを作っていただけますか。"
+  },
+  "sources": [
+   {
+    "title": "经济大省调研行丨世遗泉州 时尚之都-新华网",
+    "url": "https://www.news.cn/20260502/1f92f31bf8df4827b868c2bd50411739/c.html?page=11",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上；泉州全市口径",
+     "en": "Opened on 29 Dec; figures match; whole of Quanzhou",
+     "ja": "12月29日に原文で数値を確認。泉州市全体の数値"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "石狮、晋江各自的产值没查到；国家级集群认定见搜索摘要（工信部 2025 年度公示），没打开公示原文。",
+    "en": "No separate output for Shishi or Jinjiang; the 2025 cluster listing was seen in a search summary, not in the ministry's notice.",
+    "ja": "石獅・晋江それぞれの生産額は未確認。2025年度のクラスター認定も検索要約のみで、公示原文は見ていません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "jimo",
+  "country": "cn",
+  "lat": 36.4,
+  "lon": 120.4,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "即墨",
+   "en": "Jimo",
+   "ja": "即墨"
+  },
+  "kana": "そくぼく",
+  "place": {
+   "zh": "山东省青岛市即墨区",
+   "en": "Jimo District, Qingdao, Shandong",
+   "ja": "山東省青島市即墨区"
+  },
+  "one": {
+   "zh": "北方的针织服装加工大区，离日韩近，做外单的工厂多。",
+   "en": "A major knitwear sewing area in north China, close to Japan and Korea, with many export factories.",
+   "ja": "中国北方の大きなニット縫製産地。日本や韓国に近く、輸出向けの工場が多い地域です。"
+  },
+  "products": [
+   {
+    "zh": "T 恤、打底衫",
+    "en": "T-shirts and base layers",
+    "ja": "Tシャツ・インナー"
+   },
+   {
+    "zh": "针织内衣",
+    "en": "knit underwear",
+    "ja": "ニット肌着"
+   },
+   {
+    "zh": "家居服",
+    "en": "loungewear",
+    "ja": "部屋着"
+   },
+   {
+    "zh": "针织童装",
+    "en": "knit childrenswear",
+    "ja": "子ども用ニット製品"
+   },
+   {
+    "zh": "卫衣",
+    "en": "sweatshirts",
+    "ja": "スウェット"
+   }
+  ],
+  "fabrics": [
+   "single-jersey",
+   "interlock",
+   "rib",
+   "cotton",
+   "french-terry"
+  ],
+  "good_for": {
+   "zh": "日本客户要针织基本款、内衣、童装，且看重检品和稳定返单时。",
+   "en": "For Japanese orders of basic knits, underwear or childrenswear where inspection and steady repeats matter.",
+   "ja": "検品と安定した追加発注を重視する、日本向けのニット定番品、肌着、子ども服に。"
+  },
+  "not_for": {
+   "zh": "要时髦女装、快速翻款、面料现场挑选时，华东华南更方便。",
+   "en": "For trend womenswear, fast style changes or on-the-spot fabric picking, east and south China are easier.",
+   "ja": "流行の婦人服、素早い型替え、その場での生地選びなら、華東や華南のほうが便利です。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款每色约 300–1,500 件",
+    "en": "Garments about 300–1,500 pcs per style and color",
+    "ja": "製品は1型1色約300～1,500枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 7–14 天；大货约 30–60 天（含织布染色）",
+    "en": "Samples about 7–14 days; bulk about 30–60 days including knitting and dyeing",
+    "ja": "サンプルは約7～14日、量産は編み・染めを含めて約30～60日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 5,
+  "how": [
+   {
+    "zh": "问现在做的单里日本客户占几成，最近一次第三方检品合格率多少。",
+    "en": "Ask what share of current orders is Japanese and the latest third-party inspection pass rate.",
+    "ja": "現在の受注のうち日本向けの割合と、直近の第三者検品の合格率を聞きます。"
+   },
+   {
+    "zh": "问有没有配套针织布厂和染厂，还是全靠外买布。",
+    "en": "Ask whether they have linked knitting and dyeing mills or buy all fabric outside.",
+    "ja": "提携の編み工場や染工場があるのか、生地をすべて外から買うのかを確認します。"
+   },
+   {
+    "zh": "如果工厂在海外也有厂，要写明这单在哪里做、产地标哪里。",
+    "en": "If they also run overseas plants, state in writing where the order is sewn and what origin is declared.",
+    "ja": "海外工場もある場合は、どこで縫製し、原産国表示をどうするかを書面にします。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "好厂多被老客户占满，新客户要早半年谈。",
+    "en": "Good factories are filled by long-term buyers; start talks about half a year ahead.",
+    "ja": "良い工場は既存客で埋まりやすいので、半年ほど前から相談します。"
+   },
+   {
+    "zh": "工人年纪偏大、招工难，旺季产能要打折看。",
+    "en": "Workers are aging and hiring is hard; discount the stated peak capacity.",
+    "ja": "働き手の高齢化と人手不足があるため、繁忙期の生産能力は割り引いて見ます。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "问对日经验",
+    "en": "Asking about experience with Japan",
+    "ja": "日本向けの実績確認"
+   },
+   "who": "factory",
+   "zh": "你们现在的单里日本客户占几成？检品是自己做，还是送第三方检品公司？",
+   "en": "What share of your orders is for Japan? Do you inspect in-house or send goods to a third-party company?",
+   "ja": "現在の受注のうち、日本向けはどのくらいの割合でしょうか。検品は自社でなさいますか、それとも第三者の検品会社にご依頼でしょうか。"
+  },
+  "sources": [
+   {
+    "title": "新华网：青岛即墨两化融合赋能纺织服装产业（2025-03-26）",
+    "url": "https://www.news.cn/photo/20250326/39a7fb569c9a4df59ddcc7085f34a7d0/c.html",
+    "note": {
+     "zh": "仅见标题；只证明当地有纺织服装产业",
+     "en": "Title only; it shows only that the industry exists there",
+     "ja": "見出しのみ確認。当地に産業があることだけを示します"
+    }
+   },
+   {
+    "title": "“拓荒牛”耕海——外贸出海的即墨样本",
+    "url": "https://i.ifeng.com/c/8wSYosA85hl",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "对日韩出口占比没查到，对日熟练度是我们的判断。",
+    "en": "No export share for Japan or Korea was found; the Japan rating is our judgment.",
+    "ja": "日韓向け輸出の割合は未確認で、日本対応度は当方の判断です。"
+   },
+   {
+    "zh": "企业 2800 余家、年产 8 亿件等媒体数字没对上具体是哪一页，没采用。",
+    "en": "Media figures (2,800 firms, 800 million pieces a year) could not be matched to a page and are not used.",
+    "ja": "企業2,800社余り、年産8億枚などの報道数字は掲載ページを特定できず、採用していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "nantong",
+  "country": "cn",
+  "lat": 32.0,
+  "lon": 120.9,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "南通（含叠石桥）",
+   "en": "Nantong (incl. Dieshiqiao)",
+   "ja": "南通（畳石橋）"
+  },
+  "kana": "なんつう（じょうせききょう）",
+  "place": {
+   "zh": "江苏省南通市",
+   "en": "Nantong, Jiangsu",
+   "ja": "江蘇省南通市"
+  },
+  "one": {
+   "zh": "家纺全国出名，叠石桥是大市场；梭织成衣厂也多，常接日本单。",
+   "en": "Famous for home textiles, with the big Dieshiqiao market; also many woven garment factories serving Japan.",
+   "ja": "ホームテキスタイルで有名で、畳石橋に大市場があります。日本向けの布帛縫製工場も多い地域です。"
+  },
+  "products": [
+   {
+    "zh": "床品四件套",
+    "en": "bedding sets",
+    "ja": "寝具セット"
+   },
+   {
+    "zh": "被子、枕头",
+    "en": "quilts and pillows",
+    "ja": "布団・枕"
+   },
+   {
+    "zh": "衬衫、裤子",
+    "en": "shirts and trousers",
+    "ja": "シャツ・パンツ"
+   },
+   {
+    "zh": "工作服",
+    "en": "workwear",
+    "ja": "ワークウェア"
+   },
+   {
+    "zh": "棉和涤棉布",
+    "en": "cotton and T/C fabric",
+    "ja": "綿・T/C生地"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "tc-poly-cotton",
+   "twill",
+   "poplin",
+   "jacquard-woven"
+  ],
+  "good_for": {
+   "zh": "日本客户的梭织裤、衬衫、工作服、外套外协，或客户顺带要床品时。",
+   "en": "For outsourcing woven trousers, shirts, workwear and coats for Japan, or when the buyer also wants bedding.",
+   "ja": "日本向けの布帛パンツ、シャツ、ワークウェア、コートの外注や、寝具も依頼されたときに。"
+  },
+  "not_for": {
+   "zh": "买时装面料现货、做毛衫时别专门跑这里。",
+   "en": "Not worth a special trip for fashion stock fabric or sweaters.",
+   "ja": "ファッション生地の在庫探しやセーターには向きません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "成衣每款约 300–1,000 件；床品每花型约 200–500 套",
+    "en": "Garments about 300–1,000 pcs per style; bedding about 200–500 sets per design",
+    "ja": "製品は1型約300～1,000枚、寝具は1柄約200～500セット"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "成衣打样约 7–15 天，大货约 35–60 天；床品约 20–40 天",
+    "en": "Garment samples about 7–15 days, bulk about 35–60 days; bedding about 20–40 days",
+    "ja": "製品サンプルは約7～15日、量産は約35～60日、寝具は約20～40日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 5,
+  "how": [
+   {
+    "zh": "成衣找工厂要去各县区车间看，叠石桥市场主要是家纺。",
+    "en": "For garments, visit workshops across the counties; Dieshiqiao market is mainly home textiles.",
+    "ja": "製品の工場は各県・区の現場を訪ねます。畳石橋市場は主にホームテキスタイルです。"
+   },
+   {
+    "zh": "带日本客户的规格书，看对方能不能当场指出难点。",
+    "en": "Bring the Japanese spec sheet and see whether they can point out the difficult parts on the spot.",
+    "ja": "日本のお客様の仕様書を持参し、難しい箇所をその場で指摘できるかを見ます。"
+   },
+   {
+    "zh": "问检针、检品、吊牌、分箱发货能不能一起做。",
+    "en": "Ask whether needle detection, inspection, tagging and packing by store can be done together.",
+    "ja": "検針、検品、下げ札付け、店舗別梱包までまとめてできるか確認します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "会做日本单的厂单价不低，压得太狠会被转给小厂。",
+    "en": "Factories skilled in Japanese orders are not cheap; push too hard and work may go to smaller shops.",
+    "ja": "日本向けに慣れた工場は安くありません。値切りすぎると小さな工場へ回されることがあります。"
+   },
+   {
+    "zh": "同一家厂旺季会外发缝制，要约好哪几道不能外发。",
+    "en": "Sewing may be sent out in peak season; agree which operations must stay in-house.",
+    "ja": "繁忙期は縫製を外注することがあるため、社内で行う工程を決めておきます。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "南通家纺年交易额",
+     "en": "Nantong home-textile trade per year",
+     "ja": "南通ホームテキスタイルの年間取引額"
+    },
+    "v": "> 2,400 亿元 / RMB 240 bn+",
+    "year": "2026",
+    "src": 1
+   },
+   {
+    "k": {
+     "zh": "家纺规上企业数",
+     "en": "Home textile firms above designated size",
+     "ja": "ホームテキスタイルの一定規模以上企業数"
+    },
+    "v": "1,539",
+    "year": "2026",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "请成衣厂看规格书",
+    "en": "Reviewing a spec sheet with a sewing factory",
+    "ja": "縫製工場で仕様書を確認"
+   },
+   "who": "factory",
+   "zh": "这是日本客户的规格书，请先看哪里难做。检针、检品和分店装箱能一起做吗？",
+   "en": "Here is our Japanese buyer's spec sheet. Which parts are difficult, and can you handle inspection and store packing too?",
+   "ja": "こちらが日本のお客様の仕様書です。難しい箇所を教えていただけますか。検針・検品と店舗別梱包もまとめてお願いできますでしょうか。"
+  },
+  "sources": [
+   {
+    "title": "年交易额达2500亿元 这项特色产业“出海”又“出圈”",
+    "url": "https://m.gmw.cn/2025-05/19/content_1304039962.htm",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   },
+   {
+    "title": "南通:打造区域品牌,激活高质量发展新动能",
+    "url": "https://news.10jqka.com.cn/20261210/c682719768.shtml",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "家纺交易额各媒体从 2400 亿到 4550 亿元不等，口径不同。",
+    "en": "Media figures for home textile trade range from RMB 240 bn to 455 bn, with different scopes.",
+    "ja": "取引額は報道により2,400億～4,550億元と幅があり、基準が異なります。"
+   },
+   {
+    "zh": "成衣厂多、常接日本单是行业常识，没查到对日出口数据。",
+    "en": "The garment and Japan-order claims are trade knowledge; no export data was found.",
+    "ja": "縫製工場の多さと日本向け受注は業界の一般知識で、輸出データは未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "changshu",
+  "country": "cn",
+  "lat": 31.65,
+  "lon": 120.75,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "常熟",
+   "en": "Changshu",
+   "ja": "常熟"
+  },
+  "kana": "じょうじゅく",
+  "place": {
+   "zh": "江苏省苏州市常熟市",
+   "en": "Changshu, Suzhou, Jiangsu",
+   "ja": "江蘇省蘇州市常熟市"
+  },
+  "one": {
+   "zh": "有大型服装批发市场，男装、休闲装和摇粒绒等针织布集中。",
+   "en": "Home to a large apparel wholesale market, with menswear, casualwear and knits such as polar fleece.",
+   "ja": "大型の衣料卸売市場があり、紳士服、カジュアル服、フリースなどのニット生地が集まります。"
+  },
+  "products": [
+   {
+    "zh": "男装",
+    "en": "menswear",
+    "ja": "紳士服"
+   },
+   {
+    "zh": "棉服、羽绒服",
+    "en": "padded and down jackets",
+    "ja": "中綿・ダウンジャケット"
+   },
+   {
+    "zh": "休闲装",
+    "en": "casualwear",
+    "ja": "カジュアル服"
+   },
+   {
+    "zh": "摇粒绒",
+    "en": "polar fleece",
+    "ja": "フリース"
+   },
+   {
+    "zh": "针织绒布",
+    "en": "knit pile fabric",
+    "ja": "起毛ニット生地"
+   }
+  ],
+  "fabrics": [
+   "fleece",
+   "polyester",
+   "recycled-polyester",
+   "cvc"
+  ],
+  "good_for": {
+   "zh": "做摇粒绒外套、秋冬男装、棉服，想布和成衣在附近一起解决时。",
+   "en": "For fleece jackets, autumn-winter menswear and padded coats when you want fabric and sewing nearby.",
+   "ja": "フリースジャケット、秋冬の紳士服、中綿服で、生地と縫製を近くでまとめたいときに。"
+  },
+  "not_for": {
+   "zh": "轻薄夏装、高档女装、真丝不对口。",
+   "en": "Not suited to light summer wear, premium womenswear or silk.",
+   "ja": "薄手の夏物、高級婦人服、シルクには向きません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "摇粒绒现货一匹起，订染每色约 300–500 公斤；成衣每款约 300–1,000 件",
+    "en": "Fleece from one roll in stock, about 300–500 kg per color dyed; garments about 300–1,000 pcs per style",
+    "ja": "フリースは在庫1反から、染めは1色約300～500kg、製品は1型約300～1,000枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "面料订染约 15–25 天；成衣大货约 30–50 天",
+    "en": "Dyed fabric about 15–25 days; garment bulk about 30–50 days",
+    "ja": "別注染めは約15～25日、製品の量産は約30～50日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "面料要问单面还是双面拉毛、抗起球几级、克重公差多少。",
+    "en": "For fleece, ask about one- or two-side brushing, pilling grade and weight tolerance.",
+    "ja": "片面起毛か両面起毛か、抗ピリング等級、目付の許容差を確認します。"
+   },
+   {
+    "zh": "市场里看到好货，请店家带去车间看实际生产。",
+    "en": "When you see good product in the market, ask to visit the workshop that makes it.",
+    "ja": "市場で良い品を見つけたら、実際の生産現場を見せてもらいます。"
+   },
+   {
+    "zh": "要再生涤纶时，先看 GRS 证书范围，再问每批能不能给交易证书。",
+    "en": "For recycled polyester, check the GRS scope certificate and ask about a transaction certificate per lot.",
+    "ja": "再生ポリエステルはGRSの認証範囲を確認し、ロットごとの取引証明書を出せるか聞きます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "批发市场以内销为主，成分标、尺码不能直接用在日本单上。",
+    "en": "The market mainly serves domestic buyers; its labels and sizes cannot be used as is for Japan.",
+    "ja": "市場は国内向けが中心なので、表示やサイズは日本向けにそのまま使えません。"
+   },
+   {
+    "zh": "起绒布掉毛、起球投诉多，大货前必须做起球和掉毛测试。",
+    "en": "Brushed fabric draws pilling and shedding complaints; test both before bulk.",
+    "ja": "起毛生地は毛玉や毛抜けの苦情が多いため、量産前に必ず両方を試験します。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "订摇粒绒",
+    "en": "Ordering polar fleece",
+    "ja": "フリース生地の相談"
+   },
+   "who": "factory",
+   "zh": "这款摇粒绒抗起球能到几级？如果用再生涤纶，每批能给交易证书吗？",
+   "en": "What pilling grade does this fleece reach? With recycled polyester, can you provide a transaction certificate for each lot?",
+   "ja": "こちらのフリースの抗ピリング性は何級でしょうか。再生ポリエステルの場合、ロットごとに取引証明書をご発行いただけますか。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "两次搜索都没查到常熟服装城的资料，整条按行业常识写，所以没有出处。",
+    "en": "Two searches found nothing on Changshu's apparel market; the whole entry is trade knowledge, so no source is listed.",
+    "ja": "2回検索しましたが常熟の市場の資料は見つからず、全体が業界の一般知識のため出典はありません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "jiangyin",
+  "country": "cn",
+  "lat": 31.9,
+  "lon": 120.4,
+  "types": [
+   "fabric",
+   "yarn"
+  ],
+  "name": {
+   "zh": "江阴、张家港",
+   "en": "Jiangyin and Zhangjiagang",
+   "ja": "江陰・張家港"
+  },
+  "kana": "こういん・ちょうかこう",
+  "place": {
+   "zh": "江苏省无锡市江阴市、苏州市张家港市",
+   "en": "Jiangyin (Wuxi) and Zhangjiagang (Suzhou), Jiangsu",
+   "ja": "江蘇省無錫市江陰市・蘇州市張家港市"
+  },
+  "one": {
+   "zh": "毛纺老产区，西装、大衣用的精纺粗纺毛料和毛纱都有。",
+   "en": "A long-established wool area supplying worsted and woolen cloth for suits and coats, plus wool yarn.",
+   "ja": "歴史ある毛織物の産地。スーツやコート用の梳毛・紡毛生地と毛糸がそろいます。"
+  },
+  "products": [
+   {
+    "zh": "精纺呢绒",
+    "en": "worsted fabric",
+    "ja": "梳毛生地"
+   },
+   {
+    "zh": "粗纺大衣呢",
+    "en": "woolen coating",
+    "ja": "紡毛コート地"
+   },
+   {
+    "zh": "毛涤布",
+    "en": "wool-polyester fabric",
+    "ja": "ウール・ポリエステル混生地"
+   },
+   {
+    "zh": "毛纱",
+    "en": "wool yarn",
+    "ja": "毛糸"
+   },
+   {
+    "zh": "制服呢",
+    "en": "uniform cloth",
+    "ja": "制服用生地"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "merino",
+   "wool-poly",
+   "cashmere"
+  ],
+  "good_for": {
+   "zh": "做西装、西裤、大衣、制服，要毛料或毛涤，且有时间订织时。",
+   "en": "For suits, trousers, coats and uniforms in wool or wool blends when there is time for custom weaving.",
+   "ja": "スーツ、スラックス、コート、制服用のウールや混紡生地を、別注する時間があるときに。"
+  },
+  "not_for": {
+   "zh": "急单、小单、低价休闲布不合适，毛料交期长、单价高。",
+   "en": "Not for rush, tiny or low-price casual orders; wool takes longer and costs more.",
+   "ja": "急ぎ、小ロット、低価格のカジュアル生地には不向き。ウールは納期が長く高価です。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货一匹起（约 30–60 米）；订织每色约 300–1,000 米",
+    "en": "Stock from one roll (about 30–60 m); custom about 300–1,000 m per color",
+    "ja": "在庫は1反（約30～60m）から、別注は1色約300～1,000m"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货 2–5 天；订织约 40–70 天",
+    "en": "Stock 2–5 days; custom about 40–70 days",
+    "ja": "在庫は2～5日、別注は約40～70日"
+   },
+   "est": true
+  },
+  "price": 3,
+  "japan": 4,
+  "how": [
+   {
+    "zh": "先问羊毛含量、纱支（如 80 支、100 支）、克重和有没有加弹。",
+    "en": "Ask for wool content, yarn count (such as 80s or 100s), weight and stretch content.",
+    "ja": "ウール混率、番手（80番手、100番手など）、目付、ストレッチの有無を確認します。"
+   },
+   {
+    "zh": "大衣呢要摸手感，也要量缩水和蒸汽熨后的尺寸变化。",
+    "en": "For coating, judge the handle and also measure shrinkage and change after steaming.",
+    "ja": "コート地は風合いだけでなく、縮率と蒸気アイロン後の寸法変化も測ります。"
+   },
+   {
+    "zh": "问有没有客供色卡备货，能省去订染的起订量。",
+    "en": "Ask about stock-service colors, which avoid the custom dyeing minimum.",
+    "ja": "備蓄色があるか聞くと、別注染めの最低数量を避けられます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "羊毛含量虚标常见，要送检成分再写标。",
+    "en": "Wool content may be overstated; have it lab-tested before labeling.",
+    "ja": "ウール混率は実際より高く表示されることがあるため、検査してから表示します。"
+   },
+   {
+    "zh": "秋冬单集中在春夏订布，下晚了染整排不上。",
+    "en": "Autumn-winter cloth is booked in spring and summer; late orders miss the finishing slots.",
+    "ja": "秋冬物の生地は春夏に注文が集中し、遅れると染色整理の枠が取れません。"
+   },
+   {
+    "zh": "再生毛要写清楚，不能当新羊毛卖。",
+    "en": "Recycled wool must be declared and not sold as virgin wool.",
+    "ja": "再生ウールは明記し、新毛として扱ってはいけません。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "问毛料现货色",
+    "en": "Asking about stock wool colors",
+    "ja": "ウール生地の備蓄色を確認"
+   },
+   "who": "factory",
+   "zh": "这款毛涤有备货色吗？我们先要两匹做样衣，成分请附检测报告。",
+   "en": "Do you keep stock colors for this wool blend? We need two rolls for samples, with a composition test report.",
+   "ja": "こちらのウール混生地に備蓄色はございますか。サンプル用に2反お願いしたく、混率の試験報告書も添えていただけますでしょうか。"
+  },
+  "sources": [
+   {
+    "title": "江苏纺织服装产业资料（发现工厂）",
+    "url": "https://faxiangongchang.com/reports/jiangsu-fangzhiye",
+    "note": {
+     "zh": "仅见搜索结果；标题为转述，非官方资料，没打开核对是否写到毛纺",
+     "en": "Search result only; title paraphrased, unofficial, wool content not checked",
+     "ja": "検索結果のみ確認。題名は要約、非公式資料で、毛織物の記載は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "只搜到 2002 年的旧数字（江阴精纺呢绒约 5700 万米），太旧没采用；现在的产量没查到。",
+    "en": "Only 2002 figures turned up (about 57 million m of worsted in Jiangyin); too old to use. No current output was found.",
+    "ja": "見つかったのは2002年の数字（江陰の梳毛生地約5,700万m）のみで、古いため不採用。現在の生産量は未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "puyuan",
+  "country": "cn",
+  "lat": 30.7,
+  "lon": 120.6,
+  "types": [
+   "factory",
+   "yarn"
+  ],
+  "name": {
+   "zh": "桐乡濮院",
+   "en": "Puyuan, Tongxiang",
+   "ja": "桐郷・濮院"
+  },
+  "kana": "とうきょう・ぼくいん",
+  "place": {
+   "zh": "浙江省嘉兴市桐乡市濮院镇",
+   "en": "Puyuan Town, Tongxiang, Jiaxing, Zhejiang",
+   "ja": "浙江省嘉興市桐郷市濮院鎮"
+  },
+  "one": {
+   "zh": "全国最出名的毛衫市场，横机厂、纱线、水洗后整都在附近。",
+   "en": "China's best-known sweater market, with flat-knitting factories, yarn and finishing close by.",
+   "ja": "中国で最も有名なセーター市場。横編み工場、糸、仕上げ加工が近くにそろいます。"
+  },
+  "products": [
+   {
+    "zh": "羊毛衫",
+    "en": "wool sweaters",
+    "ja": "ウールセーター"
+   },
+   {
+    "zh": "羊绒衫",
+    "en": "cashmere sweaters",
+    "ja": "カシミヤセーター"
+   },
+   {
+    "zh": "针织开衫",
+    "en": "cardigans",
+    "ja": "カーディガン"
+   },
+   {
+    "zh": "针织裙、套装",
+    "en": "knit dresses and sets",
+    "ja": "ニットワンピース・セットアップ"
+   },
+   {
+    "zh": "毛衫纱线",
+    "en": "sweater yarn",
+    "ja": "セーター用糸"
+   }
+  ],
+  "fabrics": [
+   "wool",
+   "merino",
+   "cashmere",
+   "acrylic",
+   "viscose-rayon"
+  ],
+  "good_for": {
+   "zh": "客户要毛衫、开衫，要快看针型和纱线色卡，或小批试单时。",
+   "en": "For sweaters and cardigans, quick comparison of gauges and yarn colors, or a small trial order.",
+   "ja": "セーターやカーディガンで、ゲージや糸の色見本を早く見たいとき、小ロットで試したいときに。"
+  },
+  "not_for": {
+   "zh": "T 恤、卫衣是裁剪针织，不在这里做。",
+   "en": "T-shirts and sweats are cut-and-sew knits; look elsewhere.",
+   "ja": "Tシャツやスウェットはカットソーなので、別の産地で探します。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货纱做每款每色约 50–300 件；订染纱每色约 50–200 公斤",
+    "en": "About 50–300 pcs per style and color with stock yarn; custom-dyed yarn about 50–200 kg per color",
+    "ja": "備蓄糸なら1型1色約50～300枚、別注染めの糸は1色約50～200kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 5–10 天；大货约 25–45 天",
+    "en": "Samples about 5–10 days; bulk about 25–45 days",
+    "ja": "サンプルは約5～10日、量産は約25～45日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "先定针型（7 针、12 针、16 针）和纱线，再问每件克重和织机时间。",
+    "en": "Fix the gauge (7, 12 or 16) and yarn first, then ask garment weight and knitting time.",
+    "ja": "まずゲージ（7G、12G、16Gなど）と糸を決め、1枚の重量と編み時間を聞きます。"
+   },
+   {
+    "zh": "请对方用同缸纱先织一件，水洗后量尺寸。",
+    "en": "Have one piece knitted from the same yarn lot and measure it after washing.",
+    "ja": "同じロットの糸で1枚編んでもらい、洗い後に寸法を測ります。"
+   },
+   {
+    "zh": "看套口、手缝、挑断纱在哪里做，这些最影响日本检品。",
+    "en": "See where linking, hand sewing and mending are done; these matter most in Japanese inspection.",
+    "ja": "リンキング、手まつり、補修をどこで行うか確認します。日本の検品で特に見られる工程です。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "羊绒、羊毛含量虚标常见，每个纱批都要送检。",
+    "en": "Cashmere and wool content may be overstated; test each yarn lot.",
+    "ja": "カシミヤやウールの混率は過大表示があり得るため、糸のロットごとに検査します。"
+   },
+   {
+    "zh": "秋季是旺季，8 月以后横机排满，要提前锁机台。",
+    "en": "Autumn is peak season and machines fill from August; reserve capacity early.",
+    "ja": "秋は繁忙期で8月以降は編み機が埋まるため、早めに枠を押さえます。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "毛衫打样",
+    "en": "Requesting a sweater sample",
+    "ja": "セーターのサンプル依頼"
+   },
+   "who": "factory",
+   "zh": "这件用 12 针、现货羊毛纱先打一件样，水洗后量尺寸，再告诉我每件克重。",
+   "en": "Please make one 12-gauge sample in stock wool yarn, measure it after washing, and tell me the garment weight.",
+   "ja": "12ゲージで、備蓄のウール糸を使ってサンプルを1枚お願いいたします。洗い後の寸法と1枚の重量もお知らせください。"
+  },
+  "sources": [
+   {
+    "title": "7天揽下68亿!桐乡濮院羊毛衫市场为何引力十足?",
+    "url": "https://tidenews.com.cn/news.html?id=3582371",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "“最出名”是行业说法；工厂起订量和旺季时间是经验估计。",
+    "en": "\"Best known\" is trade opinion; minimums and peak timing are estimates from experience.",
+    "ja": "「最も有名」は業界の評価で、最低数量と繁忙期は経験に基づく目安です。"
+   },
+   {
+    "zh": "出处网页这次打不开原文，网上流传的规模数字没有采用。",
+    "en": "The source page could not be opened, so circulated size figures are left out.",
+    "ja": "出典ページの原文を開けなかったため、規模の数値は掲載していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "haining",
+  "country": "cn",
+  "lat": 30.5,
+  "lon": 120.7,
+  "types": [
+   "fabric",
+   "factory"
+  ],
+  "name": {
+   "zh": "海宁",
+   "en": "Haining",
+   "ja": "海寧"
+  },
+  "kana": "かいねい",
+  "place": {
+   "zh": "浙江省嘉兴市海宁市",
+   "en": "Haining, Jiaxing, Zhejiang",
+   "ja": "浙江省嘉興市海寧市"
+  },
+  "one": {
+   "zh": "皮革皮草服装出名，也是经编布产区，网布、绒布多。",
+   "en": "Known for leather and fur garments, and also for warp knits such as mesh and velour.",
+   "ja": "革・毛皮製品で有名。メッシュやベロアなど経編生地の産地でもあります。"
+  },
+  "products": [
+   {
+    "zh": "皮衣",
+    "en": "leather jackets",
+    "ja": "レザージャケット"
+   },
+   {
+    "zh": "皮草、仿皮草",
+    "en": "fur and faux fur",
+    "ja": "毛皮・フェイクファー"
+   },
+   {
+    "zh": "经编绒布",
+    "en": "warp-knit velour",
+    "ja": "経編ベロア"
+   },
+   {
+    "zh": "网布",
+    "en": "mesh",
+    "ja": "メッシュ"
+   },
+   {
+    "zh": "涂层、贴合布",
+    "en": "coated and laminated fabric",
+    "ja": "コーティング・ラミネート生地"
+   }
+  ],
+  "fabrics": [
+   "leather",
+   "mesh",
+   "pu-coated",
+   "polyester",
+   "spandex"
+  ],
+  "good_for": {
+   "zh": "客户要真皮外套、仿皮草，或要经编弹力布、网布、贴合布时。",
+   "en": "For real leather jackets, faux fur, or warp-knit stretch, mesh and laminated fabric.",
+   "ja": "本革アウター、フェイクファー、または経編ストレッチ、メッシュ、ラミネート生地を探すときに。"
+  },
+  "not_for": {
+   "zh": "棉针织、衬衫布不对口；真皮小单也难压价。",
+   "en": "Not for cotton knits or shirting; small leather orders are hard to discount.",
+   "ja": "綿ニットやシャツ地には不向き。本革の小ロットは価格交渉も難しいです。"
+  },
+  "moq": {
+   "v": {
+    "zh": "皮衣每款约 50–300 件；经编布订染每色约 300–1,000 公斤",
+    "en": "Leather about 50–300 pcs per style; warp knits about 300–1,000 kg per color",
+    "ja": "革製品は1型約50～300枚、経編の別注染めは1色約300～1,000kg"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "皮衣大货约 30–50 天；经编布约 15–30 天",
+    "en": "Leather bulk about 30–50 days; warp knits about 15–30 days",
+    "ja": "革製品の量産は約30～50日、経編生地は約15～30日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "皮衣先挑皮：问是绵羊、山羊还是牛皮，厚度多少，整件用几张。",
+    "en": "For leather, choose hides first: sheep, goat or cow, thickness, and hides per jacket.",
+    "ja": "革はまず原皮を選び、羊・山羊・牛の別、厚さ、1着に使う枚数を聞きます。"
+   },
+   {
+    "zh": "经编布问机号、弹力方向和回复率，拿样拉伸后看恢复。",
+    "en": "For warp knits, ask gauge, stretch direction and recovery, then stretch a sample.",
+    "ja": "経編はゲージ、伸びる方向、回復率を聞き、見本を伸ばして戻りを見ます。"
+   },
+   {
+    "zh": "皮革城看款，工厂和制革来源要另外去看。",
+    "en": "Use the leather market for styles, but visit the factory and trace the tannery separately.",
+    "ja": "皮革市場では型を見て、工場と製革元は別に確認します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "真皮每张颜色有差，合同要附色差上下限的皮样。",
+    "en": "Hides vary in shade; attach light and dark limit swatches to the contract.",
+    "ja": "革は1枚ごとに色が違うため、濃淡の限度見本を契約に付けます。"
+   },
+   {
+    "zh": "皮草和部分动物皮有濒危物种管制，先查能不能出口。",
+    "en": "Fur and some skins fall under endangered-species controls; check export rules first.",
+    "ja": "毛皮や一部の皮は希少種の規制対象になり得るため、先に輸出の可否を調べます。"
+   },
+   {
+    "zh": "仿皮的 PU 会水解老化，日本客户常要耐水解测试。",
+    "en": "PU leather can break down by hydrolysis; Japanese buyers often want a resistance test.",
+    "ja": "合成皮革のPUは加水分解するため、日本のお客様から耐性試験を求められることがあります。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "谈皮衣大货色差",
+    "en": "Agreeing leather color tolerance",
+    "ja": "革製品の色差の取り決め"
+   },
+   "who": "factory",
+   "zh": "真皮颜色会有差异，请先给我们最深和最浅的皮样，双方签字后再开裁。",
+   "en": "Leather shades vary, so please send the darkest and lightest acceptable swatches for both sides to sign before cutting.",
+   "ja": "革は色の個体差がございますので、最も濃いものと薄いものの限度見本を頂き、双方で署名してから裁断をお願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "人民日报 2026-11-23 版面（PDF）",
+    "url": "https://paper.people.com.cn/rmrb/pc/attachement/202611/23/1590433c-17b8-4ee4-9549-9c368d0c380a.pdf",
+    "note": {
+     "zh": "仅见摘要；只提到海宁皮装定位",
+     "en": "Search summary only; covers Haining leather positioning only",
+     "ja": "検索要約のみ確認。海寧の革製品の位置づけのみ記載"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "经编部分没查到资料，按行业常识写；皮革和经编产值都没查到。",
+    "en": "Nothing was found on warp knits, so that part is trade knowledge; no output figures for either sector.",
+    "ja": "経編の資料は見つからず業界の一般知識です。革・経編とも生産額は未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "datang",
+  "country": "cn",
+  "lat": 29.7,
+  "lon": 120.2,
+  "types": [
+   "factory",
+   "yarn"
+  ],
+  "name": {
+   "zh": "诸暨大唐",
+   "en": "Datang, Zhuji",
+   "ja": "諸曁・大唐"
+  },
+  "kana": "しょき・だいとう",
+  "place": {
+   "zh": "浙江省绍兴市诸暨市大唐街道",
+   "en": "Datang, Zhuji, Shaoxing, Zhejiang",
+   "ja": "浙江省紹興市諸曁市大唐街道"
+  },
+  "one": {
+   "zh": "有“国际袜都”之称，从纱线、袜机到成品袜一条龙。",
+   "en": "Called the \"international sock capital\", with yarn, machines and finished socks all in one place.",
+   "ja": "「国際靴下の都」と呼ばれ、糸、編み機から製品まで一貫してそろう産地です。"
+  },
+  "products": [
+   {
+    "zh": "棉袜",
+    "en": "cotton socks",
+    "ja": "綿ソックス"
+   },
+   {
+    "zh": "运动袜",
+    "en": "sports socks",
+    "ja": "スポーツソックス"
+   },
+   {
+    "zh": "丝袜、连裤袜",
+    "en": "stockings and tights",
+    "ja": "ストッキング・タイツ"
+   },
+   {
+    "zh": "船袜",
+    "en": "no-show socks",
+    "ja": "フットカバー"
+   },
+   {
+    "zh": "童袜",
+    "en": "children's socks",
+    "ja": "子ども用靴下"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "nylon",
+   "spandex",
+   "acrylic",
+   "polyester"
+  ],
+  "good_for": {
+   "zh": "客户要袜子、打底裤，或做成衣时想搭配袜子一起卖时。",
+   "en": "For socks and leggings, or when the buyer wants socks to sell with the garments.",
+   "ja": "靴下やレギンス、または服と合わせて売る靴下を頼まれたときに。"
+  },
+  "not_for": {
+   "zh": "除了袜子和类似的筒状针织品，别的成衣不用来。",
+   "en": "Beyond socks and similar tubular knits, there is little reason to come.",
+   "ja": "靴下や筒状のニット以外の製品では、行く必要はほとんどありません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 500–3,000 双；现货纱色可更少",
+    "en": "About 500–3,000 pairs per style and color; fewer with stock yarn colors",
+    "ja": "1型1色約500～3,000足。備蓄色の糸ならさらに少量も可能です"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 3–7 天；大货约 20–40 天",
+    "en": "Samples about 3–7 days; bulk about 20–40 days",
+    "ja": "サンプルは約3～7日、量産は約20～40日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "报针数（如 144 针、168 针、200 针）、长度、成分和要不要毛圈底。",
+    "en": "State needle count (144, 168 or 200), length, composition and whether the sole is terry.",
+    "ja": "針数（144本、168本、200本など）、丈、混率、底パイルの有無を伝えます。"
+   },
+   {
+    "zh": "脚尖缝合问清是手工对目还是机缝，日本客户常在意脚尖凸起。",
+    "en": "Ask whether toes are hand-linked or machine-sewn; Japanese buyers often dislike a bulky toe seam.",
+    "ja": "つま先が手作業のリンキングか機械縫いか確認します。日本では縫い目の厚みを気にされます。"
+   },
+   {
+    "zh": "请对方按日本尺码（如 23–25 厘米）定型，试穿再确认。",
+    "en": "Have socks boarded to Japanese sizes such as 23–25 cm and confirm by fitting.",
+    "ja": "日本サイズ（23～25cmなど）で型板セットをしてもらい、試着で確認します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "棉含量写得高，实际里纱多是涤或锦，要按整只检测。",
+    "en": "Cotton content may be overstated because inner yarns are synthetic; test the whole sock.",
+    "ja": "綿の比率が高く書かれていても裏糸は合繊のことが多いので、靴下全体で検査します。"
+   },
+   {
+    "zh": "深色袜掉色会染鞋染脚，要做湿摩擦牢度。",
+    "en": "Dark socks can stain shoes and feet; test wet rubbing fastness.",
+    "ja": "濃色の靴下は靴や足に色移りするため、湿潤摩擦堅牢度を試験します。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "诸暨袜业产业规模",
+     "en": "Zhuji sock industry size",
+     "ja": "諸曁の靴下産業の規模"
+    },
+    "v": "> 700 亿元 / RMB 70 bn+",
+    "year": "2026",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "袜业企业数",
+     "en": "Sock companies",
+     "ja": "靴下関連企業数"
+    },
+    "v": "上万家 / 10,000+",
+    "year": "2026",
+    "src": 0
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "订日本尺码的袜子",
+    "en": "Ordering socks in Japanese sizes",
+    "ja": "日本サイズの靴下の発注相談"
+   },
+   "who": "factory",
+   "zh": "我们要 23–25 厘米的棉袜，脚尖要平。请先打两双样，附上整只的成分比例。",
+   "en": "We need cotton socks, 23 to 25 centimeters, with flat toe seams. Please make two sample pairs with full composition.",
+   "ja": "23～25センチの綿ソックスで、つま先の縫い目が平らなものを希望しております。靴下全体の混率を添えて、サンプルを2足お願いいたします。"
+  },
+  "sources": [
+   {
+    "title": "中国经济样本观察·县域样本篇丨浙江诸暨:一个县级市何以拥有两个“产业冠军”?-新华网",
+    "url": "https://www.news.cn/fortune/20260106/fae2ebff5da641c4a4c5230ee3d0a8a6/c.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "规上工业产值只有约 220 亿元，和 700 亿元口径不同。占全国、全球份额的说法多来自行业宣传，没采用。",
+    "en": "Output of larger firms alone is only about RMB 22 bn, a different scope. National and global share claims are mostly promotional and are not used.",
+    "ja": "一定規模以上の企業だけの生産額は約220億元で、基準が異なります。国内・世界シェアは宣伝由来が多く、採用していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "pinghu",
+  "country": "cn",
+  "lat": 30.7,
+  "lon": 121.0,
+  "types": [
+   "factory"
+  ],
+  "name": {
+   "zh": "嘉兴平湖",
+   "en": "Pinghu, Jiaxing",
+   "ja": "嘉興・平湖"
+  },
+  "kana": "かこう・へいこ",
+  "place": {
+   "zh": "浙江省嘉兴市平湖市",
+   "en": "Pinghu, Jiaxing, Zhejiang",
+   "ja": "浙江省嘉興市平湖市"
+  },
+  "one": {
+   "zh": "羽绒服集中产区，有中国服装城，充绒、外套缝制熟。",
+   "en": "A down-jacket center with the China Garment City market and strong skills in filling and outerwear sewing.",
+   "ja": "ダウンジャケットの産地。「中国服装城」があり、羽毛の充填やアウター縫製に慣れています。"
+  },
+  "products": [
+   {
+    "zh": "羽绒服",
+    "en": "down jackets",
+    "ja": "ダウンジャケット"
+   },
+   {
+    "zh": "棉服",
+    "en": "padded jackets",
+    "ja": "中綿ジャケット"
+   },
+   {
+    "zh": "风衣、大衣",
+    "en": "trench coats and coats",
+    "ja": "トレンチコート・コート"
+   },
+   {
+    "zh": "羽绒背心",
+    "en": "down vests",
+    "ja": "ダウンベスト"
+   }
+  ],
+  "fabrics": [
+   "down",
+   "nylon",
+   "polyester",
+   "recycled-polyester"
+  ],
+  "good_for": {
+   "zh": "客户要羽绒服、棉服、冬季外套，自己厂没有充绒机时。",
+   "en": "For down, padded and winter outerwear when your own factory has no filling machines.",
+   "ja": "ダウン、中綿、冬物アウターで、自社に充填機がないときに。"
+  },
+  "not_for": {
+   "zh": "针织、衬衫、夏装不对口；秋季才找厂就晚了。",
+   "en": "Not for knits, shirts or summer wear; autumn is too late to start looking.",
+   "ja": "ニット、シャツ、夏物には不向き。秋から工場を探すのでは遅すぎます。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款每色约 100–500 件",
+    "en": "About 100–500 pcs per style and color",
+    "ja": "1型1色約100～500枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 7–15 天；大货约 35–60 天",
+    "en": "Samples about 7–15 days; bulk about 35–60 days",
+    "ja": "サンプルは約7～15日、量産は約35～60日"
+   },
+   "est": true
+  },
+  "price": 2,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "先定鸭绒还是鹅绒、绒子含量、蓬松度、每件充绒克数，四项都写进合同。",
+    "en": "Fix duck or goose, down-cluster content, fill power and fill weight, and put all four in the contract.",
+    "ja": "ダックかグース、ダウン比率、フィルパワー、1着の充填量の4点を契約書に入れます。"
+   },
+   {
+    "zh": "去车间看充绒是分格称重还是整片估，抽几件拆开称。",
+    "en": "See whether each chamber is weighed, then open a few pieces and weigh the fill.",
+    "ja": "マスごとに計量しているかを現場で見て、数着を開いて重さを量ります。"
+   },
+   {
+    "zh": "春天就谈产能，夏天做大货，秋天出货。",
+    "en": "Book capacity in spring, produce in summer and ship in autumn.",
+    "ja": "春に生産枠を相談し、夏に量産、秋に出荷します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "充绒偷克重、绒子含量不足是最大风险，要第三方检测。",
+    "en": "Underfilling and low down content are the biggest risks; use third-party testing.",
+    "ja": "充填量不足とダウン比率不足が最大のリスクなので、第三者機関で検査します。"
+   },
+   {
+    "zh": "钻绒常出在针眼和面料，要做成衣防钻绒测试。",
+    "en": "Down leaks through needle holes and fabric; test the finished garment.",
+    "ja": "羽毛の吹き出しは針穴と生地で起きるため、製品で吹き出し試験をします。"
+   },
+   {
+    "zh": "羽绒异味、清洁度不合格会被日本客户整批退。",
+    "en": "Odor or poor cleanliness can lead Japanese buyers to reject the whole lot.",
+    "ja": "羽毛の臭いや清浄度の不合格は、日本のお客様から全量返品になることがあります。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "谈羽绒服充绒",
+    "en": "Agreeing the down specification",
+    "ja": "ダウンの仕様確認"
+   },
+   "who": "factory",
+   "zh": "请按 90% 白鸭绒报价，写明蓬松度和每件充绒克数。大货要送第三方检测。",
+   "en": "Please quote for 90% white duck down, stating fill power and fill weight. Bulk goods will go to third-party testing.",
+   "ja": "ホワイトダックダウン90％でお見積もりをお願いいたします。フィルパワーと1着の充填量もご記載ください。量産品は第三者機関で検査いたします。"
+  },
+  "sources": [
+   {
+    "title": "人民日报 2026-11-23 版面（PDF）",
+    "url": "https://paper.people.com.cn/rmrb/pc/attachement/202611/23/1590433c-17b8-4ee4-9549-9c368d0c380a.pdf",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "羽绒服年产量和企业数没查到；工厂工艺水平是行业常识。",
+    "en": "No annual output or company count was found; the skill level is trade knowledge.",
+    "ja": "年産量と企業数は未確認。技術水準の記述は業界の一般知識です。"
+   },
+   {
+    "zh": "出处网页这次打不开原文，网上流传的规模数字没有采用。",
+    "en": "The source page could not be opened, so circulated size figures are left out.",
+    "ja": "出典ページの原文を開けなかったため、規模の数値は掲載していません。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "qiaotou",
+  "country": "cn",
+  "lat": 28.2,
+  "lon": 120.5,
+  "types": [
+   "trim"
+  ],
+  "name": {
+   "zh": "温州永嘉桥头",
+   "en": "Qiaotou, Yongjia, Wenzhou",
+   "ja": "温州・永嘉橋頭"
+  },
+  "kana": "おんしゅう・えいかきょうとう",
+  "place": {
+   "zh": "浙江省温州市永嘉县桥头镇",
+   "en": "Qiaotou Town, Yongjia County, Wenzhou, Zhejiang",
+   "ja": "浙江省温州市永嘉県橋頭鎮"
+  },
+  "one": {
+   "zh": "钮扣之乡，几百家做钮扣的，拉链等辅料也有。",
+   "en": "A button town with hundreds of button businesses, plus zippers and other trims.",
+   "ja": "ボタンの町。数百社のボタン関連企業があり、ファスナーなどの副資材も探せます。"
+  },
+  "products": [
+   {
+    "zh": "树脂扣",
+    "en": "resin buttons",
+    "ja": "ポリエステルボタン"
+   },
+   {
+    "zh": "金属扣、四合扣",
+    "en": "metal and snap buttons",
+    "ja": "金属ボタン・スナップ"
+   },
+   {
+    "zh": "贝壳扣",
+    "en": "shell buttons",
+    "ja": "貝ボタン"
+   },
+   {
+    "zh": "拉链",
+    "en": "zippers",
+    "ja": "ファスナー"
+   },
+   {
+    "zh": "扣环、拉头",
+    "en": "buckles and pullers",
+    "ja": "バックル・引き手"
+   }
+  ],
+  "fabrics": [],
+  "good_for": {
+   "zh": "要大量钮扣、开模做客户 logo 扣、找环保材料扣时。",
+   "en": "For buttons in volume, custom molds with the buyer's logo, or eco-material buttons.",
+   "ja": "ボタンを大量に使うとき、ロゴ入りの型を作るとき、環境配慮素材のボタンを探すときに。"
+  },
+  "not_for": {
+   "zh": "只要几十粒做样衣时，在柯桥或中大买更省事。",
+   "en": "If you need only a few dozen for samples, buy in Keqiao or Zhongda instead.",
+   "ja": "サンプル用に数十個だけなら、柯橋や中大で買うほうが手軽です。"
+  },
+  "moq": {
+   "v": {
+    "zh": "现货约 1,000 粒起；订色约 3,000–10,000 粒；开模另收模具费",
+    "en": "Stock from about 1,000 pcs; custom color about 3,000–10,000 pcs; molds charged separately",
+    "ja": "在庫は約1,000個から、別注色は約3,000～10,000個。型代は別途かかります"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "现货 1–3 天；订色约 7–15 天；开模再加 7–15 天",
+    "en": "Stock 1–3 days; custom color about 7–15 days; add 7–15 days for molds",
+    "ja": "在庫は1～3日、別注色は約7～15日、型作りはさらに7～15日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 3,
+  "how": [
+   {
+    "zh": "报尺寸用 L 数（如 18L、24L），再说孔数、厚度、颜色号。",
+    "en": "Give the size in ligne (18L, 24L), then holes, thickness and color code.",
+    "ja": "サイズは「18L」「24L」のように型番で伝え、穴数、厚み、色番号も添えます。"
+   },
+   {
+    "zh": "金属扣要镍释放和检针报告，日本客户问能不能过检针机。",
+    "en": "For metal buttons, ask for nickel-release reports and whether they pass a needle detector.",
+    "ja": "金属ボタンはニッケル溶出の報告書と、検針機に対応しているかを確認します。"
+   },
+   {
+    "zh": "大货前拿 20 粒做水洗、熨烫、拉力测试。",
+    "en": "Before bulk, test 20 pieces for washing, ironing and pull strength.",
+    "ja": "量産前に20個で洗濯、アイロン、引張強度を試験します。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "普通金属扣会触发检针机，要指定检针对应款。",
+    "en": "Ordinary metal buttons can trigger needle detectors; specify a detector-safe type.",
+    "ja": "普通の金属ボタンは検針機に反応するため、検針対応品を指定します。"
+   },
+   {
+    "zh": "不同批次颜色有差，补单要留样对色。",
+    "en": "Color varies between batches; keep a reference sample for reorders.",
+    "ja": "ロットで色が変わるので、追加発注用に見本を残します。"
+   },
+   {
+    "zh": "不要买仿名牌拉头和扣子，会被海关扣货。",
+    "en": "Do not buy pullers or buttons that imitate brands; customs may seize the goods.",
+    "ja": "ブランドを模した引き手やボタンは買わないこと。税関で差し止められる恐れがあります。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "桥头镇钮扣企业",
+     "en": "Button companies in Qiaotou",
+     "ja": "橋頭鎮のボタン企業数"
+    },
+    "v": "250 余家 / 250+",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "钮扣年销售额",
+     "en": "Annual button sales",
+     "ja": "ボタンの年間販売額"
+    },
+    "v": "40 多亿元 / RMB 4 bn+",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "永嘉服装辅料类规上产值",
+     "en": "Yongjia garment trim output (larger firms)",
+     "ja": "永嘉県の服飾副資材生産額（一定規模以上）"
+    },
+    "v": "> 12 亿元 / RMB 1.2 bn+",
+    "year": "2025",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "订检针对应的金属扣",
+    "en": "Ordering detector-safe metal buttons",
+    "ja": "検針対応ボタンの相談"
+   },
+   "who": "factory",
+   "zh": "这批衣服出日本，金属扣要能过检针机。请先寄 20 粒样品和检测报告。",
+   "en": "These garments go to Japan, so metal buttons must pass needle detection. Please send twenty samples with the test report.",
+   "ja": "日本向けの製品ですので、検針対応の金属ボタンが必要です。サンプル20個と試験報告書をお送りいただけますでしょうか。"
+  },
+  "sources": [
+   {
+    "title": "温州永嘉:小钮扣带出大市场-新华网",
+    "url": "https://www.news.cn/photo/20250327/4c7c5a297a8c4bd9bfc76c2e826d65f5/c.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "一粒小纽扣,如何联动大市场",
+    "url": "https://www.chinanews.com.cn/cj/2026/04-20/10607122.shtml",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "年产量有 600 亿粒和 1000 亿粒两种说法，对不上，没采用；拉链产值没查到。",
+    "en": "Annual output is reported as both 60 bn and 100 bn buttons, so neither is used; no zipper output was found.",
+    "ja": "年産量は600億個と1,000億個の2説があり不採用。ファスナーの生産額は未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "ningbo",
+  "country": "cn",
+  "lat": 29.9,
+  "lon": 121.6,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "宁波",
+   "en": "Ningbo",
+   "ja": "寧波"
+  },
+  "kana": "にんぽー",
+  "place": {
+   "zh": "浙江省宁波市",
+   "en": "Ningbo, Zhejiang",
+   "ja": "浙江省寧波市"
+  },
+  "one": {
+   "zh": "服装老牌强市，针织出口厂多，靠大港口，出货方便。",
+   "en": "A long-standing garment city with many knitwear exporters and a major port for easy shipping.",
+   "ja": "歴史あるアパレルの街。ニット輸出工場が多く、大きな港があり出荷に便利です。"
+  },
+  "products": [
+   {
+    "zh": "T 恤、Polo 衫",
+    "en": "T-shirts and polo shirts",
+    "ja": "Tシャツ・ポロシャツ"
+   },
+   {
+    "zh": "卫衣",
+    "en": "sweatshirts",
+    "ja": "スウェット"
+   },
+   {
+    "zh": "针织运动服",
+    "en": "knit sportswear",
+    "ja": "ニットのスポーツウェア"
+   },
+   {
+    "zh": "针织童装",
+    "en": "knit childrenswear",
+    "ja": "子ども用ニット製品"
+   },
+   {
+    "zh": "西装、衬衫",
+    "en": "suits and shirts",
+    "ja": "スーツ・シャツ"
+   }
+  ],
+  "fabrics": [
+   "single-jersey",
+   "pique",
+   "interlock",
+   "french-terry",
+   "cotton"
+  ],
+  "good_for": {
+   "zh": "针织单量大、要验厂报告、要稳定品质，并希望从宁波港直接出时。",
+   "en": "For larger knit orders needing audit reports, steady quality and direct shipping from Ningbo port.",
+   "ja": "数量の多いニットで、工場監査報告と安定品質が必要なとき、寧波港から直接出荷したいときに。"
+  },
+  "not_for": {
+   "zh": "一两百件的小单、赶时髦的快单，大厂通常不接。",
+   "en": "Runs of 100–200 pieces and rush fashion orders; big factories usually decline them.",
+   "ja": "100～200枚の小ロットや流行品の急ぎは、大手工場では通常受けてもらえません。"
+  },
+  "moq": {
+   "v": {
+    "zh": "中小厂每款每色约 500–1,500 件；大厂约 3,000 件以上",
+    "en": "Small and mid-size factories about 500–1,500 pcs per style and color; large ones about 3,000 or more",
+    "ja": "中小工場は1型1色約500～1,500枚、大手は約3,000枚以上"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 7–14 天；大货约 40–70 天（含面料）",
+    "en": "Samples about 7–14 days; bulk about 40–70 days including fabric",
+    "ja": "サンプルは約7～14日、量産は生地を含めて約40～70日"
+   },
+   "est": true
+  },
+  "price": 3,
+  "japan": 4,
+  "how": [
+   {
+    "zh": "先问有没有自己的织布和染整，还是只做缝制。",
+    "en": "Ask first whether they knit and dye in-house or only sew.",
+    "ja": "自社で編みと染色まで行うのか、縫製だけなのかを最初に聞きます。"
+   },
+   {
+    "zh": "请对方给验厂报告的有效期和编号，自己去查。",
+    "en": "Get the audit report's number and expiry date, then check it yourself.",
+    "ja": "監査報告書の番号と有効期限をもらい、自分で照会します。"
+   },
+   {
+    "zh": "小单可以问大厂的外协厂，但要去看实际缝制的地方。",
+    "en": "For small orders, ask about satellite factories, but visit where sewing really happens.",
+    "ja": "小ロットは大手の協力工場を紹介してもらい、実際の縫製場所を見に行きます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "报价高一截，常是含了验厂和检测成本，要逐项拆开比。",
+    "en": "Higher quotes often include audits and testing; compare cost items one by one.",
+    "ja": "見積もりが高めなのは監査や検査費込みの場合が多いため、項目ごとに比べます。"
+   },
+   {
+    "zh": "有些厂在海外也有工厂，合同要写清产地。",
+    "en": "Some makers also have overseas plants; state the country of origin in the contract.",
+    "ja": "海外工場を持つ会社もあるため、契約書に原産国を明記します。"
+   }
+  ],
+  "numbers": [],
+  "talk": {
+   "scene": {
+    "zh": "询问能不能接中等单",
+    "en": "Asking about a mid-size order",
+    "ja": "中ロットの受注可否を確認"
+   },
+   "who": "factory",
+   "zh": "每色 800 件的 Polo 衫你们接吗？布是自己织还是外买？请发最新的验厂报告。",
+   "en": "Would you take polo shirts at 800 per color? Is the fabric made in-house? Please send your latest audit report.",
+   "ja": "ポロシャツを1色800枚でお受けいただけますか。生地は自社で編まれていますか。最新の監査報告書もお送りください。"
+  },
+  "sources": [
+   {
+    "title": "宁波服装产业再添智造新标杆 舒普智能5G工厂赋能数字转型-新华网",
+    "url": "https://www.news.cn/info/20250411/3cfcd6ffee0d4d84aa82c9c3cdd26082/c.html",
+    "note": {
+     "zh": "仅见摘要；只说明服装是宁波传统优势产业",
+     "en": "Search summary only; shows only that apparel is a traditional strength",
+     "ja": "検索要約のみ確認。アパレルが伝統的な強みであることのみ"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "针织出口额、对日占比都没查到；“针织出口厂多”是行业常识。",
+    "en": "No knit export value or Japan share was found; the knit-exporter claim is trade knowledge.",
+    "ja": "ニットの輸出額と日本向け割合は未確認。輸出工場が多いという記述は業界の一般知識です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "zhili",
+  "country": "cn",
+  "lat": 30.9,
+  "lon": 120.3,
+  "types": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "湖州织里",
+   "en": "Zhili, Huzhou",
+   "ja": "湖州・織里"
+  },
+  "kana": "こしゅう・しょくり",
+  "place": {
+   "zh": "浙江省湖州市吴兴区织里镇",
+   "en": "Zhili Town, Wuxing District, Huzhou, Zhejiang",
+   "ja": "浙江省湖州市呉興区織里鎮"
+  },
+  "one": {
+   "zh": "“童装之都”，上万家童装企业，款多、翻单快。",
+   "en": "The \"childrenswear capital\", with over ten thousand businesses, many styles and quick repeats.",
+   "ja": "「子ども服の都」。1万社を超える関連企業があり、型数が多く追加生産も速い産地です。"
+  },
+  "products": [
+   {
+    "zh": "童装套装",
+    "en": "children's sets",
+    "ja": "子ども服セットアップ"
+   },
+   {
+    "zh": "童外套",
+    "en": "children's outerwear",
+    "ja": "子ども用アウター"
+   },
+   {
+    "zh": "童裤",
+    "en": "children's pants",
+    "ja": "子ども用パンツ"
+   },
+   {
+    "zh": "童连衣裙",
+    "en": "girls' dresses",
+    "ja": "女児ワンピース"
+   },
+   {
+    "zh": "童卫衣",
+    "en": "children's sweatshirts",
+    "ja": "子ども用スウェット"
+   }
+  ],
+  "fabrics": [
+   "cotton",
+   "french-terry",
+   "single-jersey",
+   "corduroy",
+   "polyester"
+  ],
+  "good_for": {
+   "zh": "客户要童装、款多量小，或想看童装流行款找灵感时。",
+   "en": "For childrenswear in many styles and small runs, or to see what is trending.",
+   "ja": "多品種小ロットの子ども服や、子ども服の流行を知りたいときに。"
+  },
+  "not_for": {
+   "zh": "婴儿贴身衣、日本高标准童装，要另找有检测和检针体系的厂。",
+   "en": "For baby skin wear or strict Japanese standards, find factories with proper testing and needle control.",
+   "ja": "乳児肌着や基準の厳しい日本向けは、検査・検針体制の整った別の工場を探します。"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 100–500 件",
+    "en": "About 100–500 pcs per style",
+    "ja": "1型約100～500枚"
+   },
+   "est": true
+  },
+  "lead": {
+   "v": {
+    "zh": "打样约 3–7 天；大货约 10–30 天",
+    "en": "Samples about 3–7 days; bulk about 10–30 days",
+    "ja": "サンプルは約3～7日、量産は約10～30日"
+   },
+   "est": true
+  },
+  "price": 1,
+  "japan": 2,
+  "how": [
+   {
+    "zh": "问做内销还是出口，出口的要看近期检测报告和检针记录。",
+    "en": "Ask whether they sell at home or export; for exporters, check recent test reports and needle records.",
+    "ja": "国内向けか輸出向けかを聞き、輸出工場なら最近の試験報告書と検針記録を見ます。"
+   },
+   {
+    "zh": "先讲日本童装的绳带、小部件要求，再让对方看款式能不能改。",
+    "en": "Explain Japanese rules on cords and small parts first, then ask how the style can be adapted.",
+    "ja": "先に日本の子ども服のひもや小さな部品の要件を伝え、型を直せるか相談します。"
+   },
+   {
+    "zh": "首单请第三方在装箱前验货。",
+    "en": "Use a third-party inspection before packing on the first order.",
+    "ja": "初回は梱包前に第三者検品を入れます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "帽绳、下摆绳、小扣子有安全要求，内销款不能直接出口。",
+    "en": "Hood cords, hem cords and small buttons face safety rules; domestic styles cannot simply be exported.",
+    "ja": "フードや裾のひも、小さなボタンには安全要件があり、国内向けの型はそのまま輸出できません。"
+   },
+   {
+    "zh": "作坊多，甲醛和色牢度不稳，要每个布种送检。",
+    "en": "Many small workshops mean uneven formaldehyde and colorfastness results; test each fabric.",
+    "ja": "小規模な作業場が多く、ホルムアルデヒドや堅牢度が安定しないため、生地ごとに検査します。"
+   },
+   {
+    "zh": "卡通图案要有授权，没有就不要印。",
+    "en": "Cartoon prints need a license; without one, do not print them.",
+    "ja": "キャラクター柄には許諾が必要で、なければプリントしません。"
+   }
+  ],
+  "numbers": [
+   {
+    "k": {
+     "zh": "织里童装交易额",
+     "en": "Zhili childrenswear trade",
+     "ja": "織里の子ども服取引額"
+    },
+    "v": "800 亿元 / RMB 80 bn",
+    "year": "2025",
+    "src": 0
+   },
+   {
+    "k": {
+     "zh": "童装企业数",
+     "en": "Childrenswear companies",
+     "ja": "子ども服企業数"
+    },
+    "v": "1.4 万余家 / 14,000+",
+    "year": "年份不详 / undated",
+    "src": 1
+   }
+  ],
+  "talk": {
+   "scene": {
+    "zh": "谈日本童装单",
+    "en": "Discussing childrenswear for Japan",
+    "ja": "日本向け子ども服の相談"
+   },
+   "who": "factory",
+   "zh": "这是出日本的童装，帽子不能有绳，小扣子要做拉力测试。你们能按这个改版吗？",
+   "en": "This childrenswear is for Japan: no hood cords, and buttons need pull tests. Can you change the pattern accordingly?",
+   "ja": "日本向けの子ども服ですので、フードのひもは付けず、ボタンは引張試験が必要です。この条件で型を修正していただけますか。"
+  },
+  "sources": [
+   {
+    "title": "探访“童装之都”-新华网",
+    "url": "https://www.news.cn/photo/20260413/ab6acc179f874f87b83504b72b0153cf/c.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   },
+   {
+    "title": "实探童装之都:从小作坊到产业集群",
+    "url": "https://www.stcn.com/article/detail/960796.html",
+    "note": {
+     "zh": "12-29 打开原文，数字对得上",
+     "en": "Opened on 29 Dec; figures match",
+     "ja": "12月29日に原文で数値を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "各媒体的销售额从 700 亿到近 1000 亿元不等，口径不同；企业数的年份没核实。",
+    "en": "Sales figures range from RMB 70 bn to nearly 100 bn with different scopes; the year of the company count is unconfirmed.",
+    "ja": "売上は700億～1,000億元近くと報道に幅があり、基準が異なります。企業数の年次は未確認です。"
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

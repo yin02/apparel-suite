@@ -1,0 +1,962 @@
+[
+ {
+  "id": "license",
+  "stage": "desk",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "营业执照与经营范围",
+   "en": "Business licence and scope",
+   "ja": "営業許可証と事業範囲"
+  },
+  "why": {
+   "zh": "先确认这家公司真的存在、还在营业。",
+   "en": "Confirm the company exists and is still operating.",
+   "ja": "会社が実在し、営業中であることをまず確認する。"
+  },
+  "how": [
+   {
+    "zh": "要一张营业执照照片，记下全称和 18 位统一社会信用代码。",
+    "en": "Ask for a licence photo; note the full name and 18-digit credit code.",
+    "ja": "営業許可証の写真をもらい、正式社名と18桁の統一社会信用コードを控える。"
+   },
+   {
+    "zh": "到公示系统输入全称或代码，看登记状态、成立日期、经营范围。",
+    "en": "Enter either in the official system; check status, founding date and scope.",
+    "ja": "公示システムに入力し、登記状態・設立日・事業範囲を見る。"
+   },
+   {
+    "zh": "再点“经营异常名录”和“严重违法失信名单”看有没有它。",
+    "en": "Also check the abnormal-operations and serious-violation lists.",
+    "ja": "「経営異常名簿」と「重大違反名簿」に載っていないかも確認する。"
+   }
+  ],
+  "url": "http://www.gsxt.gov.cn/",
+  "site": {
+   "zh": "国家企业信用信息公示系统",
+   "en": "National Enterprise Credit Information Publicity System",
+   "ja": "国家企業信用情報公示システム"
+  },
+  "pass": {
+   "zh": "名称、代码、法人都对得上，状态正常，经营范围有生产或销售你要的东西。",
+   "en": "Name, code and legal representative match, status is normal, and the scope covers your product.",
+   "ja": "社名・コード・代表者が一致し、状態が正常で、事業範囲に対象品の製造か販売がある。"
+  },
+  "red": [
+   {
+    "zh": "不肯给执照，或给的名字查不到。",
+    "en": "They refuse to send it, or the name cannot be found.",
+    "ja": "許可証を出さない、または社名が検索に出ない。"
+   },
+   {
+    "zh": "状态是注销、吊销，或在异常名录里。",
+    "en": "It is deregistered, revoked or on the abnormal list.",
+    "ja": "抹消・取消の状態、または異常名簿に載っている。"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "国家企业信用信息公示系统",
+    "url": "https://sh.gsxt.gov.cn/",
+    "note": {
+     "zh": "官方分站，仅见摘要",
+     "en": "Official regional site; search summary only",
+     "ja": "公式の地方サイト、検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "诚信宣传_天津市市场监督管理委员会",
+    "url": "https://scjg.tj.gov.cn/tjsscjdglwyh_52651/ztzl/ztzl_57440/cxxc/202204/t20220425_5866670.html",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "全国总站网址没逐一打开。",
+    "en": "The national home page was not opened.",
+    "ja": "全国版のトップページは開いて確認していない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "court",
+  "stage": "desk",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "官司与失信被执行",
+   "en": "Lawsuits and defaulted judgments",
+   "ja": "訴訟と債務不履行の記録"
+  },
+  "why": {
+   "zh": "欠钱不还的公司，收了定金也可能交不出货。",
+   "en": "A company that ignores debts may take your deposit and not deliver.",
+   "ja": "債務を履行しない会社は、手付金を受け取っても納品できない恐れがある。"
+  },
+  "how": [
+   {
+    "zh": "到中国执行信息公开网，查公司全称。",
+    "en": "Search the full company name on the court enforcement site.",
+    "ja": "中国執行情報公開網で正式社名を検索する。"
+   },
+   {
+    "zh": "再查法定代表人的名字，看有没有被限制消费。",
+    "en": "Search the legal representative too, for spending restrictions.",
+    "ja": "代表者名でも検索し、消費制限の有無を見る。"
+   },
+   {
+    "zh": "查到了就问对方原因和现在有没有结清，要看凭证。",
+    "en": "If something appears, ask why and request proof of settlement.",
+    "ja": "見つかれば事情と完済の有無を聞き、証憑を見せてもらう。"
+   }
+  ],
+  "url": "https://zxgk.court.gov.cn/",
+  "site": {
+   "zh": "中国执行信息公开网（最高人民法院）",
+   "en": "China Enforcement Information Online (Supreme People's Court)",
+   "ja": "中国執行情報公開網（最高人民法院）"
+  },
+  "pass": {
+   "zh": "没有未结清的执行记录；有普通小官司但说得清楚，也能接受。",
+   "en": "No unsettled enforcement records. Minor, well-explained disputes are acceptable.",
+   "ja": "未履行の執行記録がない。軽微な訴訟は説明が明確なら許容できる。"
+  },
+  "red": [
+   {
+    "zh": "是失信被执行人。",
+    "en": "It is listed as a dishonest judgment debtor.",
+    "ja": "失信被執行人として登録されている。"
+   },
+   {
+    "zh": "多起欠供应商货款、欠工资的案子。",
+    "en": "Several cases over unpaid suppliers or wages.",
+    "ja": "仕入先への未払いや賃金未払いの案件が複数ある。"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "中国执行信息公开网",
+    "url": "https://zxgk.court.gov.cn/",
+    "note": {
+     "zh": "搜索没有返回该站，网址凭常识填写",
+     "en": "Not returned by search; URL from general knowledge",
+     "ja": "検索では出ず、URLは一般知識による"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "网址和查询步骤这次没有联网核实到。",
+    "en": "The URL and search steps were not confirmed online.",
+    "ja": "URLと検索手順は今回確認できなかった。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "customs",
+  "stage": "desk",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "海关进出口备案",
+   "en": "Customs import/export filing",
+   "ja": "税関の輸出入届出"
+  },
+  "why": {
+   "zh": "要对方自己出口或进口时，得有海关备案。只在国内卖给我们的可以没有。",
+   "en": "Needed if they export or import themselves. Domestic-only suppliers may not have it.",
+   "ja": "相手が自社で輸出入する場合に必要。国内販売だけならなくてもよい。"
+  },
+  "how": [
+   {
+    "zh": "到海关的信用信息公示平台，按公司名或信用代码查备案。",
+    "en": "Search by name or credit code on the customs credit platform.",
+    "ja": "税関の信用情報公示サイトで、社名か信用コードから届出を調べる。"
+   },
+   {
+    "zh": "看备案名称、地址和执照是不是一致。",
+    "en": "Check that the name and address match the licence.",
+    "ja": "届出の社名・住所が営業許可証と一致するか見る。"
+   },
+   {
+    "zh": "没有备案又说自己出口，就问是用哪家公司报关的。",
+    "en": "If they export without a filing, ask which company declares the goods.",
+    "ja": "届出がないのに輸出するという場合、どの会社名で通関するのか聞く。"
+   }
+  ],
+  "url": "http://credit.customs.gov.cn/",
+  "site": {
+   "zh": "中国海关企业进出口信用信息公示平台",
+   "en": "China Customs enterprise credit information platform",
+   "ja": "中国税関企業輸出入信用情報公示プラットフォーム"
+  },
+  "pass": {
+   "zh": "查得到备案，名称地址一致；或说清由谁代理出口，有合同。",
+   "en": "The filing exists and matches, or a named export agent is under contract.",
+   "ja": "届出があり内容が一致する。または輸出代理の会社が明確で契約がある。"
+  },
+  "red": [
+   {
+    "zh": "说能出口，却说不清谁报关、谁收汇。",
+    "en": "They claim to export but cannot say who declares or receives payment.",
+    "ja": "輸出できると言うが、通関者と代金の受取者を説明できない。"
+   },
+   {
+    "zh": "提出借用别人的名义报关。",
+    "en": "They suggest declaring under another company's name.",
+    "ja": "他社の名義を借りて通関しようと持ちかける。"
+   }
+  ],
+  "weight": 2,
+  "sources": [
+   {
+    "title": "gov.cn 国务院公报 2022 content_5671114",
+    "url": "https://www.gov.cn/gongbao/content/2022/content_5671114.htm",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "平台名称在官方文件摘要里看到，查询页网址没打开核对。",
+    "en": "The platform name appeared in official document excerpts; its URL was not opened.",
+    "ja": "プラットフォーム名は公的文書の抜粋で確認。検索ページのURLは開いていない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "maker-or-trader",
+  "stage": "desk",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "是工厂还是贸易商",
+   "en": "Factory or trader",
+   "ja": "工場か商社か"
+  },
+  "why": {
+   "zh": "贸易商也能合作，但要知道货是谁做的、出事找谁。",
+   "en": "Traders are fine, but know who makes the goods and who is responsible.",
+   "ja": "商社でも取引はできる。誰が作り、誰が責任を負うかは把握する。"
+  },
+  "how": [
+   {
+    "zh": "直接问：“这个是你们自己做，还是合作厂做？”",
+    "en": "Ask directly: “Do you make this, or does a partner factory?”",
+    "ja": "「自社製造ですか、協力工場ですか」と率直に聞く。"
+   },
+   {
+    "zh": "看执照地址是厂房还是写字楼，在地图上看街景。",
+    "en": "See on a map whether the licence address is a plant or an office.",
+    "ja": "許可証の住所が工場かオフィスか、地図で確かめる。"
+   },
+   {
+    "zh": "约视频，让对方从大门走到机台，不要剪辑过的录像。",
+    "en": "Do a live video walk from the gate to the machines, not an edited clip.",
+    "ja": "ビデオ通話で門から機械まで歩いて見せてもらう。編集済み動画は不可。"
+   },
+   {
+    "zh": "要一张自己抬头的电费单或社保人数证明，金额可以遮。",
+    "en": "Ask for a power bill or staff insurance record in its own name; amounts may be hidden.",
+    "ja": "自社名義の電気料金票か社会保険の人数証明を見せてもらう。金額は伏せてよい。"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "说法、地址、视频三样对得上；是贸易商的，愿意说出生产厂。",
+   "en": "Statement, address and video agree; a trader is willing to name the maker.",
+   "ja": "説明・住所・映像が一致する。商社なら生産工場を開示してくれる。"
+  },
+  "red": [
+   {
+    "zh": "自称工厂，但每次看厂都推。",
+    "en": "They claim to be a factory but keep putting off visits.",
+    "ja": "工場だと言いながら、見学を毎回先延ばしにする。"
+   },
+   {
+    "zh": "什么品类都说能自己做。",
+    "en": "They say they make every product type in-house.",
+    "ja": "どんな品目でも自社で作れると言う。"
+   }
+  ],
+  "weight": 2,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "行业做法，没有官方出处。",
+    "en": "Trade practice, with no official source.",
+    "ja": "業界の慣行であり、公的な出典はない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "cert",
+  "stage": "desk",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "认证证书真伪",
+   "en": "Are the certificates genuine?",
+   "ja": "認証の真偽"
+  },
+  "why": {
+   "zh": "证书能改图、能过期，要去发证方的库里查编号。",
+   "en": "Certificates can be edited or expired. Check the number at its source.",
+   "ja": "証明書は改ざんや期限切れがあり得る。発行元で番号を照会する。"
+  },
+  "how": [
+   {
+    "zh": "OEKO-TEX：把编号输进 Label Check，看有效期、公司名、产品。",
+    "en": "OEKO-TEX: enter the number in Label Check; view validity, holder and product.",
+    "ja": "OEKO-TEXはLabel Checkに番号を入れ、期限・社名・対象品を見る。"
+   },
+   {
+    "zh": "GOTS：先查官网供应商库，再要范围证书核对。",
+    "en": "GOTS: search the supplier database, then check the scope certificate.",
+    "ja": "GOTSは公式データベースで調べ、範囲証明書と照合する。"
+   },
+   {
+    "zh": "GRS/RCS：扫证书上的二维码，打不开原件就问发证机构。",
+    "en": "GRS/RCS: scan the QR code. If no original opens, contact the certifier.",
+    "ja": "GRS/RCSはQRコードを読み取り、原本が開かなければ認証機関に問い合わせる。"
+   },
+   {
+    "zh": "要有证的货，合同里写明每批给交易证书（TC）。",
+    "en": "For certified goods, write into the contract a transaction certificate per lot.",
+    "ja": "認証品を買うなら、ロットごとの取引証明書（TC）提出を契約に入れる。"
+   }
+  ],
+  "url": "https://www.oeko-tex.com/en/label-check/",
+  "site": {
+   "zh": "OEKO-TEX Label Check；GOTS 供应商库；Textile Exchange 证书页",
+   "en": "OEKO-TEX Label Check; GOTS supplier database; Textile Exchange certificates page",
+   "ja": "OEKO-TEX Label Check、GOTS認証企業データベース、Textile Exchange証明書ページ"
+  },
+  "pass": {
+   "zh": "编号查得到、没过期，公司名、产品、工序都包括你要的。",
+   "en": "The number is valid and current, and covers the company, product and process.",
+   "ja": "番号が有効で期限内、社名・製品・工程が対象に含まれる。"
+  },
+  "red": [
+   {
+    "zh": "只给截图，不给编号。",
+    "en": "They send a screenshot but no number.",
+    "ja": "画像だけで番号を教えない。"
+   },
+   {
+    "zh": "证书是别家公司的，说“是一个集团”。",
+    "en": "It belongs to another company, “from the same group”.",
+    "ja": "別会社の証明書を「同じグループ」と説明する。"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "OEKO-TEX® STANDARD 100",
+    "url": "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "GOTS certification",
+    "url": "https://global-standard.org/certification-and-labelling/certification",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "Certificates - Textile Exchange",
+    "url": "https://textileexchange.org/certificates/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "Label Check 的直达网址没打开核对，打不开就从官网首页进。",
+    "en": "The direct Label Check URL was not opened. If it fails, start at the home page.",
+    "ja": "Label Checkの直接URLは未確認。開けなければ公式トップから入る。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "social-audit",
+  "stage": "desk",
+  "applies": [
+   "factory"
+  ],
+  "name": {
+   "zh": "社会责任验厂报告",
+   "en": "Social audit report",
+   "ja": "CSR監査報告書"
+  },
+  "why": {
+   "zh": "不少日本和欧美客户会要；看工时、工资、消防、有没有童工。",
+   "en": "Many buyers ask for it. It covers hours, pay, fire safety and child labour.",
+   "ja": "求める取引先が多い。労働時間・賃金・防火・児童労働を確認する。"
+  },
+  "how": [
+   {
+    "zh": "先问你的客户认哪一种：BSCI、SMETA、WRAP 还是自己的验厂表。",
+    "en": "Ask your buyer which they accept: BSCI, SMETA, WRAP or their own form.",
+    "ja": "取引先がBSCI・SMETA・WRAP・独自監査のどれを認めるか先に聞く。"
+   },
+   {
+    "zh": "要完整报告，看厂名地址、审核日期和没改完的问题。",
+    "en": "Get the full report; read the site address, audit date and open issues.",
+    "ja": "全文を入手し、工場名と住所、監査日、未改善の指摘を読む。"
+   },
+   {
+    "zh": "WRAP 可在官网的认证工厂页查；BSCI、SMETA 请对方在平台里授权给你看。",
+    "en": "Look up WRAP on its site. For BSCI or SMETA, ask for access in the platform.",
+    "ja": "WRAPは公式の認証工場ページで検索。BSCI・SMETAは専用サイト上で閲覧許可をもらう。"
+   }
+  ],
+  "url": "https://wrapcompliance.org/facilities/",
+  "site": {
+   "zh": "WRAP 认证工厂查询",
+   "en": "WRAP certified facilities look-up",
+   "ja": "WRAP認証工場検索"
+  },
+  "pass": {
+   "zh": "报告是这家厂房的、还在有效期，严重问题已改完。",
+   "en": "The report covers this site, is current, and major issues are closed.",
+   "ja": "対象がその工場で期限内、重大な指摘が改善済み。"
+  },
+  "red": [
+   {
+    "zh": "只给首页或一个分数。",
+    "en": "They share only the cover page or a score.",
+    "ja": "表紙や評点しか見せない。"
+   },
+   {
+    "zh": "报告地址和实际生产地址不同。",
+    "en": "The audited address differs from the production address.",
+    "ja": "監査先の住所と実際の生産場所が違う。"
+   }
+  ],
+  "weight": 2,
+  "sources": [
+   {
+    "title": "Facilities and monitors",
+    "url": "https://wrapcompliance.org/facilities/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "WRAP certification",
+    "url": "https://wrapcompliance.org/certification/",
+    "note": {
+     "zh": "WRAP 认证有效期一年；仅见摘要",
+     "en": "WRAP certificates run one year; summary only",
+     "ja": "WRAP認証の有効期間は1年、要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "WRAP 查询页看到了；BSCI、SMETA 的查看方式没在官网核实。",
+    "en": "The WRAP look-up was seen; how to view BSCI and SMETA reports was not confirmed.",
+    "ja": "WRAPの検索ページは確認。BSCI・SMETAの閲覧方法は公式では未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "sample-test",
+  "stage": "sample",
+  "applies": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "大货样、色卡、缩水和色牢度",
+   "en": "Bulk sample, shade, shrinkage and fastness",
+   "ja": "量産見本・色・縮率・染色堅牢度"
+  },
+  "why": {
+   "zh": "小样好不等于大货好，日本客户对色差和缩水很严。",
+   "en": "A good swatch is not good bulk. Japanese buyers are strict on shade and shrinkage.",
+   "ja": "小見本が良くても量産が同じとは限らない。日本の取引先は色差と縮みに厳しい。"
+  },
+  "how": [
+   {
+    "zh": "让对方寄大货里剪的布（头缸样），不要只寄样品间的样。",
+    "en": "Ask for a cutting from the actual bulk lot, not the showroom.",
+    "ja": "展示用ではなく、量産の初回釜から切った見本をもらう。"
+   },
+   {
+    "zh": "在标准光源下和确认色卡比，双方各留一块签字的样。",
+    "en": "Compare with the approved shade under standard light; each side keeps a signed piece.",
+    "ja": "標準光源で承認色と比べ、署名した見本を双方が保管する。"
+   },
+   {
+    "zh": "画 50×50 厘米的框，按洗标洗 3 次，量缩了多少。",
+    "en": "Mark a 50×50 cm square, wash it three times as labelled, and measure.",
+    "ja": "50×50cmの枠を描き、表示どおり3回洗って縮みを測る。"
+   },
+   {
+    "zh": "送第三方实验室测成分、缩水、色牢度，按客户指定的标准（对日常用 JIS）。",
+    "en": "Have a lab test content, shrinkage and fastness to the buyer's standard, often JIS.",
+    "ja": "第三者機関で混率・縮率・堅牢度を検査。日本向けは取引先指定のJISが多い。"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "各项达到客户书面要求；没有要求的，先请客户确认数值再下单。",
+   "en": "Results meet the buyer's written limits. If none exist, agree them before ordering.",
+   "ja": "取引先の書面基準を満たす。基準がなければ、発注前に数値を合意する。"
+  },
+  "red": [
+   {
+    "zh": "只肯给旧报告，不肯测这一批。",
+    "en": "They offer an old report but will not test this lot.",
+    "ja": "古い報告書だけで、このロットの検査を拒む。"
+   },
+   {
+    "zh": "大货样和确认样手感、颜色不一样，说“差不多”。",
+    "en": "Bulk differs in feel or colour, and they say it is “close enough”.",
+    "ja": "風合いや色が承認見本と違うのに「ほぼ同じ」と言う。"
+   }
+  ],
+  "weight": 3,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "行业做法，具体合格数值以客户要求为准，没有逐条查标准原文。",
+    "en": "Trade practice. Limits depend on the buyer; the standards were not read.",
+    "ja": "業界の慣行。合格値は取引先次第で、規格の原文は未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "visit",
+  "stage": "visit",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "看厂：产能、机台、在做的单",
+   "en": "Factory visit: capacity, machines, live orders",
+   "ja": "工場見学：生産能力・設備・進行中の仕事"
+  },
+  "why": {
+   "zh": "自己走一圈，最能看出它做不做得了你的单。",
+   "en": "Walking the floor is the best way to judge whether they can make your order.",
+   "ja": "現場を歩くのが、自社の仕事を任せられるか見極める一番の方法。"
+  },
+  "how": [
+   {
+    "zh": "数开着的机器和坐着人的车位，别只看总台数。",
+    "en": "Count running machines and staffed seats, not just the total.",
+    "ja": "総台数だけでなく、稼働中の機械と人のいる席を数える。"
+   },
+   {
+    "zh": "看正在做的单是什么品类、什么水准，和你的像不像。",
+    "en": "See what is being made now, and whether it resembles your product.",
+    "ja": "今作っている品の種類と水準が、自社品に近いか見る。"
+   },
+   {
+    "zh": "看裁剪、验针、检品、仓库，问不良品放哪。",
+    "en": "See cutting, needle detection, inspection and storage; ask where rejects go.",
+    "ja": "裁断・検針・検品・倉庫を見て、不良品の置き場も聞く。"
+   },
+   {
+    "zh": "问每天出多少件，用“人数 × 每人件数”自己算一遍。",
+    "en": "Ask the daily output, then check it: workers times pieces each.",
+    "ja": "日産を聞き、「人数×1人あたりの枚数」で検算する。"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "说的产能和看到的对得上，在做的单和你的品类、水准相近。",
+   "en": "Claimed capacity matches what you see, and current work resembles yours.",
+   "ja": "申告の生産能力が実態と合い、手がける品が自社品に近い。"
+  },
+  "red": [
+   {
+    "zh": "车间空着，或不让看某个区域、说不出原因。",
+    "en": "The floor is idle, or an area is closed without explanation.",
+    "ja": "作業場が動いていない、または理由なく見せない場所がある。"
+   },
+   {
+    "zh": "消防通道堵着，窗户门锁着。",
+    "en": "Fire exits are blocked or doors are locked.",
+    "ja": "避難通路がふさがれ、扉が施錠されている。"
+   }
+  ],
+  "weight": 3,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "行业做法，没有官方出处。",
+    "en": "Trade practice, with no official source.",
+    "ja": "業界の慣行であり、公的な出典はない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "subcontract",
+  "stage": "visit",
+  "applies": [
+   "factory",
+   "fabric"
+  ],
+  "name": {
+   "zh": "外包与转包",
+   "en": "Subcontracting",
+   "ja": "外注と再委託"
+  },
+  "why": {
+   "zh": "货偷偷转到别的厂，质量、验厂、溯源都会断。",
+   "en": "Hidden subcontracting breaks quality control, audits and traceability.",
+   "ja": "無断で他工場に回されると、品質・監査・履歴の管理が途切れる。"
+  },
+  "how": [
+   {
+    "zh": "让对方列出每道工序在哪做：裁剪、缝制、印花、绣花、水洗、包装。",
+    "en": "Get a list of where each step is done: cutting, sewing, printing, embroidery, washing, packing.",
+    "ja": "裁断・縫製・プリント・刺繍・洗い・包装の場所を工程ごとに書いてもらう。"
+   },
+   {
+    "zh": "外发的工序，要厂名、地址，并先经你书面同意。",
+    "en": "For outside steps, get names and addresses, and approve them in writing.",
+    "ja": "外注先は名称と住所を出してもらい、事前に書面で承認する。"
+   },
+   {
+    "zh": "大货做到一半时突然去看一次，或请第三方去。",
+    "en": "Drop in mid-production, or send a third party.",
+    "ja": "量産の途中で予告なしに訪問するか、第三者に依頼する。"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "外包名单完整，和现场、出货单对得上。",
+   "en": "The subcontractor list is complete and matches the floor and delivery notes.",
+   "ja": "外注先の一覧がそろい、現場や納品書と一致する。"
+  },
+  "red": [
+   {
+    "zh": "数量明显超过它自己的产能，却说“没问题”。",
+    "en": "The quantity clearly exceeds its capacity, yet they say “no problem”.",
+    "ja": "明らかに能力を超える数量なのに「問題ない」と言う。"
+   },
+   {
+    "zh": "中期查货时现场没有你的货。",
+    "en": "Your goods are not on the floor at the mid-production check.",
+    "ja": "中間検査のとき、自社の品が現場にない。"
+   }
+  ],
+  "weight": 2,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "行业做法，没有官方出处。",
+    "en": "Trade practice, with no official source.",
+    "ja": "業界の慣行であり、公的な出典はない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "cotton-trace",
+  "stage": "order",
+  "applies": [
+   "fabric",
+   "factory"
+  ],
+  "name": {
+   "zh": "棉花产地与溯源单据",
+   "en": "Cotton origin and tracing documents",
+   "ja": "綿の原産地と履歴書類"
+  },
+  "why": {
+   "zh": "货要进美国时，海关可能要求证明棉花来源；别的客户也可能会问。",
+   "en": "US customs may demand proof of cotton origin. Other buyers may ask too.",
+   "ja": "米国向けでは税関が綿の産地証明を求めることがある。他国の取引先から聞かれる場合もある。"
+  },
+  "how": [
+   {
+    "zh": "先问客户：最终卖到哪国？要哪几种单据？",
+    "en": "First ask the buyer the final market and documents required.",
+    "ja": "最終販売国と必要書類を、まず取引先に確認する。"
+   },
+   {
+    "zh": "下单前就说好，让供应商从棉包、纱、布、成衣一层层给采购单和付款记录。",
+    "en": "Agree before ordering that suppliers provide purchase and payment records from bale to garment.",
+    "ja": "原綿・糸・生地・製品の各段階の発注書と支払記録の提出を、発注前に合意する。"
+   },
+   {
+    "zh": "画一张流程图，每一步编号，单据按编号放。",
+    "en": "Draw a flow chart, number each step, and file documents by number.",
+    "ja": "工程図を作り、各工程に番号を振って書類を整理する。"
+   },
+   {
+    "zh": "单据之间核对批号、重量、日期能不能连上。",
+    "en": "Check that lot numbers, weights and dates connect across documents.",
+    "ja": "ロット番号・重量・日付が書類間でつながるか確かめる。"
+   }
+  ],
+  "url": "https://www.cbp.gov/trade/forced-labor/faqs-uflpa-enforcement",
+  "site": {
+   "zh": "美国海关与边境保护局（CBP）UFLPA 说明页",
+   "en": "US CBP UFLPA page",
+   "ja": "米国税関・国境警備局（CBP）UFLPA解説ページ"
+  },
+  "pass": {
+   "zh": "从棉包到成品每一步都有单据，数量和批号接得上。",
+   "en": "Every step from bale to garment is documented, with matching lots and quantities.",
+   "ja": "原綿から製品まで各工程の書類がそろい、数量とロットがつながる。"
+  },
+  "red": [
+   {
+    "zh": "只给一张“声明”，没有采购单和发票。",
+    "en": "They provide only a declaration, without purchase orders or invoices.",
+    "ja": "「宣言書」だけで、発注書や請求書がない。"
+   },
+   {
+    "zh": "说单据可以“补做”。",
+    "en": "They offer to create documents afterwards.",
+    "ja": "書類は「後から作れる」と言う。"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "CBP Forced Labor Enforcement Operational Guidance for Importers",
+    "url": "https://www.cbp.gov/sites/default/files/2026-06/fld_importer_guidance_final_06092026_0.pdf",
+    "note": {
+     "zh": "2026-06 版，仅见摘要",
+     "en": "June 2026 edition; search summary only",
+     "ja": "2026年6月版、検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "FAQs: Uyghur Forced Labor Prevention Act (UFLPA) Enforcement",
+    "url": "https://www.cbp.gov/trade/forced-labor/faqs-uflpa-enforcement",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "只核对了美国的要求；日本客户要什么，以客户书面要求为准。",
+    "en": "Only US requirements were checked. For Japan, follow the buyer's written request.",
+    "ja": "確認したのは米国の要件のみ。日本の取引先については書面の要求に従う。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "contract",
+  "stage": "order",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "合同条款：交期、定金、验收",
+   "en": "Contract terms: delivery, deposit, acceptance",
+   "ja": "契約条件：納期・手付金・検収"
+  },
+  "why": {
+   "zh": "口头说好的，出事时没用。",
+   "en": "Verbal promises do not help when something goes wrong.",
+   "ja": "口約束は、問題が起きたときに役立たない。"
+  },
+  "how": [
+   {
+    "zh": "写清品名、成分、克重、颜色、数量、允许多少误差。",
+    "en": "State product, content, weight, colour, quantity and tolerances.",
+    "ja": "品名・混率・目付・色・数量・許容差を明記する。"
+   },
+   {
+    "zh": "写清交货日期和晚交一天扣多少，上限多少。",
+    "en": "State the delivery date, the daily late penalty and its cap.",
+    "ja": "納期と、遅延1日あたりの減額と上限を書く。"
+   },
+   {
+    "zh": "定金常见 30% 左右（经验值），尾款放在验货合格后。",
+    "en": "A deposit of about 30% is common (estimate); pay the balance after inspection.",
+    "ja": "手付金は30％前後が多い（目安）。残金は検品合格後に払う。"
+   },
+   {
+    "zh": "把签字的样布编号写进合同，按它验收；写清不合格怎么换、几天内提出。",
+    "en": "Cite the signed swatch as the standard, plus replacement terms and claim period.",
+    "ja": "署名済み見本の番号を検収基準として記載し、不良時の交換方法と申出期限も決める。"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "双方盖章，规格、交期、罚则、验收、付款五样都有。",
+   "en": "Both sides have stamped it, with specs, delivery, penalties, acceptance and payment covered.",
+   "ja": "双方が押印し、仕様・納期・違約・検収・支払いの5項目がそろう。"
+  },
+  "red": [
+   {
+    "zh": "要求付全款才开工。",
+    "en": "They demand full payment before starting.",
+    "ja": "着手前に全額の支払いを求める。"
+   },
+   {
+    "zh": "不肯写交期罚则，也不肯写验收标准。",
+    "en": "They refuse to write in penalties or acceptance standards.",
+    "ja": "遅延の罰則も検収基準も書きたがらない。"
+   }
+  ],
+  "weight": 3,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "比例是行业经验。“定金”和“订金”法律效果不同，金额大请让律师看合同。",
+    "en": "The percentage is an estimate. Chinese deposit terms differ legally; use a lawyer for large orders.",
+    "ja": "割合は業界の目安。中国語の「定金」と「訂金」は法的効果が異なるため、高額なら弁護士に確認する。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "account",
+  "stage": "order",
+  "applies": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "对公账户与发票一致",
+   "en": "Bank account and invoice match",
+   "ja": "法人口座と発票の一致"
+  },
+  "why": {
+   "zh": "钱付错账户最难追回，发票不对也会影响退税。",
+   "en": "Money sent to the wrong account is hard to recover; bad invoices can affect tax refunds.",
+   "ja": "誤った口座への送金は取り戻しにくい。発票の不備は税還付にも影響する。"
+  },
+  "how": [
+   {
+    "zh": "核对四样：合同、执照、收款账户、发票，公司名一字不差。",
+    "en": "Match the company name exactly on the contract, licence, bank account and invoice.",
+    "ja": "契約書・許可証・口座・発票の社名が一字一句同じか照合する。"
+   },
+   {
+    "zh": "第一次付款前，打以前就有的电话念一遍账号，不用邮件里的新电话。",
+    "en": "Before first payment, confirm by calling a number you already had, not one from the email.",
+    "ja": "初回送金前に、以前から知る番号に電話して口座を確認する。メール内の新しい番号は使わない。"
+   },
+   {
+    "zh": "收到发票后，到税务局的查验平台输入信息查真伪。",
+    "en": "Verify each invoice on the tax authority's checking platform.",
+    "ja": "発票を受け取ったら、税務当局の照会サイトで真偽を確かめる。"
+   }
+  ],
+  "url": "https://inv-veri.chinatax.gov.cn/",
+  "site": {
+   "zh": "国家税务总局全国增值税发票查验平台",
+   "en": "State Taxation Administration VAT invoice verification platform",
+   "ja": "国家税務総局 増値税発票照会プラットフォーム"
+  },
+  "pass": {
+   "zh": "四个名字一致，付到公司账户，发票查得到。",
+   "en": "All four names match, payment goes to a company account, and the invoice verifies.",
+   "ja": "4つの名義が一致し、法人口座に支払い、発票が照会で確認できる。"
+  },
+  "red": [
+   {
+    "zh": "要求付到个人账户或别的公司。",
+    "en": "They ask for payment to a personal or third-party account.",
+    "ja": "個人口座や別会社への振込を求める。"
+   },
+   {
+    "zh": "邮件里突然通知换账号。",
+    "en": "An email suddenly announces a new bank account.",
+    "ja": "メールで急に口座変更を知らせてくる。"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "全国增值税发票查验平台",
+    "url": "https://inv-veri.chinatax.gov.cn/",
+    "note": {
+     "zh": "凭常识填写，本次没打开",
+     "en": "Entered from general knowledge; page content not checked",
+     "ja": "一般知識による記載、内容は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "查验平台网址这次没联网核对。",
+    "en": "The verification platform's URL was not checked.",
+    "ja": "照会サイトのURLは今回未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

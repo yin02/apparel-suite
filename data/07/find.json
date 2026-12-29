@@ -1,0 +1,1447 @@
+[
+ {
+  "id": "intertextile-shanghai",
+  "kind": "fair",
+  "finds": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "Intertextile 上海面辅料展（春季）",
+   "en": "Intertextile Shanghai Apparel Fabrics – Spring",
+   "ja": "インターテキスタイル上海（春展）"
+  },
+  "kana": "いんたーてきすたいるしゃんはい",
+  "one": {
+   "zh": "面料、辅料一次看得最全的展，春秋各一届。",
+   "en": "The widest one-stop view of fabrics and trims, held each spring and autumn.",
+   "ja": "生地も副資材も一度に見られる展示会。春と秋に開催。"
+  },
+  "next": [
+   {
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "where": {
+     "zh": "上海 国家会展中心",
+     "en": "National Exhibition and Convention Center, Shanghai",
+     "ja": "上海・国家会展中心"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "专业观众一般提前在官网登记就能进，费用以官网为准；主要花的是路费和住宿。",
+   "en": "Trade visitors normally pre-register online; check the site for any fee. Travel and hotel are the main cost.",
+   "ja": "業界関係者は通常、公式サイトで事前登録して入場。費用は公式で要確認。主な出費は交通費と宿泊費。"
+  },
+  "steps": [
+   {
+    "zh": "出发前列 5 个要找的品：成分、克重、幅宽、目标价，带原样剪块。",
+    "en": "List five target fabrics first: content, weight, width, target price. Bring swatches.",
+    "ja": "探す生地を5点に絞り、混率・目付・生地幅・目標単価を書き出し、現物の端切れを持参する。"
+   },
+   {
+    "zh": "在官网展商名单里按品类筛，先排 15 家，按馆号排路线。",
+    "en": "Filter the online exhibitor list by category, pick about 15, and plan by hall.",
+    "ja": "公式の出展者リストを品種で絞り、15社ほど選んで館ごとに回る順を決める。"
+   },
+   {
+    "zh": "每家拍挂卡和名片在同一张照片里，当场写下起订量和交期。",
+    "en": "Photograph each hanger with its business card, and note MOQ and lead time on the spot.",
+    "ja": "ハンガーサンプルと名刺を一緒に撮り、その場で最低発注量と納期をメモする。"
+   },
+   {
+    "zh": "回来 3 天内发消息要 A4 样和报价，没回的划掉。",
+    "en": "Within three days, request A4 swatches and quotes. Drop those who never reply.",
+    "ja": "3日以内にA4見本と見積もりを依頼し、返事のない先は外す。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这块是现货还是订织？起订多少米？",
+    "en": "Is this in stock or woven to order? What is the MOQ in metres?",
+    "ja": "こちらは在庫品ですか、別注ですか。最低何メートルからでしょうか。"
+   },
+   {
+    "zh": "是你们自己织、自己染的吗？在哪里？",
+    "en": "Do you weave and dye it yourselves? Where?",
+    "ja": "織りと染めは自社ですか。場所はどちらでしょうか。"
+   },
+   {
+    "zh": "做过日本客户吗？按什么标准检测？",
+    "en": "Have you supplied Japanese buyers? Which test standards do you use?",
+    "ja": "日本向けの実績はございますか。検査はどの規格でされていますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "展位上不少是贸易商，挂卡是别家工厂的，要问清织厂在哪。",
+    "en": "Many booths are traders showing other mills' hangers. Ask where the mill is.",
+    "ja": "商社のブースも多く、他社工場の見本を並べていることがある。工場の所在を確認する。"
+   },
+   {
+    "zh": "展会价常是“好看价”，要带成分、数量、含税条件再报一次。",
+    "en": "Show prices are often teasers. Get a second quote with content, quantity and tax terms.",
+    "ja": "会場の価格は目安にすぎないことが多い。混率・数量・税条件を示して再見積もりを取る。"
+   }
+  ],
+  "url": "https://intertextile-shanghai-apparel-fabrics-spring.hk.messefrankfurt.com/",
+  "sources": [
+   {
+    "title": "ITSAS27 Factsheet SC",
+    "url": "https://intertextile-shanghai-apparel-fabrics-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_shanghai_apparel_fabrics_spring/downloads/itsas27/ITSAS27-Factsheet_SC.pdf",
+    "note": {
+     "zh": "官方资料页，仅见摘要",
+     "en": "Official factsheet; summary only",
+     "ja": "公式資料、要約のみ確認"
+    }
+   },
+   {
+    "title": "Intertextile Apparel Announces Renewed Identity Alongside Familiar Show Dates For 2027 Spring Edition",
+    "url": "https://www.textileworld.com/textile-world/knitting-apparel/2026/10/intertextile-apparel-announces-renewed-identity-alongside-familiar-show-dates-for-2027-spring-edition/",
+    "note": {
+     "zh": "12-29 打开原文核对过日期",
+     "en": "Opened and dates checked on 29 Dec",
+     "ja": "12月29日に原文で日程を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年秋季展的日期这次没查到；门票政策未核对。",
+    "en": "The autumn 2027 dates were not found, and ticket policy was not checked.",
+    "ja": "2027年秋展の日程は今回確認できず、入場料も未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "intertextile-shenzhen",
+  "kind": "fair",
+  "finds": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "Intertextile 深圳面辅料展",
+   "en": "Intertextile Shenzhen Apparel Fabrics",
+   "ja": "インターテキスタイル深圳"
+  },
+  "kana": "いんたーてきすたいるしんせん",
+  "one": {
+   "zh": "大湾区的面辅料展，适合顺路跑虎门和广州中大。",
+   "en": "A Greater Bay Area fabric show, easy to combine with Humen and Zhongda.",
+   "ja": "広東・香港エリアの生地展。虎門や広州・中大市場と合わせて回りやすい。"
+  },
+  "next": [
+   {
+    "start": "2027-06-01",
+    "end": "2027-06-03",
+    "where": {
+     "zh": "深圳会展中心（福田）",
+     "en": "Shenzhen Convention & Exhibition Center (Futian)",
+     "ja": "深圳会展中心（福田）"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "专业观众一般提前登记入场，费用以官网为准。",
+   "en": "Trade visitors normally pre-register; check the site for any fee.",
+   "ja": "業界関係者は通常、事前登録で入場。費用は公式で要確認。"
+  },
+  "steps": [
+   {
+    "zh": "先定目标：女装时装料、针织、辅料，三选一做主线。",
+    "en": "Choose one main target first: womenswear fabrics, knits or trims.",
+    "ja": "婦人服地・ニット生地・副資材のうち、主目的を一つに決める。"
+   },
+   {
+    "zh": "第一天看展拿样，第二天去虎门或中大对价。",
+    "en": "Collect swatches on day one, then compare prices in Humen or Zhongda on day two.",
+    "ja": "1日目は会場で見本集め、2日目は虎門か中大市場で価格を比べる。"
+   },
+   {
+    "zh": "同一块样问三家，用同一张问题表记。",
+    "en": "Ask three suppliers about the same swatch, using one question sheet.",
+    "ja": "同じ見本を3社に見せ、同じ質問表で記録する。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这个颜色现在有多少米现货？",
+    "en": "How many metres of this colour are in stock now?",
+    "ja": "この色の在庫は今、何メートルございますか。"
+   },
+   {
+    "zh": "补单时还能做到同一个色吗？缸差怎么控制？",
+    "en": "Can you match this shade on repeats? How do you control lot differences?",
+    "ja": "追加発注でも同じ色が出せますか。染めロット差はどう管理されていますか。"
+   },
+   {
+    "zh": "能开增值税专用发票吗？",
+    "en": "Can you issue a special VAT invoice?",
+    "ja": "増値税専用発票は発行できますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "时装料更新快，下一季可能就没有了，补单前先锁库存。",
+    "en": "Fashion fabrics change fast. Reserve stock before you promise repeats.",
+    "ja": "流行素材は入れ替わりが早い。追加を約束する前に在庫を押さえる。"
+   },
+   {
+    "zh": "别和上海展搞混，两个展日期、展商都不一样。",
+    "en": "Do not confuse it with the Shanghai show; dates and exhibitors differ.",
+    "ja": "上海展とは日程も出展者も別なので混同しない。"
+   }
+  ],
+  "url": "https://intertextile-shenzhen.hk.messefrankfurt.com/",
+  "sources": [
+   {
+    "title": "Intertextile Shenzhen Apparel Fabrics",
+    "url": "https://intertextile-shenzhen.hk.messefrankfurt.com/",
+    "note": {
+     "zh": "12-29 打开官网核对过日期",
+     "en": "Official site opened, dates checked on 29 Dec",
+     "ja": "12月29日に公式サイトで日程を確認"
+    }
+   },
+   {
+    "title": "ITSZ27 Factsheet(EN)",
+    "url": "https://intertextile-shenzhen.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/intertextile_pavilion_shenzhen/download/itsz27/ITSZ27-Factsheet(EN).pdf",
+    "note": {
+     "zh": "官方资料页，仅见摘要",
+     "en": "Official factsheet; summary only",
+     "ja": "公式資料、要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "门票政策未核对。",
+    "en": "Ticket policy was not checked.",
+    "ja": "入場料は未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "yarnexpo",
+  "kind": "fair",
+  "finds": [
+   "yarn"
+  ],
+  "name": {
+   "zh": "yarnexpo 纱线展（春季）",
+   "en": "Yarn Expo Spring",
+   "ja": "ヤーンエキスポ（春展）"
+  },
+  "kana": "やーんえきすぽ",
+  "one": {
+   "zh": "专看纱线和纤维，和上海面辅料展同期同馆。",
+   "en": "Yarns and fibres only, alongside Intertextile Shanghai at the same venue.",
+   "ja": "糸と繊維の専門展。上海の生地展と同時期・同会場で開催。"
+  },
+  "next": [
+   {
+    "start": "2027-03-10",
+    "end": "2027-03-12",
+    "where": {
+     "zh": "上海 国家会展中心",
+     "en": "National Exhibition and Convention Center, Shanghai",
+     "ja": "上海・国家会展中心"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "专业观众一般提前登记入场，费用以官网为准。",
+   "en": "Trade visitors normally pre-register; check the site for any fee.",
+   "ja": "業界関係者は通常、事前登録で入場。費用は公式で要確認。"
+  },
+  "steps": [
+   {
+    "zh": "和面料展安排在同一趟，留半天专门看纱。",
+    "en": "Do it on the same trip as the fabric show, and keep half a day for yarn.",
+    "ja": "生地展と同じ出張に組み込み、糸だけで半日とる。"
+   },
+   {
+    "zh": "带上你要做的毛衫或针织布，问用什么纱、几支。",
+    "en": "Bring the sweater or knit you want to make, and ask which yarn and count suit it.",
+    "ja": "作りたいセーターやニット生地を持参し、適した糸と番手を聞く。"
+   },
+   {
+    "zh": "要色卡和小筒样纱，回去先打小片。",
+    "en": "Take shade cards and sample cones, then knit a swatch at home.",
+    "ja": "色見本帳と見本糸をもらい、まず編み地の試し編みをする。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这个纱有现货颜色吗？一个颜色起订几公斤？",
+    "en": "Are there stock colours? What is the MOQ per colour in kilos?",
+    "ja": "在庫色はございますか。1色何キロからでしょうか。"
+   },
+   {
+    "zh": "抗起球能做到几级？有检测报告吗？",
+    "en": "What pilling grade does it reach? Do you have a test report?",
+    "ja": "抗ピリングは何級ですか。試験報告書はございますか。"
+   },
+   {
+    "zh": "再生或有机的纱，能出交易证书（TC）吗？",
+    "en": "For recycled or organic yarn, can you issue a transaction certificate?",
+    "ja": "再生糸やオーガニック糸は、取引証明書（TC）を出せますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "只看纱线价格会算错，还要加损耗、染费和织费。",
+    "en": "Yarn price alone misleads. Add wastage, dyeing and knitting costs.",
+    "ja": "糸値だけでは判断を誤る。ロス・染め代・編み代も加える。"
+   },
+   {
+    "zh": "“含羊绒”要问比例并送检，别只看手感。",
+    "en": "For cashmere blends, ask the percentage and test it. Do not trust touch alone.",
+    "ja": "カシミヤ混は混率を確認し、検査に出す。手触りだけで決めない。"
+   }
+  ],
+  "url": "https://yarn-expo-spring.hk.messefrankfurt.com/",
+  "sources": [
+   {
+    "title": "YES27 FactSheet(SC)",
+    "url": "https://yarn-expo-spring.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/yarn_expo_spring/download/yes27/YES27_FactSheet(SC).pdf",
+    "note": {
+     "zh": "官方资料页，仅见摘要",
+     "en": "Official factsheet; summary only",
+     "ja": "公式資料、要約のみ確認"
+    }
+   },
+   {
+    "title": "Yarn Expo Spring Returns To Shanghai In 2027 As Material Innovation Reshapes Sourcing",
+    "url": "https://www.textileworld.com/textile-world/fiber-world/2026/10/yarn-expo-spring-returns-to-shanghai-in-2027-as-material-innovation-reshapes-sourcing/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年秋季展日期没查到；门票政策未核对。",
+    "en": "Autumn 2027 dates were not found, and ticket policy was not checked.",
+    "ja": "2027年秋展の日程は見つからず、入場料も未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "chic",
+  "kind": "fair",
+  "finds": [
+   "factory",
+   "trim"
+  ],
+  "name": {
+   "zh": "CHIC 中国国际服装服饰博览会",
+   "en": "CHIC – China International Fashion Fair",
+   "ja": "CHIC（中国国際服装服飾博覧会）"
+  },
+  "kana": "しっく",
+  "one": {
+   "zh": "看成衣品牌和加工厂的展，春季与上海面料展同期。",
+   "en": "A show for apparel brands and makers; spring runs alongside the Shanghai fabric fair.",
+   "ja": "アパレルブランドと縫製工場が集まる展示会。春は上海の生地展と同時期。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "专业观众一般提前登记入场，费用以官网为准。",
+   "en": "Trade visitors normally pre-register; check the official site for any fee.",
+   "ja": "業界関係者は通常、事前登録で入場。費用は公式で要確認。"
+  },
+  "steps": [
+   {
+    "zh": "去之前到官网确认日期，再和面料展排成一趟。",
+    "en": "Confirm the dates on the official site, then combine it with the fabric fair.",
+    "ja": "公式サイトで日程を確かめ、生地展と同じ出張にまとめる。"
+   },
+   {
+    "zh": "先找代工、ODM 类展位，不用在品牌区花太多时间。",
+    "en": "Go to OEM and ODM booths first; spend less time in the brand area.",
+    "ja": "OEM・ODMのブースを先に回り、ブランドエリアは短めにする。"
+   },
+   {
+    "zh": "带一件样衣，问对方做一件要多少分钟、多少钱。",
+    "en": "Bring a sample garment and ask the sewing minutes and making price.",
+    "ja": "サンプルを1着持参し、縫製時間と工賃を尋ねる。"
+   },
+   {
+    "zh": "谈得来的当场约看厂日期。",
+    "en": "If it goes well, fix a factory visit on the spot.",
+    "ja": "話が合えば、その場で工場見学の日を決める。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "你们自己的车间在哪？多少台车位？",
+    "en": "Where is your own workshop? How many sewing machines?",
+    "ja": "自社工場はどちらですか。ミシンは何台ございますか。"
+   },
+   {
+    "zh": "一款一色最少做多少件？",
+    "en": "What is the minimum per style per colour?",
+    "ja": "1型1色、最低何枚から可能でしょうか。"
+   },
+   {
+    "zh": "现在主要在做哪国的单？",
+    "en": "Which markets are your current orders for?",
+    "ja": "現在はどの国向けの仕事が中心でしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "展位装修好不等于厂好，一定要看车间。",
+    "en": "A smart booth does not mean a good factory. Visit the workshop.",
+    "ja": "ブースの見栄えと工場の実力は別。必ず現場を見る。"
+   },
+   {
+    "zh": "样衣可能是外面打的，要问这件是谁做的、大货谁做。",
+    "en": "Display samples may be made elsewhere. Ask who made it and who will make bulk.",
+    "ja": "展示品は外注のことがある。誰が作り、量産は誰が縫うのかを聞く。"
+   }
+  ],
+  "url": "https://www.chiconline.com.cn/",
+  "sources": [
+   {
+    "title": "Yarn Expo Spring Returns To Shanghai In 2027 As Material Innovation Reshapes Sourcing",
+    "url": "https://www.textileworld.com/textile-world/fiber-world/2026/10/yarn-expo-spring-returns-to-shanghai-in-2027-as-material-innovation-reshapes-sourcing/",
+    "note": {
+     "zh": "纱线展主办方称 CHIC 同期举办；仅见摘要",
+     "en": "Yarn Expo organiser says CHIC runs alongside; summary only",
+     "ja": "糸展の主催者がCHICの同時開催に言及、要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "官网没看到 2027 日期。第三方展会网站都写 3 月 10–12 日、上海国家会展中心，去前请核对。官网网址也没打开核对。",
+    "en": "No official 2027 dates seen. Third-party listings say 10–12 March at NECC Shanghai. The official URL was not opened either.",
+    "ja": "2027年の日程は公式で未確認。第三者の展示会サイトは3月10〜12日・上海国家会展中心と記載。公式URLも未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "canton-fair",
+  "kind": "fair",
+  "finds": [
+   "fabric",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "广交会（第三期）",
+   "en": "Canton Fair (Phase 3)",
+   "ja": "広州交易会（第3期）"
+  },
+  "kana": "こうしゅうこうえきかい",
+  "one": {
+   "zh": "服装、纺织原料面料、家纺都在第三期。",
+   "en": "Garments, textile materials, fabrics and home textiles are in Phase 3.",
+   "ja": "衣料品、繊維原料・生地、ホームテキスタイルは第3期に集まる。"
+  },
+  "next": [
+   {
+    "start": "2027-05-01",
+    "end": "2027-05-05",
+    "where": {
+     "zh": "广州 广交会展馆（阅江中路 382 号）",
+     "en": "Canton Fair Complex, 382 Yuejiang Zhong Road, Guangzhou",
+     "ja": "広州・広州交易会展示館（閲江中路382号）"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "办证和收费规则对境外、境内采购商不同，去前看官网。",
+   "en": "Badge rules and fees differ for overseas and domestic buyers. Check the official site.",
+   "ja": "入場証の規定と費用は海外・国内バイヤーで異なる。事前に公式で確認。"
+  },
+  "steps": [
+   {
+    "zh": "只订第三期的日子，前两期不是服装面料。",
+    "en": "Book Phase 3 only; the first two phases are not for apparel and fabrics.",
+    "ja": "衣料・生地は第3期なので、その日程だけ押さえる。"
+   },
+   {
+    "zh": "提前在官网办采购商证，带公司证明。",
+    "en": "Apply for a buyer badge online in advance and bring company documents.",
+    "ja": "バイヤー証を公式サイトで事前申請し、会社の証明書類を用意する。"
+   },
+   {
+    "zh": "上午跑面料馆，下午跑服装馆，每家只问 5 分钟。",
+    "en": "Do fabrics in the morning and garments in the afternoon, five minutes per booth.",
+    "ja": "午前は生地、午後は衣料品。1社5分で質問する。"
+   },
+   {
+    "zh": "顺路去中大市场对一次现货价。",
+    "en": "Stop at Zhongda market to compare stock prices.",
+    "ja": "ついでに中大市場へ寄り、在庫品の価格と比べる。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这个价是 FOB 还是含税出厂价？",
+    "en": "Is that price FOB, or ex-factory with tax?",
+    "ja": "この価格はFOBですか、税込みの工場渡しですか。"
+   },
+   {
+    "zh": "数量少一半，单价加多少？",
+    "en": "If we halve the quantity, how much does the price rise?",
+    "ja": "数量が半分だと、単価はいくら上がりますか。"
+   },
+   {
+    "zh": "你们是工厂还是外贸公司？",
+    "en": "Are you a factory or a trading company?",
+    "ja": "御社は工場ですか、それとも商社ですか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "展位面向外国买家，常按大单报价，小单要重新问。",
+    "en": "Booths target foreign buyers and quote for volume. Ask again for small runs.",
+    "ja": "海外バイヤー向けの大口価格が多い。小ロットは改めて確認する。"
+   },
+   {
+    "zh": "展会期间酒店贵又难订，日期一定就先订。",
+    "en": "Hotels get costly and full. Book as soon as you fix dates.",
+    "ja": "会期中の宿は高く取りにくい。日程が決まったらすぐ予約する。"
+   }
+  ],
+  "url": "https://www.cantonfair.org.cn/",
+  "sources": [
+   {
+    "title": "展览日期",
+    "url": "https://www.cantonfair.org.cn/content-detail?id=727090749086445568",
+    "note": {
+     "zh": "官网页，仅见摘要；含第三期日期与展品类别",
+     "en": "Official page, search summary only; gives Phase 3 dates and categories",
+     "ja": "公式ページ（要約のみ確認）。第3期の日程と出展品目"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "办证和收费规则没核对。",
+    "en": "Badge rules and fees were not checked.",
+    "ja": "入場証の規定と費用は未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "keqiao-expo",
+  "kind": "fair",
+  "finds": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "柯桥纺博会",
+   "en": "Keqiao Textile Expo",
+   "ja": "柯橋紡織品博覧会"
+  },
+  "kana": "かきょうぼうしょくひんはくらんかい",
+  "one": {
+   "zh": "办在柯桥产地，看完展就能去市场和厂里。",
+   "en": "Held in the Keqiao cluster, so market and mill visits are close by.",
+   "ja": "産地・柯橋で開かれ、見学後すぐに市場や工場へ行ける。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "专业观众一般登记入场，费用以主办方通知为准。",
+   "en": "Trade visitors normally register; follow the organiser's notice on fees.",
+   "ja": "業界関係者は通常、登録して入場。費用は主催者の案内に従う。"
+  },
+  "steps": [
+   {
+    "zh": "先等主办方公布日期，再订票。",
+    "en": "Wait for the organiser to publish the dates before booking travel.",
+    "ja": "主催者の日程発表を待ってから交通を手配する。"
+   },
+   {
+    "zh": "展会一天、轻纺城一天、看厂一天，三天排满。",
+    "en": "Plan three days: the expo, the fabric market, then mills.",
+    "ja": "展示会・生地市場・工場見学で3日間の予定を組む。"
+   },
+   {
+    "zh": "在展位问“织厂在附近吗，下午能看吗”，能带你去的优先。",
+    "en": "Ask whether the mill is nearby and open today. Favour those who take you.",
+    "ja": "「工場は近くですか、午後見られますか」と聞き、案内してくれる先を優先する。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "织造、染色、后整理分别在哪家做？",
+    "en": "Who does the weaving, dyeing and finishing?",
+    "ja": "織り・染め・仕上げはそれぞれどちらでされていますか。"
+   },
+   {
+    "zh": "一个颜色最少染多少米？一缸多少米？",
+    "en": "What is the minimum per colour, and how many metres per dye lot?",
+    "ja": "1色の最低染色量と、1釜あたりの長さを教えてください。"
+   },
+   {
+    "zh": "今天下午能去看看机台吗？",
+    "en": "Could we see your machines this afternoon?",
+    "ja": "今日の午後、機械を見せていただけますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "网上很多展会日期是第三方猜的，别照着订机票。",
+    "en": "Many online dates are third-party guesses. Do not book flights from them.",
+    "ja": "ネット上の日程は第三者の推測も多い。それを頼りに航空券を取らない。"
+   },
+   {
+    "zh": "同一块布几家都在卖，价差可能来自克重和染整不同。",
+    "en": "Several booths sell the same-looking cloth; weight and finishing explain price gaps.",
+    "ja": "同じに見える生地を複数社が扱う。価格差は目付や仕上げの違いかもしれない。"
+   }
+  ],
+  "url": null,
+  "sources": [
+   {
+    "title": "中国绍兴柯桥国际纺织品面辅料博览会-春季柯桥纺博会",
+    "url": "https://www.jufair.com/periodical/3612.html",
+    "note": {
+     "zh": "第三方展会网站，仅见摘要",
+     "en": "Third-party fair listing; summary only",
+     "ja": "第三者の展示会サイト、要約のみ確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "2027 年日期没公布或没查到；官网网址没核实，所以留空。第三方网站写 2026 年春季届是 5 月 7–9 日。",
+    "en": "No 2027 dates found, and the official URL was not verified, so it is blank. A third-party site lists spring 2026 as 7–9 May.",
+    "ja": "2027年の日程は見つからず、公式URLも未確認のため空欄。第三者サイトでは2026年春展は5月7〜9日。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "ali1688",
+  "kind": "b2b",
+  "finds": [
+   "fabric",
+   "trim",
+   "yarn",
+   "factory"
+  ],
+  "name": {
+   "zh": "1688 国内批发网",
+   "en": "1688 (China domestic wholesale)",
+   "ja": "1688（中国国内卸サイト）"
+  },
+  "kana": "いちろくはちはち",
+  "one": {
+   "zh": "国内找现货面料、辅料和小加工厂最快的网。",
+   "en": "The fastest domestic site for stock fabrics, trims and small workshops.",
+   "ja": "中国国内で在庫生地・副資材・小規模工場を最も早く探せるサイト。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "买家注册和搜索一般免费；样布和运费自己付。",
+   "en": "Buyer sign-up and search are normally free. You pay for swatches and freight.",
+   "ja": "買い手の登録と検索は通常無料。見本代と送料は自己負担。"
+  },
+  "steps": [
+   {
+    "zh": "用“成分+克重+织法+用途”搜，比如“全棉 180 克 汗布 T 恤”。",
+    "en": "Search by content, weight, structure and use, such as “cotton 180g jersey T-shirt”.",
+    "ja": "「混率＋目付＋組織＋用途」で検索する。例：綿100・180g・天竺・Tシャツ。"
+   },
+   {
+    "zh": "用图片搜同款，看是不是十几家用同一张图。",
+    "en": "Search by image to see whether many shops share one photo.",
+    "ja": "画像検索で、同じ写真を何社も使っていないか調べる。"
+   },
+   {
+    "zh": "看店铺里的营业执照和地址，记下全称去公示系统查。",
+    "en": "Note the full company name on the licence, then check it in the official registry.",
+    "ja": "店舗の営業許可証から正式社名を控え、公的な企業情報サイトで調べる。"
+   },
+   {
+    "zh": "先买 1–3 米样布，收到再称重、量幅宽、过水。",
+    "en": "Buy 1–3 metres first, then weigh, measure and wash it.",
+    "ja": "まず1〜3m買い、目付と生地幅を測り、水通しする。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "图片和实物是同一批吗？能发现在的布的视频吗？",
+    "en": "Is the photo the actual lot? Can you send a video of it now?",
+    "ja": "写真は現物ですか。今ある生地の動画を送っていただけますか。"
+   },
+   {
+    "zh": "标价含税吗？要开专票是多少？",
+    "en": "Does the price include tax? What is it with a VAT invoice?",
+    "ja": "表示価格は税込みですか。専用発票付きだといくらですか。"
+   },
+   {
+    "zh": "库存有多少米？同一缸吗？",
+    "en": "How many metres are in stock? Are they from one dye lot?",
+    "ja": "在庫は何メートルですか。同じ釜の染めですか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "“源头工厂”字样自己写的不算，要看执照和车间。",
+    "en": "A self-written “source factory” label proves nothing. Check the licence and workshop.",
+    "ja": "「製造元」という自己表示は証拠にならない。許可証と現場で確かめる。"
+   },
+   {
+    "zh": "最低价常是最次的那个规格，点进去看清楚。",
+    "en": "The headline price is often for the lowest specification. Open the options.",
+    "ja": "最安値は一番下の仕様の価格であることが多い。内訳を必ず見る。"
+   },
+   {
+    "zh": "别绕开平台私下转账，出事没人管。",
+    "en": "Do not pay outside the platform; you lose its protection.",
+    "ja": "サイト外で直接送金しない。問題が起きても補償を受けられない。"
+   }
+  ],
+  "url": "https://www.1688.com/",
+  "sources": [
+   {
+    "title": "1688 首页",
+    "url": "https://www.1688.com/",
+    "note": {
+     "zh": "凭常识填写，本次没打开",
+     "en": "Entered from general knowledge; page content not checked",
+     "ja": "一般知識による記載、内容は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "网址、收费和平台规则这次没联网核对，写的是通常做法。",
+    "en": "The URL, fees and platform rules were not checked online; this describes common practice.",
+    "ja": "URL・費用・規約は今回未確認。一般的な使い方を記載。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "alibaba-com",
+  "kind": "b2b",
+  "finds": [
+   "factory",
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "阿里巴巴国际站",
+   "en": "Alibaba.com",
+   "ja": "アリババドットコム"
+  },
+  "kana": "ありばばどっとこむ",
+  "one": {
+   "zh": "面向海外买家的平台，适合找海外供应商和看同行。",
+   "en": "A platform for overseas buyers; useful for foreign suppliers and watching competitors.",
+   "ja": "海外バイヤー向けのサイト。海外の仕入先探しと同業調査に向く。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "买家使用一般免费；卖家开店要付年费，以官网报价为准。",
+   "en": "Normally free for buyers. Sellers pay an annual fee; check the official quote.",
+   "ja": "買い手は通常無料。出店側は年会費が必要で、金額は公式で確認。"
+  },
+  "steps": [
+   {
+    "zh": "用英文品名搜，再按国家筛，比如越南、印度、巴基斯坦。",
+    "en": "Search in English, then filter by country, such as Vietnam, India or Pakistan.",
+    "ja": "英語の品名で検索し、ベトナム・インド・パキスタンなど国で絞る。"
+   },
+   {
+    "zh": "发一条写清成分、克重、数量、交期的询价，同时问 5 家。",
+    "en": "Send one clear request with content, weight, quantity and date to five suppliers.",
+    "ja": "混率・目付・数量・納期を明記した引き合いを5社に同時に送る。"
+   },
+   {
+    "zh": "看对方回答得具体不具体，答非所问的直接划掉。",
+    "en": "Judge how specific the answers are, and drop vague suppliers.",
+    "ja": "回答の具体性を見て、的外れな返事の先は外す。"
+   },
+   {
+    "zh": "打样付款走平台订单，留记录。",
+    "en": "Pay for samples through a platform order to keep records.",
+    "ja": "サンプル代はサイト上の注文で支払い、記録を残す。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "你们工厂在哪个城市？能视频看车间吗？",
+    "en": "Which city is your factory in? Can we see it by video call?",
+    "ja": "工場はどの都市ですか。ビデオ通話で見せていただけますか。"
+   },
+   {
+    "zh": "报价是 FOB 哪个港口？",
+    "en": "Which port is your FOB price based on?",
+    "ja": "FOB価格はどちらの港渡しでしょうか。"
+   },
+   {
+    "zh": "能提供同类产品的检测报告吗？",
+    "en": "Can you share a test report for a similar product?",
+    "ja": "類似品の試験報告書をいただけますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "平台认证标志说明做过一定核验，不等于质量好。",
+    "en": "A platform badge means some checks were done, not that quality is good.",
+    "ja": "サイトの認証マークは一定の審査を示すだけで、品質保証ではない。"
+   },
+   {
+    "zh": "收款户名和公司名不一样就停，先核实。",
+    "en": "If the payee name differs from the company name, stop and verify.",
+    "ja": "振込先名義が社名と違えば、いったん止めて確認する。"
+   }
+  ],
+  "url": "https://www.alibaba.com/",
+  "sources": [
+   {
+    "title": "Alibaba.com",
+    "url": "https://www.alibaba.com/",
+    "note": {
+     "zh": "凭常识填写，本次没打开",
+     "en": "Entered from general knowledge; page content not checked",
+     "ja": "一般知識による記載、内容は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "网址、会员费和认证规则这次没核对。",
+    "en": "The URL, membership fees and badge rules were not checked.",
+    "ja": "URL・会費・認証の規定は今回未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "keqiao-market",
+  "kind": "market",
+  "finds": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "中国轻纺城 / 网上轻纺城",
+   "en": "China Textile City, Keqiao, and its online market",
+   "ja": "中国軽紡城（柯橋）とオンライン市場"
+  },
+  "kana": "ちゅうごくけいぼうじょう",
+  "one": {
+   "zh": "柯桥的大面料市场，线上先筛，线下摸布。",
+   "en": "Keqiao's large fabric market: shortlist online, then feel cloth in person.",
+   "ja": "柯橋の大型生地市場。ネットで絞り、現地で触って選ぶ。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "进市场一般不收费；剪样、调样可能要付钱。",
+   "en": "Entry is normally free. Swatches and sample yardage may cost money.",
+   "ja": "入場は通常無料。見本のカットや着分には費用がかかることがある。"
+  },
+  "steps": [
+   {
+    "zh": "先查清哪个市场卖哪类布，一天只跑一两个市场。",
+    "en": "Find out which building sells which fabrics, and cover one or two a day.",
+    "ja": "どの棟が何の生地かを先に調べ、1日1〜2か所に絞る。"
+   },
+   {
+    "zh": "拿原样去问，三家给出一样的克重和价才算摸到底。",
+    "en": "Show your swatch; trust the price when three shops agree on weight and cost.",
+    "ja": "現物見本を見せて聞き、3店の目付と価格がそろえば相場とみる。"
+   },
+   {
+    "zh": "剪 A4 样，马上在上面写店号、价格、幅宽、克重。",
+    "en": "Take A4 swatches and write the stall, price, width and weight on each at once.",
+    "ja": "A4見本をもらい、店番号・価格・幅・目付をすぐ書き込む。"
+   },
+   {
+    "zh": "满意的先买几米打样衣，再谈订染。",
+    "en": "Buy a few metres for a sample garment before discussing custom dyeing.",
+    "ja": "気に入ったら数m買って試作し、その後に別注染めを相談する。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这个是现货吗？仓库里有几匹？",
+    "en": "Is this in stock? How many rolls are in the warehouse?",
+    "ja": "在庫品ですか。倉庫に何反ございますか。"
+   },
+   {
+    "zh": "有效幅宽多少？克重是成品的吗？",
+    "en": "What is the usable width? Is the weight for finished fabric?",
+    "ja": "有効幅はどのくらいですか。目付は仕上がりの数値でしょうか。"
+   },
+   {
+    "zh": "订染一个色最少几米，几天？",
+    "en": "For custom dyeing, what is the minimum per colour and the lead time?",
+    "ja": "別注染めは1色何メートルから、何日かかりますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "门市很多是中间商，要大量就问能不能直接见染厂。",
+    "en": "Many stalls are middlemen. For volume, ask to meet the dye house.",
+    "ja": "店舗の多くは仲介。大口なら染工場に直接会えるか聞く。"
+   },
+   {
+    "zh": "现货的尾货颜色不能补，做对日订单要先买够。",
+    "en": "End-of-line colours cannot be repeated. Buy enough before confirming a Japan order.",
+    "ja": "残反の色は追加できない。日本向けは必要量を先に確保する。"
+   }
+  ],
+  "url": "https://www.globaltextiles.com/",
+  "sources": [
+   {
+    "title": "网上轻纺城首页",
+    "url": "https://www.globaltextiles.com/",
+    "note": {
+     "zh": "凭常识填写，本次没打开",
+     "en": "Entered from general knowledge; page content not checked",
+     "ja": "一般知識による記載、内容は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "网上轻纺城的网址和收费这次没核对。",
+    "en": "The online market's URL and fees were not checked.",
+    "ja": "オンライン市場のURLと費用は今回未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "zhongda-market",
+  "kind": "market",
+  "finds": [
+   "fabric",
+   "trim"
+  ],
+  "name": {
+   "zh": "广州中大面料市场",
+   "en": "Zhongda Fabric Market, Guangzhou",
+   "ja": "広州・中大生地市場"
+  },
+  "kana": "ちゅうだいきじしじょう",
+  "one": {
+   "zh": "女装时装料和辅料多，适合小批量、赶时间。",
+   "en": "Strong in fashion fabrics and trims; good for small, urgent runs.",
+   "ja": "婦人服の流行素材と副資材が豊富。小ロット・短納期に向く。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "进市场一般不收费；剪样有的免费有的收钱。",
+   "en": "Entry is normally free. Some swatches are free, some are not.",
+   "ja": "入場は通常無料。見本のカットは無料と有料がある。"
+  },
+  "steps": [
+   {
+    "zh": "上午先去辅料区配钮扣拉链，下午看面料。",
+    "en": "Match buttons and zips in the morning, then look at fabrics after lunch.",
+    "ja": "午前にボタンとファスナーを合わせ、午後に生地を見る。"
+   },
+   {
+    "zh": "手机里存好款式图，让店主按图推荐两三种布。",
+    "en": "Show the style photo and ask the shop to suggest two or three fabrics.",
+    "ja": "デザイン画像を見せ、合う生地を2〜3点出してもらう。"
+   },
+   {
+    "zh": "看中的当场问库存，要对方写在名片背面。",
+    "en": "Ask for stock on the spot and have it written on the back of the card.",
+    "ja": "気に入ったらその場で在庫量を聞き、名刺の裏に書いてもらう。"
+   },
+   {
+    "zh": "买回 2–3 米过水、量缩水，再下大货。",
+    "en": "Buy 2–3 metres, wash and measure shrinkage before ordering bulk.",
+    "ja": "2〜3m買って水洗いし、縮率を測ってから量産分を発注する。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "今天能发货吗？同色还有几匹？",
+    "en": "Can you ship today? How many rolls of this colour are left?",
+    "ja": "本日出荷できますか。同じ色はあと何反ありますか。"
+   },
+   {
+    "zh": "成分标多少？能不能送检？",
+    "en": "What is the stated fibre content? May we test it?",
+    "ja": "表示の混率は何ですか。検査に出してもよろしいですか。"
+   },
+   {
+    "zh": "有瑕疵怎么换？几天内？",
+    "en": "How do you handle defects, and within how many days?",
+    "ja": "不良があった場合、何日以内なら交換できますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "口头成分常不准，对日要做成分标，一定送检。",
+    "en": "Verbal fibre content is often wrong. Test it before making Japanese care labels.",
+    "ja": "口頭の混率は不正確なことが多い。日本向けの品質表示前に必ず検査する。"
+   },
+   {
+    "zh": "一开裁就很难退，进厂先验布。",
+    "en": "Returns are hard once cut. Inspect the cloth on arrival.",
+    "ja": "裁断後の返品は難しい。入荷時に必ず検反する。"
+   }
+  ],
+  "url": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "这条是行业常识，这次没联网核对；没有核实到官网，网址留空。",
+    "en": "This is trade knowledge, not checked online. No official site was confirmed, so the URL is blank.",
+    "ja": "業界の一般知識で、今回は未確認。公式サイトも確認できず、URLは空欄。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "ccct",
+  "kind": "body",
+  "finds": [
+   "fabric",
+   "yarn",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "中国纺织品进出口商会",
+   "en": "China Chamber of Commerce for Import & Export of Textile and Apparel (CCCT)",
+   "ja": "中国紡織品輸出入商会"
+  },
+  "kana": "ちゅうごくぼうしょくひんゆしゅつにゅうしょうかい",
+  "one": {
+   "zh": "纺织服装进出口的行业商会，可打听会员和展会。",
+   "en": "The textile trade chamber; ask it about members and trade events.",
+   "ja": "繊維・衣料品の貿易業界団体。会員企業や展示会を問い合わせられる。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "看公开信息一般免费；入会会费要问商会。",
+   "en": "Public information is normally free. Ask the chamber about membership fees.",
+   "ja": "公開情報は通常無料。入会費は商会に問い合わせる。"
+  },
+  "steps": [
+   {
+    "zh": "看官网的会员服务和展会通知，找你的品类分会。",
+    "en": "Check the site for member services and events, then find your product section.",
+    "ja": "公式サイトで会員サービスと展示会案内を見て、自社品目の部会を探す。"
+   },
+   {
+    "zh": "打官网上的电话，说明要找哪类厂，问能否推荐会员。",
+    "en": "Call the number on the site, say what you need, and ask for member referrals.",
+    "ja": "公式の電話番号に連絡し、探す工場の種類を伝えて会員の紹介を頼む。"
+   },
+   {
+    "zh": "拿到名字后，照“核资质”那 12 步再查一遍。",
+    "en": "Run every name through the 12 supplier checks.",
+    "ja": "紹介された企業も「資格確認」の12項目で必ず調べる。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "有没有做对日单的会员工厂名单？",
+    "en": "Do you have a list of member factories serving Japan?",
+    "ja": "日本向けを手がける会員工場の一覧はございますか。"
+   },
+   {
+    "zh": "今年组织去日本的展会吗？怎么报名？",
+    "en": "Are you organising any trade fairs in Japan this year? How do we join?",
+    "ja": "今年、日本の展示会への出展団はありますか。申込方法も教えてください。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "是会员不等于质量过关，只说明入了会。",
+    "en": "Membership shows they joined, not that quality is approved.",
+    "ja": "会員であることは品質の保証ではない。"
+   },
+   {
+    "zh": "有人冒充商会收费，只认官网公布的联系方式。",
+    "en": "Beware of people posing as the chamber. Use only contacts on its official site.",
+    "ja": "商会を装う請求に注意。公式サイトの連絡先だけを使う。"
+   }
+  ],
+  "url": "https://www.ccct.org.cn/",
+  "sources": [
+   {
+    "title": "中国纺织品进出口商会官网",
+    "url": "https://www.ccct.org.cn/",
+    "note": {
+     "zh": "搜索没有返回该官网，网址凭常识填写",
+     "en": "Not returned by search; URL from general knowledge",
+     "ja": "検索では出ず、URLは一般知識による"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "官网和会员名录能否公开查询，这次没查到，要打电话确认。",
+    "en": "We could not confirm the site or a public member directory. Phone to check.",
+    "ja": "公式サイトと会員名簿の公開の有無は確認できず、電話で要確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "cert-db",
+  "kind": "body",
+  "finds": [
+   "yarn",
+   "fabric",
+   "trim",
+   "factory",
+   "dye"
+  ],
+  "name": {
+   "zh": "证书公开库（GOTS / OEKO-TEX / Textile Exchange）",
+   "en": "Certificate databases (GOTS, OEKO-TEX, Textile Exchange)",
+   "ja": "認証の公開データベース（GOTS・OEKO-TEX・Textile Exchange）"
+  },
+  "kana": "にんしょうのこうかいでーたべーす",
+  "one": {
+   "zh": "先查谁有证，再去谈，比听对方说可靠。",
+   "en": "Find who holds a certificate before you talk; safer than taking their word.",
+   "ja": "認証の有無を先に調べてから商談できる。口頭の説明より確実。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "公开查询一般免费。",
+   "en": "Public look-ups are normally free.",
+   "ja": "公開検索は通常無料。"
+  },
+  "steps": [
+   {
+    "zh": "有机棉：打开 GOTS 官网的供应商库，按国家和产品筛。",
+    "en": "Organic cotton: open the GOTS supplier database and filter by country and product.",
+    "ja": "オーガニックコットンはGOTSの認証企業データベースを国と品目で絞る。"
+   },
+   {
+    "zh": "有害物质：把证书编号输进 OEKO-TEX Label Check，看有效期和范围。",
+    "en": "Harmful substances: enter the number in OEKO-TEX Label Check for validity and scope.",
+    "ja": "有害物質はOEKO-TEXのLabel Checkに証明書番号を入れ、有効期限と範囲を見る。"
+   },
+   {
+    "zh": "再生料（GRS/RCS）：扫范围证书上的二维码，应能打开原件。",
+    "en": "Recycled (GRS/RCS): scan the scope certificate QR code; it should open the original.",
+    "ja": "再生素材（GRS/RCS）は範囲証明書のQRコードを読み取り、原本が開くか確かめる。"
+   },
+   {
+    "zh": "查到后还要让对方发证书原件，对公司名、地址、产品范围。",
+    "en": "Still request the certificate and match company, address and product scope.",
+    "ja": "見つかっても証明書を取り寄せ、社名・住所・対象品目を照合する。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "这批货能出交易证书（TC）吗？谁出钱？",
+    "en": "Can you provide a transaction certificate for this lot? Who pays?",
+    "ja": "このロットの取引証明書（TC）は出せますか。費用はどちらの負担でしょうか。"
+   },
+   {
+    "zh": "证书范围包括我要的这个产品和工序吗？",
+    "en": "Does the scope cover this product and process?",
+    "ja": "認証の範囲に、この製品と工程は含まれますか。"
+   },
+   {
+    "zh": "证书哪天到期？续了吗？",
+    "en": "When does it expire? Is renewal under way?",
+    "ja": "有効期限はいつですか。更新手続きは済んでいますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "GOTS 自己也提醒：公开库不是最终证明，要看范围证书。",
+    "en": "GOTS itself warns that the database is not final proof; check the scope certificate.",
+    "ja": "GOTSのデータベースも最終的な証明ではなく、範囲証明書の確認が必要。"
+   },
+   {
+    "zh": "公司有证，不代表你买的这一批就是有证的货。",
+    "en": "A certified company does not make your particular lot certified.",
+    "ja": "企業が認証を持っていても、買うロットが認証品とは限らない。"
+   }
+  ],
+  "url": "https://global-standard.org/find-suppliers-shops-and-inputs",
+  "sources": [
+   {
+    "title": "find suppliers shops and inputs",
+    "url": "https://global-standard.org/find-suppliers-shops-and-inputs",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "OEKO-TEX® STANDARD 100",
+    "url": "https://www.oeko-tex.com/en/our-standards/oeko-tex-standard-100/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   },
+   {
+    "title": "Certificates - Textile Exchange",
+    "url": "https://textileexchange.org/certificates/",
+    "note": {
+     "zh": "仅见摘要",
+     "en": "Search summary only",
+     "ja": "検索の要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "各查询页没有逐个实际操作。",
+    "en": "We did not run a live look-up on each page.",
+    "ja": "各検索ページの実際の操作までは試していない。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "viatt",
+  "kind": "fair",
+  "finds": [
+   "fabric",
+   "yarn",
+   "trim",
+   "factory"
+  ],
+  "name": {
+   "zh": "VIATT 越南纺织服装展",
+   "en": "VIATT – Vietnam apparel and textiles trade fair",
+   "ja": "VIATT（ベトナム繊維・アパレル展）"
+  },
+  "kana": "びあっと",
+  "one": {
+   "zh": "在胡志明办的全产业链展，适合初探越南。",
+   "en": "A full-chain textile fair in Ho Chi Minh City; a good first look at Vietnam.",
+   "ja": "ホーチミンで開かれる繊維全般の展示会。ベトナム調査の第一歩に向く。"
+  },
+  "next": [
+   {
+    "start": "2027-02-24",
+    "end": "2027-02-26",
+    "where": {
+     "zh": "越南胡志明市 西贡会展中心（SECC）",
+     "en": "Saigon Exhibition and Convention Center (SECC), Ho Chi Minh City",
+     "ja": "ホーチミン市・サイゴン展示会議センター（SECC）"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "专业观众一般提前登记；机票、签证、翻译是主要开支。",
+   "en": "Trade visitors normally pre-register. Flights, visa and an interpreter are the main costs.",
+   "ja": "業界関係者は通常、事前登録。主な出費は航空券・ビザ・通訳。"
+  },
+  "steps": [
+   {
+    "zh": "看完展留两天，去胡志明周边看 2–3 家厂。",
+    "en": "Stay two extra days and visit two or three factories nearby.",
+    "ja": "展示会後に2日残り、周辺の工場を2〜3社見学する。"
+   },
+   {
+    "zh": "请一个懂服装的翻译，提前把问题表翻成越南文。",
+    "en": "Hire an interpreter who knows garments, and translate your question sheet first.",
+    "ja": "縫製に詳しい通訳を頼み、質問表を先にベトナム語へ訳しておく。"
+   },
+   {
+    "zh": "问清面料从哪来，这关系到日本客户能不能享受优惠关税（见 17）。",
+    "en": "Ask where the fabric comes from; it affects Japan duty preference (see 17).",
+    "ja": "生地の調達国を確認する。日本側の特恵関税に関わるため（17を参照）。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "有做日本客户的线吗？占多少？",
+    "en": "Do you have lines for Japanese buyers? What share?",
+    "ja": "日本向けのラインはありますか。比率はどのくらいでしょうか。"
+   },
+   {
+    "zh": "面料是本地买还是从中国进？",
+    "en": "Do you buy fabric locally or import it from China?",
+    "ja": "生地は現地調達ですか、中国からの輸入ですか。"
+   },
+   {
+    "zh": "一款最少多少件？旺季是几月？",
+    "en": "What is the minimum per style? Which months are busiest?",
+    "ja": "1型の最低数量は何枚ですか。繁忙期は何月でしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "越南很多厂习惯大单，小单报价会高或不接。",
+    "en": "Many Vietnamese factories prefer volume and may refuse or surcharge small runs.",
+    "ja": "ベトナムは大口中心の工場が多く、小ロットは割高か断られることがある。"
+   },
+   {
+    "zh": "只在展会谈好不算，换产地前要先走一单小货。",
+    "en": "A good talk is not enough. Run a small trial order before moving production.",
+    "ja": "商談だけで決めず、産地を移す前に小口で試験発注する。"
+   }
+  ],
+  "url": "https://viatt.hk.messefrankfurt.com/",
+  "sources": [
+   {
+    "title": "viatt27 pr1",
+    "url": "https://viatt.hk.messefrankfurt.com/hochiminhcity/en/press/press-releases/2027/viatt27-pr1.html",
+    "note": {
+     "zh": "12-29 打开原文核对过日期",
+     "en": "Opened and dates checked on 29 Dec",
+     "ja": "12月29日に原文で日程を確認"
+    }
+   },
+   {
+    "title": "VIATT27 Factsheet (EN)",
+    "url": "https://viatt.hk.messefrankfurt.com/content/dam/messefrankfurt-redaktion/vietnam-intl-apparel-textiles-textiletechnologies/viatt27/VIATT27_Factsheet_(EN).pdf",
+    "note": {
+     "zh": "官方资料页，仅见摘要",
+     "en": "Official factsheet; summary only",
+     "ja": "公式資料、要約のみ確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "另一个越南展 SaigonTex，第三方写 2027 年 4 月 7–10 日，官网没核对，不算数。",
+    "en": "For SaigonTex, a third party lists 7–10 April 2027; we did not confirm it officially.",
+    "ja": "別の展示会SaigonTexは第三者サイトで2027年4月7〜10日とあるが、公式では未確認。"
+   }
+  ],
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bgmea",
+  "kind": "body",
+  "finds": [
+   "factory"
+  ],
+  "name": {
+   "zh": "孟加拉 BGMEA 会员工厂名录",
+   "en": "BGMEA member factories (Bangladesh)",
+   "ja": "バングラデシュ BGMEA会員工場"
+  },
+  "kana": "びーじーえむいーえー",
+  "one": {
+   "zh": "孟加拉成衣厂商和出口商协会，找大货工厂的入口。",
+   "en": "Bangladesh's garment makers' and exporters' association; a way to find volume factories.",
+   "ja": "バングラデシュの縫製・輸出業者団体。量産工場を探す入口。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "看网站一般免费。",
+   "en": "The website is normally free to view.",
+   "ja": "サイトの閲覧は通常無料。"
+  },
+  "steps": [
+   {
+    "zh": "在协会官网找会员查询；找不到就发邮件问会员名单。",
+    "en": "Look for the member search on the site, or email to request the list.",
+    "ja": "公式サイトで会員検索を探し、なければメールで名簿を問い合わせる。"
+   },
+   {
+    "zh": "按品类挑出做 T 恤、裤子、衬衫的厂，再看有没有 WRAP 等验厂。",
+    "en": "Shortlist by product, such as T-shirts, trousers or shirts, then check WRAP status.",
+    "ja": "Tシャツ・パンツ・シャツなど品目で絞り、WRAPなどの監査状況を見る。"
+   },
+   {
+    "zh": "先发一款报价试对方回信速度和英文单据。",
+    "en": "Send one style for quotation to test reply speed and paperwork.",
+    "ja": "まず1型の見積もりを頼み、返信の速さと英文書類の質を見る。"
+   }
+  ],
+  "ask": [
+   {
+    "zh": "每月产能多少件？现在排到几月？",
+    "en": "What is your monthly capacity, and until when are you booked?",
+    "ja": "月産は何枚ですか。今は何月まで埋まっていますか。"
+   },
+   {
+    "zh": "面料你们自己进口，还是我们提供？",
+    "en": "Will you import the fabric, or do we supply it?",
+    "ja": "生地は御社の輸入ですか、当方の支給ですか。"
+   },
+   {
+    "zh": "最近一次社会责任验厂是什么时候？能看报告吗？",
+    "en": "When was your last social audit? May we see the report?",
+    "ja": "直近のCSR監査はいつですか。報告書を拝見できますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "起订量通常大、路上时间长，小单快反不合适。",
+    "en": "Minimums are usually large and transit long; unsuitable for small, quick orders.",
+    "ja": "最低数量が多く輸送も長いため、小口・短納期には向かない。"
+   },
+   {
+    "zh": "实际干活的可能是分包厂，要写明在哪个厂房做。",
+    "en": "Work may go to a subcontractor. State the exact production site.",
+    "ja": "実際は下請けが縫うことがある。生産場所を書面で特定する。"
+   }
+  ],
+  "url": "https://www.bgmea.com.bd/",
+  "sources": [
+   {
+    "title": "bgmea.com.bd",
+    "url": "https://bgmea.com.bd/index.php",
+    "note": {
+     "zh": "协会首页，仅见摘要，没看到会员查询入口",
+     "en": "Association home page, summary only; no member search seen",
+     "ja": "協会トップページ（要約のみ）。会員検索の入口は未確認"
+    }
+   },
+   {
+    "title": "Facilities and monitors",
+    "url": "https://wrapcompliance.org/facilities/",
+    "note": {
+     "zh": "WRAP 认证工厂查询",
+     "en": "WRAP certified facility search",
+     "ja": "WRAP認証工場の検索"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "会员名录现在能不能公开查、入口在哪，没核实到。",
+    "en": "We could not confirm whether the member directory is public or where it is.",
+    "ja": "会員名簿が公開されているか、入口がどこかは確認できなかった。"
+   }
+  ],
+  "checked": "2026-12-29"
+ }
+]

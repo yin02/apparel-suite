@@ -1,0 +1,232 @@
+{
+ "fabric": [
+  {
+   "id": "price-tax",
+   "q": {
+    "zh": "单价多少？含不含税？",
+    "en": "What is the unit price? Is tax included?",
+    "ja": "単価はおいくらですか。税込みでしょうか。"
+   }
+  },
+  {
+   "id": "price-unit",
+   "q": {
+    "zh": "按米、按码还是按公斤算？",
+    "en": "Is it priced per metre, yard or kilo?",
+    "ja": "価格はメートル・ヤード・キロのどれ単位ですか。"
+   }
+  },
+  {
+   "id": "content",
+   "q": {
+    "zh": "成分和比例是多少？",
+    "en": "What is the fibre content by percentage?",
+    "ja": "混率を教えてください。"
+   }
+  },
+  {
+   "id": "width",
+   "q": {
+    "zh": "有效幅宽多少厘米？",
+    "en": "What is the usable width in cm?",
+    "ja": "有効幅は何センチですか。"
+   }
+  },
+  {
+   "id": "weight",
+   "q": {
+    "zh": "成品克重多少？误差多少？",
+    "en": "What is the finished weight and its tolerance?",
+    "ja": "仕上がりの目付と許容差はどのくらいですか。"
+   }
+  },
+  {
+   "id": "stock",
+   "q": {
+    "zh": "现货还是订织？现货有几米？",
+    "en": "In stock or made to order? How many metres are available?",
+    "ja": "在庫品ですか、別注ですか。在庫は何メートルですか。"
+   }
+  },
+  {
+   "id": "moq",
+   "q": {
+    "zh": "一个颜色最少订多少米？不够加多少钱？",
+    "en": "What is the minimum per colour, and the surcharge below it?",
+    "ja": "1色の最低数量は何メートルですか。下回る場合の割増はいくらですか。"
+   }
+  },
+  {
+   "id": "lot",
+   "q": {
+    "zh": "一缸多少米？缸差能控制到几级？",
+    "en": "How many metres per dye lot? What shade grade can you hold?",
+    "ja": "1釜は何メートルですか。ロット差は何級以内に抑えられますか。"
+   }
+  },
+  {
+   "id": "lead",
+   "q": {
+    "zh": "确认颜色后几天交货？",
+    "en": "How many days to deliver after colour approval?",
+    "ja": "色の承認後、何日で納品できますか。"
+   }
+  },
+  {
+   "id": "swatch",
+   "q": {
+    "zh": "样布怎么收费？几天寄到？",
+    "en": "What do swatches cost, and how soon do they arrive?",
+    "ja": "見本の費用と到着までの日数を教えてください。"
+   }
+  }
+ ],
+ "trim": [
+  {
+   "id": "price-tax",
+   "q": {
+    "zh": "单价多少？含不含税和运费？",
+    "en": "What is the unit price? Are tax and freight included?",
+    "ja": "単価はおいくらですか。税と送料は込みでしょうか。"
+   }
+  },
+  {
+   "id": "spec",
+   "q": {
+    "zh": "尺寸、材质、颜色号是多少？",
+    "en": "What are the size, material and colour number?",
+    "ja": "サイズ・素材・色番号を教えてください。"
+   }
+  },
+  {
+   "id": "moq",
+   "q": {
+    "zh": "一个颜色一个尺寸最少订多少？",
+    "en": "What is the minimum per colour and size?",
+    "ja": "1色1サイズの最低数量はいくつですか。"
+   }
+  },
+  {
+   "id": "stock",
+   "q": {
+    "zh": "有现货吗？配色要几天？",
+    "en": "Is it in stock? How long does colour matching take?",
+    "ja": "在庫はありますか。別注色は何日かかりますか。"
+   }
+  },
+  {
+   "id": "mould",
+   "q": {
+    "zh": "要开模吗？模具费多少？能退吗？",
+    "en": "Is a mould needed? What does it cost, and is it refundable?",
+    "ja": "型は必要ですか。型代はいくらで、返金はありますか。"
+   }
+  },
+  {
+   "id": "needle",
+   "q": {
+    "zh": "能过检针机吗？",
+    "en": "Will it pass a needle detector?",
+    "ja": "検針機に対応していますか。"
+   }
+  },
+  {
+   "id": "test",
+   "q": {
+    "zh": "有没有镍、偶氮、色牢度的检测报告？",
+    "en": "Do you have test reports for nickel, azo dyes and fastness?",
+    "ja": "ニッケル・アゾ染料・堅牢度の試験報告書はありますか。"
+   }
+  },
+  {
+   "id": "spare",
+   "q": {
+    "zh": "多给几个点的备品？不良怎么补？",
+    "en": "What percentage of spares do you add? How are defects replaced?",
+    "ja": "予備は何％付きますか。不良分はどう補充されますか。"
+   }
+  }
+ ],
+ "factory": [
+  {
+   "id": "price-scope",
+   "q": {
+    "zh": "加工费包含哪些？裁剪、整烫、包装在内吗？",
+    "en": "What does the making price cover? Cutting, pressing and packing?",
+    "ja": "工賃に裁断・プレス・包装は含まれますか。"
+   }
+  },
+  {
+   "id": "price-tax",
+   "q": {
+    "zh": "报价含不含税？是出厂价还是 FOB？",
+    "en": "Is tax included? Is it ex-factory or FOB?",
+    "ja": "税込みですか。工場渡しですか、FOBですか。"
+   }
+  },
+  {
+   "id": "moq",
+   "q": {
+    "zh": "一款一色最少多少件？",
+    "en": "What is the minimum per style per colour?",
+    "ja": "1型1色の最低数量は何枚ですか。"
+   }
+  },
+  {
+   "id": "capacity",
+   "q": {
+    "zh": "一个月能做多少件？现在排到几月？",
+    "en": "What is your monthly capacity? Until when are you booked?",
+    "ja": "月産は何枚ですか。何月まで予定が埋まっていますか。"
+   }
+  },
+  {
+   "id": "sample",
+   "q": {
+    "zh": "打样几天？样衣费多少？大货能退吗？",
+    "en": "How long and how much for a sample? Is it refunded on bulk orders?",
+    "ja": "サンプルの日数と費用はどのくらいですか。量産発注時に返金されますか。"
+   }
+  },
+  {
+   "id": "lead",
+   "q": {
+    "zh": "面辅料到齐后几天出货？",
+    "en": "How many days to ship after all materials arrive?",
+    "ja": "生地と副資材がそろってから何日で出荷できますか。"
+   }
+  },
+  {
+   "id": "japan",
+   "q": {
+    "zh": "现在有做日本客户的单吗？",
+    "en": "Are you making orders for Japanese buyers now?",
+    "ja": "現在、日本向けの仕事はされていますか。"
+   }
+  },
+  {
+   "id": "inspection",
+   "q": {
+    "zh": "谁检品？检针每件都过吗？",
+    "en": "Who inspects? Is every piece needle-checked?",
+    "ja": "検品はどなたがされますか。検針は全数ですか。"
+   }
+  },
+  {
+   "id": "outsource",
+   "q": {
+    "zh": "哪些工序要外发？发到哪里？",
+    "en": "Which steps are outsourced, and where?",
+    "ja": "外注に出す工程はどれですか。外注先はどちらですか。"
+   }
+  },
+  {
+   "id": "payment",
+   "q": {
+    "zh": "定金几成？尾款什么时候付？",
+    "en": "What deposit do you need, and when is the balance due?",
+    "ja": "手付金は何割ですか。残金はいつお支払いしますか。"
+   }
+  }
+ ]
+}
