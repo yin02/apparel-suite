@@ -1,0 +1,705 @@
+[
+ {
+  "id": "corp-no",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "查公司登记",
+   "en": "Check the company registration",
+   "ja": "法人登記の確認"
+  },
+  "why": {
+   "zh": "先确认这家公司真的存在、还在经营，名称和地址跟他说的一样。",
+   "en": "Confirm first that the company exists, is active, and matches the name and address you were given.",
+   "ja": "会社が実在して存続しており、名称と所在地が先方の説明と一致するかを最初に確かめます。"
+  },
+  "how": [
+   {
+    "zh": "日本：在国税厅法人番号公表网站按名称或地址搜，抄下 13 位法人番号",
+    "en": "Japan: search by name or address on the National Tax Agency's Corporate Number site and note the 13-digit number",
+    "ja": "日本：国税庁法人番号公表サイトで名称または所在地から検索し、13桁の法人番号を控える"
+   },
+   {
+    "zh": "英国：在 Companies House 免费查注册地址、成立日期和董事",
+    "en": "UK: use Companies House, free, for registered address, incorporation date and officers",
+    "ja": "英国：Companies Houseで登記住所、設立日、役員を無料で調べる"
+   },
+   {
+    "zh": "美国查所在州的公司登记，上市公司再看 SEC EDGAR；欧盟用 VIES 验增值税号",
+    "en": "US: search the state's business registry, plus SEC EDGAR for listed companies. EU: validate the VAT number in VIES",
+    "ja": "米国は州の法人登記、上場企業はSEC EDGARも確認。EUはVIESでVAT番号を照合する"
+   }
+  ],
+  "url": "https://www.houjin-bangou.nta.go.jp/",
+  "site": {
+   "zh": "国税厅法人番号公表网站（日本）",
+   "en": "National Tax Agency Corporate Number Publication Site (Japan)",
+   "ja": "国税庁法人番号公表サイト"
+  },
+  "pass": {
+   "zh": "登记名称、地址和名片、官网一致，而且没有注销。",
+   "en": "Registered name and address match the business card and website, and the company is not closed.",
+   "ja": "登記上の名称と所在地が名刺・公式サイトと一致し、閉鎖されていない。"
+  },
+  "red": [
+   {
+    "zh": "查不到，或登记已经注销",
+    "en": "No record, or the registration is closed",
+    "ja": "登記が見つからない、または閉鎖されている"
+   },
+   {
+    "zh": "刚成立不久，却说自己做了很多年",
+    "en": "Newly formed, yet claims many years in business",
+    "ja": "設立直後なのに長年の実績をうたっている"
+   }
+  ],
+  "weight": 3,
+  "sources": [
+   {
+    "title": "国税庁法人番号公表サイト",
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "note": {
+     "zh": "首页写明可查名称、所在地、法人番号三项。",
+     "en": "The home page states that name, address and corporate number can be searched.",
+     "ja": "トップページで、名称・所在地・法人番号の3情報を検索できることを確認。"
+    }
+   },
+   {
+    "title": "Get information about a company - GOV.UK",
+    "url": "https://www.gov.uk/get-information-about-a-company",
+    "note": {
+     "zh": "写明可免费查注册地址、成立日期、董事等。",
+     "en": "States that registered address, incorporation date, officers and more are free to view.",
+     "ja": "登記住所、設立日、役員などを無料で閲覧できることを確認。"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "日本和英国的查询站打开看过；美国州登记、SEC EDGAR、欧盟 VIES 这次没打开。",
+    "en": "The Japanese and UK services were opened; US state registries, SEC EDGAR and EU VIES were not.",
+    "ja": "日本と英国のサイトは確認済みですが、米国の州登記、SEC EDGAR、EUのVIESは今回未確認です。"
+   },
+   {
+    "zh": "登记里查得到只说明公司存在，不说明付得起钱。日本的个体经营者通常查不到法人番号，不等于是假的。",
+    "en": "A record shows the company exists, not that it can pay. Japanese sole proprietors usually have no corporate number, which does not make them fake.",
+    "ja": "登記は実在の確認にとどまり、支払能力までは分かりません。日本の個人事業主は通常法人番号を持たないため、見つからなくても偽物とは限りません。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "domain-mail",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "官网和邮箱后缀对得上",
+   "en": "Website and email domain match",
+   "ja": "公式サイトとメールのドメイン照合"
+  },
+  "why": {
+   "zh": "骗子爱用差一个字母的邮箱冒充正规公司。",
+   "en": "Impostors like to use addresses one letter off a real company's.",
+   "ja": "実在企業と一文字違いのアドレスでなりすます手口が多いためです。"
+  },
+  "how": [
+   {
+    "zh": "自己搜出官网，别点他邮件里的链接",
+    "en": "Find the website yourself; do not click the link in the email",
+    "ja": "メール内のリンクは使わず、自分で検索して公式サイトを開く"
+   },
+   {
+    "zh": "把邮箱 @ 后面和官网域名逐个字母对",
+    "en": "Compare the part after @ with the site's domain letter by letter",
+    "ja": "メールの@以降と公式サイトのドメインを一文字ずつ照合する"
+   },
+   {
+    "zh": "用免费邮箱的，请他从公司邮箱再发一封，或从官网留的联系方式确认",
+    "en": "If he uses free mail, ask for one message from the company address, or confirm through the contact on the website",
+    "ja": "フリーメールの場合は会社のアドレスから再送を依頼するか、公式サイトの連絡先で確認する"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "邮箱后缀和官网一样；个人小品牌用免费邮箱的，能从他的官方账号确认是本人。",
+   "en": "The domains match. For a one-person brand on free mail, the official account confirms it is really them.",
+   "ja": "ドメインが一致する。フリーメールの個人ブランドは、公式アカウントから本人と確認できる。"
+  },
+  "red": [
+   {
+    "zh": "后缀多一个字母、少一个字母或换了结尾",
+    "en": "A domain with a letter added, missing, or a different ending",
+    "ja": "ドメインの文字が多い・少ない、または末尾が異なる"
+   },
+   {
+    "zh": "自称大公司采购，却一直用免费邮箱",
+    "en": "Claims to buy for a large company but only uses free mail",
+    "ja": "大手企業の仕入担当を名乗りながら、フリーメールしか使わない"
+   }
+  ],
+  "weight": 3,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "phone-callback",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "打公司总机回拨核对",
+   "en": "Call back through the main number",
+   "ja": "代表電話への折り返し確認"
+  },
+  "why": {
+   "zh": "名片和邮件都能造假，从官网查到的总机打过去最直接。",
+   "en": "Cards and emails can be faked. Calling the main number listed on the website is the most direct check.",
+   "ja": "名刺やメールは偽造できます。公式サイトの代表番号にかけるのが最も確実です。"
+  },
+  "how": [
+   {
+    "zh": "电话号码从官网或登记信息里找，不用邮件里给的",
+    "en": "Take the number from the website or registry, not from the email",
+    "ja": "電話番号はメールではなく、公式サイトや公的情報から調べる"
+   },
+   {
+    "zh": "打总机，请对方转接某部门的某人",
+    "en": "Call the main line and ask for the person by department and name",
+    "ja": "代表番号にかけ、部署名と氏名を伝えて取り次いでもらう"
+   },
+   {
+    "zh": "接通后核对一件邮件里说过的事，比如样衣品类",
+    "en": "Once connected, confirm one thing from the emails, such as the sample item",
+    "ja": "つながったら、サンプルの品目などメールの内容を一つ確認する"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "总机知道这个人，而且本人说得出我们谈过的内容。",
+   "en": "The switchboard knows the person, and they can tell you what you discussed.",
+   "ja": "代表電話で在籍が確認でき、本人が商談内容を把握している。"
+  },
+  "red": [
+   {
+    "zh": "总机说没有这个人",
+    "en": "The company says no such person works there",
+    "ja": "「該当者はいない」と言われる"
+   },
+   {
+    "zh": "他不让你打公司电话，只肯用聊天软件",
+    "en": "He objects to office calls and only uses chat",
+    "ja": "会社への電話を嫌がり、チャットでしか応じない"
+   }
+  ],
+  "weight": 3,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "address",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "核对真实地址",
+   "en": "Check the physical address",
+   "ja": "所在地の実在確認"
+  },
+  "why": {
+   "zh": "寄样、寄单据、出了纠纷都要靠这个地址。",
+   "en": "Samples, documents and any dispute all depend on this address.",
+   "ja": "サンプルや書類の送付、万一の紛争時にも必要な情報です。"
+  },
+  "how": [
+   {
+    "zh": "把地址放进地图看街景，是办公楼、店铺还是空地",
+    "en": "Look it up on a map with street view: office, shop or empty lot?",
+    "ja": "地図とストリートビューで、事務所か店舗か空き地かを確かめる"
+   },
+   {
+    "zh": "对比登记地址、官网地址和收货地址",
+    "en": "Compare the registered, website and delivery addresses",
+    "ja": "登記住所、公式サイトの住所、納品先住所を比べる"
+   },
+   {
+    "zh": "先寄一份面料卡，用能查签收的快递",
+    "en": "Send a swatch card first by tracked courier",
+    "ja": "まず生地スワッチを追跡できる宅配便で送る"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "三处地址说得通，面料卡有人签收。",
+   "en": "The three addresses make sense together, and someone signs for the swatches.",
+   "ja": "三つの住所に矛盾がなく、スワッチの受領が確認できる。"
+  },
+  "red": [
+   {
+    "zh": "收货地址是不相干的货代仓库，又说不出理由",
+    "en": "Delivery goes to an unrelated forwarder's warehouse with no explanation",
+    "ja": "納品先が無関係なフォワーダーの倉庫で、理由の説明がない"
+   },
+   {
+    "zh": "临出货突然换收货地址",
+    "en": "The delivery address changes just before shipment",
+    "ja": "出荷直前に納品先が変更される"
+   }
+  ],
+  "weight": 2,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   },
+   {
+    "zh": "小品牌用共享办公室或自家地址很常见，不能单凭这点就判断有问题。",
+    "en": "Small brands often use shared offices or home addresses, so that alone is not a warning sign.",
+    "ja": "小規模ブランドでは共有オフィスや自宅の住所も一般的で、それだけで問題とは判断できません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "real-seller",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "他真的在卖这类衣服吗",
+   "en": "Does he really sell this kind of clothing?",
+   "ja": "同種の衣料品の販売実態"
+  },
+  "why": {
+   "zh": "真做这行的人，店、网站或洗标上总留得下痕迹。",
+   "en": "Someone really in the trade leaves traces: a shop, a website or a care label.",
+   "ja": "実際に衣料品を扱う会社なら、店舗、サイト、品質表示などに必ず形跡があります。"
+  },
+  "how": [
+   {
+    "zh": "看他的网店或账号：有没有在售、最近有没有更新",
+    "en": "Check the online shop or account: items on sale, recent updates?",
+    "ja": "ECサイトやSNSで、販売中の商品と最近の更新を確認する"
+   },
+   {
+    "zh": "去店里或买一件，看洗标上的公司名、RN 号对不对得上",
+    "en": "Visit a store or buy one piece, and match the company name or RN on the care label",
+    "ja": "店頭で確認するか1点購入し、品質表示の会社名やRN番号を照合する"
+   },
+   {
+    "zh": "问他现在这类款卖多少钱、一季卖多少，听他说得顺不顺",
+    "en": "Ask the retail price and seasonal volume of this style, and see whether the answers come easily",
+    "ja": "同種商品の上代と1シーズンの販売数を尋ね、自然に答えられるかを見る"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "找得到在售的同类商品，价位和他的要求对得上。",
+   "en": "You can find similar items on sale, at prices that fit his request.",
+   "ja": "同種の商品が販売されており、価格帯が依頼内容と合っている。"
+  },
+  "red": [
+   {
+    "zh": "网站只有图片，没有价格、没有购买入口",
+    "en": "The site has only photos, with no prices or way to buy",
+    "ja": "サイトに写真しかなく、価格も購入ページもない"
+   },
+   {
+    "zh": "要的数量和他的店完全不成比例",
+    "en": "The quantity asked for is far out of proportion to his shop",
+    "ja": "希望数量が販売規模とかけ離れている"
+   }
+  ],
+  "weight": 2,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   },
+   {
+    "zh": "刚创牌的设计师可能还没有在售商品，可以改看他的设计稿、个人账号和过往经历。",
+    "en": "A designer just starting out may have nothing on sale yet; look at drawings, personal account and past work instead.",
+    "ja": "立ち上げ直後のデザイナーは販売実績がない場合もあります。その際はデザイン画、個人アカウント、経歴を確認してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "credit-report",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "买一份信用报告",
+   "en": "Buy a credit report",
+   "ja": "信用調査レポートの取得"
+  },
+  "why": {
+   "zh": "要放账或单子大的时候，花点钱查比收不回货款便宜。",
+   "en": "When giving credit or taking a big order, a report costs less than an unpaid invoice.",
+   "ja": "掛け売りや大口受注の際は、代金を回収できないより調査費用の方が安く済みます。"
+  },
+  "how": [
+   {
+    "zh": "日本公司：问帝国数据银行（帝国データバンク）或东京商工调查（東京商工リサーチ）的付费报告",
+    "en": "Japanese companies: ask Teikoku Databank or Tokyo Shoko Research about paid reports",
+    "ja": "日本企業：帝国データバンクまたは東京商工リサーチの有料レポートを問い合わせる"
+   },
+   {
+    "zh": "各国都可以问中国信保的资信报告，顺便问能不能投保、给多少额度",
+    "en": "Any country: ask Sinosure about a credit report, whether the buyer can be insured, and up to what limit",
+    "ja": "各国共通：中国輸出信用保険公司（Sinosure）に信用調査と、付保の可否・限度額を相談する"
+   },
+   {
+    "zh": "看成立年份、规模、付款记录、有没有诉讼",
+    "en": "Read for founding year, size, payment record and lawsuits",
+    "ja": "設立年、規模、支払状況、訴訟の有無を確認する"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "没有严重欠款记录，信用额度盖得住这一单。",
+   "en": "No serious record of unpaid debts, and the credit limit covers this order.",
+   "ja": "重大な支払遅延がなく、与信限度額が今回の受注額を上回っている。"
+  },
+  "red": [
+   {
+    "zh": "报告里有拖欠、破产或多起诉讼",
+    "en": "The report shows arrears, bankruptcy or several lawsuits",
+    "ja": "支払遅延、倒産、複数の訴訟が記載されている"
+   },
+   {
+    "zh": "信保不肯给额度，对方还坚持要账期",
+    "en": "The insurer refuses a limit, yet he still insists on credit",
+    "ja": "保険の限度額が出ないのに、先方が後払いにこだわる"
+   }
+  ],
+  "weight": 2,
+  "unverified": [
+   {
+    "zh": "三家机构的官网、报告价格和办理时间这次都没打开核实，用之前先询价。",
+    "en": "The three providers' websites, prices and turnaround were not checked this time; ask for a quote first.",
+    "ja": "3機関の公式サイト、料金、所要日数は今回未確認です。利用前にお見積りを取ってください。"
+   },
+   {
+    "zh": "新公司和小品牌往往没什么资料，这时靠预付款来防。",
+    "en": "New companies and small brands often have little on file; rely on advance payment instead.",
+    "ja": "新設会社や小規模ブランドは情報が少ないことが多く、その場合は前払いでリスクを抑えます。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "sample-fee",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "样品费和运费谁付",
+   "en": "Who pays for samples and freight",
+   "ja": "サンプル代と送料の負担"
+  },
+  "why": {
+   "zh": "肯付样品费的人多半真想做，也能挡掉只骗样衣的。",
+   "en": "People who pay for samples usually mean business, and it screens out those only after free garments.",
+   "ja": "サンプル代を払う相手は本気度が高く、無料サンプル目当ての問い合わせも防げます。"
+  },
+  "how": [
+   {
+    "zh": "打样前写清样品费、件数、运费和退不退",
+    "en": "Before sampling, put the fee, quantity, freight and refund terms in writing",
+    "ja": "製作前に、サンプル代、枚数、送料、返金の有無を書面で示す"
+   },
+   {
+    "zh": "请他先付，或用他自己的快递到付账号",
+    "en": "Ask for payment first, or use his own courier account for freight",
+    "ja": "先払いをお願いするか、送料は先方の宅配便アカウントで着払いにする"
+   },
+   {
+    "zh": "可以约定大货下单后抵扣样品费",
+    "en": "You can agree to credit the fee against a bulk order",
+    "ja": "量産発注時にサンプル代を差し引く取り決めも可能"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "他爽快付了，或提出合理的抵扣办法。",
+   "en": "He pays without fuss or suggests a fair way to offset it.",
+   "ja": "快く支払う、または妥当な相殺方法を提案してくる。"
+  },
+  "red": [
+   {
+    "zh": "用「后面有大单」来压你免费打样、免运费",
+    "en": "Uses the promise of a big order to get free samples and freight",
+    "ja": "「後で大口発注する」と言って、サンプル代も送料も無料にさせようとする"
+   },
+   {
+    "zh": "一次要很多款、每款还要整套尺码",
+    "en": "Asks for many styles at once, each in a full size run",
+    "ja": "一度に多くの型を、全サイズで要求する"
+   }
+  ],
+  "weight": 2,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "first-payment",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "首单付款条件",
+   "en": "First-order payment terms",
+   "ja": "初回取引の支払条件"
+  },
+  "why": {
+   "zh": "还没建立信任，最怕货出去了钱回不来。",
+   "en": "Before trust is built, the biggest risk is shipping and never being paid.",
+   "ja": "信頼関係ができる前は、出荷後の代金未回収が最大のリスクです。"
+  },
+  "how": [
+   {
+    "zh": "首单约定订金到账才买料开裁，余款出货前付清",
+    "en": "For a first order, buy materials and cut only after the deposit arrives, with the balance before shipment",
+    "ja": "初回は前金の入金後に資材手配・裁断を始め、残金は出荷前の支払いとする"
+   },
+   {
+    "zh": "钱到没到只看自己银行的到账，不看他发来的水单截图",
+    "en": "Trust only funds shown in your own account, not his transfer screenshot",
+    "ja": "入金は送金明細の画像ではなく、自社口座の着金で確認する"
+   },
+   {
+    "zh": "他要用信用证，先请自己的银行看条款再接",
+    "en": "If he wants an L/C, have your bank review the terms before accepting",
+    "ja": "L/Cを希望された場合は、受ける前に取引銀行に条件を確認してもらう"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "订金到账，余款时间写进了合同。",
+   "en": "The deposit has arrived and the balance date is in the contract.",
+   "ja": "前金が着金し、残金の支払時期が契約書に明記されている。"
+  },
+  "red": [
+   {
+    "zh": "一开口就要出货后几十天再付",
+    "en": "Asks from the start to pay weeks after shipment",
+    "ja": "最初から出荷後数十日の後払いを求める"
+   },
+   {
+    "zh": "只发来付款截图，催你马上开工或发货",
+    "en": "Sends only a payment screenshot and pushes you to start or ship",
+    "ja": "送金画面の画像だけを送り、着手や出荷を急がせる"
+   }
+  ],
+  "weight": 3,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "same-party",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "合同方和付款方是同一家",
+   "en": "Contract party and payer are the same",
+   "ja": "契約者と支払者の一致"
+  },
+  "why": {
+   "zh": "钱从不相干的公司来，可能被银行退回或冻结，出了纠纷也说不清。",
+   "en": "Money from an unrelated company may be returned or frozen, and muddies any dispute.",
+   "ja": "無関係な会社からの入金は返金や凍結の恐れがあり、紛争時の責任関係も曖昧になります。"
+  },
+  "how": [
+   {
+    "zh": "把合同、形式发票、收货人、付款人四个名字排一起对",
+    "en": "Line up four names: contract, proforma invoice, consignee and payer",
+    "ja": "契約書、プロフォーマインボイス、荷受人、送金人の4つの名義を並べて照合する"
+   },
+   {
+    "zh": "由商社或集团公司代付的，事先要一份写明关系的书面说明",
+    "en": "If a trading house or group company will pay, get a written explanation of the relationship beforehand",
+    "ja": "商社やグループ会社が支払う場合は、関係を記した書面を事前にもらう"
+   },
+   {
+    "zh": "拿不准就先问自己的银行能不能收",
+    "en": "If unsure, ask your bank whether it can accept the payment",
+    "ja": "判断に迷う場合は、受け取れるか取引銀行に確認する"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "四个名字一致，或有合理的书面说明。",
+   "en": "All four names match, or there is a sound written explanation.",
+   "ja": "4つの名義が一致している、または合理的な説明書面がある。"
+  },
+  "red": [
+   {
+    "zh": "钱从第三国的陌生公司或个人账户打来",
+    "en": "Payment comes from an unknown company or personal account in a third country",
+    "ja": "第三国の知らない会社や個人口座から送金される"
+   },
+   {
+    "zh": "合同签完又要换成另一家公司的名字",
+    "en": "After signing, he wants a different company named",
+    "ja": "契約後に別会社の名義への変更を求められる"
+   }
+  ],
+  "weight": 3,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "odd-request",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "name": {
+   "zh": "要求奇怪就立刻停",
+   "en": "Stop at any strange request",
+   "ja": "不審な要求があれば即中止"
+  },
+  "why": {
+   "zh": "代付、改账户、低报货值，多半是骗局或违法，单子再大也不能碰。",
+   "en": "Paying on someone's behalf, changed bank details or under-declared values mean fraud or law-breaking, however big the order.",
+   "ja": "立替送金、口座変更、過少申告は詐欺か違法行為につながります。注文がどれだけ大きくても応じてはいけません。"
+  },
+  "how": [
+   {
+    "zh": "先停手：不付款、不发货、不改单据",
+    "en": "Stop first: no payment, no shipment, no changed documents",
+    "ja": "まず止める。送金、出荷、書類の変更はしない"
+   },
+   {
+    "zh": "用以前存的电话打给本人核实，别回那封邮件",
+    "en": "Call the person on a number you already had; do not reply to that email",
+    "ja": "そのメールには返信せず、以前から控えている電話番号で本人に確認する"
+   },
+   {
+    "zh": "留好邮件和截图，问自己的银行；已经付了钱就马上报警",
+    "en": "Keep emails and screenshots and ask your bank; if money has gone, report to the police at once",
+    "ja": "メールと画面を保存して取引銀行に相談する。送金済みならすぐ警察に届け出る"
+   }
+  ],
+  "url": null,
+  "site": null,
+  "pass": {
+   "zh": "整个过程没有这类要求；改了信息的，已打电话向本人核实。",
+   "en": "No such request comes up, and any changed details were confirmed by phone with the person.",
+   "ja": "この種の要求が一度もない。情報の変更があった場合は、電話で本人に確認済みである。"
+  },
+  "red": [
+   {
+    "zh": "请你替他付货代费、手续费，或把多付的钱退到别的账户",
+    "en": "Asks you to pay a forwarder or fee for him, or refund an overpayment to another account",
+    "ja": "運賃や手数料の立替、過払い分の別口座への返金を頼まれる"
+   },
+   {
+    "zh": "临时通知换收款账户，或要求发票低报、改产地",
+    "en": "Sudden notice of new bank details, or a request to under-invoice or change the origin",
+    "ja": "急な振込先変更の連絡や、インボイスの過少記載・原産地変更の依頼がある"
+   }
+  ],
+  "weight": 3,
+  "unverified": [
+   {
+    "zh": "这是行业通行的防骗做法，按经验写的，没有单独找出处。",
+    "en": "This is common trade practice for avoiding fraud, written from experience with no separate source.",
+    "ja": "業界で一般的な詐欺防止策を経験に基づいてまとめたもので、個別の出典はありません。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ }
+]

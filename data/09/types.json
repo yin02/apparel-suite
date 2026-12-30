@@ -1,0 +1,1134 @@
+[
+ {
+  "id": "trading",
+  "name": {
+   "zh": "日本商社（纤维商社）",
+   "en": "Japanese trading house (textiles)",
+   "ja": "繊維商社"
+  },
+  "kana": "せんいしょうしゃ",
+  "markets": [
+   "jp"
+  ],
+  "one": {
+   "zh": "接日本品牌的单、找海外工厂做，管交期、报关和垫资，中间差价归他。",
+   "en": "Takes orders from Japanese brands, places them with overseas factories, handles delivery, customs and financing, and keeps the margin in between.",
+   "ja": "日本ブランドの注文を海外工場に発注し、納期、通関、資金立替を担う会社。その分の中間マージンを取る。"
+  },
+  "wants": [
+   {
+    "zh": "交期说到做到，出问题当天就讲",
+    "en": "Delivery dates kept, and problems reported the same day",
+    "ja": "納期厳守。問題が起きたらその日のうちに報告すること"
+   },
+   {
+    "zh": "品质稳定，懂日本检品、检针标准",
+    "en": "Steady quality, and a real grasp of Japanese inspection and needle-detection standards",
+    "ja": "品質の安定と、日本向け検品・検針基準への理解"
+   },
+   {
+    "zh": "报价拆得开：面料、辅料、工缴分开写",
+    "en": "Quotes broken down into fabric, trims and making",
+    "ja": "生地・付属・工賃に分かれた見積明細"
+   }
+  ],
+  "who": {
+   "zh": "纤维 / 服装部门的 OEM 营业担当，或生产管理担当",
+   "en": "The OEM sales rep in the textile or apparel division, or the production control contact",
+   "ja": "繊維・アパレル部門のOEM営業担当、または生産管理担当"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 300–3,000 件，常分 2–4 色",
+    "en": "About 300–3,000 pcs per style, often in 2–4 colours",
+    "ja": "1型 約300〜3,000枚（2〜4色展開が多い）"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 3–9 个月，常先给一款试单",
+    "en": "About 3–9 months, often starting with one trial style",
+    "ja": "約3〜9か月。まず1型の試験発注から始まることが多い"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "电汇：订金约 30%，余款出货前或见提单付；做熟后可能改月结；大单也用信用证",
+    "en": "T/T: about 30% deposit, balance before shipment or against B/L; monthly terms once trust is built; L/C on larger orders",
+    "ja": "T/T送金：前金約30％、残金は出荷前またはB/L確認後。取引が続くと月締め払い、大口はL/Cの場合も"
+   },
+   "est": true
+  },
+  "fit": 4,
+  "open": {
+   "zh": "先说对日做过哪类、手里有什么面料、哪个月有空档。差价他拿走，但量稳、日语和垫资他管。",
+   "en": "Say what you make for Japan, what fabric you stock and when you have capacity. He takes a margin, but brings volume, Japanese-language support and financing.",
+   "ja": "日本向けの実績、在庫生地、空いている時期をお伝えします。中間マージンは発生しますが、数量、日本語対応、資金面で助かる相手です。"
+  },
+  "show": [
+   {
+    "zh": "2–3 件最拿手品类的样衣，附克重和成分",
+    "en": "2–3 sample garments in your strongest category, with weight and composition",
+    "ja": "得意アイテムのサンプル2〜3点（目付・混率を明記）"
+   },
+   {
+    "zh": "一页工厂介绍：设备、人数、月产能、主要品类",
+    "en": "One-page factory profile: machines, headcount, monthly capacity, main products",
+    "ja": "工場概要1枚（設備、人員、月産能力、主力品目）"
+   },
+   {
+    "zh": "检品、检针现场照片和检品报告样本（遮住客户名）",
+    "en": "Photos of inspection and needle detection, plus a sample report with client names hidden",
+    "ja": "検品・検針の現場写真と検品報告書の見本（取引先名は伏せる）"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "绕过商社直接去找他的品牌客户",
+    "en": "Going around him to his brand client",
+    "ja": "商社を飛ばして、その取引先ブランドへ直接営業すること"
+   },
+   {
+    "zh": "报价时忘了他还要加一层差价，最后被压工缴",
+    "en": "Quoting without allowing for his margin, then having your making price squeezed",
+    "ja": "商社のマージンを考えずに見積もり、後で工賃を削られること"
+   }
+  ],
+  "channels": [
+   "aff-tokyo",
+   "faw-tokyo",
+   "jtia",
+   "referral"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "AFF 展位上，对方拿起一件样衣",
+    "en": "At our AFF booth, as he picks up a sample",
+    "ja": "AFFのブースで、相手がサンプルを手に取ったとき"
+   },
+   "zh": "这块面料我们自己有库存，从裁剪到检品都在厂里做。您手上现在有哪类款在找工厂？",
+   "en": "We stock this fabric and handle everything from cutting to inspection ourselves. What styles are you looking to place now?",
+   "ja": "こちらの生地は自社で在庫しており、裁断から検品まで自社工場で行っております。今、工場をお探しのアイテムはございますか。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "oem-co",
+  "name": {
+   "zh": "日本 OEM·企画公司",
+   "en": "Japanese OEM / product-planning company",
+   "ja": "OEM・企画会社"
+  },
+  "kana": "おーいーえむ・きかくがいしゃ",
+  "markets": [
+   "jp"
+  ],
+  "one": {
+   "zh": "替品牌出企划、打版、找面料再找工厂，多半没有自己的缝制厂，赚中间差价。",
+   "en": "Plans, patterns and sources fabric for brands, then finds a factory. Most own no sewing lines and earn the margin in between.",
+   "ja": "ブランドに代わり企画、パターン、生地手配を行い、協力工場で生産する会社。自社工場を持たないことが多く、中間マージンで稼ぐ。"
+  },
+  "wants": [
+   {
+    "zh": "打样快，改样沟通不费劲",
+    "en": "Fast sampling and easy communication on revisions",
+    "ja": "サンプルが早く、修正のやり取りがスムーズなこと"
+   },
+   {
+    "zh": "小单也肯接，颜色尺码能拆",
+    "en": "Willingness to take small lots split by colour and size",
+    "ja": "小ロット対応と、色・サイズの細かい振り分け"
+   },
+   {
+    "zh": "能主动提面料和省工的做法",
+    "en": "Suggestions on fabric and simpler construction",
+    "ja": "生地や仕様の代替案を工場側から出せること"
+   }
+  ],
+  "who": {
+   "zh": "生产管理担当或企画担当；公司小的话直接找社长",
+   "en": "Production control or planning contact; at a small firm, the president",
+   "ja": "生産管理担当または企画担当。小規模な会社なら代表者"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 100–1,000 件",
+    "en": "About 100–1,000 pcs per style",
+    "ja": "1型 約100〜1,000枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 2–6 个月，先打样再下单",
+    "en": "About 2–6 months, sampling first",
+    "ja": "約2〜6か月。まずサンプル作成から"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "电汇：订金约 30–50%，余款出货前付清；公司小，首单别放账",
+    "en": "T/T: about 30–50% deposit, balance before shipment. Many are small, so give no credit on a first order",
+    "ja": "T/T送金：前金約30〜50％、残金は出荷前。小規模な会社も多く、初回の掛け売りは避ける"
+   },
+   "est": true
+  },
+  "fit": 4,
+  "open": {
+   "zh": "讲清几天出样、有什么现货面料，补他没工厂的短板。差价他拿走，换来的是版型和日语沟通。",
+   "en": "Give your sample lead time and stock fabrics, which fills his gap: no factory. He takes a margin and in return handles patterns and Japanese.",
+   "ja": "サンプル日数と在庫生地を示し、自社工場がない弱点を補います。中間マージンは取られますが、パターンと日本語対応は任せられます。"
+  },
+  "show": [
+   {
+    "zh": "现货面料卡，写明克重、成分、门幅",
+    "en": "Stock fabric swatches marked with weight, composition and width",
+    "ja": "在庫生地のスワッチ（目付・混率・生地幅を記載）"
+   },
+   {
+    "zh": "同一款的初样和修改样，看得出我们怎么改",
+    "en": "First and revised samples of one style, showing how you handle corrections",
+    "ja": "同一型の1stサンプルと修正サンプル（修正対応が分かるもの）"
+   },
+   {
+    "zh": "打样流程和天数表",
+    "en": "A sampling flow with number of days per step",
+    "ja": "サンプル工程と所要日数の一覧"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "把他的版型、企划拿给别的客户看",
+    "en": "Showing his patterns or plans to other clients",
+    "ja": "預かったパターンや企画をほかの取引先に見せること"
+   },
+   {
+    "zh": "只回一句「能做」，不问规格",
+    "en": "Replying only \"we can do it\" without asking about specs",
+    "ja": "仕様を確認せず「できます」とだけ返すこと"
+   }
+  ],
+  "channels": [
+   "aff-tokyo",
+   "faw-tokyo",
+   "jp-contact-form",
+   "referral"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "第一次线上会议，对方打开一张款式图",
+    "en": "First video call, as he shares a style drawing",
+    "ja": "初回のオンライン会議で、相手が絵型を共有したとき"
+   },
+   "zh": "这款我们能打样。领口罗纹您要多宽？定了我今天就给您打样天数。",
+   "en": "We can sample this. How wide should the neck rib be? Once that's set, I'll confirm sample timing today.",
+   "ja": "こちらはサンプル対応が可能です。衿リブの幅は何センチをご希望でしょうか。決まりましたら、本日中にサンプル日数をご連絡いたします。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "maker",
+  "name": {
+   "zh": "服装厂商·批发商（アパレルメーカー）",
+   "en": "Japanese apparel maker / wholesaler",
+   "ja": "アパレルメーカー・卸"
+  },
+  "kana": "あぱれるめーかー・おろし",
+  "markets": [
+   "jp"
+  ],
+  "one": {
+   "zh": "自己有牌子和企划，货批给专卖店、百货店和量贩店，生产外包给商社或工厂。",
+   "en": "Owns labels and planning, wholesales to shops, department stores and chains, and outsources production to trading houses or factories.",
+   "ja": "自社ブランドと企画を持ち、専門店・百貨店・量販店へ卸す会社。生産は商社や工場に委託する。"
+  },
+  "wants": [
+   {
+    "zh": "大货和确认样一致",
+    "en": "Bulk that matches the approved sample",
+    "ja": "量産品が承認サンプルどおりに仕上がること"
+   },
+   {
+    "zh": "追加单能快速补",
+    "en": "Quick turnaround on repeat orders",
+    "ja": "追加発注への素早い対応"
+   },
+   {
+    "zh": "成本算得过来，能守住他的零售价",
+    "en": "A cost that works for his retail price",
+    "ja": "上代に見合う原価に収まること"
+   }
+  ],
+  "who": {
+   "zh": "生产部的生产管理，或商品部的 MD",
+   "en": "Production control in the production department, or the merchandiser (MD)",
+   "ja": "生産部の生産管理担当、または商品部のMD"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 300–2,000 件",
+    "en": "About 300–2,000 pcs per style",
+    "ja": "1型 約300〜2,000枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 4–12 个月，跟着季节企划走",
+    "en": "About 4–12 months, tied to the seasonal plan",
+    "ja": "約4〜12か月。シーズン企画の時期に左右される"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "常经商社结算；直接做的话订金约 30%，余款出货前后电汇",
+    "en": "Often settled through a trading house; if direct, about 30% deposit and the balance by T/T around shipment",
+    "ja": "商社経由の決済が多い。直接取引なら前金約30％、残金は出荷前後にT/T"
+   },
+   "est": true
+  },
+  "fit": 3,
+  "open": {
+   "zh": "大公司的供应链多半定了，先找中小厂商。挑他店里一款，配一块我们库存里的面料去谈。",
+   "en": "Large makers' supply chains are mostly fixed, so start with smaller ones. Pick one item he sells and bring a matching fabric from your stock.",
+   "ja": "大手は仕入先が固まっているため、中小メーカーから始めます。店頭の一型に、弊社在庫の生地を合わせてご提案します。"
+  },
+  "show": [
+   {
+    "zh": "与他现有品类接近的样衣",
+    "en": "A sample close to what he already sells",
+    "ja": "先方の既存アイテムに近いサンプル"
+   },
+   {
+    "zh": "尺寸表和大货实测对照",
+    "en": "A size spec next to measured bulk results",
+    "ja": "サイズ表と量産品の実測値の比較"
+   },
+   {
+    "zh": "色牢度、缩水率检测报告样本",
+    "en": "Sample test reports for colour fastness and shrinkage",
+    "ja": "染色堅牢度・寸法変化率の試験報告書の見本"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "在他定完企划以后才来推款",
+    "en": "Pitching after the season's plan is closed",
+    "ja": "企画が固まった後に提案を持ち込むこと"
+   },
+   {
+    "zh": "把别家品牌的款直接推给他",
+    "en": "Offering him another brand's design",
+    "ja": "他社ブランドのデザインをそのまま勧めること"
+   }
+  ],
+  "channels": [
+   "faw-tokyo",
+   "jp-label",
+   "jafic",
+   "jp-contact-form"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "去对方公司拜访，先递上样衣",
+    "en": "Visiting his office, handing over a sample first",
+    "ja": "先方を訪問し、まずサンプルをお見せするとき"
+   },
+   "zh": "这件是照贵司店里那类卫衣的克重做的。下一季的企划大概什么时候定？",
+   "en": "We made this at a weight similar to your store's sweatshirts. When do you finalise next season's plan?",
+   "ja": "御社の店頭にあるスウェットに近い目付でお作りしたものです。次シーズンの企画は、いつ頃お決めになりますか。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "spa",
+  "name": {
+   "zh": "大型 SPA·量贩店",
+   "en": "Large SPA chain / mass retailer",
+   "ja": "大手SPA・量販店"
+  },
+  "kana": "おおてえすぴーえー・りょうはんてん",
+  "markets": [
+   "jp"
+  ],
+  "one": {
+   "zh": "自己企划、自己开店卖的大连锁，量大价紧，供应商早已固定，和我们的量级对不上。",
+   "en": "Big chains that plan and sell their own goods. Huge volumes, tight prices, fixed suppliers: not our scale.",
+   "ja": "企画から販売まで自社で行う大手チェーン。大量・低単価で仕入先も固定されており、弊社の規模とは合わない。"
+  },
+  "wants": [
+   {
+    "zh": "产能够大，旺季不掉链子",
+    "en": "Enough capacity, even in peak season",
+    "ja": "繁忙期でも崩れない十分な生産能力"
+   },
+   {
+    "zh": "验厂能过：劳动、安全、环保资料齐",
+    "en": "Passing factory audits, with labour, safety and environmental records in order",
+    "ja": "工場監査への対応（労務・安全・環境の書類整備）"
+   },
+   {
+    "zh": "单价和不良率长期稳定",
+    "en": "Unit price and defect rate that hold steady",
+    "ja": "単価と不良率が長期的に安定していること"
+   }
+  ],
+  "who": {
+   "zh": "商品部 MD、生产部或品质管理部；多数由他的商社出面",
+   "en": "The MD, production or quality control department; usually fronted by their trading house",
+   "ja": "商品部のMD、生産部、品質管理部。多くは取引商社が窓口"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 3,000 件到数万件",
+    "en": "From about 3,000 to tens of thousands of pcs per style",
+    "ja": "1型 約3,000枚〜数万枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 6–18 个月，含验厂",
+    "en": "About 6–18 months including factory audits",
+    "ja": "約6〜18か月（工場監査を含む）"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "账期偏长，约 30–90 天，或由商社先付",
+    "en": "Longer terms, about 30–90 days, or the trading house pays first",
+    "ja": "支払サイトは長めで約30〜90日、または商社が立替"
+   },
+   "est": true
+  },
+  "fit": 1,
+  "open": {
+   "zh": "不主动去追。商社拿这类单来问时，先核产能和账期，再决定要不要接其中一小部分。",
+   "en": "Don't chase them. If a trading house brings such an order, check capacity and payment terms before taking even a small part.",
+   "ja": "こちらからは追いません。商社から話が来た場合のみ、生産能力と支払サイトを確認し、一部を受けるか判断します。"
+  },
+  "show": [
+   {
+    "zh": "产能表：按品类、按月",
+    "en": "Capacity table by product and month",
+    "ja": "品目別・月別の生産能力表"
+   },
+   {
+    "zh": "有效期内的验厂报告（没有就照实说）",
+    "en": "Current audit reports; if you have none, say so",
+    "ja": "有効期間内の監査報告書（ない場合は正直に伝える）"
+   },
+   {
+    "zh": "最近的检品合格率记录",
+    "en": "Recent inspection pass-rate records",
+    "ja": "直近の検品合格率の記録"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "为了这种大单把小客户的排期挤掉",
+    "en": "Pushing small clients off the schedule for one big order",
+    "ja": "大口のために小規模なお客様の生産枠を削ること"
+   },
+   {
+    "zh": "为了拿单报亏本价，或不打招呼就转包",
+    "en": "Quoting below cost, or subcontracting without telling the buyer",
+    "ja": "赤字価格で受注すること、無断で再委託すること"
+   }
+  ],
+  "channels": [
+   "jtia",
+   "jp-label"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "商社拿着量贩店的单来问",
+    "en": "A trading house asks about a chain-store order",
+    "ja": "商社から量販店向け案件の相談を受けたとき"
+   },
+   "zh": "这个数量超出我们每月能稳做的范围。要是能拆出一款小的，我们可以先试做。",
+   "en": "This volume is beyond what we can reliably make each month. If one smaller style can be split out, we could trial that.",
+   "ja": "この数量は、弊社が毎月安定して生産できる範囲を超えております。小さめの1型を分けていただければ、試作から対応いたします。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "brand",
+  "name": {
+   "zh": "中小品牌·设计师品牌",
+   "en": "Small brand / designer label",
+   "ja": "中小ブランド・デザイナーズブランド"
+  },
+  "kana": "ちゅうしょうぶらんど・でざいなーずぶらんど",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "one": {
+   "zh": "一到几个人，自己设计自己卖，常被起订量卡住，也没空跑面料。我们最该先找的客户。",
+   "en": "One to a few people designing and selling their own line, often blocked by minimums and short of time to source fabric. Our first-priority buyer.",
+   "ja": "1人〜数人で企画から販売まで行うブランド。最小ロットの壁と生地探しに悩むことが多く、弊社が最優先でお声がけしたい相手。"
+  },
+  "wants": [
+   {
+    "zh": "小单肯接，数量和加价讲得明白",
+    "en": "Small runs accepted, with quantities and surcharges explained",
+    "ja": "小ロット対応と、数量・割増の分かりやすい説明"
+   },
+   {
+    "zh": "不用自己从头找面料",
+    "en": "No need to hunt for fabric from scratch",
+    "ja": "生地探しから始めなくてよいこと"
+   },
+   {
+    "zh": "联系得上、有问题先问、不自己改",
+    "en": "A factory that replies, asks first and never changes things on its own",
+    "ja": "連絡が途絶えず、不明点は確認し、勝手に変更しないこと"
+   }
+  ],
+  "who": {
+   "zh": "设计师本人或老板，通常他一个人就能定",
+   "en": "The designer or owner, who usually decides alone",
+   "ja": "デザイナー本人または代表者。その場で決裁できることが多い"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 30–300 件",
+    "en": "About 30–300 pcs per style",
+    "ja": "1型 約30〜300枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 2–6 个月，改样次数多",
+    "en": "About 2–6 months, with several sample rounds",
+    "ja": "約2〜6か月。サンプル修正の回数が多め"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "打样费先付；大货订金约 50%，余款出货前付清",
+    "en": "Sample fee up front; about 50% deposit on bulk, balance before shipment",
+    "ja": "サンプル代は先払い。量産は前金約50％、残金は出荷前"
+   },
+   "est": true
+  },
+  "fit": 5,
+  "open": {
+   "zh": "先说他某一款的具体做法，再给三点：面料有现货、小单能谈、直接对工厂。日本客户用 LINE 联系。",
+   "en": "Mention one detail of his work, then three points: fabric in stock, small runs welcome, direct from the factory. Use LINE for Japan.",
+   "ja": "一型の仕様に具体的に触れ、在庫生地あり、小ロット相談可、工場直取引の3点をお伝えします。日本のお客様とはLINEで連絡します。"
+  },
+  "show": [
+   {
+    "zh": "现货面料卡，让他当场能挑",
+    "en": "Stock fabric swatches he can choose from on the spot",
+    "ja": "その場で選べる在庫生地のスワッチ"
+   },
+   {
+    "zh": "车间实拍和真人出镜：裁剪、缝制、检品、返工都拍",
+    "en": "Real workshop footage with a real person: cutting, sewing, inspection, even rework",
+    "ja": "担当者の顔が見える工場の実写（裁断、縫製、検品、手直しまで）"
+   },
+   {
+    "zh": "照日文规格书打出来的样衣，规格书和实物放一起",
+    "en": "A sample made from a Japanese spec sheet, shown beside the sheet",
+    "ja": "日本語の仕様書どおりに作ったサンプルと、その仕様書"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "一上来就私信推销，或把他的设计发到我们的账号",
+    "en": "Cold-pitching by DM, or posting his design on your accounts",
+    "ja": "いきなりDMで売り込むこと、先方のデザインを自社SNSに載せること"
+   },
+   {
+    "zh": "嫌量小就拖着不回，他最怕的就是突然失联",
+    "en": "Going quiet because the order is small; vanishing is what he fears most",
+    "ja": "小ロットを理由に返信を遅らせること。連絡が途絶えることが一番の不安です"
+   }
+  ],
+  "channels": [
+   "instagram",
+   "faw-tokyo",
+   "jp-contact-form",
+   "source-fashion"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "在展会上遇到设计师",
+    "en": "Meeting a designer at a trade show",
+    "ja": "展示会でデザイナーと話すとき"
+   },
+   "zh": "这件的包边做得很细，我们也能做。面料我们有库存，不用您从头找。一款您想做多少件？",
+   "en": "This binding is beautifully done; we can do it too. We stock fabric, so no hunting. How many pieces per style?",
+   "ja": "こちらのパイピングは大変きれいですね。弊社でも対応できます。生地も在庫がございますので、一から探していただく必要はありません。1型何枚ほどをお考えですか。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "d2c",
+  "name": {
+   "zh": "电商·D2C 品牌",
+   "en": "E-commerce / D2C brand",
+   "ja": "EC・D2Cブランド"
+  },
+  "kana": "いーしー・でぃーとぅーしーぶらんど",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "one": {
+   "zh": "主要在网上直接卖给消费者，先小批试卖，卖得动就要快速追加。和小品牌一样优先找。",
+   "en": "Sells straight to consumers online: small test batches, then fast reorders. As high a priority as small brands.",
+   "ja": "ネットで消費者に直接販売するブランド。少量で試し、売れれば早めに追加する。小規模ブランドと並ぶ最優先の相手。"
+  },
+  "wants": [
+   {
+    "zh": "首批量小，追加快",
+    "en": "A small first batch and fast reorders",
+    "ja": "初回は少量、追加は短納期"
+   },
+   {
+    "zh": "尺寸准，退货少",
+    "en": "Accurate sizing, so fewer returns",
+    "ja": "サイズの正確さと返品の少なさ"
+   },
+   {
+    "zh": "能贴标、装袋、贴条码，直接入仓",
+    "en": "Labels, polybags and barcodes done, ready for the warehouse",
+    "ja": "タグ付け、袋入れ、バーコード貼付まで済ませた納品"
+   }
+  ],
+  "who": {
+   "zh": "老板或商品企划；团队小，老板常常直接回信",
+   "en": "The founder or product lead; in small teams the founder often replies",
+   "ja": "代表者または商品企画担当。小規模なら代表者が直接返信することも多い"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款首批约 30–500 件，追加看销量",
+    "en": "About 30–500 pcs per style first time; reorders follow sales",
+    "ja": "初回1型 約30〜500枚。追加は売れ行き次第"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 1–4 个月",
+    "en": "About 1–4 months",
+    "ja": "約1〜4か月"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "电汇订金约 30–50%，余款出货前付清；公司新，别放账",
+    "en": "T/T about 30–50% deposit, balance before shipment; many are new companies, so offer no credit",
+    "ja": "T/T送金：前金約30〜50％、残金は出荷前。新しい会社が多く、掛け売りは避ける"
+   },
+   "est": true
+  },
+  "fit": 5,
+  "open": {
+   "zh": "讲面料有库存所以追加快，工厂直接对接、中间少一层。日本客户留 LINE，不用 WhatsApp。",
+   "en": "Stock fabric means faster reorders, and working direct removes a layer. For Japan, give your LINE contact, not WhatsApp.",
+   "ja": "生地在庫があるため追加が早く、工場直取引で中間業者を挟まない点をお伝えします。日本向けの連絡先はWhatsAppではなくLINEにします。"
+  },
+  "show": [
+   {
+    "zh": "追加单时间表：面料有库存和没库存各几天",
+    "en": "Reorder timeline, with and without fabric in stock",
+    "ja": "追加発注の日程表（生地在庫あり・なし）"
+   },
+   {
+    "zh": "检品和装袋贴标的实拍，挑出来的次品也拍",
+    "en": "Real footage of inspection, bagging and labelling, including rejected pieces",
+    "ja": "検品、袋入れ、タグ付けの実写（はじいた不良品も見せる）"
+   },
+   {
+    "zh": "洗前洗后尺寸对照",
+    "en": "Measurements before and after washing",
+    "ja": "洗濯前後の寸法比較"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "催他一上来就下大单",
+    "en": "Pushing for a big first order",
+    "ja": "初回から大口発注を迫ること"
+   },
+   {
+    "zh": "没算过就答应「几天能追加」",
+    "en": "Promising a reorder time you have not worked out",
+    "ja": "確認せずに追加の納期を約束すること"
+   }
+  ],
+  "channels": [
+   "instagram",
+   "jp-contact-form",
+   "linkedin",
+   "sourcing-magic"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "线上会议，对方担心压货",
+    "en": "Video call, he worries about unsold stock",
+    "ja": "オンライン会議で、相手が在庫を心配しているとき"
+   },
+   "zh": "可以先少做一批试卖。这块面料我们有库存，卖得好再追加，不用重新等布。",
+   "en": "Start with a small test batch. We stock this fabric, so if it sells, you can reorder without waiting for new cloth.",
+   "ja": "まずは少量でお試しください。こちらの生地は弊社に在庫がございますので、売れ行きが良ければ、生地の手配を待たずに追加いただけます。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   },
+   {
+    "zh": "「不用等布」只在库存够的时候成立，说之前先查实际库存米数。",
+    "en": "\"Without waiting for cloth\" only holds if stock is sufficient; check actual metres before saying it.",
+    "ja": "「生地待ちなし」は在庫が足りる場合に限ります。お伝えする前に実際の在庫数量をご確認ください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "uniform",
+  "name": {
+   "zh": "制服·工装公司",
+   "en": "Uniform / workwear company",
+   "ja": "ユニフォーム・ワークウェア会社"
+  },
+  "kana": "ゆにふぉーむ・わーくうぇあがいしゃ",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "one": {
+   "zh": "给企业、医院、学校、工地供制服，款式多年不变，翻单多，看重耐穿和持续供货。",
+   "en": "Supplies uniforms to companies, hospitals, schools and work sites. Styles run for years, so durability and continuity matter most.",
+   "ja": "企業、病院、学校、現場向けに制服を供給する会社。同じ型を長年続け、耐久性と継続供給を重視する。"
+  },
+  "wants": [
+   {
+    "zh": "同一面料、同一颜色能连续供几年",
+    "en": "The same fabric and colour available for years",
+    "ja": "同じ生地・同じ色を数年間供給できること"
+   },
+   {
+    "zh": "耐洗耐磨，有检测数据",
+    "en": "Wash and wear durability backed by test data",
+    "ja": "洗濯・摩耗への耐久性を示す試験データ"
+   },
+   {
+    "zh": "尺码全，零星补单也能做",
+    "en": "A full size range, including small top-up orders",
+    "ja": "幅広いサイズ展開と、少量の補充対応"
+   }
+  ],
+  "who": {
+   "zh": "商品部、生产管理或采购担当（購買）",
+   "en": "Product, production control or purchasing contact",
+   "ja": "商品部、生産管理、または購買担当"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 500–5,000 件，补单约几十到几百件",
+    "en": "About 500–5,000 pcs per style; top-ups from dozens to hundreds",
+    "ja": "1型 約500〜5,000枚。補充は数十〜数百枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 6–12 个月，跟着换装和投标走",
+    "en": "About 6–12 months, following renewals and tenders",
+    "ja": "約6〜12か月。制服更新や入札の時期に左右される"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "订金约 30%，余款出货前后付；长期客户可能月结",
+    "en": "About 30% deposit, balance around shipment; monthly terms for long-term clients",
+    "ja": "前金約30％、残金は出荷前後。継続取引では月締めの場合も"
+   },
+   "est": true
+  },
+  "fit": 3,
+  "open": {
+   "zh": "从零星补单谈起：讲清面料能留多久、每批怎么对色，再拿出洗涤和摩擦检测数据。",
+   "en": "Start with small top-up orders: say how long you can hold the fabric and how you match colour, then show wash and abrasion data.",
+   "ja": "少量の補充対応からご提案します。生地を確保できる期間と色合わせの方法を説明し、洗濯・摩耗の試験データをお見せします。"
+  },
+  "show": [
+   {
+    "zh": "耐洗、耐磨、色牢度检测报告",
+    "en": "Wash, abrasion and colour-fastness reports",
+    "ja": "洗濯、摩耗、染色堅牢度の試験報告書"
+   },
+   {
+    "zh": "多次洗涤前后的样衣对比",
+    "en": "The same garment before and after repeated washing",
+    "ja": "繰り返し洗濯した前後のサンプル比較"
+   },
+   {
+    "zh": "尺码跳档表和特大码样衣",
+    "en": "Grading table and an extra-large sample",
+    "ja": "グレーディング表と大きいサイズのサンプル"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "面料停产了不提前通知",
+    "en": "Failing to warn him that a fabric is being discontinued",
+    "ja": "生地の廃番を事前に知らせないこと"
+   },
+   {
+    "zh": "没有检测就说「阻燃」「防静电」",
+    "en": "Claiming \"flame-resistant\" or \"anti-static\" without tests",
+    "ja": "試験なしで「難燃」「制電」とうたうこと"
+   }
+  ],
+  "channels": [
+   "faw-tokyo",
+   "jp-contact-form",
+   "jp-label",
+   "referral"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "拜访制服公司，对方问能不能长期供",
+    "en": "Visiting a uniform company that asks about long-term supply",
+    "ja": "制服会社を訪問し、継続供給について聞かれたとき"
+   },
+   "zh": "色样我们留底，每批都对色。这款您一般要连续用几年？",
+   "en": "We keep the colour standard and check every lot against it. How many years do you usually run a style?",
+   "ja": "色見本を保管し、ロットごとに色を照合しております。こちらの型は通常何年ほど継続されますか。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "importer",
+  "name": {
+   "zh": "欧美进口商·批发商",
+   "en": "Western importer / wholesaler",
+   "ja": "欧米の輸入業者・卸売業者"
+  },
+  "kana": "おうべいのゆにゅうぎょうしゃ・おろしうりぎょうしゃ",
+  "markets": [
+   "us",
+   "eu",
+   "uk"
+  ],
+  "one": {
+   "zh": "从海外进货，再批给当地零售店或贴客户的牌子，自己办进口清关，盯价格和交期。",
+   "en": "Buys overseas and resells to local stores or under clients' labels. Clears imports itself and watches price and delivery closely.",
+   "ja": "海外から仕入れ、現地小売店への卸や相手先ブランドでの販売を行う会社。輸入通関も担い、価格と納期に厳しい。"
+  },
+  "wants": [
+   {
+    "zh": "到岸成本算得清",
+    "en": "A clear landed cost",
+    "ja": "輸入後の総コストが明確なこと"
+   },
+   {
+    "zh": "标签、成分、测试合当地规定",
+    "en": "Labels, fibre content and tests that meet local rules",
+    "ja": "表示、組成、試験が現地規制に合うこと"
+   },
+   {
+    "zh": "邮件回得快，英文说得清",
+    "en": "Quick, clear replies in English",
+    "ja": "英語での早く明確な返信"
+   }
+  ],
+  "who": {
+   "zh": "采购经理（Sourcing / Purchasing Manager）或老板",
+   "en": "The sourcing or purchasing manager, or the owner",
+   "ja": "ソーシング・購買マネージャー、または経営者"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 500–5,000 件",
+    "en": "About 500–5,000 pcs per style",
+    "ja": "1型 約500〜5,000枚"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 3–9 个月",
+    "en": "About 3–9 months",
+    "ja": "約3〜9か月"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "电汇订金约 30%，余款见提单复印件付；有的要 30–60 天账期，首单别答应",
+    "en": "T/T about 30% deposit, balance against copy B/L. Some ask for 30–60 days, which is best refused on a first order",
+    "ja": "T/T：前金約30％、残金はB/Lコピー確認後。30〜60日の後払いを求められても初回は避ける"
+   },
+   "est": true
+  },
+  "fit": 3,
+  "open": {
+   "zh": "一句话讲清品类、FOB 价格区间和交期，再问他现在的货从哪国来。",
+   "en": "State product, FOB price range and lead time in one line, then ask which country he buys from now.",
+   "ja": "品目、FOB価格帯、納期を一文で示し、現在の仕入国を伺います。"
+  },
+  "show": [
+   {
+    "zh": "英文报价单：FOB、数量档、交期、有效期",
+    "en": "English quote sheet: FOB, quantity tiers, lead time, validity",
+    "ja": "英文見積書（FOB、数量別単価、納期、有効期限）"
+   },
+   {
+    "zh": "第三方检测报告样本",
+    "en": "A sample third-party test report",
+    "ja": "第三者試験機関の報告書見本"
+   },
+   {
+    "zh": "英文洗标和装箱单样例",
+    "en": "Sample English care labels and packing list",
+    "ja": "英語の洗濯表示とパッキングリストの見本"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "答应低报货值或改产地",
+    "en": "Agreeing to under-declare value or change the origin",
+    "ja": "申告価格の過少申告や原産地の変更に応じること"
+   },
+   {
+    "zh": "报价不写贸易条款和有效期",
+    "en": "Quoting without trade terms or a validity date",
+    "ja": "貿易条件や有効期限のない見積を出すこと"
+   }
+  ],
+  "channels": [
+   "sourcing-magic",
+   "texworld-nyc",
+   "us-bol",
+   "us-rn"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "拉斯维加斯展会，对方问价格",
+    "en": "At the Las Vegas show, he asks for a price",
+    "ja": "ラスベガスの展示会で価格を聞かれたとき"
+   },
+   "zh": "价格看面料和数量。您一款做多少件、用多重的布？我今晚就给您报价。",
+   "en": "Price depends on fabric and quantity. What volume and fabric weight do you need? I'll quote tonight.",
+   "ja": "価格は生地と数量によって変わります。1型の数量と生地の目付を教えていただければ、今晩お見積りいたします。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "retailer",
+  "name": {
+   "zh": "欧美零售商·品牌（直接采购）",
+   "en": "Western retailer / brand buying direct",
+   "ja": "欧米の小売業者・ブランド（直接調達）"
+  },
+  "kana": "おうべいのこうりぎょうしゃ・ぶらんど（ちょくせつちょうたつ）",
+  "markets": [
+   "us",
+   "eu",
+   "uk"
+  ],
+  "one": {
+   "zh": "有自己的店或牌子，由采购部直接找工厂，流程长、资料多，进得去就比较稳。",
+   "en": "Has its own stores or label and a team that buys from factories directly. Slow and paper-heavy, but steady once you are in.",
+   "ja": "自社の店舗やブランドを持ち、調達部門が工場と直接取引する会社。手続きは長く書類も多いが、採用後は比較的安定する。"
+  },
+  "wants": [
+   {
+    "zh": "社会责任验厂和供应链可追溯",
+    "en": "Social audits and a traceable supply chain",
+    "ja": "社会的責任監査とサプライチェーンの追跡可能性"
+   },
+   {
+    "zh": "产品安全和化学品合规",
+    "en": "Product safety and chemical compliance",
+    "ja": "製品安全と化学物質規制への適合"
+   },
+   {
+    "zh": "准时交货，进度及时更新",
+    "en": "On-time delivery and prompt progress updates",
+    "ja": "納期遵守と進捗のこまめな共有"
+   }
+  ],
+  "who": {
+   "zh": "Sourcing Manager、Product Developer，或他在亚洲的采购办事处",
+   "en": "The sourcing manager, product developer, or their Asian buying office",
+   "ja": "ソーシングマネージャー、商品開発担当、またはアジアの調達事務所"
+  },
+  "moq": {
+   "v": {
+    "zh": "每款约 1,000–10,000 件或更多",
+    "en": "About 1,000–10,000 pcs per style, or more",
+    "ja": "1型 約1,000〜10,000枚、またはそれ以上"
+   },
+   "est": true
+  },
+  "cycle": {
+   "v": {
+    "zh": "约 6–18 个月，含验厂和建档",
+    "en": "About 6–18 months, including audits and vendor setup",
+    "ja": "約6〜18か月（監査と取引先登録を含む）"
+   },
+   "est": true
+  },
+  "pay": {
+   "v": {
+    "zh": "常要出货后 30–90 天付款；先问出口信用保险能给多少额度，再决定接不接",
+    "en": "Often 30–90 days after shipment; check what limit export credit insurance will cover before agreeing",
+    "ja": "出荷後30〜90日払いが多い。輸出信用保険の限度額を確認してから判断する"
+   },
+   "est": true
+  },
+  "fit": 2,
+  "open": {
+   "zh": "先把验厂、检测、面料来源资料备齐，写明哪些有、哪些还没有，再问供应商准入要求。",
+   "en": "Prepare audit, test and fabric-origin files, state what you have and lack, then ask for their vendor requirements.",
+   "ja": "監査、試験、生地の由来資料を揃え、あるものとないものを明記したうえで、取引先登録の要件を伺います。"
+  },
+  "show": [
+   {
+    "zh": "验厂报告及整改记录",
+    "en": "Audit report with corrective actions",
+    "ja": "監査報告書と是正記録"
+   },
+   {
+    "zh": "面料到成衣的来源记录",
+    "en": "Origin records from fabric to garment",
+    "ja": "生地から製品までの来歴記録"
+   },
+   {
+    "zh": "同品类样衣和技术包回复样例",
+    "en": "A sample in their category and an annotated tech pack",
+    "ja": "同品目のサンプルと、テックパックへの回答例"
+   }
+  ],
+  "avoid": [
+   {
+    "zh": "借别家的证书充数",
+    "en": "Using another factory's certificates",
+    "ja": "他社の認証書を流用すること"
+   },
+   {
+    "zh": "没算资金就答应长账期",
+    "en": "Accepting long terms without checking your cash flow",
+    "ja": "資金繰りを確認せずに長い支払サイトを受けること"
+   }
+  ],
+  "channels": [
+   "apparel-sourcing-paris",
+   "premiere-vision",
+   "source-fashion",
+   "linkedin"
+  ],
+  "talk": {
+   "scene": {
+    "zh": "和欧洲品牌的采购第一次见面",
+    "en": "First meeting with a European brand's sourcing manager",
+    "ja": "欧州ブランドの調達担当者との初対面"
+   },
+   "zh": "我们的验厂和检测资料在这里，还缺的也列出来了。贵司新供应商要过哪几步？",
+   "en": "Here are our audit and test files, with gaps listed. What steps does a new supplier go through?",
+   "ja": "監査と試験の資料はこちらです。未取得のものも一覧にしております。新規取引先の登録には、どのような手順が必要でしょうか。"
+  },
+  "unverified": [
+   {
+    "zh": "单款量指买家常见的下单量，不是我们的起订量（我们的还没定）。单款量、周期、付款和看重点都是行业经验估算，没查到公开统计，以对方说的为准。",
+    "en": "Order size means what this buyer usually orders, not our own minimum, which is not set yet. Size, timing, payment and priorities are trade-experience estimates, not published statistics; go by what the buyer says.",
+    "ja": "数量は先方の一般的な発注量で、弊社の最小ロット（未定）ではありません。数量、期間、支払条件、重視点は業界経験に基づく目安で、公開統計では未確認のため、先方の条件を優先してください。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "checked": "2026-12-30"
+ }
+]

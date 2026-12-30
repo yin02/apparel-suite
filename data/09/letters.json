@@ -1,0 +1,563 @@
+[
+ {
+  "id": "first-after-fair",
+  "step": 1,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "brand"
+  ],
+  "name": {
+   "zh": "展会见过面后的第一封",
+   "en": "First email after meeting at a fair",
+   "ja": "展示会でお会いした後の1通目"
+  },
+  "when": {
+   "zh": "展会上聊过具体款式的人，回来 3 天内发。只换了名片、没聊到东西的，用别的模板。",
+   "en": "Within 3 days of the fair, to someone you discussed a specific style with. If you only swapped cards, use another letter.",
+   "ja": "展示会で具体的なアイテムの話をした相手に、3日以内に送ります。名刺交換だけの相手には別の文面を使ってください。"
+  },
+  "why": [
+   {
+    "zh": "接着那天的话往下说，不从公司介绍讲起。对方一天见几十家，记得的是那件衣服，不是我们的名字。",
+    "en": "Pick up the conversation instead of introducing the company. They met dozens of factories; they remember the garment, not your name.",
+    "ja": "会社紹介から始めず、当日の話の続きから入ります。相手が覚えているのは社名よりも、話題にした服のほうです。"
+   },
+   {
+    "zh": "只求一件事：给个收件地址。面料摸得到，比发十张照片管用。",
+    "en": "Ask for one thing: a mailing address. Fabric in the hand does more than ten photos.",
+    "ja": "お願いは送付先の確認だけ。写真を何枚も送るより、生地に触ってもらうほうが伝わります。"
+   }
+  ],
+  "subject": {
+   "zh": "{met_at}聊到的{product}，想寄面料卡给您",
+   "en": "{product} we discussed at {met_at}",
+   "ja": "{met_at}でお話しした{product}の生地見本"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n我是{me_company}的{me_name}，我们在{me_city}做服装代工。{met_at}上和您聊过{product}，谢谢您抽时间。\n\n能做这款的面料我们手上有，想寄一份面料卡，请您摸摸手感。方便的话，回我一个收件地址就行。\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\nThanks for your time at {met_at}. I'm {me_name} from {me_company}, the garment factory in {me_city}. We talked about {product} for {to_company}.\n\nWe have fabric that should work for it, and I'd like to post you a swatch card so you can feel it for yourself. Could you send me the best mailing address?\n\nIf this isn't useful, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n先日は{met_at}でお時間をいただき、ありがとうございました。\n中国・{me_city}の縫製工場、{me_company}の{me_name}です。\n\nその際にお話しした{product}ですが、合いそうな生地が当社にございます。生地見本をお送りしますので、実際の風合いを見ていただけないでしょうか。\n送付先をご返信いただければ、こちらで手配いたします。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "first-after-store",
+  "step": 1,
+  "channel": "email",
+  "for": [
+   "brand",
+   "d2c",
+   "maker",
+   "spa"
+  ],
+  "name": {
+   "zh": "看了店铺或洗标后的第一封",
+   "en": "First email after seeing their garment in store",
+   "ja": "店頭・品質表示を見た後の1通目"
+  },
+  "when": {
+   "zh": "在店里或网店看过对方的衣服，又在官网等公开处找到了业务联系邮箱时。没真看过货，就别用这封。",
+   "en": "When you have looked at their garment in a shop or online and found a business email they publish. Don't use it if you haven't really looked.",
+   "ja": "店頭や通販で実際に商品を見て、公式サイトなどで公開されている業務用アドレスが分かったとき。商品を見ていないなら使わないこと。"
+  },
+  "why": [
+   {
+    "zh": "{hook}写一句完整的话，讲做工或面料的细节，例：「贵司这季的天竺连帽衫用了双层罗纹」。换个品牌也能用的夸奖，等于没写。",
+    "en": "Make {hook} one full sentence about make or fabric, e.g. \"Your jersey hoodie this season has a double-layer rib.\" Praise that fits any brand says nothing.",
+    "ja": "{hook}は縫製や生地の具体的な点を一文で。例：「今季の天竺パーカーは、リブが二重になっていますね」。どのブランドにも言える褒め言葉では響きません。"
+   },
+   {
+    "zh": "主动说清邮箱从哪来的，对方少一层戒心，有些地方的法律也要求说明。",
+    "en": "Say where you found the address. It lowers their guard, and some places' laws ask for it.",
+    "ja": "連絡先をどこで知ったかを先に書きます。警戒心が和らぎますし、国によっては法令上も求められます。"
+   },
+   {
+    "zh": "只问「能不能寄一件给您看」，不挑对方现在货的毛病，也不打听他现在的工厂。",
+    "en": "Only ask to send one piece. Don't criticise their current product or ask who makes it.",
+    "ja": "お願いは「1点見ていただけるか」だけ。今の商品の欠点を指摘したり、現在の工場を探ったりしません。"
+   }
+  ],
+  "subject": {
+   "zh": "看了贵司的{product}，想寄一件样衣给您",
+   "en": "Your {product}, and a sample from us",
+   "ja": "貴社の{product}を拝見してご連絡しました"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n{hook}。看完就想给您写这封信。\n\n我是{me_city}服装工厂{me_company}的{me_name}，我们也做{product}，每款{moq}件起。您的邮箱是在{source}看到的。\n\n能不能寄一件我们做的给您，看看做工？\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{hook}. That's what made me write.\n\nI'm {me_name} from {me_company}, a garment factory in {me_city}. We make {product} too, from {moq} pcs per style. I found your address on {source}.\n\nCould I send {to_company} one piece we've made, so you can judge the sewing yourself?\n\nIf not, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n突然のご連絡で失礼いたします。中国・{me_city}の縫製工場、{me_company}の{me_name}と申します。ご連絡先は{source}で拝見しました。\n\n{hook}。同じ{product}を作る工場として気になり、ご連絡しました。\n\n当社では1型{moq}枚から承っています。縫製をご覧いただくために、当社で作ったものを1点お送りしてもよろしいでしょうか。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "jp-web-form",
+  "step": 1,
+  "channel": "form",
+  "for": [
+   "maker",
+   "brand",
+   "d2c",
+   "uniform"
+  ],
+  "name": {
+   "zh": "日本公司官网「お問い合わせ」表单",
+   "en": "Contact form on a Japanese company site",
+   "ja": "企業サイトのお問い合わせフォーム"
+  },
+  "when": {
+   "zh": "只找得到官网表单、找不到负责人时。页面写着「営業目的のお問い合わせはご遠慮ください」（谢绝推销）的，就不要填。",
+   "en": "When the site has a form but no named contact. If the page says sales enquiries are not accepted, don't submit.",
+   "ja": "担当者が分からず、窓口がフォームしかないとき。「営業目的のお問い合わせはご遠慮ください」とあるサイトには送りません。"
+  },
+  "why": [
+   {
+    "zh": "看表单的多半是总务或客服，所以只求「转给负责生产的人」，不在这里谈生意。",
+    "en": "General affairs or customer service reads these, so only ask them to pass it on. Don't pitch here.",
+    "ja": "フォームを読むのは総務やお客様窓口の方が多いので、お願いは「生産ご担当への取り次ぎ」だけにします。"
+   },
+   {
+    "zh": "日文版全用全角字，不放网址：不少表单不收半角符号或链接。{moq}也填全角数字；电话邮箱填在表单自己的栏里。",
+    "en": "The Japanese text is all full-width with no URL, since many forms reject half-width symbols or links. Enter {moq} in full-width digits too; phone and email go in the form's own fields.",
+    "ja": "全角のみ、URLなし。半角記号やリンクを受け付けないフォームがあるためです。{moq}も全角数字で入力し、電話とメールはフォームの所定欄に書きます。"
+   }
+  ],
+  "subject": null,
+  "body": {
+   "zh": "{to_company} 生产负责人：\n\n我是{me_city}服装工厂{me_company}的{me_name}，想咨询{product}的代工合作。\n\n我们按客户的设计生产，自己有面料，每款{moq}件起。\n\n麻烦把这条转给负责生产的同事。有兴趣的话，请回复到表单里填的联系方式。\n\n如果不需要，不用回复，我们不会再发。",
+   "en": "To the production team at {to_company},\n\nI'm {me_name} from {me_company}, a garment factory in {me_city}. I'm writing about contract production of {product}.\n\nWe sew to our customers' designs, hold our own fabric, and start from {moq} pcs per style.\n\nCould you pass this to whoever handles production? They can reach me through the details entered in this form.\n\nIf it isn't of interest, no reply is needed and we won't write again.",
+   "ja": "{to_company}\n生産ご担当者様\n\n突然のご連絡で失礼いたします。\n中国・{me_city}の縫製工場、{me_company}の{me_name}と申します。{product}のＯＥＭ生産の件でご連絡しました。\n\n当社は、お客様のデザインをもとに、生地の手配から縫製まで承っています。１型{moq}枚から対応可能です。\n\n恐れ入りますが、生産ご担当の方へお取り次ぎいただけますでしょうか。ご関心がございましたら、フォームに記入した連絡先までお願いいたします。\n\nご不要の場合、ご返信には及びません。以後のご連絡は控えます。"
+  }
+ },
+ {
+  "id": "first-trading",
+  "step": 1,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co"
+  ],
+  "name": {
+   "zh": "商社・OEM 公司的第一封",
+   "en": "First email to a trading or OEM company",
+   "ja": "商社・OEM会社への1通目"
+  },
+  "when": {
+   "zh": "没见过面，但在协会名录、官网等公开处找到了纤维/服装部门的业务联系方式时。",
+   "en": "When you haven't met, but found the apparel division's business contact in a directory or on their site.",
+   "ja": "面識はないものの、協会の名簿や公式サイトで繊維・アパレル部門の業務用連絡先が分かったとき。"
+  },
+  "why": [
+   {
+    "zh": "商社手里已经有工厂，看的是「哪一类货、多少量、多少天」能不能补上空缺。所以三个数字直接摆出来，不讲理念。",
+    "en": "Trading firms already have factories. They check whether your item, quantity and timing fill a gap, so list those and skip the philosophy.",
+    "ja": "商社にはすでに取引工場があります。見られるのは「何を・何枚から・何日で」。理念は書かず、数字を並べます。"
+   },
+   {
+    "zh": "第一封不带附件，先问能不能发工厂资料。对方点头了再发，才会真打开。",
+    "en": "No attachment. Ask first whether you may send a factory profile; they'll open it if they said yes.",
+    "ja": "1通目に添付は付けず、工場概要を送ってよいかを先に聞きます。了承をもらってからのほうが、きちんと見てもらえます。"
+   },
+   {
+    "zh": "天数按淡季旺季里保守的那个填，商社会拿它去跟自己的客户说。",
+    "en": "Fill in cautious lead times. They will repeat your numbers to their own customer.",
+    "ja": "日数は繁忙期でも守れる数字を。商社はその数字をそのまま自社のお客様に伝えます。"
+   }
+  ],
+  "subject": {
+   "zh": "{product}代工，每款{moq}件起",
+   "en": "{product} factory, from {moq} pcs per style",
+   "ja": "{product}のOEM生産（1型{moq}枚から）"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n我是{me_city}服装工厂{me_company}的{me_name}，在{source}看到贵部门的联系方式。\n\n我们做{product}代工：\n・每款{moq}件起\n・打样{sample_days}天\n・大货{lead_days}天（产前样确认后）\n\n想发一页工厂资料，供您备选，可以吗？\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\nI'm {me_name} from {me_company}, a garment factory in {me_city}. I found your division's contact on {source}.\n\nWe do contract production of {product}:\n- From {moq} pcs per style\n- Samples in {sample_days} days\n- Bulk in {lead_days} days after the pre-production sample is approved\n\nMay I send a one-page factory profile for {to_company}'s files?\n\nIf not, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n突然のご連絡で失礼いたします。中国・{me_city}の縫製工場、{me_company}の{me_name}と申します。{source}で貴部署のご連絡先を拝見しました。\n\n当社は{product}のOEM生産をしております。\n・ロット：1型{moq}枚から\n・サンプル：{sample_days}日\n・量産：先上げサンプルご承認後{lead_days}日\n\n生産先の候補として、工場概要（1枚）をお送りしてもよろしいでしょうか。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "first-western",
+  "step": 1,
+  "channel": "email",
+  "for": [
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "欧美进口商・品牌的第一封",
+   "en": "First email to a Western importer or brand",
+   "ja": "欧米の輸入業者・ブランドへの1通目"
+  },
+  "when": {
+   "zh": "查到对方确实在进口或销售这类衣服，也找到了公开的业务邮箱时。发之前先看「规矩」那页，欧洲各国不一样。",
+   "en": "When you've confirmed they import or sell this type of garment and they publish a business email. Check the rules page first; Europe varies by country.",
+   "ja": "相手がその種類の服を輸入・販売していると確認でき、業務用アドレスが公開されているとき。欧州は国ごとに違うので、先に「ルール」を確認します。"
+  },
+  "why": [
+   {
+    "zh": "第一句就讲对方的衣服，不写 \"I hope this email finds you well\"，也不写 Dear Sir/Madam。",
+    "en": "Open with their product. Skip \"I hope this email finds you well\" and never write to an unnamed reader.",
+    "ja": "最初の一文は相手の商品の話から。英語の決まり文句の挨拶や、宛名のない書き出しは使いません。"
+   },
+   {
+    "zh": "只要一份工艺单，换一份报价。对方转发一下就能做到，也看得出是不是真有单。",
+    "en": "Ask for one tech pack in exchange for a quote. It takes one forward, and shows whether there is a real order.",
+    "ja": "仕様書1件をもらい、見積もりを返す。相手は転送するだけで済み、本当に案件があるかも分かります。"
+   },
+   {
+    "zh": "日本客户多就照实说，这是真的长处；没有的认证和客户名不要写。",
+    "en": "If most of your work is for Japan, say so plainly. Never list certificates or clients you don't have.",
+    "ja": "日本向けが中心ならそのまま書けば強みになります。持っていない認証や取引先の名前は書きません。"
+   }
+  ],
+  "subject": {
+   "zh": "{product}：发一份工艺单，我给您报价",
+   "en": "Quote for your next {product}?",
+   "ja": "次の{product}のお見積もりについて"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n{hook}。\n\n我是{me_city}服装工厂{me_company}的{me_name}。我们主要给日本客户代工，{product}每款{moq}件起，产前样确认后{lead_days}天出货。您的邮箱来自{source}。\n\n手上有要比价的款吗？发一份工艺单，我给您报价。\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{hook}.\n\nI'm {me_name} from {me_company}, a garment factory in {me_city}. Most of our work is for Japanese customers. For {product} we start at {moq} pcs per style and ship {lead_days} days after the pre-production sample is approved.\n\nIs {to_company} pricing a style right now? Send me one tech pack and I'll come back with a quote.\n\nI found your address on {source}. If this isn't relevant, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n突然のご連絡で失礼いたします。中国・{me_city}の縫製工場、{me_company}の{me_name}と申します。ご連絡先は{source}で拝見しました。\n\n{hook}。\n\n当社は日本向けのOEM生産が中心で、{product}は1型{moq}枚から、先上げサンプルご承認後{lead_days}日で出荷しております。\n\nお見積もりをご検討中の品番がございましたら、仕様書を1点お送りいただけないでしょうか。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "first-referral",
+  "step": 1,
+  "channel": "email",
+  "for": [
+   "brand",
+   "d2c",
+   "oem-co",
+   "maker"
+  ],
+  "name": {
+   "zh": "老客户转介绍的第一封",
+   "en": "First email through a customer's referral",
+   "ja": "既存のお客様からのご紹介による1通目"
+  },
+  "when": {
+   "zh": "老客户答应介绍，而且已经跟对方打过招呼之后。没得到同意，不能写他的名字。{source}填介绍人的公司和称呼。",
+   "en": "After your customer has agreed and told the other side to expect you. Never use their name without a yes. Put the referrer's name and company in {source}.",
+   "ja": "紹介者の了承を得て、先方にも話が通ってから。了承なしに名前を出してはいけません。{source}には紹介者の会社名とお名前を入れます。"
+  },
+  "why": [
+   {
+    "zh": "介绍人的名字放标题和第一句，这是对方愿意打开的唯一理由。",
+    "en": "Put the referrer in the subject and first line. It's the reason they will open it.",
+    "ja": "紹介者の名前は件名と最初の一文に。相手がメールを開く理由はそこにあります。"
+   },
+   {
+    "zh": "不透露给介绍人做了什么款、什么价。新客户会想：以后你也会这样说我。",
+    "en": "Don't reveal what you make for the referrer or at what price. The new contact will assume you'd do the same to them.",
+    "ja": "紹介者の品番や価格には触れません。「自分のことも他で話されるのでは」と思われてしまいます。"
+   },
+   {
+    "zh": "有人担保，可以直接约 15 分钟通话，不必再绕寄资料那一步。",
+    "en": "With someone vouching for you, you can ask for a 15-minute call right away.",
+    "ja": "紹介があるぶん、資料送付を挟まず、15分の打ち合わせをお願いして構いません。"
+   }
+  ],
+  "subject": {
+   "zh": "经{source}介绍，跟您联系",
+   "en": "{source} suggested I write to you",
+   "ja": "{source}のご紹介でご連絡しました"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n{source}介绍我跟您联系，说您在找能做{product}的工厂。\n\n我是{me_company}的{me_name}，工厂在{me_city}，按客户的设计做代工，面料也可以由我们配。\n\n这周或下周，能不能线上聊 15 分钟？您挑时间，我来配合。\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{source} suggested I get in touch, and mentioned that {to_company} is looking for a factory for {product}.\n\nI'm {me_name} from {me_company} in {me_city}. We sew to our customers' designs and can supply the fabric as well.\n\nWould you have 15 minutes for a video call this week or next? Pick a time that suits you and I'll fit around it.\n\nIf you'd rather not, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n初めてご連絡いたします。{source}からご紹介いただきました、{me_company}の{me_name}と申します。{product}の生産先をお探しと伺いました。\n\n当社は中国・{me_city}の縫製工場で、お客様のデザインをもとにOEM生産をしております。生地の手配も可能です。\n\n今週か来週で、15分ほどオンラインでお話しできないでしょうか。ご都合のよい日時をいただければ、こちらで合わせます。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "linkedin-note",
+  "step": 1,
+  "channel": "linkedin",
+  "for": [
+   "importer",
+   "retailer",
+   "brand"
+  ],
+  "name": {
+   "zh": "LinkedIn 加好友附言",
+   "en": "LinkedIn connection note",
+   "ja": "LinkedInのつながり申請メッセージ"
+  },
+  "when": {
+   "zh": "手动加采购、生产岗位的人时，一次加几个，先看过对方主页再写。不用任何自动加人工具。",
+   "en": "When you add sourcing or production people by hand, a few at a time, after reading their profile. No automation tools.",
+   "ja": "仕入れ・生産担当の方に手作業で申請するとき。プロフィールを読んでから、一度に数人まで。自動化ツールは使いません。"
+  },
+  "why": [
+   {
+    "zh": "只求通过好友，不报价、不问单。一上来就推销，多半被忽略。",
+    "en": "Only ask to connect. No price, no order talk; a pitch in the note mostly gets ignored.",
+    "ja": "お願いはつながることだけ。価格や発注の話はしません。最初から売り込むと、たいてい無視されます。"
+   },
+   {
+    "zh": "{hook}写短，一句就好：附言有字数限制，填完先数一下。",
+    "en": "Keep {hook} to one short sentence. Notes have a character limit, so count after filling it in.",
+    "ja": "{hook}は短く一文で。文字数制限があるので、入力後に数えてください。"
+   }
+  ],
+  "subject": null,
+  "body": {
+   "zh": "{to_name}您好，我是{me_city}服装工厂{me_company}的{me_name}，做{product}。{hook}。想加您为好友，认识一下。",
+   "en": "Hi {to_name}, I'm {me_name} at {me_company}, a garment factory in {me_city}. We make {product}. {hook}. I'd be glad to connect.",
+   "ja": "{to_name}様、はじめまして。中国・{me_city}の縫製工場、{me_company}の{me_name}です。{product}を作っています。{hook}。よろしければ、つながっていただけると嬉しいです。"
+  }
+ },
+ {
+  "id": "followup-one",
+  "step": 2,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "spa",
+   "brand",
+   "d2c",
+   "uniform",
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "第一次跟进（带一个新信息）",
+   "en": "First follow-up with something new",
+   "ja": "1回目のフォロー（新しい情報を1つ添えて）"
+  },
+  "when": {
+   "zh": "第一封发出后 5–7 个工作日没回音时。在原来那封上点「回复」接着写，对方能看到前文。",
+   "en": "5–7 working days after an unanswered first email. Reply on your own original message so they can see the history.",
+   "ja": "1通目から5〜7営業日たっても返信がないとき。自分が送ったメールに返信する形で送ると、前の内容も見てもらえます。"
+  },
+  "why": [
+   {
+    "zh": "不写「上封收到了吗」。每次跟进都要让对方多知道一件事，这里给的是起订量和打样天数。",
+    "en": "Don't ask \"did you get my email?\" Each follow-up should tell them something new; here it's the minimum and sample time.",
+    "ja": "「届いていますか」とは聞きません。毎回、新しい情報を1つ足します。ここではロットとサンプル日数です。"
+   },
+   {
+    "zh": "请对方发一张照片就行，比要工艺单轻得多，手机上就能回。",
+    "en": "Ask for just a photo. It's far lighter than a tech pack and can be sent from a phone.",
+    "ja": "お願いは写真1枚だけ。仕様書より気軽で、スマホからでも返信できます。"
+   },
+   {
+    "zh": "第一封里已经写过这两个数字的，换成别的新东西，比如新到的面料。",
+    "en": "If your first email already had these numbers, swap in other news, such as a fabric that just arrived.",
+    "ja": "1通目でこの数字を書いた場合は、新しく入った生地など、別の情報に差し替えます。"
+   }
+  ],
+  "subject": {
+   "zh": "补充：{product}的起订量和打样天数",
+   "en": "{product}: minimums and sample time",
+   "ja": "{product}のロットとサンプル日数の補足"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n我是{me_company}的{me_name}，{last_date}给您写过信。补充一点做{product}的具体数字：每款{moq}件起，资料齐了以后打样{sample_days}天。\n\n有想做的款，发一张照片给我就行，我先告诉您能不能做。\n\n如果不需要，回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{me_name} from {me_company} here. I wrote on {last_date} and wanted to add some specifics: for {product}, we start at {moq} pcs per style, and a sample takes {sample_days} days once we have the details.\n\nIf {to_company} has a style in mind, just send me a photo. I'll tell you whether we can make it.\n\nIf this isn't for you, just reply and say so, and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n{last_date}にメールをお送りしました、{me_company}の{me_name}です。\n\n{product}について、前回お伝えしきれなかった点を補足いたします。ロットは1型{moq}枚から、サンプルは仕様確定後{sample_days}日でお出しできます。\n\nお考えのデザインがございましたら、写真を1枚お送りいただけないでしょうか。対応できるかどうか、まずお返事いたします。\n\nご不要の場合は、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "followup-last",
+  "step": 3,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "spa",
+   "brand",
+   "d2c",
+   "uniform",
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "最后一次跟进（礼貌收尾）",
+   "en": "Last follow-up, a polite close",
+   "ja": "最後のフォロー（丁寧に区切る）"
+  },
+  "when": {
+   "zh": "第一次跟进后再过两周左右，还是没回音时。发完这封就停，至少等到换季。",
+   "en": "About two weeks after the first follow-up, still no reply. After this, stop until at least the next season.",
+   "ja": "1回目のフォローからさらに2週間ほどたっても返信がないとき。送った後は、少なくとも次のシーズンまで連絡しません。"
+  },
+  "why": [
+   {
+    "zh": "明说「这件事不再追问」，对方没有压力，反而有人会在这时候回一句。",
+    "en": "Say plainly that you'll stop asking. It takes the pressure off, and some people reply at this point.",
+    "ja": "「この件のご連絡は最後」と明記します。相手の負担が減り、ここで返信をくれる方もいます。"
+   },
+   {
+    "zh": "不抱怨、不写「很遗憾没收到回复」。留一句以后怎么用得上我们就够了。",
+    "en": "No complaint about the silence. Just leave one line on when we could be useful.",
+    "ja": "返信がないことには触れません。どんなときに役に立てるかを一言残せば十分です。"
+   }
+  ],
+  "subject": {
+   "zh": "关于{product}，这是最后一封",
+   "en": "Closing the loop on {product}",
+   "ja": "{product}の件、最後のご連絡です"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n我是{me_company}的{me_name}，{last_date}写信跟您提过{product}代工。想必您现在不急，这件事我就不再追问了。\n\n以后要找工厂打样或加单，回这封信就能找到我。\n\n换季时的问候也不需要的话，回一声，我们就不再联系。\n\n祝工作顺利。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{me_name} from {me_company} here. I wrote on {last_date} about making {product} for {to_company}. I'm guessing the timing isn't right, so I'll leave it there.\n\nIf you ever need a factory for a sample or extra capacity, just reply to this email and it will reach me.\n\nIf you'd rather not get a note next season either, tell me and we won't contact you again.\n\nAll the best,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\n{me_company}の{me_name}です。{last_date}に、{product}のOEM生産の件でご連絡いたしました。\n\n今はご検討の時期ではないかと存じますので、本件でのご連絡は今回で最後にいたします。\n\n今後、サンプル作成や追加生産の工場をお探しの際は、このメールにご返信いただければ私に届きます。\n\nシーズンごとのご連絡もご不要でしたら、その旨ご返信ください。以後のご連絡は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ },
+ {
+  "id": "reply-not-now",
+  "step": 0,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "spa",
+   "brand",
+   "d2c",
+   "uniform",
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "对方回了「现在不需要」",
+   "en": "When they reply \"not right now\"",
+   "ja": "「今は必要ない」と返信が来たとき"
+  },
+  "when": {
+   "zh": "对方回信说暂时没有需求时，当天或第二天回。如果说的是「不要再联系」，就别用这封：回一句「好的」，把他从名单里删掉。",
+   "en": "When they say there's no need for now; answer the same or next day. If they said \"don't contact me\", don't use this: confirm briefly and take them off your list.",
+   "ja": "「今は予定がない」と返信が来たら、当日か翌日に。「今後の連絡は不要」と言われた場合は使わず、承知した旨だけ返してリストから外します。"
+  },
+  "why": [
+   {
+    "zh": "肯回信的人已经比多数人近了一步。先谢，不反问为什么，也不降价挽留。",
+    "en": "Someone who replied is already closer than most. Thank them; don't ask why or offer a discount.",
+    "ja": "返信をくれた時点で、一歩近い相手です。まずお礼を。理由を聞き返したり、値引きで引き止めたりしません。"
+   },
+   {
+    "zh": "只问一个问题：下次什么时候开始看款。答案直接变成你的下次联系日期。",
+    "en": "Ask one question: when do they next start planning? The answer becomes your next contact date.",
+    "ja": "聞くのは「次の企画はいつごろか」だけ。その答えが、次に連絡する日になります。"
+   }
+  ],
+  "subject": {
+   "zh": "Re: {product}代工，谢谢您回复",
+   "en": "Re: {product}, thanks for letting me know",
+   "ja": "Re: {product}の件、ご返信のお礼"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n谢谢您特意回信，情况我明白了。\n\n只想请教一点：贵司下一次开始定{product}的款，大概在几月？我到那时再联系您，这之前不打扰。\n\n{me_company} {me_name}\n{me_contact}",
+   "en": "Hi {to_name},\n\nThanks for taking the time to reply. Understood.\n\nJust one question: around which month will {to_company} next start planning {product}? I'll get back in touch then and won't write before that.\n\nBest,\n{me_company} {me_name}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\nお忙しいところご返信いただき、ありがとうございます。ご状況、承知いたしました。\n\n1点だけお伺いできますでしょうか。次に{product}の企画を始められるのは、何月ごろのご予定でしょうか。その時期に改めてご連絡し、それまではお送りしないようにいたします。\n\n今後ともよろしくお願いいたします。\n\n{me_company}　{me_name}\n{me_contact}"
+  }
+ },
+ {
+  "id": "reply-sample",
+  "step": 0,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "brand",
+   "d2c",
+   "uniform",
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "对方要样品：确认规格和样品费",
+   "en": "They want a sample: confirm spec and cost",
+   "ja": "サンプル依頼への返信（仕様と費用の確認）"
+  },
+  "when": {
+   "zh": "对方说「想先看个样」时，动手之前发。先在「核实买家」那页走一遍，再答应寄。",
+   "en": "When they ask for a sample, before you start. Run the buyer checks first, then agree to send.",
+   "ja": "「まずサンプルを見たい」と言われたら、着手する前に。送る約束をする前に「取引先の確認」を済ませておきます。"
+  },
+  "why": [
+   {
+    "zh": "四项编号列出来，对方照着号码回就行，不会漏，也省得来回问三天。",
+    "en": "Number the four points so they can answer by number. Nothing gets missed and you save days of back-and-forth.",
+    "ja": "確認事項は番号付きで4つ。番号ごとに答えてもらえるので、漏れも往復も減ります。"
+   },
+   {
+    "zh": "样品费和运费要在开裁前说清。先报数、对方点头再动手，真心要做的客户不会介意。",
+    "en": "Settle sample and shipping costs before cutting. Quote, get a yes, then start. Serious buyers don't mind.",
+    "ja": "サンプル代と送料は裁断前に決めます。金額を伝え、了承を得てから着手。本気のお客様は嫌がりません。"
+   },
+   {
+    "zh": "天数从「规格和费用都确认」那天算起，不从今天算，不然迟的那几天都算我们的。",
+    "en": "Count days from when spec and cost are both confirmed, not from today, or their delay becomes yours.",
+    "ja": "日数は「仕様と費用の確定後」から数えます。今日からにすると、先方の確認待ちまで当社の遅れになります。"
+   }
+  ],
+  "subject": {
+   "zh": "{product}样品：请确认四点",
+   "en": "Sample of {product}: four things to confirm",
+   "ja": "{product}サンプルの確認事項（4点）"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n谢谢您要看{product}的样品。动手之前，请您确认四点：\n\n1. 面料：成分、克重、颜色\n2. 尺码和件数\n3. 印花、绣花、洗标：有没有\n4. 收件地址，以及希望哪天收到\n\n收到后，我把样品费和运费报给您。您同意了我们再开裁，之后{sample_days}天寄出。\n\n{me_company} {me_name}\n{me_contact}",
+   "en": "Hi {to_name},\n\nThanks for asking for a sample of {product} for {to_company}. Before we start, could you confirm four things?\n\n1. Fabric: composition, weight, color\n2. Size and number of pieces\n3. Any print, embroidery or labels\n4. Delivery address and the date you need it\n\nI'll then send you the sample fee and shipping cost. Once you approve them we'll cut, and ship {sample_days} days later.\n\nBest,\n{me_company} {me_name}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\nお世話になっております。{me_company}の{me_name}です。\n{product}のサンプルをご依頼いただき、ありがとうございます。着手前に、次の4点をお知らせいただけますでしょうか。\n\n1. 生地（混率・目付・色）\n2. サイズと枚数\n3. プリント・刺繍・ネームの有無\n4. 送付先とご希望の納品日\n\n確認後、サンプル代と送料をお知らせします。金額をご承認いただいてから裁断に入り、{sample_days}日で発送いたします。\n\nよろしくお願いいたします。\n\n{me_company}　{me_name}\n{me_contact}"
+  }
+ },
+ {
+  "id": "reopen-season",
+  "step": 0,
+  "channel": "email",
+  "for": [
+   "trading",
+   "oem-co",
+   "maker",
+   "brand",
+   "d2c",
+   "uniform",
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "沉默半年后重新联系（换季）",
+   "en": "Getting back in touch after six months",
+   "ja": "半年ぶりのご連絡（シーズンの変わり目）"
+  },
+  "when": {
+   "zh": "上次联系过了半年左右，对方快要开始定下一季的款时。说过「不要再联系」的人不发。",
+   "en": "About six months after the last contact, just before they plan the next season. Never to anyone who asked you to stop.",
+   "ja": "前回から半年ほどたち、相手が次シーズンの企画を始める少し前に。連絡不要と言われた相手には送りません。"
+  },
+  "why": [
+   {
+    "zh": "给一个「为什么是现在」的理由：从大货天数往回推，下单时间快到了。比「好久不见」有用。",
+    "en": "Give a reason for writing now: count back from bulk lead time and ordering is close. Better than \"long time no talk\".",
+    "ja": "「なぜ今か」を書きます。量産日数から逆算すると発注時期が近い、という理由は「ご無沙汰」だけよりも役に立ちます。"
+   },
+   {
+    "zh": "只问「下一季还做不做这类款」，回「做」或「不做」都行，两种答案都有用。",
+    "en": "Only ask whether they're planning this item next season. Yes or no, both answers help you.",
+    "ja": "聞くのは「次のシーズンも予定があるか」だけ。あり・なし、どちらの答えでも次の動きが決まります。"
+   },
+   {
+    "zh": "提一句上次是哪天，让对方翻得到旧邮件，不假装很熟。",
+    "en": "Mention the date of your last contact so they can find the thread. Don't pretend to be close.",
+    "ja": "前回の日付を書いておくと、過去のメールを探してもらえます。親しいふりはしません。"
+   }
+  ],
+  "subject": {
+   "zh": "下一季的{product}，贵司还做吗？",
+   "en": "Planning {product} for next season?",
+   "ja": "来シーズンの{product}のご予定について"
+  },
+  "body": {
+   "zh": "{to_company} {to_name}，您好：\n\n我是{me_city}服装工厂{me_company}的{me_name}，上次联系是{last_date}。\n\n快到定下一季款的时候了。{product}的大货，产前样确认后要{lead_days}天，所以提前问一声：下一季贵司还打算做吗？\n\n回个「做」或「不做」就行。以后不想再收到的话，也回一声，我们就不再联系。\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "en": "Hi {to_name},\n\n{me_name} here from {me_company}, the garment factory in {me_city}. We were last in touch on {last_date}.\n\nWith next season's planning coming up, I wanted to ask early: is {to_company} planning {product} again? Bulk takes us {lead_days} days after the pre-production sample is approved, so it helps to know ahead.\n\nA quick yes or no is plenty. If you'd rather not hear from us, say so and we won't contact you again.\n\nBest,\n\n{me_company} {me_name}\n{me_address}\n{me_contact}",
+   "ja": "{to_company}\n{to_name}様\n\nご無沙汰しております。中国・{me_city}の縫製工場、{me_company}の{me_name}です。前回は{last_date}にご連絡いたしました。\n\nそろそろ来シーズンの企画の時期かと思い、ご連絡しました。{product}の量産には、先上げサンプルご承認後{lead_days}日いただいております。来シーズンも生産のご予定はございますか。\n\n「あり」「なし」の一言で結構です。今後のご連絡がご不要の場合も、その旨ご返信ください。以後は控えます。\n\n{me_company}　{me_name}\n{me_address}\n{me_contact}"
+  }
+ }
+]

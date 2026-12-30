@@ -1,0 +1,2058 @@
+[
+ {
+  "id": "aff-tokyo",
+  "kind": "fair",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "trading",
+   "oem-co",
+   "maker",
+   "spa"
+  ],
+  "name": {
+   "zh": "AFF 亚洲时装展（东京 / 大阪）",
+   "en": "AFF Asia Fashion Fair (Tokyo / Osaka)",
+   "ja": "AFF アジアファッションフェア（東京・大阪）"
+  },
+  "kana": "えーえふえふ あじあふぁっしょんふぇあ",
+  "one": {
+   "zh": "专做服装 OEM/ODM 的对日展，来的人就是来找工厂的。",
+   "en": "A Japan show dedicated to apparel OEM/ODM, so visitors come looking for factories.",
+   "ja": "繊維・ファッションのOEM/ODM専門展。工場を探す来場者に直接会える。"
+  },
+  "next": [
+   {
+    "start": "2027-04-06",
+    "end": "2027-04-08",
+    "where": {
+     "zh": "大阪 MYDOME大阪",
+     "en": "MYDOME OSAKA, Osaka",
+     "ja": "マイドームおおさか（大阪）"
+    },
+    "verified": true
+   },
+   {
+    "start": "2027-06-08",
+    "end": "2027-06-10",
+    "where": {
+     "zh": "东京 池袋 Sunshine City 展厅 B・C・D",
+     "en": "Sunshine City Halls B/C/D, Ikebukuro, Tokyo",
+     "ja": "サンシャインシティ 展示ホールB・C・D（東京・池袋）"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "展位费这次没查到，向主办方要报价；另算机票、住宿、翻译和寄样费。",
+   "en": "Booth price not found; ask the organiser. Add flights, hotel, interpreter and sample freight.",
+   "ja": "出展料は今回確認できず、主催者に要見積もり。別途、渡航費・宿泊費・通訳費・サンプル送料がかかる。"
+  },
+  "effort": 2,
+  "fit": 5,
+  "steps": [
+   {
+    "zh": "在官网点「我要参展」，问清东京、大阪两场的日期、展位费和截止日。",
+    "en": "Use the site's exhibitor link to ask for dates, booth fees and deadlines for both cities.",
+    "ja": "公式サイトの出展案内から、東京・大阪それぞれの会期、出展料、申込締切を問い合わせる。"
+   },
+   {
+    "zh": "只带最拿手的一两类，15–20 件样衣，每件挂日文卡：成分、克重、起订量、交期。",
+    "en": "Bring 15–20 samples in your one or two best categories, each with a Japanese card: content, weight, MOQ, lead time.",
+    "ja": "得意な品種を1〜2つに絞ってサンプルを15〜20点用意し、混率・目付・最低発注量・納期を書いた日本語の下げ札を付ける。"
+   },
+   {
+    "zh": "展前两周给已经认识的日本客户发邀请，约好到展位的时间。",
+    "en": "Two weeks ahead, invite Japanese contacts you already know and fix a time at the booth.",
+    "ja": "会期の2週間前に、面識のある日本のお客様へ案内を送り、ブースでの面談時間を決めておく。"
+   },
+   {
+    "zh": "每张名片背面写下他看了哪件、问了什么，3 天内逐个发邮件。",
+    "en": "Note on each card which sample they touched and what they asked, then email each one within three days.",
+    "ja": "名刺ごとに、手に取った商品と質問内容を控え、3日以内に一社ずつお礼のメールを送る。"
+   }
+  ],
+  "get": {
+   "zh": "一叠写了具体需求的日本采购名片，和几个等着报价的款。",
+   "en": "A stack of Japanese buyer cards with real needs noted, plus a few styles waiting for quotes.",
+   "ja": "具体的な要望を書き添えた名刺の束と、見積もり待ちの品番がいくつか。"
+  },
+  "ask": [
+   {
+    "zh": "您这次主要在找哪类产品？单款大概多少件？",
+    "en": "What are you sourcing today, and roughly how many pieces per style?",
+    "ja": "本日はどのような商品をお探しでしょうか。1型あたり何枚くらいのご予定ですか。"
+   },
+   {
+    "zh": "您有设计稿或样衣的话，我们可以配面料、打样。",
+    "en": "If you have a sketch or sample, we can suggest fabrics and make a prototype.",
+    "ja": "デザイン画や見本がございましたら、生地のご提案からサンプル作製まで承ります。"
+   },
+   {
+    "zh": "回去后我先发面料卡和报价，发给您可以吗？",
+    "en": "May I send you swatches and a quote after the show?",
+    "ja": "後日、生地スワッチとお見積もりをお送りしてもよろしいでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "周围都是中国工厂，只说「什么都能做」会被忘掉，要突出一个品类。",
+    "en": "You sit among many Chinese factories. \"We make everything\" is forgettable; lead with one category.",
+    "ja": "周りも中国の工場ばかり。「何でもできます」では記憶に残らないため、得意品種を一つ前面に出す。"
+   },
+   {
+    "zh": "现场别急着报最低价，先问数量、检品标准和交货条件。",
+    "en": "Do not rush out a rock-bottom price; ask quantity, inspection standard and delivery terms first.",
+    "ja": "その場で安値を出さない。先に数量、検品基準、納品条件を伺う。"
+   },
+   {
+    "zh": "大阪场（4/6–8）和东京 FaW（4/7–9）撞在同一周，只能主攻一个。",
+    "en": "The Osaka show (Apr 6–8) clashes with FaW TOKYO (Apr 7–9); pick one.",
+    "ja": "大阪展（4/6–8）はFaW TOKYO（4/7–9）と同じ週。どちらかに絞る。"
+   }
+  ],
+  "url": "https://www.asiafashionfair.jp/",
+  "sources": [
+   {
+    "title": "AFF・大阪 2027春 展会概况",
+    "url": "https://www.asiafashionfair.jp/exhibitor-cn/index-osaka.html",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Opened and checked 12-30",
+     "ja": "12-30 原文を確認"
+    }
+   },
+   {
+    "title": "AFF・东京 2027夏 展会概况",
+    "url": "https://www.asiafashionfair.jp/exhibitor-cn/index-tokyo.html",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Opened and checked 12-30",
+     "ja": "12-30 原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "展位费和报名截止日没查到，要问主办方。",
+    "en": "Booth fees and the application deadline were not found; ask the organiser.",
+    "ja": "出展料と申込締切は未確認。主催者に要確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "faw-tokyo",
+  "kind": "fair",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "trading",
+   "oem-co",
+   "maker",
+   "brand",
+   "d2c"
+  ],
+  "name": {
+   "zh": "FaW TOKYO 东京时装世界（春 / 秋）",
+   "en": "FaW TOKYO (Fashion World Tokyo), spring / autumn",
+   "ja": "FaW TOKYO ファッション ワールド 東京（春・秋）"
+  },
+  "kana": "ふぁう とうきょう ふぁっしょん わーるど とうきょう",
+  "one": {
+   "zh": "日本综合时装展，设 OEM/ODM 展区，品牌和商社都会来。",
+   "en": "A broad Tokyo fashion show with an OEM/ODM zone that brands and trading firms visit.",
+   "ja": "OEM/ODMゾーンを備えた総合ファッション展。ブランドも商社も来場する。"
+  },
+  "next": [
+   {
+    "start": "2027-04-07",
+    "end": "2027-04-09",
+    "where": {
+     "zh": "东京 Big Sight",
+     "en": "Tokyo Big Sight",
+     "ja": "東京ビッグサイト"
+    },
+    "verified": true
+   },
+   {
+    "start": "2027-09-29",
+    "end": "2027-10-01",
+    "where": {
+     "zh": "东京 Big Sight",
+     "en": "Tokyo Big Sight",
+     "ja": "東京ビッグサイト"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "展位费要向主办方索取资料；先当观众去一次最省，主要是路费住宿。",
+   "en": "Request the exhibitor pack for booth fees. Visiting first is cheaper: mainly travel and hotel.",
+   "ja": "出展料は資料請求で確認。まず来場者として視察すれば、主な費用は交通費と宿泊費で済む。"
+  },
+  "effort": 2,
+  "fit": 5,
+  "steps": [
+   {
+    "zh": "先在官网索取参展资料，问 OEM/ODM 展区还有没有位置。",
+    "en": "Request the exhibitor pack and ask whether the OEM/ODM zone still has space.",
+    "ja": "公式サイトで出展資料を請求し、OEM/ODMゾーンの空き小間を確認する。"
+   },
+   {
+    "zh": "春展来不及参展，就登记当观众，先看同行怎么摆、客人问什么。",
+    "en": "If spring is too soon to exhibit, register as a visitor and study rival booths and buyers' questions.",
+    "ja": "春展への出展が間に合わなければ来場登録をして、同業の見せ方と来場者の質問を観察する。"
+   },
+   {
+    "zh": "参展就按「一个品类 + 一块好面料」布置，墙上用日文写起订量和交期。",
+    "en": "If exhibiting, build the booth around one category and one strong fabric, with MOQ and lead time in Japanese.",
+    "ja": "出展時は「一つの品種と自慢の生地」に絞り、最低発注量と納期を日本語で掲示する。"
+   },
+   {
+    "zh": "当天晚上把名片分成：要报价、要样品、先保持联系三类。",
+    "en": "Each evening sort cards into three: wants quote, wants sample, keep in touch.",
+    "ja": "その日のうちに名刺を「見積もり希望」「サンプル希望」「継続連絡」の3つに分ける。"
+   }
+  ],
+  "get": {
+   "zh": "一批品牌、商社名片，加上对日本这一季需求的第一手了解。",
+   "en": "Cards from brands and trading firms, plus a first-hand view of what Japan wants this season.",
+   "ja": "ブランドや商社の名刺と、今シーズンの日本の需要についての生の情報。"
+  },
+  "ask": [
+   {
+    "zh": "我们是中国的服装工厂，做对日 OEM，面料也能一起找。",
+    "en": "We are a garment factory in China doing OEM for Japan, and we can source fabric too.",
+    "ja": "中国の縫製工場でございます。日本向けOEMを手がけており、生地の手配も承っております。"
+   },
+   {
+    "zh": "现在的生产上，您最头疼的是交期、数量还是品质？",
+    "en": "In your current production, which troubles you most: lead time, quantity or quality?",
+    "ja": "現在の生産で、納期・数量・品質のうち、特にお困りの点はございますか。"
+   },
+   {
+    "zh": "小批量先试一款，您觉得可以吗？",
+    "en": "Would you consider trying one style in a small run first?",
+    "ja": "まずは1型、小ロットでお試しいただくのはいかがでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "展会很大，参展前先确认自己在 OEM/ODM 区，别被排到成衣品牌区。",
+    "en": "The show is large. Make sure you are in the OEM/ODM zone, not among finished brands.",
+    "ja": "会場が広いため、製品ブランドのゾーンではなくOEM/ODMゾーンに配置されるか事前に確認する。"
+   },
+   {
+    "zh": "别人的展位是来卖货的，当观众时别在他忙的时候推销自己。",
+    "en": "Other exhibitors are there to sell. As a visitor, do not pitch them while they are busy.",
+    "ja": "他社のブースは商談の場。来場者として訪ねる際、接客中に売り込みをしない。"
+   },
+   {
+    "zh": "官网写日期是预定，可能会变，订票前再看一次。",
+    "en": "The site says dates are planned and may change; recheck before booking.",
+    "ja": "会期は「予定」で変更の可能性があると公式に記載。手配前に再確認する。"
+   }
+  ],
+  "url": "https://www.fashion-tokyo.jp/hub/ja-jp.html",
+  "sources": [
+   {
+    "title": "FaW TOKYO ファッション ワールド 東京",
+    "url": "https://www.fashion-tokyo.jp/hub/ja-jp.html",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "展位费和 OEM/ODM 区剩余展位没有查到。",
+    "en": "Booth fees and remaining space in the OEM/ODM zone were not found.",
+    "ja": "出展料とOEM/ODMゾーンの空き状況は確認できていない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "gift-show-tokyo",
+  "kind": "fair",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "brand",
+   "d2c",
+   "maker"
+  ],
+  "name": {
+   "zh": "东京国际礼品展",
+   "en": "Tokyo International Gift Show",
+   "ja": "東京インターナショナル・ギフト・ショー"
+  },
+  "kana": "とうきょう いんたーなしょなる ぎふと しょー",
+  "one": {
+   "zh": "礼品杂货大展，适合当观众，找做服饰小件的品牌和卖家。",
+   "en": "A big gift and lifestyle show; go as a visitor to meet brands selling small apparel items.",
+   "ja": "雑貨・ギフトの大型展。服飾小物を扱うブランドや通販会社を視察で探す。"
+  },
+  "next": [],
+  "cost": {
+   "zh": "当观众主要是路费住宿；入场规定和展位费以官网为准。",
+   "en": "As a visitor, mainly travel and hotel. Check the site for entry rules and booth fees.",
+   "ja": "視察なら主に交通費と宿泊費。入場条件と出展料は公式サイトで要確認。"
+  },
+  "effort": 2,
+  "fit": 2,
+  "steps": [
+   {
+    "zh": "先在官网查下一届日期和展商名单，挑出卖袜子、家居服、围巾、T 恤的。",
+    "en": "Check the next dates and exhibitor list; pick those selling socks, loungewear, scarves or tees.",
+    "ja": "公式サイトで次回会期と出展者を調べ、靴下・ルームウェア・ストール・Tシャツを扱う会社を選ぶ。"
+   },
+   {
+    "zh": "到展位先看商品和洗标，确认是他自己的牌子，不是代理。",
+    "en": "At the booth, look at the goods and labels first to confirm it is their own brand, not a distributorship.",
+    "ja": "ブースではまず商品と品質表示を見て、代理販売ではなく自社ブランドかを確かめる。"
+   },
+   {
+    "zh": "等他空下来再说一句来意，问生产负责人是谁，换名片就走。",
+    "en": "Wait until they are free, explain briefly, ask who handles production, swap cards and leave.",
+    "ja": "手が空いたところで用件を手短に伝え、生産のご担当者を伺い、名刺交換をして切り上げる。"
+   }
+  ],
+  "get": {
+   "zh": "10 家左右自有品牌的名字，和他们在卖什么、什么价位。",
+   "en": "About ten own-brand companies, with what they sell and at what price.",
+   "ja": "自社ブランドを持つ会社10社ほどの名前と、取扱商品・価格帯のメモ。"
+  },
+  "ask": [
+   {
+    "zh": "这件是贵公司自己企划的吗？做得很细。",
+    "en": "Did your company develop this one? It is nicely made.",
+    "ja": "こちらは御社の企画商品でしょうか。とても丁寧な作りですね。"
+   },
+   {
+    "zh": "我们是缝制工厂，方便告诉我负责生产的是哪个部门吗？",
+    "en": "We are a sewing factory. Could you tell me which department handles production?",
+    "ja": "縫製工場の者です。差し支えなければ、生産をご担当の部署を教えていただけますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "主角是礼品杂货，不是服装，专程为它飞一趟不划算，最好和别的拜访排在一起。",
+    "en": "It is about gifts, not clothing. Not worth a flight alone; combine it with other visits.",
+    "ja": "主役は雑貨で衣料品ではない。これだけのための渡航は割に合わず、他の訪問と組み合わせる。"
+   },
+   {
+    "zh": "展商是花钱来卖货的，挡在展位前长谈会惹人嫌。",
+    "en": "Exhibitors paid to sell. Blocking the booth with a long pitch annoys them.",
+    "ja": "出展者は販売のために来ている。ブース前で長々と売り込むのは迷惑になる。"
+   }
+  ],
+  "url": "https://www.giftshow.co.jp/",
+  "sources": [
+   {
+    "title": "東京インターナショナル・ギフト・ショー",
+    "url": "https://www.giftshow.co.jp/",
+    "note": {
+     "zh": "官网入口，这次没有打开核对",
+     "en": "Official site link; not opened this time",
+     "ja": "公式サイトの入口。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "这届日期、入场条件、展商名单都没联网核实；选它是我们的判断。",
+    "en": "Dates, entry rules and exhibitor list were not checked online; choosing this show is our own judgement.",
+    "ja": "次回会期、入場条件、出展者リストは未確認。この展示会を選んだのは当方の判断による。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "sourcing-magic",
+  "kind": "fair",
+  "markets": [
+   "us"
+  ],
+  "buyers": [
+   "importer",
+   "retailer",
+   "d2c"
+  ],
+  "name": {
+   "zh": "SOURCING by Informa（原 Sourcing at MAGIC）",
+   "en": "SOURCING by Informa (formerly Sourcing at MAGIC)",
+   "ja": "SOURCING by Informa（旧 Sourcing at MAGIC）"
+  },
+  "kana": "そーしんぐ ばい いんふぉーま",
+  "one": {
+   "zh": "美国服装采购展，拉斯维加斯和纽约都有，进口商和自有品牌来找厂。",
+   "en": "A US apparel sourcing show in Las Vegas and New York for importers and private labels.",
+   "ja": "米国のアパレル調達展。ラスベガスとNYで開催、輸入業者やPBが工場を探す。"
+  },
+  "next": [
+   {
+    "start": "2027-02-07",
+    "end": "2027-02-09",
+    "where": {
+     "zh": "纽约 Javits Center",
+     "en": "Javits Center, New York",
+     "ja": "ニューヨーク・ジャビッツセンター"
+    },
+    "verified": true
+   },
+   {
+    "start": "2027-02-16",
+    "end": "2027-02-18",
+    "where": {
+     "zh": "拉斯维加斯会展中心",
+     "en": "Las Vegas Convention Center",
+     "ja": "ラスベガス・コンベンションセンター"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "花费高：展位费另询，加上美国签证、机票、酒店和样品运费。",
+   "en": "Expensive: booth fee on request, plus US visa, flights, hotel and sample freight.",
+   "ja": "費用は高め。出展料は要問い合わせ、ほかに米国ビザ・航空券・ホテル・サンプル送料がかかる。"
+  },
+  "effort": 3,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "先查清自家产品进美国的关税，算出到岸价大概多少。",
+    "en": "First check US duty on your products and estimate a landed price.",
+    "ja": "まず自社製品の米国関税を調べ、輸入諸掛込みの概算価格を出しておく。"
+   },
+   {
+    "zh": "2 月这届先看展商名单、问主办方下一届的展位和截止日。",
+    "en": "For February, study the exhibitor list and ask about booths and deadlines for the following edition.",
+    "ja": "2月展は出展者リストの確認にとどめ、その次の回の小間と締切を主催者に問い合わせる。"
+   },
+   {
+    "zh": "准备英文一页纸：品类、起订量、交期、验厂报告、打样天数。",
+    "en": "Prepare a one-page English sheet: categories, MOQ, lead time, audit reports, sampling days.",
+    "ja": "英文の1枚資料を用意する。品種、最低発注量、納期、工場監査報告、サンプル日数を記載。"
+   },
+   {
+    "zh": "现场问清他是进口商、品牌还是代理，再决定按 FOB 还是 DDP 报价。",
+    "en": "Ask whether they are an importer, brand or agent, then decide between FOB and DDP quotes.",
+    "ja": "相手が輸入業者かブランドか代理店かを確かめてから、FOBかDDPかを決めて見積もる。"
+   }
+  ],
+  "get": {
+   "zh": "一批美国进口商和自有品牌名片，知道他们能接受的价位。",
+   "en": "Cards from US importers and private labels, and a feel for their price level.",
+   "ja": "米国の輸入業者やPB担当者の名刺と、受け入れられる価格帯の感触。"
+  },
+  "ask": [
+   {
+    "zh": "您自己进口，还是要我们包税送到？",
+    "en": "Are you the importer of record, or do you need delivery duty paid?",
+    "ja": "輸入者は御社でしょうか。それとも関税込みでのお届けをご希望ですか。"
+   },
+   {
+    "zh": "我们常年做日本单，检品是按日本客户的标准来的。",
+    "en": "We produce for Japan year-round, so our inspection follows Japanese buyers' standards.",
+    "ja": "当社は日本向けを継続して生産しており、検品も日本のお客様の基準で行っています。"
+   },
+   {
+    "zh": "您一款一色大概下多少件？",
+    "en": "What is your usual quantity per style and color?",
+    "ja": "1型1色あたり、通常何枚くらいご発注されますか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "展名已改成 SOURCING by Informa，搜旧名字容易点进过期页面或倒卖名单的网站。",
+    "en": "The show is now called SOURCING by Informa; old-name searches lead to stale pages and list sellers.",
+    "ja": "名称は SOURCING by Informa に変更済み。旧名で検索すると古いページや名簿販売サイトに当たりやすい。"
+   },
+   {
+    "zh": "美国客人常要很长账期，新客户别直接答应货到后付款。",
+    "en": "US buyers often ask for long credit. Do not give new customers open terms.",
+    "ja": "米国の客先は長い支払いサイトを求めがち。新規の相手に後払いを安易に認めない。"
+   }
+  ],
+  "url": "https://www.sourcingatmagic.com/",
+  "sources": [
+   {
+    "title": "SOURCING by Informa",
+    "url": "https://www.sourcingatmagic.com/",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年 8 月那届的日期没查到；展位费没查到。",
+    "en": "August 2027 dates and booth fees were not found.",
+    "ja": "2027年8月展の会期と出展料は確認できていない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "texworld-nyc",
+  "kind": "fair",
+  "markets": [
+   "us"
+  ],
+  "buyers": [
+   "importer",
+   "retailer",
+   "brand"
+  ],
+  "name": {
+   "zh": "Texworld NYC / Apparel Sourcing NYC（纽约）",
+   "en": "Texworld NYC / Apparel Sourcing NYC",
+   "ja": "Texworld NYC / Apparel Sourcing NYC（ニューヨーク）"
+  },
+  "kana": "てっくすわーるど にゅーよーく あぱれる そーしんぐ にゅーよーく",
+  "one": {
+   "zh": "纽约的面料加成衣采购展，工厂进 Apparel Sourcing 那一半。",
+   "en": "New York's fabric and garment sourcing show; factories belong in the Apparel Sourcing half.",
+   "ja": "NYの生地と製品の調達展。縫製工場は Apparel Sourcing 側に出展する。"
+  },
+  "next": [
+   {
+    "start": "2027-01-19",
+    "end": "2027-01-21",
+    "where": {
+     "zh": "纽约 Javits Center",
+     "en": "Javits Center, New York",
+     "ja": "ニューヨーク・ジャビッツセンター"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "展位费向主办方询价；美国签证、机票、酒店是大头。",
+   "en": "Ask the organiser for booth fees. US visa, flights and hotel are the big costs.",
+   "ja": "出展料は主催者に要見積もり。米国ビザ、航空券、ホテル代が大きな割合を占める。"
+  },
+  "effort": 3,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "1 月这届已经来不及，先看官网展商名单，数一数同品类有几家。",
+    "en": "January is too close. Study the online exhibitor list and count rivals in your category.",
+    "ja": "1月展には間に合わないため、公式の出展者リストで同じ品種の競合が何社あるかを確認する。"
+   },
+   {
+    "zh": "问主办方夏季那届的日期、展位价和国内有没有组团。",
+    "en": "Ask the organiser about the summer dates, booth prices and any group pavilion from China.",
+    "ja": "夏展の会期、小間料金、中国からの団体出展の有無を主催者に問い合わせる。"
+   },
+   {
+    "zh": "挑三件能说明做工的样衣，用英文写清成分、克重和起订量。",
+    "en": "Choose three garments that prove your workmanship; label content, weight and MOQ in English.",
+    "ja": "縫製の良さが伝わる3点を選び、混率・目付・最低発注量を英語で明記する。"
+   }
+  ],
+  "get": {
+   "zh": "美国东岸品牌和进口商的名片，和同行报价的大致水平。",
+   "en": "Cards from East Coast brands and importers, and a sense of rivals' price levels.",
+   "ja": "米東海岸のブランドや輸入業者の名刺と、同業の価格水準の目安。"
+  },
+  "ask": [
+   {
+    "zh": "您是来找面料，还是找能做成衣的工厂？",
+    "en": "Are you looking for fabric, or for a factory to make the garments?",
+    "ja": "お探しなのは生地でしょうか、それとも製品まで作れる工場でしょうか。"
+   },
+   {
+    "zh": "您有指定的面料吗？没有的话我们可以推荐几块。",
+    "en": "Do you have a nominated fabric? If not, we can suggest a few.",
+    "ja": "生地のご指定はございますか。なければ、こちらからいくつかご提案いたします。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "和伦敦 Source Fashion 同一周（1 月 19–21 日），两边只能选一个。",
+    "en": "It falls on the same days as London's Source Fashion (19–21 January); you can only do one.",
+    "ja": "ロンドンの Source Fashion と同日程（1月19〜21日）のため、どちらか一方しか行けない。"
+   },
+   {
+    "zh": "来的人不少是先找面料的，别把看面料的人当成要下单的客户。",
+    "en": "Many visitors come for fabric first; do not count them all as garment buyers.",
+    "ja": "生地が目的の来場者も多い。全員を製品発注の見込み客と考えない。"
+   }
+  ],
+  "url": "https://texworld-usa.us.messefrankfurt.com/new-york/en.html",
+  "sources": [
+   {
+    "title": "Texworld NYC",
+    "url": "https://texworld-usa.us.messefrankfurt.com/new-york/en.html",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年夏季那届的日期和展位费没查到。",
+    "en": "Summer 2027 dates and booth fees were not found.",
+    "ja": "2027年夏展の会期と出展料は確認できていない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "apparel-sourcing-paris",
+  "kind": "fair",
+  "markets": [
+   "eu"
+  ],
+  "buyers": [
+   "importer",
+   "retailer",
+   "brand"
+  ],
+  "name": {
+   "zh": "Texworld / Apparel Sourcing Paris（巴黎）",
+   "en": "Texworld / Apparel Sourcing Paris",
+   "ja": "Texworld / Apparel Sourcing Paris（パリ）"
+  },
+  "kana": "てっくすわーるど あぱれる そーしんぐ ぱり",
+  "one": {
+   "zh": "欧洲找成衣工厂的主要展会之一，做代工的可以直接参展。",
+   "en": "One of Europe's main shows for finding garment makers; OEM factories can exhibit directly.",
+   "ja": "欧州で縫製工場を探す主要展の一つ。OEM工場が直接出展できる。"
+  },
+  "next": [
+   {
+    "start": "2027-01-25",
+    "end": "2027-01-27",
+    "where": {
+     "zh": "巴黎 勒布尔热展览中心 3、4 号馆",
+     "en": "Paris-Le Bourget Exhibition Centre, Halls 3 and 4",
+     "ja": "パリ＝ル・ブルジェ見本市会場 3・4号館"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "观众网上登记免费；参展费向主办方询价，另加申根签证和差旅。",
+   "en": "Visitor badges are free online. Ask for booth fees; add a Schengen visa and travel.",
+   "ja": "来場はオンライン登録で無料。出展料は要見積もり、ほかにシェンゲンビザと渡航費。"
+  },
+  "effort": 3,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "先问主办方 9 月那届的日期、展位价和国内组团办法。",
+    "en": "Ask the organiser for the September dates, booth prices and group options from China.",
+    "ja": "9月展の会期、小間料金、中国からの団体出展の方法を主催者に問い合わせる。"
+   },
+   {
+    "zh": "把手上的检测和验厂报告整理成英文清单，写明有效期。",
+    "en": "List your test and audit reports in English with their expiry dates.",
+    "ja": "保有する試験成績書と工場監査報告を、有効期限付きの英文リストにまとめる。"
+   },
+   {
+    "zh": "做一张欧洲报价表：FOB 中国港口，按三档数量报。",
+    "en": "Make a Europe price sheet: FOB China port, at three quantity levels.",
+    "ja": "欧州向けの価格表を作る。中国港FOBで、数量3段階の単価を示す。"
+   },
+   {
+    "zh": "展后一周内寄出样品，附上报价和打样天数。",
+    "en": "Within a week after the show, send samples with a quote and sampling time.",
+    "ja": "会期後1週間以内に、見積もりとサンプル日数を添えて見本を送る。"
+   }
+  ],
+  "get": {
+   "zh": "几个欧洲国家的进口商、品牌名片，和他们要的证书清单。",
+   "en": "Cards from importers and brands in several European countries, and the certificates they ask for.",
+   "ja": "欧州数か国の輸入業者・ブランドの名刺と、求められる認証の一覧。"
+  },
+  "ask": [
+   {
+    "zh": "您卖到哪几个国家？需要哪些检测报告？",
+    "en": "Which countries do you sell in, and which test reports do you need?",
+    "ja": "販売先はどちらの国でしょうか。必要な試験成績書もお聞かせください。"
+   },
+   {
+    "zh": "您现在是直接找工厂，还是通过进口商？",
+    "en": "Do you buy direct from factories, or through an importer?",
+    "ja": "現在は工場と直接お取引ですか、それとも輸入業者を通されていますか。"
+   },
+   {
+    "zh": "我们单款可以先做小批量，您要的数量是多少？",
+    "en": "We can start with a small run per style. What quantity do you need?",
+    "ja": "1型小ロットからでも始められます。ご希望の数量はどのくらいでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "欧洲各国语言和尺码不同，一张报价表打天下行不通。",
+    "en": "Languages and sizing differ across Europe; one generic sheet will not do.",
+    "ja": "欧州は国ごとに言語もサイズ規格も異なり、一枚の価格表では対応しきれない。"
+   },
+   {
+    "zh": "没有的证书别说「马上能办」，照实说现在有什么。",
+    "en": "Never say a missing certificate is \"coming soon\"; state what you hold today.",
+    "ja": "持っていない認証を「すぐ取れます」と言わず、現在あるものを正直に伝える。"
+   }
+  ],
+  "url": "https://texworld-paris.fr.messefrankfurt.com/paris/en.html",
+  "sources": [
+   {
+    "title": "Texworld Apparel Sourcing Paris",
+    "url": "https://texworld-paris.fr.messefrankfurt.com/paris/en.html",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "2027 年 9 月那届的日期没查到；页面上的 9 月 6–8 日看起来是 2026 年的。",
+    "en": "September 2027 dates were not found; the 6–8 September on the page appears to be 2026.",
+    "ja": "2027年9月展の会期は未確認。ページにある9月6〜8日は2026年のものと思われる。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "premiere-vision",
+  "kind": "fair",
+  "markets": [
+   "eu"
+  ],
+  "buyers": [
+   "brand",
+   "retailer"
+  ],
+  "name": {
+   "zh": "Première Vision Paris（第一视觉）",
+   "en": "Première Vision Paris",
+   "ja": "プルミエール・ヴィジョン・パリ"
+  },
+  "kana": "ぷるみえーる ゔぃじょん ぱり",
+  "one": {
+   "zh": "高端面料大展，也有成衣制造区，但工厂参展要先过审。",
+   "en": "A premium fabric show with a manufacturing area; new exhibitors must pass selection.",
+   "ja": "高級素材の大型展。縫製ゾーンもあるが、新規出展には審査がある。"
+  },
+  "next": [
+   {
+    "start": "2027-01-26",
+    "end": "2027-01-28",
+    "where": {
+     "zh": "巴黎北 维勒班特展览中心",
+     "en": "Paris Nord Villepinte",
+     "ja": "パリ・ノール・ヴィルパント見本市会場"
+    },
+    "verified": true
+   },
+   {
+    "start": "2027-09-07",
+    "end": "2027-09-09",
+    "where": {
+     "zh": "巴黎北 维勒班特展览中心",
+     "en": "Paris Nord Villepinte",
+     "ja": "パリ・ノール・ヴィルパント見本市会場"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "参展费没查到，一般不便宜；先当观众去，花的是门票和差旅。",
+   "en": "Booth fee not found and unlikely to be cheap. Visit first: ticket plus travel.",
+   "ja": "出展料は未確認だが安くはないと見込まれる。まず視察し、費用は入場料と渡航費。"
+  },
+  "effort": 3,
+  "fit": 2,
+  "steps": [
+   {
+    "zh": "先当观众去看成衣制造区，看进得去的工厂是什么水平。",
+    "en": "Visit the manufacturing area first and see the level of factories that got in.",
+    "ja": "まず来場者として縫製ゾーンを見学し、出展できている工場の水準を確かめる。"
+   },
+   {
+    "zh": "觉得够得上，再向主办方要申请表，准备代表作和证书。",
+    "en": "If you measure up, ask for the application form and prepare your best pieces and certificates.",
+    "ja": "水準に届くと判断したら申請書を取り寄せ、代表作と認証書類を準備する。"
+   },
+   {
+    "zh": "顺路去同一周的 Apparel Sourcing Paris，对比哪边更适合自己。",
+    "en": "Visit Apparel Sourcing Paris the same week and compare which fits you better.",
+    "ja": "同じ週の Apparel Sourcing Paris にも足を運び、どちらが自社に合うか比べる。"
+   }
+  ],
+  "get": {
+   "zh": "下一季的面料方向，和欧洲品牌对工厂的真实要求。",
+   "en": "Next season's fabric direction and what European brands truly expect of factories.",
+   "ja": "次シーズンの素材の方向性と、欧州ブランドが工場に求める水準の把握。"
+  },
+  "ask": [
+   {
+    "zh": "您这个系列现在在哪里生产？对工厂有什么要求？",
+    "en": "Where do you produce this line now, and what do you require of a factory?",
+    "ja": "こちらのシリーズは現在どちらで生産されていますか。工場に求める条件も伺えますか。"
+   },
+   {
+    "zh": "我们可以先按您的样衣做一件，让您看做工。",
+    "en": "We can make one piece from your sample so you can judge the workmanship.",
+    "ja": "まずは御社の見本をもとに1点お作りし、縫製をご確認いただければと存じます。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "主角是面料商，不是代工厂，别指望摆个位就有大单。",
+    "en": "Fabric mills are the stars here, not OEM factories; a booth alone will not bring big orders.",
+    "ja": "主役は素材メーカーでOEM工場ではない。出展するだけで大口注文が来るとは考えない。"
+   },
+   {
+    "zh": "申请要评审、要时间，交了表也可能不通过，别先订机票。",
+    "en": "Selection takes time and may end in refusal; do not book flights first.",
+    "ja": "審査には時間がかかり、通らない場合もある。結果が出る前に航空券を手配しない。"
+   }
+  ],
+  "url": "https://paris.premierevision.com/en",
+  "sources": [
+   {
+    "title": "Première Vision – calendar",
+    "url": "https://www.premierevision.com/content/exhibit",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Opened and checked 12-30",
+     "ja": "12-30 原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "「新展商要过评审」只看到搜索摘要；参展费没查到。",
+    "en": "The jury review for new exhibitors was seen only in a search summary; booth fees not found.",
+    "ja": "新規出展者の審査は検索要約のみで確認。出展料は未確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "source-fashion",
+  "kind": "fair",
+  "markets": [
+   "uk"
+  ],
+  "buyers": [
+   "retailer",
+   "brand",
+   "importer",
+   "d2c"
+  ],
+  "name": {
+   "zh": "Source Fashion（伦敦）",
+   "en": "Source Fashion (London)",
+   "ja": "Source Fashion（ロンドン）"
+  },
+  "kana": "そーす ふぁっしょん",
+  "one": {
+   "zh": "英国找服装工厂的专门展，品牌、零售采购都来。",
+   "en": "A UK show dedicated to finding garment makers, visited by brands and retail buyers.",
+   "ja": "英国の縫製工場探し専門展。ブランドや小売のバイヤーが来場する。"
+  },
+  "next": [
+   {
+    "start": "2027-01-19",
+    "end": "2027-01-21",
+    "where": {
+     "zh": "伦敦 Excel London",
+     "en": "Excel London",
+     "ja": "ロンドン・エクセル展示会場"
+    },
+    "verified": true
+   }
+  ],
+  "cost": {
+   "zh": "展位费要问主办方；另算英国签证、机票、酒店。",
+   "en": "Ask the organiser for booth fees; add UK visa, flights and hotel.",
+   "ja": "出展料は主催者に要問い合わせ。ほかに英国ビザ、航空券、ホテル代がかかる。"
+  },
+  "effort": 3,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "1 月这届太近了，先向主办方问下一届的日期、展位和截止日。",
+    "en": "January is too close; ask the organiser for the next dates, booths and deadline.",
+    "ja": "1月展は直前のため、次回の会期・小間・申込締切を主催者に問い合わせる。"
+   },
+   {
+    "zh": "问清参展要交哪些验厂或社会责任报告，缺的先补。",
+    "en": "Ask which factory or social audit reports are needed, and fill the gaps first.",
+    "ja": "出展に必要な工場監査や社会的責任監査の報告書を確認し、足りないものを先に揃える。"
+   },
+   {
+    "zh": "准备英文一页纸和三档数量的报价，最小那档写真能做的数。",
+    "en": "Prepare a one-page English profile and three quantity tiers; make the smallest tier truly doable.",
+    "ja": "英文の1枚資料と数量3段階の見積もりを用意し、最小ロットは実際に対応できる数にする。"
+   },
+   {
+    "zh": "展后 3 天内一封一封写跟进邮件，写出对方看过的那件。",
+    "en": "Within three days, write individual follow-ups naming the piece each buyer looked at.",
+    "ja": "会期後3日以内に、相手が見た商品に触れながら、一社ずつフォローのメールを書く。"
+   }
+  ],
+  "get": {
+   "zh": "英国品牌和零售采购的名片，知道他们要哪种验厂报告。",
+   "en": "Cards from UK brands and retail buyers, and knowledge of which audits they want.",
+   "ja": "英国ブランドや小売バイヤーの名刺と、求められる監査報告の種類。"
+  },
+  "ask": [
+   {
+    "zh": "您要求工厂有哪种验厂报告？",
+    "en": "Which factory audit do you require?",
+    "ja": "工場監査は、どの種類の報告書が必要でしょうか。"
+   },
+   {
+    "zh": "您第一单通常做多少件？",
+    "en": "What is your usual first order quantity?",
+    "ja": "初回のご発注は、通常何枚くらいでしょうか。"
+   },
+   {
+    "zh": "我们给日本客户做货，小批量、严检品是日常。",
+    "en": "We make goods for Japan, so small runs and strict inspection are routine.",
+    "ja": "日本向けに生産しておりますので、小ロットと厳しい検品には慣れております。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "英国不在欧盟，关税和报告要求要单独查，别拿欧盟那套直接用。",
+    "en": "The UK is outside the EU; check duty and compliance separately.",
+    "ja": "英国はEU域外。関税や必要書類はEUと同じと考えず、個別に確認する。"
+   },
+   {
+    "zh": "小品牌多，聊得热闹但量小，要问清数量再打样。",
+    "en": "Many visitors are small brands: lively talk, small volumes. Confirm quantity before sampling.",
+    "ja": "小規模ブランドが多く、話は弾んでも数量は少なめ。枚数を確認してからサンプルに進む。"
+   }
+  ],
+  "url": "https://www.source-fashion.com/",
+  "sources": [
+   {
+    "title": "Source Fashion",
+    "url": "https://www.source-fashion.com/",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "之后几届的日期、展位费和参展审核条件没查到。",
+    "en": "Later dates, booth fees and exhibitor audit requirements were not found.",
+    "ja": "次回以降の会期、出展料、出展時の監査条件は確認できていない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "us-bol",
+  "kind": "data",
+  "markets": [
+   "us"
+  ],
+  "buyers": [
+   "importer",
+   "retailer"
+  ],
+  "name": {
+   "zh": "美国海运提单数据（ImportYeti 等）",
+   "en": "US ocean bill-of-lading data (ImportYeti etc.)",
+   "ja": "米国の海上輸入B/Lデータ（ImportYetiなど）"
+  },
+  "kana": "べいこくの かいじょう ゆにゅう びーえる でーた",
+  "one": {
+   "zh": "查哪家美国公司从哪些工厂海运进货。日本没有同类公开数据。",
+   "en": "See which US firms ship by sea from which factories. Japan has no public equivalent.",
+   "ja": "米国企業がどの工場から船で仕入れているかを調べる。日本に同種の公開データはない。"
+  },
+  "cost": {
+   "zh": "有免费可查的网站，也有收费数据库；先用免费的就够。",
+   "en": "Some sites are free, others paid; start with a free one.",
+   "ja": "無料で調べられるサイトと有料データベースがある。まずは無料のもので十分。"
+  },
+  "effort": 1,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "用英文搜一家你知道的同类工厂名，看它发货给哪些美国公司。",
+    "en": "Search the English name of a comparable factory and see which US firms it ships to.",
+    "ja": "同業の工場名を英語で検索し、米国のどの会社へ出荷しているかを見る。"
+   },
+   {
+    "zh": "反过来搜美国公司名，看它的供应商在哪国、多久来一次货。",
+    "en": "Then search the US company and see its suppliers' countries and shipment frequency.",
+    "ja": "次に米国企業名で検索し、仕入先の国と入荷頻度を確認する。"
+   },
+   {
+    "zh": "看货名描述：是不是你做的品类，比如针织衫、裤子。",
+    "en": "Read the goods description: is it your category, such as knit tops or trousers?",
+    "ja": "品名欄を読み、ニットトップスやパンツなど自社の品種に合うかを見る。"
+   },
+   {
+    "zh": "记下 10 家，再去官网核对他真在卖这类衣服。",
+    "en": "List ten, then check their websites to confirm they really sell such clothing.",
+    "ja": "10社を書き出し、公式サイトで実際にその種の衣料を販売しているか確かめる。"
+   }
+  ],
+  "get": {
+   "zh": "10 家真的在进口同类服装的美国公司名，附进货国家和频率。",
+   "en": "Ten US firms that truly import your category, with source countries and frequency.",
+   "ja": "同種の衣料を実際に輸入している米国企業10社の名前と、仕入国・頻度。"
+  },
+  "ask": [
+   {
+    "zh": "我们做的正好是贵公司在卖的这类针织衫，想请教由谁负责采购。",
+    "en": "We make the kind of knit tops you sell. May I ask who handles sourcing?",
+    "ja": "御社が販売されているようなニットトップスを製造しております。仕入れのご担当者様を教えていただけますでしょうか。"
+   },
+   {
+    "zh": "如果您想多备一家工厂，我们可以先做一件样衣给您看。",
+    "en": "If you would like a backup factory, we can make one sample for you to review.",
+    "ja": "予備の生産先をご検討でしたら、まずサンプルを1点お作りいたします。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "主要是海运；空运、快递的货基本看不到，公司还能申请隐藏名字，查不到不等于没进口。",
+    "en": "It mainly covers sea freight. Air and courier rarely show, and firms can ask to be hidden: no result does not mean no imports.",
+    "ja": "対象は主に海上貨物。航空便や宅配便はほぼ出ず、企業が非公開を申請することもある。該当なしでも輸入がないとは限らない。"
+   },
+   {
+    "zh": "收货人常是货代或物流公司，别把它当成买家去写信。",
+    "en": "The consignee is often a forwarder, not the buyer; do not pitch to them.",
+    "ja": "荷受人がフォワーダーの場合も多い。買い手と勘違いして連絡しない。"
+   },
+   {
+    "zh": "别在信里写「我查到你从某某工厂进货」，对方会反感。",
+    "en": "Never write \"I saw you buy from factory X\"; it puts people off.",
+    "ja": "「御社が某工場から仕入れているのを見た」とは書かない。相手に不快感を与える。"
+   }
+  ],
+  "url": "https://www.importyeti.com/",
+  "sources": [
+   {
+    "title": "ImportYeti",
+    "url": "https://www.importyeti.com/",
+    "note": {
+     "zh": "官网入口，这次没有打开核对",
+     "en": "Official site link; not opened this time",
+     "ja": "公式サイトの入口。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "网站的免费范围、覆盖内容和隐名规则这次没打开核实，是行业常识。",
+    "en": "Free access, coverage and the confidentiality rule were not checked this time; they are trade knowledge.",
+    "ja": "無料の範囲、収録内容、非公開申請の制度は今回未確認で、業界の一般知識に基づく。"
+   },
+   {
+    "zh": "「日本没有同类公开提单」也是行业常识，没找到官方说明。",
+    "en": "That Japan has no public bill-of-lading data is trade knowledge; no official statement was found.",
+    "ja": "日本に同種の公開B/Lデータがないという点も業界の一般知識で、公的な説明は確認していない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "us-rn",
+  "kind": "data",
+  "markets": [
+   "us"
+  ],
+  "buyers": [
+   "importer",
+   "retailer",
+   "brand"
+  ],
+  "name": {
+   "zh": "美国洗标 RN 号查询（FTC）",
+   "en": "US label RN number lookup (FTC)",
+   "ja": "米国の品質表示RN番号検索（FTC）"
+  },
+  "kana": "べいこくの ひんしつひょうじ あーるえぬ ばんごう けんさく",
+  "one": {
+   "zh": "衣服标签上的 RN 号，能在美国政府公开库查到是哪家公司。",
+   "en": "The RN on a garment label can be traced to a company in a US government database.",
+   "ja": "衣料品のタグにあるRN番号から、米政府の公開DBで会社名を調べられる。"
+  },
+  "cost": {
+   "zh": "不要钱，花的是逛店和查询的时间。",
+   "en": "Free; it only takes time in shops and on the search page.",
+   "ja": "無料。店舗を回る時間と検索の手間だけ。"
+  },
+  "effort": 1,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "在店里或网店商品图上找标签，记下「RN」后面的数字、成分和产地。",
+    "en": "Find the label in a shop or product photo; note the digits after \"RN\", the content and origin.",
+    "ja": "店頭や通販の商品画像でタグを探し、「RN」に続く数字と混率・原産国を控える。"
+   },
+   {
+    "zh": "打开 FTC 的 RN 查询页，输入号码，记下公司名。",
+    "en": "Open the FTC's RN search page, enter the number and note the company name.",
+    "ja": "FTCのRN検索ページを開き、番号を入力して会社名を控える。"
+   },
+   {
+    "zh": "到这家公司官网核对：他是品牌、进口商还是批发商。",
+    "en": "Check that company's website: is it a brand, importer or wholesaler?",
+    "ja": "その会社の公式サイトで、ブランドか輸入業者か卸かを確かめる。"
+   },
+   {
+    "zh": "按品类记进表：哪件衣服、什么面料、零售价多少。",
+    "en": "Log it by category: which garment, what fabric, what retail price.",
+    "ja": "品種別に、どの商品か、生地、店頭価格を表に記録する。"
+   }
+  ],
+  "get": {
+   "zh": "一张「标签 → 公司」对照表，每家都有一件看过的真实商品。",
+   "en": "A label-to-company table, each backed by a real garment you have seen.",
+   "ja": "「タグ→会社名」の対照表。各社とも実際に見た商品の記録付き。"
+  },
+  "ask": [
+   {
+    "zh": "我在店里看到贵公司的连帽衫，成分和做法我们很熟。",
+    "en": "I saw your hoodie in a store. We know that fabric and construction well.",
+    "ja": "店頭で御社のパーカーを拝見しました。混率も縫製仕様も当社の得意とするところです。"
+   },
+   {
+    "zh": "请问贵公司服装的采购由哪位负责？",
+    "en": "Who handles garment sourcing at your company?",
+    "ja": "衣料品の仕入れは、どなたがご担当でしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "RN 只发给美国境内的公司；标签也可以直接写公司名，没有 RN 不奇怪。",
+    "en": "RNs go only to US businesses, and labels may show a company name instead, so a missing RN is normal.",
+    "ja": "RNは米国内の事業者にのみ発行される。代わりに会社名を記載してもよく、RNがなくても不自然ではない。"
+   },
+   {
+    "zh": "查到的可能是进口商或批发商，不一定是店里那个牌子的公司。",
+    "en": "The result may be the importer or wholesaler, not the brand on the rack.",
+    "ja": "判明するのは輸入業者や卸の場合もあり、店頭のブランドの会社とは限らない。"
+   },
+   {
+    "zh": "登记资料可能旧了，写信前到官网再核对一次。",
+    "en": "Records may be out of date; check the company site before writing.",
+    "ja": "登録情報が古い場合もあるため、連絡前に公式サイトで確認する。"
+   }
+  ],
+  "url": "https://rn.ftc.gov/Account/BasicSearch",
+  "sources": [
+   {
+    "title": "Threading Your Way Through the Labeling Requirements Under the Textile and Wool Acts",
+    "url": "https://www.ftc.gov/business-guidance/resources/threading-your-way-through-labeling-requirements-under-textile-wool-acts",
+    "note": {
+     "zh": "12-30 打开原文核对",
+     "en": "Page opened and checked on 30 Dec",
+     "ja": "12月30日に原文を確認"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "RN 规则是在 FTC 指南里看到的；查询页本身没打开，会显示哪些栏目没核实。",
+    "en": "The RN rules were read in the FTC guide; the search page itself was not opened, so its fields are unconfirmed.",
+    "ja": "RNの規則はFTCのガイドで確認。検索ページ自体は開いておらず、表示項目は未確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jp-label",
+  "kind": "field",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "maker",
+   "spa",
+   "brand",
+   "trading",
+   "uniform"
+  ],
+  "name": {
+   "zh": "逛日本店看洗标「表示者名」",
+   "en": "Reading the 'labeler' name on Japanese care labels",
+   "ja": "店頭で品質表示の「表示者名」を調べる"
+  },
+  "kana": "てんとうで ひんしつひょうじの ひょうじしゃめいを しらべる",
+  "one": {
+   "zh": "日本洗标上印着负责公司的名字，逛一天店就能列出名单。",
+   "en": "Japanese care labels name the responsible company; a day in shops gives you a list.",
+   "ja": "日本の品質表示には責任を負う会社名がある。一日店を回れば一覧が作れる。"
+  },
+  "cost": {
+   "zh": "不花钱，只要路费；人不在日本可以请日本的朋友帮忙看。",
+   "en": "Free apart from transport. If you are not in Japan, ask a friend there to look.",
+   "ja": "交通費のみ。日本に行けない場合は、現地の知人に見てもらう方法もある。"
+  },
+  "effort": 1,
+  "fit": 5,
+  "steps": [
+   {
+    "zh": "选商场、量贩店、专卖店各一家，只看自己能做的品类。",
+    "en": "Pick one mall, one mass retailer and one specialty shop; look only at categories you can make.",
+    "ja": "商業施設、量販店、専門店を1店ずつ選び、自社で作れる品種だけを見る。"
+   },
+   {
+    "zh": "翻洗标，记下公司名、地址或电话、成分、产地和售价。",
+    "en": "Turn over the label; note company, address or phone, content, origin and price.",
+    "ja": "品質表示を見て、会社名、住所または電話番号、混率、原産国、価格を控える。"
+   },
+   {
+    "zh": "到国税厅「法人番号公表サイト」输入公司名，核对正式名称和所在地。",
+    "en": "Enter the name on the National Tax Agency's Corporate Number site to check official name and address.",
+    "ja": "国税庁の法人番号公表サイトで会社名を検索し、正式な商号と所在地を照合する。"
+   },
+   {
+    "zh": "再看公司官网，找生产管理或采购部门，写下「看到哪件衣服」当开头。",
+    "en": "Then find the production or purchasing team on its website, and open with the garment you saw.",
+    "ja": "公式サイトで生産管理や仕入れの部署を探し、「拝見した商品」を連絡の書き出しにする。"
+   }
+  ],
+  "get": {
+   "zh": "20 家左右公司名，每家都对应一件看过的衣服，这是最好的开场白。",
+   "en": "About twenty companies, each tied to a garment you saw: the best opening line there is.",
+   "ja": "20社ほどの会社名と、各社に対応する実際に見た商品。これが最良の書き出しになる。"
+  },
+  "ask": [
+   {
+    "zh": "在店里看到贵公司的开衫，罗纹收得很漂亮，所以冒昧联系。",
+    "en": "I saw your cardigan in a shop. The ribbing was beautifully finished, so I am writing.",
+    "ja": "店頭で御社のカーディガンを拝見し、リブの仕上がりの美しさに惹かれ、ご連絡いたしました。"
+   },
+   {
+    "zh": "同样的面料和做法我们能做，方便寄一件样衣给您看吗？",
+    "en": "We can make this fabric and construction. May we send you a sample?",
+    "ja": "同様の生地と仕様で製造が可能です。サンプルをお送りしてもよろしいでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "洗标上的公司可能是商社、批发商或零售商，不一定是牌子的主人。",
+    "en": "The named company may be a trading firm, wholesaler or retailer, not the brand owner.",
+    "ja": "表示者は商社、卸、小売の場合もあり、ブランドの保有会社とは限らない。"
+   },
+   {
+    "zh": "店里别大量翻拍，先问店员；记在本子上最稳妥。",
+    "en": "Do not photograph rack after rack. Ask staff first; a notebook is safest.",
+    "ja": "店内での無断撮影は避け、店員に確認する。メモを取るのが無難。"
+   },
+   {
+    "zh": "洗标上的电话多半是客服，别打去推销，走官网表单。",
+    "en": "The phone number is usually customer service; use the website form instead of pitching there.",
+    "ja": "記載の電話番号は多くがお客様相談窓口。営業の電話はせず、公式サイトのフォームを使う。"
+   }
+  ],
+  "url": "https://www.houjin-bangou.nta.go.jp/",
+  "sources": [
+   {
+    "title": "消費者庁 繊維製品の表示について",
+    "url": "https://www.caa.go.jp/policies/policy/representation/household_goods/guide/fiber/fiber_show.html",
+    "note": {
+     "zh": "12-30 打开原文：标签须附表示者的姓名或名称，以及地址或电话",
+     "en": "Opened 30 Dec: labels must carry the labeler's name plus address or phone number",
+     "ja": "12月30日に原文を確認。表示者の氏名又は名称、及び住所又は電話番号の付記が必要"
+    }
+   },
+   {
+    "title": "国税庁法人番号公表サイト",
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "note": {
+     "zh": "官网入口，这次没有打开核对",
+     "en": "Official site link; not opened this time",
+     "ja": "公式サイトの入口。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "洗标要写表示者名称和联系方式，已看消费者厅原文；国税厅网站能查什么这次没打开核实。",
+    "en": "The label rule was read on the Consumer Affairs Agency site; the Corporate Number site's functions were not checked this time.",
+    "ja": "表示者名と連絡先の付記義務は消費者庁の原文で確認済み。法人番号公表サイトの検索機能は今回未確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jtia",
+  "kind": "body",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "trading",
+   "maker",
+   "oem-co"
+  ],
+  "name": {
+   "zh": "日本纤维进口组合",
+   "en": "Japan Textiles Importers' Association",
+   "ja": "日本繊維輸入組合"
+  },
+  "kana": "にほん せんい ゆにゅう くみあい",
+  "one": {
+   "zh": "日本纺织品进口商的行业组织，可以顺着它找到商社。",
+   "en": "The trade body for Japan's textile importers; a starting point for finding trading firms.",
+   "ja": "日本の繊維輸入業者の団体。商社を探す手がかりになる。"
+  },
+  "cost": {
+   "zh": "看公开网页不花钱；资料、会刊可能收费。",
+   "en": "Public pages are free; reports or publications may be paid.",
+   "ja": "公開ページの閲覧は無料。資料や刊行物は有料の場合がある。"
+  },
+  "effort": 1,
+  "fit": 4,
+  "steps": [
+   {
+    "zh": "打开官网的「組合員名簿」（公开）。旧网址 jtia.or.jp 已经停更。",
+    "en": "Open the public member list (組合員名簿). The old jtia.or.jp site is no longer updated.",
+    "ja": "公開されている「組合員名簿」を開く。旧サイト jtia.or.jp は更新終了。"
+   },
+   {
+    "zh": "有名单就逐家看官网，挑出做服装、从中国进货的。",
+    "en": "If there is one, visit each firm's site and pick those importing garments from China.",
+    "ja": "名簿があれば各社のサイトを見て、中国から衣料品を輸入している会社を選ぶ。"
+   },
+   {
+    "zh": "每家写清：哪个部门、做什么品类、怎么联系，先选 10 家。",
+    "en": "For each, note department, category and contact route; start with ten.",
+    "ja": "各社の部署、取扱品種、連絡方法をまとめ、まず10社に絞る。"
+   }
+  ],
+  "get": {
+   "zh": "10 家做服装进口的商社名，和对应的部门名。",
+   "en": "Ten trading firms importing garments, with department names.",
+   "ja": "衣料品を輸入している商社10社の名前と部署名。"
+  },
+  "ask": [
+   {
+    "zh": "我们是对日 OEM 工厂，想请教服装部门的窗口是哪里。",
+    "en": "We are an OEM factory serving Japan. Which is the right contact in your apparel division?",
+    "ja": "日本向けOEMの縫製工場でございます。アパレル部門のご担当窓口を教えていただけますでしょうか。"
+   },
+   {
+    "zh": "贵公司现在在中国的生产，有没有想补充的品类？",
+    "en": "Is there any category you would like to add to your China production?",
+    "ja": "現在の中国生産で、補強をお考えの品種はございますでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "它是行业组织，不是中介，别请它帮忙介绍客户或转发广告。",
+    "en": "It is a trade body, not a broker; do not ask it to find clients or forward ads.",
+    "ja": "業界団体であり仲介業者ではない。顧客の紹介や広告の転送を頼まない。"
+   },
+   {
+    "zh": "别照着名单群发同一封信，商社之间会互相认识。",
+    "en": "Do not mass-mail the list; people at trading firms know each other.",
+    "ja": "名簿の全社に同じ文面を一斉送信しない。商社同士は横のつながりがある。"
+   }
+  ],
+  "url": "https://jteia.org/jtia-members-list/",
+  "sources": [
+   {
+    "title": "組合員名簿 - 日本繊維輸入組合",
+    "url": "https://jteia.org/jtia-members-list/",
+    "note": {
+     "zh": "12-30 打开：官网已搬到 jteia.org，会员名簿是公开页面",
+     "en": "Opened 12-30: site moved to jteia.org; the member list page is public",
+     "ja": "12-30 確認：サイトは jteia.org に移転、組合員名簿は公開ページ"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "名单里每家做什么品类没有写，要逐家看官网。",
+    "en": "The list does not say what each member trades; check each website.",
+    "ja": "各社の取扱品目は名簿に記載がないため、個別に確認が必要。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jafic",
+  "kind": "body",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "maker",
+   "brand",
+   "spa"
+  ],
+  "name": {
+   "zh": "日本服装时尚产业协会（JAFIC）",
+   "en": "Japan Apparel Fashion Industry Council (JAFIC)",
+   "ja": "日本アパレル・ファッション産業協会（JAFIC）"
+  },
+  "kana": "にほん あぱれる ふぁっしょん さんぎょう きょうかい じゃふぃっく",
+  "one": {
+   "zh": "日本服装企业的协会，会员名单可以当目标客户清单。",
+   "en": "The association of Japanese apparel companies; its member list can seed your target list.",
+   "ja": "日本のアパレル企業の団体。会員一覧を見込み客リストの土台にできる。"
+  },
+  "cost": {
+   "zh": "看公开网页不花钱；入会条件和会费要另外问。",
+   "en": "Public pages are free; ask separately about membership terms and fees.",
+   "ja": "公開ページの閲覧は無料。入会条件と会費は別途問い合わせが必要。"
+  },
+  "effort": 1,
+  "fit": 4,
+  "steps": [
+   {
+    "zh": "打开官网「会員企業」页，名单是公开的。先看「正会員」：是有企划和销售能力的服装公司，就是我们的买家。",
+    "en": "Open the public member page. Start with full members (正会員): apparel companies with their own planning and sales.",
+    "ja": "公式サイトの「会員企業」を開く（一覧は公開）。まず企画・販売機能をもつ「正会員」から見る。"
+   },
+   {
+    "zh": "逐家看品牌和价位，划掉做不了的品类。",
+    "en": "Review each firm's brands and prices; cross out categories you cannot make.",
+    "ja": "各社のブランドと価格帯を見て、対応できない品種の会社を外す。"
+   },
+   {
+    "zh": "到店里看它们的衣服和洗标，记一件具体的商品。",
+    "en": "See their clothes and labels in shops and note one specific item for each.",
+    "ja": "店頭で商品と品質表示を確認し、各社につき具体的な1点を控える。"
+   },
+   {
+    "zh": "从最合适的 5 家开始，一家一封，用官网表单联系。",
+    "en": "Start with the best five, one tailored message each via their web forms.",
+    "ja": "最も合いそうな5社から、一社ずつ文面を変えて公式フォームで連絡する。"
+   }
+  ],
+  "get": {
+   "zh": "一张按品类和价位分好的日本服装公司表。",
+   "en": "A list of Japanese apparel firms sorted by category and price.",
+   "ja": "品種と価格帯で整理した日本のアパレル企業の一覧。"
+  },
+  "ask": [
+   {
+    "zh": "我们工厂做的品类和贵公司的品牌很接近，想做个自我介绍。",
+    "en": "Our categories are close to your brands, and we would like to introduce ourselves.",
+    "ja": "御社ブランドに近い品種を製造しており、ぜひ一度ご紹介の機会をいただければ幸いです。"
+   },
+   {
+    "zh": "请问生产管理的负责部门是哪里？",
+    "en": "Which department is in charge of production management?",
+    "ja": "生産管理のご担当部署はどちらでしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "大公司多半通过商社下单，直接找不一定有回音，要同时找商社。",
+    "en": "Large firms often order through trading companies; approach those in parallel.",
+    "ja": "大手は商社経由の発注が多く、直接連絡しても返事がないことがある。商社にも並行して当たる。"
+   },
+   {
+    "zh": "是会员只说明它入了会，不代表付款可靠，照样要核实。",
+    "en": "Membership proves only membership, not good credit; still vet the company.",
+    "ja": "会員であることは支払い能力の証明ではない。取引前の信用確認は必ず行う。"
+   }
+  ],
+  "url": "https://www.jafic.org/members/",
+  "sources": [
+   {
+    "title": "JAFIC 会員企業",
+    "url": "https://www.jafic.org/members/",
+    "note": {
+     "zh": "12-30 打开：正会员 127 家、赞助会员 134 家，名单公开",
+     "en": "Opened 12-30: 127 full and 134 supporting members, list is public",
+     "ja": "12-30 確認：正会員127社・賛助会員134社、一覧は公開"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "外国工厂能不能入会没核实。",
+    "en": "Whether a foreign factory can join was not checked.",
+    "ja": "海外工場が入会できるかは未確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jetro-evenue",
+  "kind": "online",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "trading",
+   "maker",
+   "importer",
+   "d2c"
+  ],
+  "name": {
+   "zh": "JETRO e-Venue 商机匹配网站",
+   "en": "JETRO e-Venue business matching site",
+   "ja": "ジェトロ e-Venue（国際ビジネスマッチングサイト）"
+  },
+  "kana": "じぇとろ いーべにゅー",
+  "one": {
+   "zh": "日本贸易振兴机构的商机匹配网站，海外公司也能发布案件。",
+   "en": "JETRO's business matching site; overseas companies can post offers too.",
+   "ja": "ジェトロの国際ビジネスマッチングサイト。海外企業も案件を登録できる。"
+  },
+  "cost": {
+   "zh": "登记、浏览、联系据介绍都免费。",
+   "en": "Registration, browsing and contact are described as free.",
+   "ja": "登録・閲覧・連絡は無料と案内されている。"
+  },
+  "effort": 1,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "用公司邮箱登记，公司介绍用日文和英文各写一份。",
+    "en": "Register with a company email; write your profile in both Japanese and English.",
+    "ja": "会社のメールアドレスで登録し、会社紹介を日本語と英語の両方で書く。"
+   },
+   {
+    "zh": "发布一条具体的案件：品类、起订量、交期，不写「什么都做」。",
+    "en": "Post one specific offer: category, MOQ, lead time. Avoid \"we make anything\".",
+    "ja": "品種・最低発注量・納期を明記した具体的な案件を1件掲載する。「何でも対応」とは書かない。"
+   },
+   {
+    "zh": "搜服装类的求购案件，挑对得上的，一条一条回。",
+    "en": "Search apparel buying requests and reply one by one to those that match.",
+    "ja": "衣料品の買い案件を検索し、合うものに一件ずつ返信する。"
+   },
+   {
+    "zh": "每周看一次新案件，过期的自己撤掉。",
+    "en": "Check new listings weekly and take down your own expired ones.",
+    "ja": "週に一度新着案件を確認し、期限切れの自社案件は取り下げる。"
+   }
+  ],
+  "get": {
+   "zh": "一个挂在日本官方机构网站上的公司介绍，和几条可以回的求购信息。",
+   "en": "A company profile on a Japanese public agency's site, plus a few requests to answer.",
+   "ja": "日本の公的機関のサイトに載る自社紹介と、返信できる買い案件が数件。"
+  },
+  "ask": [
+   {
+    "zh": "看到您在找针织衫的生产工厂，这类我们一直在做。",
+    "en": "I saw you are looking for a knitwear factory. It is what we make every day.",
+    "ja": "ニット製品の生産先をお探しとの案件を拝見しました。当社が日頃から手がけている品種でございます。"
+   },
+   {
+    "zh": "方便告诉我数量和希望的交期吗？我据此报价。",
+    "en": "Could you share the quantity and delivery date? I will quote on that basis.",
+    "ja": "数量とご希望納期をお知らせいただけましたら、お見積もりいたします。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "网站是官方的，上面的公司不等于被官方担保，照样要核实。",
+    "en": "The site is official, but its users are not guaranteed; vet them as usual.",
+    "ja": "サイトは公的機関の運営だが、掲載企業を保証するものではない。通常どおり信用確認を行う。"
+   },
+   {
+    "zh": "各行各业都有，服装案件可能不多，当补充渠道用。",
+    "en": "It covers all industries and apparel requests may be few; treat it as a supplement.",
+    "ja": "全業種が対象のため衣料品の案件は多くない可能性がある。補助的な手段と考える。"
+   },
+   {
+    "zh": "旧的 TTPP 服务已停，搜到 TTPP 的老教程别照着做。",
+    "en": "The old TTPP service has ended; ignore old TTPP tutorials.",
+    "ja": "旧サービスのTTPPは終了済み。古いTTPPの手引きには従わない。"
+   }
+  ],
+  "url": "https://www.jetro.go.jp/services/e-venue.html",
+  "sources": [
+   {
+    "title": "JETRO e-Venue 国際ビジネスマッチングサイト",
+    "url": "https://www.jetro.go.jp/services/e-venue.html",
+    "note": {
+     "zh": "12-30 打开：在运行，160 多个国家、约 2 万用户，海外用户能登记案件",
+     "en": "Opened 12-30: running, 160+ countries, about 20,000 users; overseas users can post",
+     "ja": "12-30 確認：運営中。160カ国以上・約2万人、海外ユーザーも案件登録可"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "是否完全免费、中国公司登记有没有限制没核实。",
+    "en": "Whether it is fully free, or limits Chinese companies, was not checked.",
+    "ja": "完全無料か、中国企業の登録に制限があるかは未確認。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "linkedin",
+  "kind": "online",
+  "markets": [
+   "us",
+   "eu",
+   "uk"
+  ],
+  "buyers": [
+   "importer",
+   "retailer",
+   "brand",
+   "d2c"
+  ],
+  "name": {
+   "zh": "LinkedIn（领英，手动少量）",
+   "en": "LinkedIn (by hand, a few at a time)",
+   "ja": "LinkedIn（手作業で少しずつ）"
+  },
+  "kana": "りんくといん",
+  "one": {
+   "zh": "找欧美公司的采购负责人，一天认真加几个就够。",
+   "en": "Find sourcing staff at Western companies; a few careful requests a day is enough.",
+   "ja": "欧米企業の調達担当者を探す。一日数件、丁寧に申請すれば十分。"
+  },
+  "cost": {
+   "zh": "免费账号就能开始；付费版先不用买。",
+   "en": "A free account is enough to start; skip the paid plan for now.",
+   "ja": "無料アカウントで始められる。有料プランは当面不要。"
+  },
+  "effort": 1,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "先把自己的页面写好：真名、工厂照片、做什么品类、对日经验。",
+    "en": "Fix your own profile first: real name, factory photos, categories, Japan experience.",
+    "ja": "まず自分のプロフィールを整える。実名、工場の写真、得意品種、日本向けの実績を載せる。"
+   },
+   {
+    "zh": "从展会和标签查到的公司里，搜「sourcing」「production」职位的人。",
+    "en": "Within companies found via fairs or labels, search for \"sourcing\" or \"production\" roles.",
+    "ja": "展示会やタグで見つけた会社の中から、sourcing や production の役職者を探す。"
+   },
+   {
+    "zh": "每天手动加 3–5 个，每个附言都写他公司的一件具体商品。",
+    "en": "Send 3–5 requests a day by hand, each mentioning a specific product of theirs.",
+    "ja": "一日3〜5件を手作業で申請し、相手企業の具体的な商品に一言触れる。"
+   },
+   {
+    "zh": "通过后先道谢，隔几天再问一个问题，不要马上发目录。",
+    "en": "Once accepted, say thanks; ask one question days later. Do not send a catalogue at once.",
+    "ja": "承認されたらまずお礼を伝え、数日後に質問を一つ。すぐにカタログを送らない。"
+   }
+  ],
+  "get": {
+   "zh": "十几个真人采购联系人，知道该找谁。",
+   "en": "A dozen real sourcing contacts, so you know whom to ask for.",
+   "ja": "実在する調達担当者十数名とのつながり。誰に連絡すべきかが分かる。"
+  },
+  "ask": [
+   {
+    "zh": "我看过贵公司的抓绒外套，我们工厂做同类产品，想和您认识一下。",
+    "en": "I saw your fleece jacket. Our factory makes similar styles, and I would like to connect.",
+    "ja": "御社のフリースジャケットを拝見しました。当社も同種の製品を手がけており、ぜひつながりをいただければ幸いです。"
+   },
+   {
+    "zh": "新工厂要进贵公司的名单，一般先要哪些资料？",
+    "en": "What do you usually need first from a new factory?",
+    "ja": "新規の工場をご検討いただく際、まずどのような資料が必要でしょうか。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "不要用自动加人、自动发信的软件，会违反平台规定，账号可能被封。",
+    "en": "Do not use auto-connect or auto-message tools; they break platform rules and risk a ban.",
+    "ja": "自動申請や自動送信のツールは使わない。規約違反となり、アカウント停止のおそれがある。"
+   },
+   {
+    "zh": "一上来就贴报价和目录，基本不会有人回。",
+    "en": "Opening with prices and catalogues rarely gets an answer.",
+    "ja": "最初から価格表やカタログを送っても、返信はほとんど期待できない。"
+   },
+   {
+    "zh": "日本采购用它的人相对少，找日本客户别把它当主力。",
+    "en": "Fewer Japanese buyers use it; do not make it your main route into Japan.",
+    "ja": "日本の調達担当者の利用は比較的少なく、日本開拓の主力にはしない。"
+   }
+  ],
+  "url": "https://www.linkedin.com/",
+  "sources": [
+   {
+    "title": "LinkedIn",
+    "url": "https://www.linkedin.com/",
+    "note": {
+     "zh": "官网入口，这次没有打开核对",
+     "en": "Official site link; not opened this time",
+     "ja": "公式サイトの入口。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "平台禁止自动化的条款这次没打开原文；每天 3–5 个是我们的保守建议，不是平台上限。",
+    "en": "The platform's automation ban was not read this time; 3–5 a day is our cautious advice, not a platform limit.",
+    "ja": "自動化を禁じる規約の原文は今回未確認。一日3〜5件は当方の控えめな目安で、公式の上限ではない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "jp-contact-form",
+  "kind": "online",
+  "markets": [
+   "jp"
+  ],
+  "buyers": [
+   "maker",
+   "brand",
+   "d2c",
+   "oem-co",
+   "uniform"
+  ],
+  "name": {
+   "zh": "日本公司官网「お問い合わせ」表单",
+   "en": "Contact forms on Japanese company websites",
+   "ja": "日本企業の公式サイト「お問い合わせ」フォーム"
+  },
+  "kana": "にほん きぎょうの こうしき さいと おといあわせ ふぉーむ",
+  "one": {
+   "zh": "没有熟人时联系日本公司最正规的入口，要短、要具体。",
+   "en": "The proper door into a Japanese firm when you know no one; keep it short and specific.",
+   "ja": "面識のない日本企業への正式な窓口。短く具体的に書くのがこつ。"
+  },
+  "cost": {
+   "zh": "不花钱，每家大约花半小时做功课和写信。",
+   "en": "Free; allow about half an hour per company for research and writing (our estimate).",
+   "ja": "無料。下調べと文面作成に1社30分ほど（目安）。"
+  },
+  "effort": 1,
+  "fit": 4,
+  "steps": [
+   {
+    "zh": "先看表单页有没有写「営業目的はご遠慮ください」，写了就不发。",
+    "en": "First check for a notice refusing sales messages (営業目的はご遠慮ください). If present, do not send.",
+    "ja": "まず「営業目的のご利用はご遠慮ください」などの記載がないか確認し、あれば送らない。"
+   },
+   {
+    "zh": "选对栏目：有「取引・仕入」「法人のお客様」就选，别选客服。",
+    "en": "Choose the right category: business or supplier enquiries, not customer service.",
+    "ja": "「お取引」「法人のお客様」などの項目を選び、一般のお客様窓口には送らない。"
+   },
+   {
+    "zh": "写 200 字左右：看了哪件商品、我们能做什么、只问一件事。",
+    "en": "Write about 200 characters: which product you saw, what you can make, one request.",
+    "ja": "200字ほどで、拝見した商品、当社にできること、お願いを一つだけ書く。"
+   },
+   {
+    "zh": "记下日期，两周没回再写一次，之后就停。",
+    "en": "Log the date. If silent for two weeks, write once more, then stop.",
+    "ja": "送信日を記録し、2週間返事がなければ一度だけ再送して、それで終える。"
+   }
+  ],
+  "get": {
+   "zh": "每家公司一条联系记录，回信里往往会告诉你对口部门。",
+   "en": "A contact log per company; replies often name the right department.",
+   "ja": "会社ごとの連絡記録。返信で担当部署を教えてもらえることも多い。"
+  },
+  "ask": [
+   {
+    "zh": "突然联系很抱歉。我们是中国的缝制工厂，看到贵公司的商品后写信。",
+    "en": "Excuse the sudden message. We are a sewing factory in China, writing after seeing your products.",
+    "ja": "突然のご連絡失礼いたします。中国の縫製工場でございます。御社の商品を拝見し、ご連絡いたしました。"
+   },
+   {
+    "zh": "能否请您转给生产或采购的负责人？",
+    "en": "Could you kindly pass this to the person in charge of production or purchasing?",
+    "ja": "恐れ入りますが、生産または仕入れのご担当者様へお取り次ぎいただけますと幸いです。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "姓名读音、电话格式栏常要求全角或假名，填错会发不出去。",
+    "en": "Name-reading and phone fields often demand full-width or kana; wrong formats get rejected.",
+    "ja": "フリガナや電話番号の欄は全角・カナ指定が多く、形式を誤ると送信できない。"
+   },
+   {
+    "zh": "别把同一段话贴给几十家，日本公司一眼看得出来。",
+    "en": "Do not paste the same text to dozens of firms; it is obvious to readers.",
+    "ja": "同じ文面を何十社にも貼り付けない。受け取る側にはすぐ分かる。"
+   },
+   {
+    "zh": "机器翻译的日文先请懂的人看一遍，敬语错了印象很差。",
+    "en": "Have someone check machine-translated Japanese; wrong honorifics leave a bad impression.",
+    "ja": "機械翻訳の日本語は分かる人に見てもらう。敬語の誤りは印象を損なう。"
+   }
+  ],
+  "url": null,
+  "sources": [
+   {
+    "title": "国税庁法人番号公表サイト",
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "note": {
+     "zh": "表单没有统一网站；这里放核对公司正式名称的入口，这次没有打开",
+     "en": "There is no single site for forms; this link is for checking a firm's official name. Not opened this time",
+     "ja": "フォームに共通サイトはなく、正式商号を確認する入口を掲載。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "写法、字数和「两周跟一次」是行业经验，没有官方出处。",
+    "en": "The wording, length and two-week follow-up are trade experience with no official source.",
+    "ja": "書き方、文字数、2週間後の再送は業界の経験則で、公的な出典はない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "instagram",
+  "kind": "online",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "buyers": [
+   "brand",
+   "d2c"
+  ],
+  "name": {
+   "zh": "Instagram（找小品牌和设计师）",
+   "en": "Instagram (finding small brands and designers)",
+   "ja": "Instagram（小規模ブランド・デザイナー探し）"
+  },
+  "kana": "いんすたぐらむ",
+  "one": {
+   "zh": "小品牌都在这里发新品，先看懂他的货，再客气地写一条。",
+   "en": "Small brands post new items here; learn their product, then send one polite message.",
+   "ja": "小規模ブランドが新作を発信する場。商品を理解してから丁寧に一通送る。"
+  },
+  "cost": {
+   "zh": "免费；花的是拍照和每周更新的时间。",
+   "en": "Free; the cost is time for photos and weekly posts.",
+   "ja": "無料。撮影と週一回の更新に手間がかかる。"
+  },
+  "effort": 1,
+  "fit": 3,
+  "steps": [
+   {
+    "zh": "开一个工厂号，先发 9 张图：面料、缝制、检品、成品，不发客户的款。",
+    "en": "Open a factory account and post nine photos first: fabric, sewing, inspection, finished goods. No client styles.",
+    "ja": "工場のアカウントを作り、生地・縫製・検品・完成品の写真を9枚載せる。客先の商品は載せない。"
+   },
+   {
+    "zh": "用日文搜品类标签，比如「#カットソー」「#アパレルブランド」，存下 20 个品牌。",
+    "en": "Search Japanese category hashtags such as #カットソー and save twenty brands.",
+    "ja": "「#カットソー」「#アパレルブランド」などのタグで検索し、20ブランドを保存する。"
+   },
+   {
+    "zh": "到品牌官网看有没有联系窗口，有就走官网，没有才私信。",
+    "en": "Check the brand's own site for a contact route; message on Instagram only if there is none.",
+    "ja": "ブランドの公式サイトに窓口があればそちらを使い、なければDMを送る。"
+   },
+   {
+    "zh": "一天写 2–3 条，每条点名他的一件衣服和一个细节。",
+    "en": "Write two or three a day, each naming one garment and one detail.",
+    "ja": "一日2〜3通にとどめ、必ず相手の商品1点と具体的な特徴に触れる。"
+   }
+  ],
+  "get": {
+   "zh": "20 个风格合得来的小品牌，和一个能当名片用的工厂账号。",
+   "en": "Twenty small brands that suit you, and a factory account that works as a business card.",
+   "ja": "相性のよい小規模ブランド20件と、名刺代わりになる工場アカウント。"
+  },
+  "ask": [
+   {
+    "zh": "您新出的那件重磅 T 恤领口做得很好，我们工厂也做这种厚度。",
+    "en": "The neckline on your new heavyweight tee is great. Our factory works with that weight too.",
+    "ja": "新作のヘビーウェイトTシャツ、襟元の仕上げが素敵ですね。当社でも同程度の厚さの生地を扱っております。"
+   },
+   {
+    "zh": "以后想增加生产时，可以把我们当备选吗？",
+    "en": "When you need more production, could we be one of your options?",
+    "ja": "今後増産をお考えの際、候補の一つにしていただけますと幸いです。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "「日本製」是卖点的品牌，不要去推中国生产。",
+    "en": "If a brand sells itself on \"Made in Japan\", do not pitch production in China.",
+    "ja": "「日本製」を売りにしているブランドには、中国生産を提案しない。"
+   },
+   {
+    "zh": "小品牌一款可能只要几十件，先问数量，别免费打很多样。",
+    "en": "A small brand may want only dozens per style; ask quantity before making free samples.",
+    "ja": "小規模ブランドは1型数十枚のこともある。数量を確認し、無償サンプルを何点も作らない。"
+   },
+   {
+    "zh": "别把客户还没发售的款当作品发出来，会丢掉老客户。",
+    "en": "Never post a client's unreleased styles; it costs you existing customers.",
+    "ja": "客先の発売前商品を実績として投稿しない。既存のお客様の信頼を失う。"
+   }
+  ],
+  "url": "https://www.instagram.com/",
+  "sources": [
+   {
+    "title": "Instagram",
+    "url": "https://www.instagram.com/",
+    "note": {
+     "zh": "官网入口，这次没有打开核对",
+     "en": "Official site link; not opened this time",
+     "ja": "公式サイトの入口。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "没有联网核实平台规则；每天 2–3 条、小品牌的数量是经验估算。",
+    "en": "Platform rules were not checked; the daily count and small-brand quantities are estimates from experience.",
+    "ja": "プラットフォームの規約は未確認。一日の件数と小規模ブランドの数量は経験に基づく目安。"
+   }
+  ],
+  "checked": "2026-12-30"
+ },
+ {
+  "id": "referral",
+  "kind": "field",
+  "markets": [
+   "jp",
+   "us",
+   "eu",
+   "uk"
+  ],
+  "buyers": [
+   "trading",
+   "oem-co",
+   "maker",
+   "brand",
+   "uniform"
+  ],
+  "name": {
+   "zh": "老客户、同行转介绍",
+   "en": "Referrals from existing clients and suppliers",
+   "ja": "既存のお客様・取引先からの紹介"
+  },
+  "kana": "きそんの おきゃくさま とりひきさきからの しょうかい",
+  "one": {
+   "zh": "最容易成的一条路：请老客户、面料商帮忙说一句话。",
+   "en": "The route most likely to work: ask clients or fabric mills to say a word for you.",
+   "ja": "最も成約しやすい道。既存のお客様や生地商に一言添えてもらう。"
+  },
+  "cost": {
+   "zh": "几乎不花钱；事成后请吃饭或送份小礼，不要私下给回扣。",
+   "en": "Almost free. Thank them with a meal or small gift, never a private kickback.",
+   "ja": "費用はほぼ不要。お礼は食事や手土産程度にし、個人への謝礼は渡さない。"
+  },
+  "effort": 1,
+  "fit": 5,
+  "steps": [
+   {
+    "zh": "列出合作顺利的 5 家：客户、面料商、辅料商、货代、检品公司。",
+    "en": "List five good partners: clients, fabric and trim suppliers, forwarders, inspection firms.",
+    "ja": "関係の良い5社を書き出す。お客様、生地商、副資材商、フォワーダー、検品会社など。"
+   },
+   {
+    "zh": "挑一批货顺利交完的时候开口，只请他介绍一家。",
+    "en": "Ask right after a smooth delivery, and ask for just one introduction.",
+    "ja": "納品が無事に終わったタイミングでお願いし、紹介は1社だけに絞る。"
+   },
+   {
+    "zh": "写好一段可以直接转发的介绍，附一张工厂资料。",
+    "en": "Write a short intro they can forward as is, with a one-page factory profile.",
+    "ja": "そのまま転送できる短い紹介文と、工場案内1枚を用意して渡す。"
+   },
+   {
+    "zh": "不管成不成，都回头告诉介绍人结果并道谢。",
+    "en": "Whatever happens, report back to the introducer and say thanks.",
+    "ja": "結果にかかわらず、紹介者に経過を報告し、お礼を伝える。"
+   }
+  ],
+  "get": {
+   "zh": "一两个愿意听你说话的新客户，见面就有信任基础。",
+   "en": "One or two new prospects already willing to listen, with trust built in.",
+   "ja": "話を聞いてくれる新規のお客様1〜2社。初対面から信頼の土台がある。"
+  },
+  "ask": [
+   {
+    "zh": "这批货多谢关照。您身边如果有人在找工厂，能帮我们提一句吗？",
+    "en": "Thank you for this order. If you know anyone looking for a factory, could you mention us?",
+    "ja": "このたびは誠にありがとうございました。お知り合いで工場をお探しの方がいらっしゃいましたら、ご紹介いただけますと幸いです。"
+   },
+   {
+    "zh": "不方便也完全没关系，不影响我们现在的合作。",
+    "en": "If it is awkward, please do not worry; it changes nothing between us.",
+    "ja": "ご都合が悪ければ、どうぞお気になさらないでください。現在のお取引には何の影響もございません。"
+   }
+  ],
+  "traps": [
+   {
+    "zh": "别请客户介绍他的直接竞争对手，会让他为难。",
+    "en": "Do not ask a client to introduce a direct competitor; it puts them in a bind.",
+    "ja": "お客様に直接の競合先の紹介を頼まない。相手を困らせてしまう。"
+   },
+   {
+    "zh": "别绕过商社去找它背后的客户，这在日本是大忌，会同时丢掉两家。",
+    "en": "Never go around a trading firm to its client. In Japan this is taboo and can lose you both.",
+    "ja": "商社を飛び越えてその客先に直接営業しない。日本では信義に反し、両方の信用を失う。"
+   },
+   {
+    "zh": "介绍来的客户也要照样核实、照样写合同。",
+    "en": "Referred clients still need vetting and a written contract.",
+    "ja": "紹介であっても、信用確認と契約書の取り交わしは省かない。"
+   }
+  ],
+  "url": null,
+  "sources": [
+   {
+    "title": "国税庁法人番号公表サイト",
+    "url": "https://www.houjin-bangou.nta.go.jp/",
+    "note": {
+     "zh": "转介绍没有官网；放的是核对新客户公司登记的入口，这次没有打开",
+     "en": "Referrals have no website; this link is for checking a new client's registration. Not opened this time",
+     "ja": "紹介に公式サイトはなく、新規先の法人登記情報を確認する入口を掲載。今回は未確認"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "全部是行业经验和我们的判断，没有可查的官方出处。",
+    "en": "This is all trade experience and our own judgement; there is no official source.",
+    "ja": "すべて業界の経験則と当方の判断によるもので、公的な出典はない。"
+   }
+  ],
+  "checked": "2026-12-30"
+ }
+]
