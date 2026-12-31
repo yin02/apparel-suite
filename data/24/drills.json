@@ -1,0 +1,4848 @@
+[
+ {
+  "id": "jp-discount",
+  "side": "buyer",
+  "lang": "ja",
+  "level": 1,
+  "name": {
+   "zh": "日本买家说「再便宜 10%」",
+   "en": "Japanese buyer wants 10% off",
+   "ja": "日本の商社から「あと10％」"
+  },
+  "who": {
+   "zh": "日本商社的采购，客气、有耐心，每款都会先砍一次。真正在意的是交期准、能向上司交代。",
+   "en": "Buyer at a Japanese trading house. Polite and patient, haggles once on every style. What matters to him: on-time delivery and a reason he can give his boss.",
+   "ja": "日本の商社の仕入れ担当。丁寧で粘り強く、どの品番も一度は値切る。本当に気にしているのは納期の正確さと、上司に説明できる理由。"
+  },
+  "setup": {
+   "zh": "全棉卫衣 1,000 件，报价 FOB 上海 9.00 美元，成本 7.80。对方要 8.10（降 10%）。可换：加到 2,000 件 8.60；金属拉链改树脂 8.75；交期 60 天放宽到 80 天 8.80。",
+   "en": "Cotton sweatshirt, 1,000 pcs, quoted FOB Shanghai $9.00, cost $7.80. He wants $8.10 (10% off). Trades: 2,000 pcs at $8.60; metal zip to resin, $8.75; lead time from 60 to 80 days, $8.80.",
+   "ja": "綿スウェット1,000枚、FOB上海9.00ドルで提示、原価7.80ドル。先方の希望は8.10ドル（10％引き）。交換条件：2,000枚なら8.60ドル、金属ファスナーを樹脂に変更で8.75ドル、納期を60日から80日に延ばせば8.80ドル。"
+  },
+  "goal": {
+   "zh": "每降一分都换到东西，最好加到 2,000 件、8.60 美元",
+   "en": "Get something for every cent; ideally 2,000 pcs at $8.60",
+   "ja": "下げる分は必ず条件と交換。理想は2,000枚で8.60ドル"
+  },
+  "floor": {
+   "zh": "1,000 件不低于 8.70 美元；不做没有条件的降价",
+   "en": "No lower than $8.70 at 1,000 pcs; no cut without a condition",
+   "ja": "1,000枚なら8.70ドルを下回らない。無条件の値下げはしない"
+  },
+  "hidden": {
+   "zh": "他的内部目标其实是 8.80，开口 10% 只是例行一砍；上次换的便宜工厂晚交了三周，他挨了批评。",
+   "en": "His real internal target is $8.80; 10% is a routine opening. The last cheap factory shipped three weeks late and he took the blame.",
+   "ja": "社内目標は実は8.80ドルで、10％は決まり文句。前回、安い工場に替えたら3週間遅れ、上司に叱られている。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "样衣很好，大家都满意。就是价格，能不能再便宜 10%？",
+     "en": "The sample is great, everyone's happy with it. It's just the price. Could you come down another 10%?",
+     "ja": "サンプル、とても評判がいいです。ただ、お値段がですね……あと10％、何とかなりませんか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "10% 确实有难度。您让我回去跟厂里算一下，明天再给您答复，可以吗？",
+       "en": "10% is difficult. Let me run the numbers with the factory and get back to you tomorrow. Would that be okay?",
+       "ja": "10％はなかなか厳しいです。一度工場と計算し直して、明日お返事してもよろしいでしょうか。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 3,
+       "trust": 2,
+       "risk": -3
+      },
+      "react": {
+       "zh": "好的，那我等您的好消息。",
+       "en": "Sure. I'll look forward to good news.",
+       "ja": "わかりました。いいお返事をお待ちしています。"
+      },
+      "why": {
+       "zh": "没乱答应是对的，但没问原因也没提条件，他会默认你明天要降价。",
+       "en": "Good that you didn't agree on the spot. But with no question and no condition, he now expects a cut tomorrow.",
+       "ja": "即答しなかったのは正解。ただ理由も条件も出していないので、相手は明日下がるものと思い込む。"
+      }
+     },
+     {
+      "say": {
+       "zh": "谢谢您喜欢样衣。同样条件降 10% 做不到。您是上代定死了，还是预算有上限？",
+       "en": "Glad you like the sample. I can't do 10% on the same terms. Is the retail price fixed, or is there a budget cap?",
+       "ja": "サンプルを気に入っていただき、ありがとうございます。同じ条件で10％は難しいです。上代が決まっているのでしょうか、それともご予算の上限でしょうか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 8,
+       "risk": 5
+      },
+      "react": {
+       "zh": "嗯……上代已经定了，所以进价想压一压。",
+       "en": "Well... the retail price is set, so I want to bring the cost down.",
+       "ja": "そうですね……上代が決まっているので、仕入れを抑えたいんです。"
+      },
+      "why": {
+       "zh": "先守住「同条件不降」，再问原因。知道卡在哪，才知道拿什么去换。",
+       "en": "Hold the line on the same terms first, then ask why. You can't pick the right trade until you know what's blocking him.",
+       "ja": "まず「同条件では下げない」と示し、理由を聞く。どこで詰まっているか分かって初めて交換材料が選べる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "您是重要客户，我们很想做成这一单。那就按 10% 降，8.10 美元给您，好吗？",
+       "en": "You're an important customer and we really want this order. Let's do the 10%, so $8.10. All right?",
+       "ja": "大切なお客様ですし、ぜひ決めたいので、ご希望どおり10％お引きして8.10ドルでいかがでしょうか。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -15,
+       "trust": -3,
+       "risk": -4
+      },
+      "react": {
+       "zh": "这么快？那我再问问其他条件能不能也谈谈。",
+       "en": "That fast? Then let me see what else is negotiable.",
+       "ja": "え、もういいんですか。では、ほかの条件も相談させてください。"
+      },
+      "why": {
+       "zh": "每件只剩 0.30 美元。答应太快，他会觉得原价虚高，下次砍得更狠。",
+       "en": "You keep only $0.30 a piece. Saying yes so fast tells him the first price was padded, and he'll push harder next time.",
+       "ja": "残る利益は1枚0.30ドルだけ。即答すると元の価格が水増しだったと思われ、次はもっと叩かれる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "说实话，别家报得更低。这个价我在公司里很难通过。",
+     "en": "To be honest, another factory quoted lower. It's hard to get this price approved internally.",
+     "ja": "正直に申しますと、他社さんはもっと安いんです。この価格だと社内で通しにくくて。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "别家便宜肯定是偷工减料，您用了就知道。真要比价，我们也可以再降一点。",
+       "en": "If they're cheaper they're cutting corners, you'll find out. But if it's about price, we can come down a bit too.",
+       "ja": "安いところは手を抜いているに決まっています。使えば分かりますよ。価格勝負なら、うちももう少し下げますが。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": -6,
+       "risk": -5
+      },
+      "react": {
+       "zh": "……我们没说对方品质不好。那能降多少？",
+       "en": "...We never said their quality was bad. So, how much lower?",
+       "ja": "……品質が悪いとは申していませんが。それで、いくらまで下がりますか。"
+      },
+      "why": {
+       "zh": "没证据就贬低同行，日本客户很反感；后半句又自己把价松了口。",
+       "en": "Running down a rival without proof puts Japanese clients off, and the second half gives away the price for nothing.",
+       "ja": "根拠なく同業をけなすのは日本のお客様に嫌われる。しかも後半で自分から値下げを口にしている。"
+      }
+     },
+     {
+      "say": {
+       "zh": "比价很正常。方便的话，咱们核对一下克重、拉链和检品标准，看是不是同样的东西？",
+       "en": "Comparing is only natural. Could we check fabric weight, zipper and inspection standard, to see if it's like for like?",
+       "ja": "比較されるのは当然です。差し支えなければ、生地の目付とファスナー、検品基準が同じ条件か、一緒に確認しませんか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 8,
+       "risk": 6
+      },
+      "react": {
+       "zh": "确实，克重我还没核对过。",
+       "en": "True, I haven't checked the fabric weight.",
+       "ja": "確かに、目付まではまだ見ていませんでした。"
+      },
+      "why": {
+       "zh": "不否定他，把比「价格」变成比「同规格的价格」，也给了他说服上司的材料。",
+       "en": "You don't argue; you turn \"price\" into \"price for the same spec\", and give him something to show his boss.",
+       "ja": "否定せず、「価格」の比較を「同じ仕様での価格」の比較に変える。上司を説得する材料にもなる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "我们的价格是按品质算出来的，面料和做工都不一样。希望您能理解，这个价已经很实在了。",
+       "en": "Our price reflects the quality; the fabric and sewing are different. I hope you understand it's already a fair price.",
+       "ja": "弊社の価格は品質に見合ったものです。生地も縫製も違いますので、適正な価格だとご理解いただければと思います。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": 1,
+       "risk": 1
+      },
+      "react": {
+       "zh": "您的意思我懂，可是上司那边……",
+       "en": "I see what you mean, but my boss...",
+       "ja": "おっしゃることは分かりますが、上司がですね……"
+      },
+      "why": {
+       "zh": "态度没错，但只有「品质好」三个字，没有数字，他拿回去说服不了人。",
+       "en": "Nothing wrong with the attitude, but \"good quality\" without figures won't convince anyone back at his office.",
+       "ja": "姿勢は悪くないが、「品質がいい」だけで数字がないと、社内の説得材料にならない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "那有什么办法能便宜一点吗？我也想跟贵司做成。",
+     "en": "Then is there any way to bring it down a little? I'd like to make this work with you too.",
+     "ja": "では、少しでも下げる方法はありませんか。私も御社とまとめたいと思っているんです。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "有两个办法：加到 2,000 件，可以做 8.60；或者金属拉链改树脂，8.75。您看哪个合适？",
+       "en": "Two ways: go to 2,000 pieces and I can do $8.60, or switch the metal zip to resin at $8.75. Which works better?",
+       "ja": "方法は二つございます。2,000枚にしていただければ8.60ドル、金属ファスナーを樹脂に替えれば8.75ドルです。どちらがよろしいですか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 10,
+       "trust": 7,
+       "risk": 3
+      },
+      "react": {
+       "zh": "2,000 件啊……两个颜色合起来也许可以。",
+       "en": "2,000... maybe, if we combine two colors.",
+       "ja": "2,000枚ですか……2色合わせてなら、いけるかもしれません。"
+      },
+      "why": {
+       "zh": "给两个都不亏的方案，让他做选择题，话题就从「降不降」变成「换哪个」。",
+       "en": "Offer two options that both work for you. The question shifts from \"will you cut\" to \"which trade\".",
+       "ja": "自社が損をしない案を二つ出して選んでもらう。話が「下げるか」から「どちらと交換するか」に変わる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那我们各让一步吧。您这边 1,000 件不变，我给您 8.70 美元，就当是支持第一次合作。",
+       "en": "Let's meet partway. Keep your 1,000 pieces and I'll give you $8.70, as support for our first order together.",
+       "ja": "では、お互い少し歩み寄りましょう。1,000枚のままで8.70ドルにいたします。初回のお取引の応援ということで。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -2,
+       "trust": 5,
+       "risk": 0
+      },
+      "react": {
+       "zh": "谢谢！这下好谈多了。",
+       "en": "Thank you! That makes it much easier.",
+       "ja": "ありがとうございます。だいぶ話しやすくなりました。"
+      },
+      "why": {
+       "zh": "没破底线，但白让了 0.30，说是「各让一步」，其实只有你在让。",
+       "en": "The floor held, but you gave away $0.30. You called it meeting partway, yet only you moved.",
+       "ja": "底線は守れたが、0.30ドルをただで渡した。「歩み寄り」と言いながら、譲ったのは自分だけ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "有办法，克重稍微减一点，外观看不出来，不用特意写进规格书，价格就能到 8.30。",
+       "en": "There is: shave the fabric weight a little. It won't show, no need to put it on the spec sheet, and we can get to $8.30.",
+       "ja": "方法はあります。目付を少し落とせば見た目では分かりませんし、仕様書に書かなくても8.30ドルにできますよ。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -9,
+       "trust": -8,
+       "risk": -8
+      },
+      "react": {
+       "zh": "……不写进规格书，那不太好吧。",
+       "en": "...Leaving it off the spec sheet? I'm not comfortable with that.",
+       "ja": "……仕様書に書かないというのは、ちょっとまずいですね。"
+      },
+      "why": {
+       "zh": "改规格可以谈，但必须写明。偷偷减料一验货就露馅，信用和货款一起丢。",
+       "en": "Changing the spec is fine if it's written down. Hidden downgrades surface at inspection and cost you both trust and payment.",
+       "ja": "仕様変更は明記すれば問題ない。黙って落とすと検品で発覚し、信用も代金も失う。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "如果改成 2,000 件，分两次交货也按 8.60 算，可以吗？",
+     "en": "If we went to 2,000 pieces, could we take them in two deliveries and still get $8.60?",
+     "ja": "もし2,000枚にする場合、2回に分けて納品でも8.60ドルでお願いできますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "没问题，分几次都行。数量您先口头定着，后面 1,000 件什么时候要，到时再说。",
+       "en": "No problem, split it however you like. Let's leave the quantity verbal; tell me later when you want the other 1,000.",
+       "ja": "大丈夫です、何回に分けても結構です。数量は口頭で決めておいて、残りの1,000枚の時期はまた今度で。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": 2,
+       "risk": -8
+      },
+      "react": {
+       "zh": "太好了，那先做第一批 1,000 件。",
+       "en": "Great, then let's start with the first 1,000.",
+       "ja": "助かります。では、まず最初の1,000枚からお願いします。"
+      },
+      "why": {
+       "zh": "后 1,000 件可能永远不来，等于 1,000 件拿走了 2,000 件的价，面料还压你手里。",
+       "en": "The second 1,000 may never come. He got the 2,000-piece price for 1,000, and you may be left holding fabric.",
+       "ja": "残り1,000枚は来ないかもしれない。1,000枚に2,000枚の価格を出したことになり、生地も手元に残る。"
+      }
+     },
+     {
+      "say": {
+       "zh": "分两次的话成本会上去，恐怕不行。8.60 是一次出 2,000 件的价格，这一点请您理解。",
+       "en": "Two deliveries push our cost up, so I'm afraid not. $8.60 is for 2,000 pieces in one shipment. I hope you understand.",
+       "ja": "2回に分けるとコストが上がりますので、難しいです。8.60ドルは2,000枚を一括で出荷する場合の価格です。ご理解ください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": -2,
+       "risk": 4
+      },
+      "react": {
+       "zh": "一次全进，库存有点压力呢。",
+       "en": "Taking it all at once is a lot of stock for us.",
+       "ja": "一括だと、在庫がちょっと重いですね。"
+      },
+      "why": {
+       "zh": "守住了价格，但把门关上了。其实只要面料一次买齐，分批交货并不难。",
+       "en": "You held the price but closed the door. If the fabric is bought in one go, splitting delivery isn't hard.",
+       "ja": "価格は守ったが、扉も閉めてしまった。生地を一括で手配できれば、分納自体は難しくない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "可以。条件是 2,000 件下在一张订单上，面料一次投，第二批在第一批后 45 天内出货。",
+       "en": "Yes, provided all 2,000 are on one PO, we buy the fabric at once, and the second lot ships within 45 days of the first.",
+       "ja": "可能です。条件として、2,000枚を1枚の発注書でいただき、生地は一括手配、2回目は初回から45日以内の出荷でお願いします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 8,
+       "trust": 7,
+       "risk": 5
+      },
+      "react": {
+       "zh": "45 天内的话，应该没问题。",
+       "en": "Within 45 days should be fine.",
+       "ja": "45日以内なら、大丈夫だと思います。"
+      },
+      "why": {
+       "zh": "他要方便，你要确定。用「一张订单＋期限」把数量锁死，低价才有依据。",
+       "en": "He gets flexibility, you get certainty. One PO plus a deadline locks the volume that justifies the price.",
+       "ja": "相手は柔軟さ、こちらは確実さを得る。「1枚の発注書＋期限」で数量を固めてこそ、安い価格に根拠ができる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "大致明白了。我带回公司商量，下周给您答复，价格先帮我留着。",
+     "en": "I've got the picture. I'll take it back to the office and reply next week. Please hold the price for me.",
+     "ja": "だいたい分かりました。持ち帰って検討しますので、来週お返事します。価格はそのままでお願いします。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好的。我今天把两个方案写成报价单发给您，有效期 14 天，方便您内部说明。",
+       "en": "Of course. I'll send both options as a written quote today, valid for 14 days, so it's easy to explain internally.",
+       "ja": "承知しました。本日中に2案をお見積書にしてお送りします。有効期限は14日間です。社内のご説明にお使いください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 8,
+       "risk": 7
+      },
+      "react": {
+       "zh": "有书面的就好办了，谢谢。",
+       "en": "Having it in writing helps a lot, thank you.",
+       "ja": "書面があると助かります。ありがとうございます。"
+      },
+      "why": {
+       "zh": "他要说服的是上司。书面方案替他说话，有效期又防止价格被无限期挂着。",
+       "en": "He has to win over his boss. A written quote speaks for him, and the validity date stops the price hanging open forever.",
+       "ja": "相手が説得するのは上司。書面が代わりに説明してくれ、有効期限があれば価格を無期限に拘束されない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "要是这周能定下来，我再给您降 0.10 美元。别的客户也在抢这个产能，您得快点。",
+       "en": "Decide this week and I'll take off another $0.10. Other clients are after this capacity, so be quick.",
+       "ja": "今週中に決めていただければ、さらに0.10ドルお引きします。ほかのお客様もこの枠を狙っていますので、お早めに。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -7,
+       "trust": -5,
+       "risk": -4
+      },
+      "react": {
+       "zh": "还能再降啊？那我跟上司说说看。",
+       "en": "So there's still room? I'll mention that to my boss.",
+       "ja": "まだ下がるんですね。では、上司に伝えてみます。"
+      },
+      "why": {
+       "zh": "没人开口就自己再降，前面守的全白费；编别的客户催单，被识破更伤信用。",
+       "en": "Cutting again unasked undoes everything you held, and inventing rival clients costs you trust once he sees through it.",
+       "ja": "頼まれてもいない値下げで、守ってきたものが台無し。ほかの客がいると作り話で急かすのも、見抜かれれば信用を失う。"
+      }
+     },
+     {
+      "say": {
+       "zh": "好的，您慢慢商量，不着急。有什么需要我配合的，随时联系我，我等您的消息。",
+       "en": "Sure, take your time, no rush. If you need anything from me, just get in touch. I'll wait to hear from you.",
+       "ja": "承知しました。どうぞごゆっくりご検討ください。必要なことがあればいつでもご連絡ください。お待ちしております。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 6,
+       "risk": 1
+      },
+      "react": {
+       "zh": "谢谢，那下周联系。",
+       "en": "Thanks, talk next week.",
+       "ja": "ありがとうございます。では来週に。"
+      },
+      "why": {
+       "zh": "礼貌但太松：没有书面内容、没有有效期，原料涨了你也得按老价做。",
+       "en": "Polite but loose. Nothing written and no expiry, so if materials go up you're stuck at the old price.",
+       "ja": "丁寧だが緩い。書面も有効期限もないので、材料が上がっても旧価格で受けることになる。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "降价必须换东西：数量、规格或交期",
+    "en": "Never cut without a trade: volume, spec or lead time",
+    "ja": "値下げは必ず数量・仕様・納期と交換する"
+   },
+   {
+    "zh": "先问为什么，再给两个都不亏的方案",
+    "en": "Ask why first, then offer two options you can live with",
+    "ja": "まず理由を聞き、損をしない案を二つ出す"
+   },
+   {
+    "zh": "价格要写下来，并且带有效期",
+    "en": "Put the price in writing, with an expiry date",
+    "ja": "価格は書面にし、有効期限を付ける"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "没有在第一句就答应降价，先问清原因",
+    "en": "Didn't agree to a cut straight away; asked for the reason first",
+    "ja": "最初の一言で値下げに応じず、理由を確認した"
+   },
+   {
+    "zh": "每一次让价都明确换到数量、规格或交期",
+    "en": "Tied every concession to volume, spec or lead time",
+    "ja": "譲歩のたびに数量・仕様・納期の条件を付けた"
+   },
+   {
+    "zh": "没有贬低同行，也没有编造别的客户或假期限",
+    "en": "Didn't run down rivals or invent other clients or deadlines",
+    "ja": "同業をけなさず、架空の客や期限も持ち出さなかった"
+   },
+   {
+    "zh": "结尾约定了书面报价和有效期",
+    "en": "Closed with a written quote and a validity date",
+    "ja": "最後に書面の見積もりと有効期限を約束した"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "同样条件降不了，加到 2,000 件就可以。",
+    "en": "I can't lower it on the same terms, but at 2,000 pieces I can.",
+    "ja": "同じ条件では難しいですが、2,000枚でしたら可能です。"
+   },
+   {
+    "zh": "您是卡在上代，还是卡在预算？",
+    "en": "Is it the retail price or the budget that's the problem?",
+    "ja": "上代の問題でしょうか、それともご予算でしょうか。"
+   },
+   {
+    "zh": "我今天发书面报价，有效期 14 天。",
+    "en": "I'll send a written quote today, valid for 14 days.",
+    "ja": "本日中にお見積書をお送りします。有効期限は14日間です。"
+   }
+  ]
+ },
+ {
+  "id": "jp-small-lot",
+  "side": "buyer",
+  "lang": "ja",
+  "level": 1,
+  "name": {
+   "zh": "50 件还要免费打样",
+   "en": "50 pieces plus free samples",
+   "ja": "50枚で、サンプルも無料で？"
+  },
+  "who": {
+   "zh": "日本独立小品牌的主理人，设计很上心，资金紧，第一次找海外工厂，怕付了钱做不好。",
+   "en": "Owner of a small independent Japanese label. Passionate about design, short on cash, first time with an overseas factory and afraid of paying for something bad.",
+   "ja": "日本の小さな独立ブランドの代表。デザインへの思いが強く、資金は厳しい。海外工場は初めてで、払っても良いものが来ないのではと不安。"
+  },
+  "setup": {
+   "zh": "女式衬衫一款 50 件，对方想免费打样。我方打样实际成本 25,000 日元；50 件报 4,800 日元/件（成本 4,100），100 件报 3,900，300 件报 3,200。",
+   "en": "One women's shirt, 50 pcs, and they want the sample free. A sample really costs us ¥25,000. Our price: ¥4,800/pc at 50 (cost ¥4,100), ¥3,900 at 100, ¥3,200 at 300.",
+   "ja": "レディースシャツ1型50枚、サンプル無料を希望。サンプルの実費は25,000円。単価は50枚で4,800円（原価4,100円）、100枚で3,900円、300枚で3,200円。"
+  },
+  "goal": {
+   "zh": "收打样费，约定返还条件，把小单做成长期客户",
+   "en": "Charge for the sample, agree when it's refunded, grow the client",
+   "ja": "サンプル代をいただき返金条件を決め、長いお客様に育てる"
+  },
+  "floor": {
+   "zh": "打样费不能全免；50 件不低于 4,600 日元/件",
+   "en": "Never waive the full sample fee; at least ¥4,600/pc at 50",
+   "ja": "サンプル代の全額無料はしない。50枚なら4,600円を下回らない"
+  },
+  "hidden": {
+   "zh": "他有打样预算，被两家工厂嫌单小拒绝过；最怕的不是花钱，是没人认真对待。",
+   "en": "He does have a sample budget. Two factories turned him down for being small. He fears not being taken seriously more than paying.",
+   "ja": "サンプルの予算はある。ロットが小さいと2社に断られた。お金より、真剣に扱ってもらえないことが怖い。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "第一次只做 50 件，可以吗？我们是小品牌，打样希望能免费。",
+     "en": "Could we start with just 50 pieces? We're a small label, so we were hoping the sample could be free.",
+     "ja": "初回は50枚だけでもお願いできますか。小さなブランドなので、できればサンプルは無料だと助かるのですが。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "50 件可以做。打样要单独开版、裁剪，实际花 25,000 日元，这个要请您承担。先看看设计图好吗？",
+       "en": "50 is fine. A sample means its own pattern and cutting, which costs us ¥25,000, so I'd ask you to cover that. May I see the design first?",
+       "ja": "50枚、お受けできます。サンプルは型紙と裁断を個別に行うため実費が25,000円かかり、ご負担をお願いしております。まずデザイン画を拝見できますか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 9,
+       "risk": 5
+      },
+      "react": {
+       "zh": "50 件肯做？太好了。我把设计图发给您。",
+       "en": "You'd do 50? That's great. I'll send you the sketches.",
+       "ja": "50枚でもいいんですか。よかったです。デザイン画をお送りします。"
+      },
+      "why": {
+       "zh": "先答应能做的，再说清费用花在哪。看设计图表示你当真，他最在意这个。",
+       "en": "Say yes to what you can do, then explain where the money goes. Asking for the design shows you take him seriously.",
+       "ja": "できることを先に伝え、費用の中身を説明する。デザインを見たいと言えば真剣さが伝わり、相手が一番気にする点に応えられる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "小品牌我们很支持，打样免费，50 件也没问题。您先把设计图发过来，咱们尽快开始，费用的事以后慢慢再说。",
+       "en": "We love supporting small labels. The sample's free and 50 is no problem. Send the sketches and let's get going; we'll talk costs later.",
+       "ja": "小さなブランドさんは応援しています。サンプルは無料、50枚も大丈夫です。まずデザイン画をお送りいただいて、早めに始めましょう。費用の話はまた後ほど。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": 6,
+       "risk": -8
+      },
+      "react": {
+       "zh": "真的？那我还有三款也想打样！",
+       "en": "Really? Then I have three more styles I'd like sampled!",
+       "ja": "本当ですか。では、あと3型もサンプルをお願いしたいです。"
+      },
+      "why": {
+       "zh": "白送 25,000 日元，还打开了无限打样的口子；「以后再说」最后多半变成争执。",
+       "en": "You give away ¥25,000 and open the door to endless samples. \"Later\" on costs usually ends in an argument.",
+       "ja": "25,000円をただで渡し、際限ないサンプル依頼を招く。「後で」はたいてい揉め事になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "打样费是 25,000 日元，每家都一样要付。50 件单价会比较高，这点您能接受的话我们就做。",
+       "en": "The sample fee is ¥25,000, everyone pays it. At 50 pieces the unit price is high. If you accept that, we'll do it.",
+       "ja": "サンプル代は25,000円で、どのお客様にもいただいています。50枚だと単価も高くなりますが、それでよろしければお受けします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": -4,
+       "risk": 4
+      },
+      "react": {
+       "zh": "嗯……我考虑一下。",
+       "en": "Hmm... let me think about it.",
+       "ja": "そうですか……少し考えます。"
+      },
+      "why": {
+       "zh": "规则没错，但口气像打发人，没说钱花在哪，新手品牌容易就此不联系了。",
+       "en": "The rule is right, but it sounds like a brush-off and doesn't say what the fee covers. A new brand may just go quiet.",
+       "ja": "ルールは正しいが、突き放した言い方で費用の中身も不明。初めてのブランドはそのまま連絡が途絶えやすい。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "打样要付 25,000 啊。要是付了钱，做出来不对怎么办？",
+     "en": "¥25,000 for a sample. What if I pay and it comes out wrong?",
+     "ja": "サンプルに25,000円ですか。お支払いして、イメージと違うものが来たらどうなりますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "请放心，我们做了很多年衬衫，经验很丰富，一般不会有问题的，您就交给我们吧。",
+       "en": "Don't worry, we've made shirts for many years and have lots of experience. It's usually fine, so leave it to us.",
+       "ja": "ご安心ください。シャツは長年手がけていて経験も豊富です。まず問題ありませんので、お任せください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 3,
+       "risk": 1
+      },
+      "react": {
+       "zh": "嗯，我也希望没问题……",
+       "en": "Right, I hope so too...",
+       "ja": "はい、そうだといいのですが……"
+      },
+      "why": {
+       "zh": "语气让人舒服，但没回答「做错了怎么办」。担心没解决，他还是不敢付。",
+       "en": "Reassuring tone, but it doesn't answer \"what if it's wrong\". The worry stays, and so does the hesitation to pay.",
+       "ja": "感じは良いが「違ったらどうなるか」に答えていない。不安が残り、支払いに踏み切れない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "样品做出来跟图多少会有差别，这很正常。要改的话每次都得重新收费，这是行规，哪家工厂都一样的。",
+       "en": "Samples always differ a bit from the sketch, that's normal. Any change is charged again each time; that's how it works at every factory.",
+       "ja": "サンプルは図面と多少違うのが普通です。直す場合は、その都度あらためて費用をいただきます。業界の決まりで、どこの工場も同じです。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -4,
+       "trust": -8,
+       "risk": -4
+      },
+      "react": {
+       "zh": "每次都收？那有点可怕。",
+       "en": "Every time? That's a bit scary.",
+       "ja": "毎回ですか。それはちょっと怖いですね。"
+      },
+      "why": {
+       "zh": "正好踩中他的恐惧。自己做错也收钱没有道理，等于把风险全推给客户。",
+       "en": "It hits exactly what he fears. Charging for your own mistakes is unfair and dumps all the risk on him.",
+       "ja": "相手の不安を直撃する。自社のミスでも請求するのは筋が通らず、リスクを全部お客様に押しつけることになる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "跟规格书不一样，是我们的责任，免费重做。您要改设计的话，第一次免费，之后按实际收。",
+       "en": "If it doesn't match the spec sheet, that's on us and we remake it free. Design changes: the first is free, after that at cost.",
+       "ja": "仕様書と違う場合は弊社の責任ですので、無償で作り直します。デザイン変更は1回目は無料、2回目以降は実費でお願いいたします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 9,
+       "risk": 6
+      },
+      "react": {
+       "zh": "分得这么清楚，我就放心了。",
+       "en": "That's so clear. I feel much better.",
+       "ja": "そこまではっきりしていると、安心です。"
+      },
+      "why": {
+       "zh": "把「谁的错谁出钱」提前说清，他的担心没了，你也不会被无限改稿。",
+       "en": "Settling \"whose mistake, whose cost\" up front removes his fear and protects you from endless revisions.",
+       "ja": "「誰のミスなら誰が負担か」を先に決めれば、相手の不安が消え、こちらも際限ない修正を避けられる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "50 件的单价 4,800 日元，比我想的高。能按 100 件的 3,900 算吗？",
+     "en": "¥4,800 each at 50 is more than I expected. Could you give me the 100-piece price, ¥3,900?",
+     "ja": "50枚で単価4,800円は、思ったより高いですね。100枚の3,900円で計算していただけませんか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好吧，第一次合作就按 3,900 给您。不过下次您可一定要多下一点，不然我们就亏了。",
+       "en": "All right, ¥3,900 for our first order. But you have to order more next time, or we lose money.",
+       "ja": "わかりました、初回なので3,900円にします。でも次は必ず多めにご注文くださいね。でないと赤字ですから。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -14,
+       "trust": 3,
+       "risk": -3
+      },
+      "react": {
+       "zh": "谢谢！下次一定努力。",
+       "en": "Thank you! I'll do my best next time.",
+       "ja": "ありがとうございます。次は頑張ります。"
+      },
+      "why": {
+       "zh": "成本 4,100，每件倒亏 200 日元。「下次多下」没有任何约束，却成了他的基准价。",
+       "en": "Cost is ¥4,100, so you lose ¥200 each. \"More next time\" binds no one, yet ¥3,900 becomes his reference price.",
+       "ja": "原価4,100円なので1枚200円の赤字。「次は多めに」に拘束力はなく、3,900円だけが基準として残る。"
+      }
+     },
+     {
+      "say": {
+       "zh": "3,900 低于 50 件的成本，做不了。用我们现货面料、扣子也用现成的，可以做到 4,600。",
+       "en": "¥3,900 is below our cost at 50, so I can't. With our stock fabric and stock buttons, I can get it to ¥4,600.",
+       "ja": "3,900円ですと50枚では原価を割ってしまいます。弊社の在庫生地と既製のボタンをお使いいただければ、4,600円まで下げられます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 7,
+       "risk": 3
+      },
+      "react": {
+       "zh": "现货面料有白色和浅蓝吗？",
+       "en": "Does the stock fabric come in white and pale blue?",
+       "ja": "在庫生地に白とサックスはありますか。"
+      },
+      "why": {
+       "zh": "诚实说到成本线，再给一条真能省钱的路。降价有来由，他也学会怎么省。",
+       "en": "You're honest about the cost line, then show a real way to save. The cut has a reason, and he learns how to save.",
+       "ja": "原価の線を正直に伝え、本当に安くなる方法を示す。値下げに理由があり、相手も節約の仕方を学べる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "很抱歉，50 件就是这个价。裁剪、换线的时间，做 50 件和做 100 件差不多，请您理解。",
+       "en": "I'm sorry, that's the price at 50. Cutting and line setup take about the same time for 50 as for 100. Please understand.",
+       "ja": "申し訳ありませんが、50枚ですとこの価格になります。裁断や段取りの手間は50枚も100枚もほぼ同じですので、ご理解ください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -1,
+       "risk": 2
+      },
+      "react": {
+       "zh": "原来是这样。不过还是有点高啊。",
+       "en": "I see. It's still a bit high, though.",
+       "ja": "なるほど、そういうことですか。でも、やはり高いですね。"
+      },
+      "why": {
+       "zh": "理由讲得对，价也守住了，只是没给他出路，对方预算紧就会卡在这里。",
+       "en": "Good explanation and you held the price, but you left no way forward. On a tight budget he'll get stuck here.",
+       "ja": "説明は正しく価格も守れたが、出口を示していない。予算が厳しい相手はここで止まってしまう。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "如果卖得好，我会追加的。那打样费到时候能退给我吗？",
+     "en": "If it sells well I'll reorder. Could I get the sample fee back then?",
+     "ja": "売れたら追加するつもりです。その場合、サンプル代は返していただけますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "可以的，只要您追加订单，不管多少件，我们都把打样费全额退给您，算是感谢您的支持。",
+       "en": "Yes. As soon as you reorder, any quantity, we'll refund the full sample fee as a thank-you for your support.",
+       "ja": "はい、追加のご注文をいただければ、枚数にかかわらずサンプル代を全額お返しします。感謝の気持ちです。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -3,
+       "trust": 6,
+       "risk": -2
+      },
+      "react": {
+       "zh": "哪怕追加 20 件也退？真大方。",
+       "en": "Even if I add just 20? That's generous.",
+       "ja": "20枚の追加でもですか。太っ腹ですね。"
+      },
+      "why": {
+       "zh": "愿意退是好的，但没设数量。追加 20 件也退 25,000，小单利润就没了。",
+       "en": "Being willing to refund is good, but there's no threshold. Refunding ¥25,000 on a 20-piece reorder wipes out the profit.",
+       "ja": "返金の姿勢は良いが、枚数の条件がない。20枚の追加で25,000円を返すと、小ロットの利益が消える。"
+      }
+     },
+     {
+      "say": {
+       "zh": "可以。同一款一年内累计做到 300 件，25,000 日元全额从货款里扣还，我写进报价单。",
+       "en": "Yes. Once the style reaches 300 pieces in total within a year, we'll deduct the full ¥25,000 from your invoice. I'll put it in the quote.",
+       "ja": "はい。同じ型で1年以内に累計300枚になりましたら、25,000円を全額、代金から差し引きます。お見積書に明記します。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 7,
+       "risk": 4
+      },
+      "react": {
+       "zh": "累计 300 件啊，这个目标不错。",
+       "en": "300 in total. That's a good target.",
+       "ja": "累計300枚ですね。いい目標になります。"
+      },
+      "why": {
+       "zh": "把「退钱」变成「做到量的奖励」。累计计算对小品牌友好，你也有利润可退。",
+       "en": "The refund becomes a reward for volume. Counting in total is kind to a small brand, and by then you have profit to refund from.",
+       "ja": "「返金」を「数量達成のごほうび」に変える。累計なら小さなブランドに優しく、返す原資の利益も出ている。"
+      }
+     },
+     {
+      "say": {
+       "zh": "打样费是打样费，跟追加没关系。等您真的卖得好了，我们再谈这个也不迟吧。",
+       "en": "The sample fee is the sample fee; it has nothing to do with reorders. Let's talk once it's actually selling.",
+       "ja": "サンプル代はサンプル代で、追加とは関係ありません。本当に売れてから、その話をしても遅くないでしょう。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -2,
+       "trust": -10,
+       "risk": -2
+      },
+      "react": {
+       "zh": "……看来您不太看好我们。",
+       "en": "...Sounds like you don't expect much from us.",
+       "ja": "……あまり期待されていないようですね。"
+      },
+      "why": {
+       "zh": "听起来像看不起他的牌子。拒绝可以，但白白丢掉了鼓励他追单的机会。",
+       "en": "It sounds like you look down on his brand. You may refuse, but you just lost a chance to encourage reorders.",
+       "ja": "ブランドを見下しているように聞こえる。断るのは自由だが、追加注文を促す機会を捨てている。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "明白了。那先做样品吧。接下来我要做什么？",
+     "en": "Got it. Let's start with the sample. What do I need to do next?",
+     "ja": "わかりました。ではサンプルからお願いします。次は何をすればいいでしょうか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "太好了！您把设计图和尺寸发给我，我们马上安排。做好了我联系您，大概两三周吧。",
+       "en": "Great! Send me the sketch and measurements and we'll get going. I'll contact you when it's ready, in two or three weeks or so.",
+       "ja": "ありがとうございます。デザイン画とサイズをお送りください。すぐ手配します。出来上がったらご連絡します。だいたい2、3週間です。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 4,
+       "risk": 0
+      },
+      "react": {
+       "zh": "好的，我准备一下。",
+       "en": "Okay, I'll get those ready.",
+       "ja": "はい、準備します。"
+      },
+      "why": {
+       "zh": "流程能走下去，但没说收款和确认标准，「大概」也会让新手一直悬着心。",
+       "en": "It moves things along, but payment and the approval standard are missing, and \"or so\" leaves a first-timer anxious.",
+       "ja": "話は進むが、入金と確認基準の話がない。「だいたい」では初めてのお客様は落ち着かない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "您发张参考照片就行，我们照着做。为了赶时间，50 件大货的面料我也先一起订了。",
+       "en": "Just send a reference photo and we'll copy it. To save time I'll order the bulk fabric for the 50 pieces now too.",
+       "ja": "参考写真を1枚いただければ、それに合わせて作ります。時間短縮のため、本番50枚分の生地も先に手配しておきますね。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": -3,
+       "risk": -6
+      },
+      "react": {
+       "zh": "啊，大货我还没决定要不要下……",
+       "en": "Oh, I haven't decided on bulk yet...",
+       "ja": "えっ、本番はまだ決めていないのですが……"
+      },
+      "why": {
+       "zh": "没有规格书，样品对错说不清；没下单先订料，他不要了就全压你手里。",
+       "en": "Without a spec sheet nobody can say if the sample is right. Fabric bought before a PO is yours if he walks away.",
+       "ja": "仕様書がなければ合否を判断できない。発注前に生地を手配すると、断られたら全部自社の在庫になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "我发您一张规格书表格，填好尺寸和面料。收到打样费后 14 天寄出样品，您确认后再定大货。",
+       "en": "I'll send a spec sheet for you to fill in sizes and fabric. We ship the sample 14 days after the fee arrives; you decide on bulk once you approve it.",
+       "ja": "仕様書のフォーマットをお送りしますので、寸法と生地をご記入ください。サンプル代のご入金後14日で発送し、ご確認後に本番を決めましょう。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 8,
+       "risk": 7
+      },
+      "react": {
+       "zh": "步骤这么清楚，太好了。今天就填。",
+       "en": "Such clear steps, great. I'll fill it in today.",
+       "ja": "手順が分かりやすくて助かります。今日中に記入します。"
+      },
+      "why": {
+       "zh": "给新手一张清楚的路线图：填表、付款、14 天、确认。每一步都有凭据。",
+       "en": "You give a beginner a clear map: form, payment, 14 days, approval. Every step leaves a record.",
+       "ja": "初めての相手に道筋を示す。記入、入金、14日、確認。どの段階にも記録が残る。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "小单可以接，但打样费要收，并说清花在哪",
+    "en": "Take small orders, but charge for samples and explain why",
+    "ja": "小ロットは受けてよい。サンプル代は中身を説明していただく"
+   },
+   {
+    "zh": "退打样费要挂数量：累计做到 300 件再退",
+    "en": "Tie the refund to volume: 300 pieces in total",
+    "ja": "サンプル代の返金は数量とセットに。累計300枚で返す"
+   },
+   {
+    "zh": "先讲清谁的错谁出钱，再开始打样",
+    "en": "Settle whose mistake is whose cost before sampling",
+    "ja": "誰のミスなら誰が負担かを決めてから作り始める"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "尊重小品牌，没有因为单小而怠慢",
+    "en": "Treated the small brand with respect despite the small order",
+    "ja": "ロットが小さくても、ブランドに敬意を払った"
+   },
+   {
+    "zh": "说明了打样费的构成，没有全免",
+    "en": "Explained what the sample fee covers and didn't waive it",
+    "ja": "サンプル代の内訳を説明し、全額無料にしなかった"
+   },
+   {
+    "zh": "没有低于成本报价，降价有具体办法",
+    "en": "Didn't quote below cost; any reduction had a concrete basis",
+    "ja": "原価割れの価格を出さず、値下げには具体的な方法があった"
+   },
+   {
+    "zh": "讲清了重做、改稿、退费的条件和下一步",
+    "en": "Made remake, revision and refund terms and next steps clear",
+    "ja": "作り直し・修正・返金の条件と次の手順を明確にした"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "50 件可以做，打样费请您承担。",
+    "en": "50 pieces is fine. I'd just ask you to cover the sample fee.",
+    "ja": "50枚、お受けできます。サンプル代はご負担をお願いいたします。"
+   },
+   {
+    "zh": "跟规格书不一样，我们免费重做。",
+    "en": "If it doesn't match the spec sheet, we'll remake it for free.",
+    "ja": "仕様書と違う場合は、無償で作り直します。"
+   },
+   {
+    "zh": "累计做到 300 件，打样费全额退给您。",
+    "en": "Once you reach 300 pieces in total, we'll refund the sample fee in full.",
+    "ja": "累計300枚になりましたら、サンプル代を全額お返しします。"
+   }
+  ]
+ },
+ {
+  "id": "jp-payment",
+  "side": "buyer",
+  "lang": "ja",
+  "level": 2,
+  "name": {
+   "zh": "要月结、下下月底才付款",
+   "en": "Pay two months after month-end",
+   "ja": "月末締め翌々月末払い、前金なし"
+  },
+  "who": {
+   "zh": "日本批发商的采购课长，按公司规矩办事，人不坏。在意的是流程合规、别给财务添麻烦。",
+   "en": "Purchasing manager at a Japanese wholesaler. Plays by company rules, not a bad person. Cares about following procedure and not bothering accounting.",
+   "ja": "日本の卸売会社の仕入課長。社内ルールどおりに進める人で、悪気はない。手続きが整い、経理に負担をかけないことを重視する。"
+  },
+  "setup": {
+   "zh": "首单 2,000 件，每件 1,500 日元，共 300 万日元；成本 255 万，其中面料 90 万，1 月 20 日付。3 月 10 日出货，按对方条件 5 月 31 日才收款，且无定金。",
+   "en": "First order: 2,000 pcs at ¥1,500, ¥3,000,000 in all. Our cost is ¥2,550,000, including ¥900,000 for fabric due Jan 20. Goods ship Mar 10; on their terms we're paid May 31, with no deposit.",
+   "ja": "初回2,000枚、単価1,500円、合計3,000,000円。原価は2,550,000円、うち生地代900,000円を1月20日に支払う。3月10日出荷で、先方の条件だと入金は5月31日、前金なし。"
+  },
+  "goal": {
+   "zh": "定金 30%（90 万日元），余款见提单副本付清",
+   "en": "30% deposit (¥900,000), balance against B/L copy",
+   "ja": "前金30％（900,000円）、残金はB/Lコピーと引き換え"
+  },
+  "floor": {
+   "zh": "首单必须有 30% 定金；余款最晚月底结、次月底付",
+   "en": "First order needs 30% down; balance by the end of the next month at latest",
+   "ja": "初回は前金30％が必須。残金は遅くとも月末締め翌月末払い"
+  },
+  "hidden": {
+   "zh": "公司对海外新供应商其实允许付定金，要写一份申请给部长批；他嫌麻烦所以先不提。",
+   "en": "His company does allow deposits for new overseas suppliers, but it takes a request to the department head. He finds it a hassle, so he kept quiet.",
+   "ja": "海外の新規取引先への前払いは、実は社内で認められている。部長への申請書が必要で、面倒なので最初は言わなかった。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "付款条件是「月末締め、翌々月末払い」，没有定金。我们公司一律这样。",
+     "en": "Our terms are month-end closing, payment at the end of the second month after. No deposit. It's the same for all suppliers.",
+     "ja": "お支払いは月末締めの翌々月末払いで、前金はなしです。弊社は一律この条件でお願いしております。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "明白了，贵公司的规定我们尊重。第一次合作，就按「翌々月末払い」来，我们先垫着。",
+       "en": "Understood, we respect your company rules. For our first order let's go with your terms, and we'll finance it on our side.",
+       "ja": "承知しました。御社の規定を尊重いたします。初回のお取引ですし、月末締め翌々月末払いで結構です。弊社で立て替えます。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -12,
+       "trust": 4,
+       "risk": -14
+      },
+      "react": {
+       "zh": "谢谢，那就按这个走流程。",
+       "en": "Thank you. I'll process it on those terms.",
+       "ja": "ありがとうございます。では、その条件で手続きします。"
+      },
+      "why": {
+       "zh": "从付面料款到收钱 131 天，255 万日元全由你垫，对方还是第一次合作的公司。",
+       "en": "From paying for fabric to getting paid is 131 days. You carry ¥2,550,000 for a company you've never dealt with.",
+       "ja": "生地代の支払いから入金まで131日。2,550,000円を全額立て替え、しかも相手は初めての会社だ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "贵公司的规定我理解。这单 3 月 10 日出货，5 月底才收款，首单我们垫不起，想请您付 30% 定金。",
+       "en": "I understand your rules. But we ship March 10 and get paid at the end of May. We can't carry that on a first order, so could we ask for 30% down?",
+       "ja": "御社の規定は理解しております。ただ3月10日出荷で5月末のご入金ですと、初回は資金の負担が大きく、前金30％をお願いできませんでしょうか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 8,
+       "trust": 6,
+       "risk": 9
+      },
+      "react": {
+       "zh": "30% 啊……我们没有过这种先例。",
+       "en": "30%... we don't have a precedent for that.",
+       "ja": "30％ですか……あまり前例がないですね。"
+      },
+      "why": {
+       "zh": "不说「不信你」，只摆日期和资金压力，再提出具体数字，对方不会觉得被冒犯。",
+       "en": "You never say \"I don't trust you\". You lay out dates and cash pressure, then ask for a specific figure. No one is offended.",
+       "ja": "「信用できない」とは言わず、日付と資金負担を示し、具体的な数字でお願いする。相手も気を悪くしない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "没有定金，我们首单是不接的。这是公司的规定，不管多大的客户、哪个国家的，第一单都一样，请您理解。",
+       "en": "We don't take first orders without a deposit. It's company policy: whatever the size or country, the first order is the same for everyone. Please understand.",
+       "ja": "前金なしでは初回のご注文はお受けしておりません。弊社の規定で、会社の規模や国にかかわらず、初回は一律でお願いしております。ご理解ください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 3,
+       "trust": -6,
+       "risk": 6
+      },
+      "react": {
+       "zh": "我们也有我们的规定……",
+       "en": "Well, we have our rules too...",
+       "ja": "弊社にも規定がありまして……"
+      },
+      "why": {
+       "zh": "保护了自己，可规定碰规定就僵住了。没讲原因，也没给对方能带回去的方案。",
+       "en": "You're protected, but policy against policy is a deadlock. No reason given, and nothing he can take back to the office.",
+       "ja": "自社は守れるが、規定同士のぶつかり合いになる。理由も、相手が持ち帰れる案もない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "我们从来没有拖欠过供应商的钱。您是信不过我们公司吗？",
+     "en": "We've never been late paying a supplier. Don't you trust our company?",
+     "ja": "弊社はこれまでお支払いが遅れたことは一度もありません。ご信用いただけないのでしょうか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "绝对没有这个意思！贵公司的信誉我们很清楚，让您误会了实在抱歉。付款的事我们内部再商量商量，您别往心里去。",
+       "en": "Not at all! We know your reputation well, and I'm so sorry for the misunderstanding. We'll discuss payment again internally. Please don't take it personally.",
+       "ja": "とんでもございません。御社の信用は十分存じております。誤解を招き、大変申し訳ございません。お支払いの件は社内で再検討いたしますので、どうかお気を悪くなさらないでください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -3,
+       "trust": 6,
+       "risk": -2
+      },
+      "react": {
+       "zh": "那就好，请贵公司再考虑考虑。",
+       "en": "Good. Please reconsider, then.",
+       "ja": "それなら結構です。ご検討をお願いします。"
+      },
+      "why": {
+       "zh": "安抚了情绪，但一道歉就把定金的话题收回去了，主动权也跟着没了。",
+       "en": "You calmed him down, but the apology withdrew the deposit request, and the initiative went with it.",
+       "ja": "感情は収まったが、謝った勢いで前金の話を引っ込めてしまい、主導権も失った。"
+      }
+     },
+     {
+      "say": {
+       "zh": "新客户我们谁都不敢全信。以前就有公司也这么说，结果货拿走了，钱一直没给。",
+       "en": "We can't fully trust any new client. Another company told us the same thing, took the goods and never paid.",
+       "ja": "新規のお客様を全面的に信用することはできません。以前も同じことを言って、商品だけ受け取り払わない会社がありました。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -2,
+       "trust": -14,
+       "risk": 2
+      },
+      "react": {
+       "zh": "……您是把我们跟那种公司相提并论吗？",
+       "en": "...Are you comparing us to a company like that?",
+       "ja": "……弊社をそういう会社と一緒にされるのですか。"
+      },
+      "why": {
+       "zh": "把他和赖账公司摆在一起，日本客户会觉得很失礼。担心应该用条件来说。",
+       "en": "Putting him next to a non-payer is deeply rude to a Japanese client. Express the worry through terms, not comparisons.",
+       "ja": "踏み倒した会社と並べるのは大変失礼。心配は比較ではなく、条件で伝えるべきだ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "不是信不过您。定金正好是面料款 90 万日元，这批料是贵公司专用色，订了就转不了别的单。",
+       "en": "It isn't about trust. The deposit equals the fabric cost, ¥900,000, and that fabric is dyed in your own color, so we can't use it for anyone else.",
+       "ja": "ご信用の問題ではございません。前金はちょうど生地代の900,000円分です。御社専用色のため、手配すると他に転用できないのです。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 9,
+       "risk": 5
+      },
+      "react": {
+       "zh": "专用色啊，这么说也有道理。",
+       "en": "Our own color... I see your point.",
+       "ja": "専用色ですか。そう言われると、確かにそうですね。"
+      },
+      "why": {
+       "zh": "把「信任问题」换成「用途问题」：钱花在他的专用料上，既合情理又有数字。",
+       "en": "It turns a trust issue into a purpose issue: the money buys his own custom fabric. Reasonable, and backed by a figure.",
+       "ja": "「信用の問題」を「使い道の問題」に変える。お金は相手専用の生地に使うので、筋も通り数字もある。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "定金我得写申请给部长。理由怎么写，部长才肯批呢？",
+     "en": "For a deposit I'd have to file a request with the department head. What reason would get it approved?",
+     "ja": "前金となると、部長に申請を出さないといけません。どう書けば通るでしょうか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "我来准备材料：形式发票、面料订单和生产日程。您写「专用色面料的采购款，仅限首单」就好。",
+       "en": "I'll prepare the papers: proforma invoice, fabric order and production schedule. You can write \"custom-color fabric purchase, first order only\".",
+       "ja": "資料は弊社でご用意します。プロフォーマインボイス、生地の発注書、生産日程表です。理由は「専用色生地の手配費用、初回のみ」でいかがでしょう。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 10,
+       "risk": 5
+      },
+      "react": {
+       "zh": "有这些材料，申请就好写了。",
+       "en": "With those, the request will be easy to write.",
+       "ja": "そこまで揃えば、申請書も書きやすいです。"
+      },
+      "why": {
+       "zh": "替他减轻内部工作量，他就从对手变成帮你说话的人。「仅限首单」也让部长好批。",
+       "en": "Cut his internal workload and he becomes your advocate. \"First order only\" also makes it easier for the boss to approve.",
+       "ja": "相手の社内作業を減らせば、味方になって説明してくれる。「初回のみ」なら部長も承認しやすい。"
+      }
+     },
+     {
+      "say": {
+       "zh": "您就写是样品费和模具费吧，名目换一下，部长一般不会细看的。别的公司也常这么办，这样批下来最快。",
+       "en": "Just write it as sample and tooling charges. Change the label; your boss won't look closely. Other companies do it all the time, and it's the fastest way.",
+       "ja": "サンプル代と型代ということで書かれてはいかがですか。名目を変えれば部長も細かく見ませんし、よくあるやり方です。これが一番早く通りますよ。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -4,
+       "trust": -4,
+       "risk": -10
+      },
+      "react": {
+       "zh": "这……名目不实，我可不能写。",
+       "en": "That's... I can't file something that isn't true.",
+       "ja": "それは……事実と違う名目では出せません。"
+      },
+      "why": {
+       "zh": "教客户写假名目，等于拉他一起造假。查出来他受处分，你也丢了客户。",
+       "en": "You're asking him to falsify a request with you. If it's found out, he's disciplined and you lose the client.",
+       "ja": "虚偽の名目を勧めるのは不正への誘い。発覚すれば相手は処分を受け、自社も取引を失う。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这个是贵公司内部的事，我也不太清楚怎么写合适。您先按平时的做法来写，有什么需要我配合的，再叫我就行。",
+       "en": "That's internal to your company, so I'm not sure what's best. Write it the way you usually do, and call me if you need anything from me.",
+       "ja": "御社の社内のことですので、どう書くのがよいか私には分かりかねます。まずは通常のやり方でお書きいただき、必要なことがあればお声がけください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 1
+      },
+      "react": {
+       "zh": "好吧，那我自己想想。",
+       "en": "All right, I'll think about it myself.",
+       "ja": "そうですか。では自分で考えてみます。"
+      },
+      "why": {
+       "zh": "不越界没错，但他正在求助。你不帮，他很可能嫌麻烦，申请就不写了。",
+       "en": "Not overstepping is fine, but he's asking for help. Without it he may find it a hassle and never file.",
+       "ja": "立ち入らないのは悪くないが、相手は助けを求めている。手伝わなければ、面倒になって申請しないかもしれない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "假如定金能批，余款 210 万日元还是按「翌々月末払い」，可以吧？",
+     "en": "Suppose the deposit is approved. The remaining ¥2,100,000 can stay on our usual two-month terms, right?",
+     "ja": "仮に前金が通ったとして、残金の2,100,000円は通常どおり翌々月末払いでよろしいですよね。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "定金要是能批下来，已经帮了我们大忙了。余款就按贵公司的惯例来，我们等到 5 月底。",
+       "en": "If the deposit comes through, that's already a big help. The balance can follow your usual terms; we'll wait until the end of May.",
+       "ja": "前金をいただけるだけでも大変助かります。残金は御社の慣例どおりで結構です。5月末までお待ちいたします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -4,
+       "trust": 6,
+       "risk": -1
+      },
+      "react": {
+       "zh": "太好了，那财务那边就没问题了。",
+       "en": "Great, then accounting will have no problem.",
+       "ja": "助かります。それなら経理も問題ありません。"
+      },
+      "why": {
+       "zh": "有定金确实安全多了，但货交出去后 210 万还要等 82 天，超出了你的底线。",
+       "en": "The deposit helps a lot, but after shipping you'd still wait 82 days for ¥2,100,000. That's past your floor.",
+       "ja": "前金でかなり安全にはなるが、出荷後82日も2,100,000円を待つことになり、底線を超えている。"
+      }
+     },
+     {
+      "say": {
+       "zh": "首单希望您见提单副本付清。若实在难办，至少请改成「翌月末払い」，做满三单后再谈延长。",
+       "en": "For the first order we'd like the balance against the B/L copy. If that's impossible, at least the end of the following month; we can talk about longer terms after three orders.",
+       "ja": "初回はB/Lコピーと引き換えでお願いいたします。難しければ、せめて翌月末払いに。三回お取引を重ねたら、延長もご相談させてください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 9,
+       "trust": 5,
+       "risk": 8
+      },
+      "react": {
+       "zh": "翌月末的话，我可以去谈谈。",
+       "en": "End of the following month... I can try to get that.",
+       "ja": "翌月末でしたら、相談できると思います。"
+      },
+      "why": {
+       "zh": "先提理想条件，再给退路，并说明信用怎么一步步放宽，对方看得到将来。",
+       "en": "Ask for the ideal, then give a fallback, and show how credit grows step by step. He can see a future in it.",
+       "ja": "まず理想を出し、次に代案を示す。取引を重ねれば条件が緩むと伝えると、相手も先が見える。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那不行。钱不到账，货我们不会放的。提单在我们手里，到时候您着急也没用。",
+       "en": "No way. No money, no goods. We'll be holding the bill of lading, so it won't help to panic then.",
+       "ja": "それは困ります。ご入金がなければ貨物はお渡ししません。B/Lは弊社の手元にありますので、その時に慌てても遅いですよ。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 4,
+       "trust": -13,
+       "risk": -4
+      },
+      "react": {
+       "zh": "……听着像是在威胁我们。",
+       "en": "...That sounds like a threat.",
+       "ja": "……脅しのように聞こえますが。"
+      },
+      "why": {
+       "zh": "控制提单是正当手段，但说成威胁就毁了关系。应当写进条款，平静说明。",
+       "en": "Holding the B/L is legitimate, but phrased as a threat it kills the relationship. Put it in the terms and explain calmly.",
+       "ja": "B/Lの管理は正当な手段だが、脅しにすると関係が壊れる。条項に入れて穏やかに説明すべきだ。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "知道了，我去跟部长谈。不过面料要赶时间，能不能先订起来？",
+     "en": "All right, I'll talk to the department head. But fabric is urgent. Could you order it in the meantime?",
+     "ja": "分かりました。部長に話してみます。ただ、生地は急ぎますよね。先に手配を進めてもらえませんか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好的，您开口了我就信您。面料今天就订，90 万我们先垫，定金等批下来再付也行。",
+       "en": "Okay, your word is good enough. I'll order the fabric today and front the ¥900,000. Pay the deposit whenever it's approved.",
+       "ja": "承知しました。お言葉を信じます。生地は本日手配し、900,000円は弊社で立て替えます。前金は承認後で構いません。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -11,
+       "trust": 3,
+       "risk": -12
+      },
+      "react": {
+       "zh": "真的吗？那就拜托了！",
+       "en": "Really? Then please go ahead!",
+       "ja": "本当ですか。では、お願いします。"
+      },
+      "why": {
+       "zh": "前面谈的全白费。料一订，定金就没人着急了；部长不批，90 万专用色面料全归你。",
+       "en": "It undoes everything. Once fabric is ordered, no one hurries the deposit. If the boss refuses, you own ¥900,000 of custom fabric.",
+       "ja": "これまでの交渉が無駄になる。手配後は誰も前金を急がず、否認されれば900,000円分の専用色生地が自社に残る。"
+      },
+      "stop": true
+     },
+     {
+      "say": {
+       "zh": "我先把缸位和胚布留到 1 月 20 日。定金到账当天就下染，晚一天，出货也会顺延一天。",
+       "en": "I'll hold the dye slot and greige until January 20. We dye the day the deposit lands; each day of delay moves shipment by a day.",
+       "ja": "染色の枠と生機を1月20日まで押さえておきます。前金のご入金当日に染色を始めます。1日遅れると、出荷も1日ずれます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 7,
+       "risk": 10
+      },
+      "react": {
+       "zh": "明白了，我尽量在 20 号前办好。",
+       "en": "Understood. I'll try to get it done before the 20th.",
+       "ja": "分かりました。20日までに何とかします。"
+      },
+      "why": {
+       "zh": "没有冷冰冰地拒绝，先做不花钱的准备，再把付款日和出货日绑在一起。",
+       "en": "Not a cold refusal: you do the prep that costs nothing, and tie the payment date to the shipping date.",
+       "ja": "冷たく断らず、費用のかからない準備だけ進め、入金日と出荷日を結びつけている。"
+      }
+     },
+     {
+      "say": {
+       "zh": "很抱歉，定金没到之前我们什么都没法动。请您尽快办理，到账后我们马上开始安排。",
+       "en": "I'm sorry, nothing can move until the deposit arrives. Please hurry, and we'll start as soon as it's in.",
+       "ja": "申し訳ありませんが、前金をいただくまでは何も動けません。お早めにお手続きください。ご入金後すぐに手配を始めます。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 3,
+       "trust": -1,
+       "risk": 4
+      },
+      "react": {
+       "zh": "知道了……希望赶得上交期。",
+       "en": "All right... I hope we make the delivery date.",
+       "ja": "分かりました……納期に間に合うといいのですが。"
+      },
+      "why": {
+       "zh": "守住了钱，但没告诉他最晚哪天、晚了会怎样，交期误了容易扯皮。",
+       "en": "The money is safe, but you gave no deadline and no consequence, so a late delivery will turn into a blame game.",
+       "ja": "お金は守れたが、期限も遅れた場合の影響も伝えていない。納期が遅れたとき揉めやすい。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "要定金时说用途，不说信任",
+    "en": "Ask for a deposit by its purpose, not by trust",
+    "ja": "前金は「信用」ではなく「使い道」で頼む"
+   },
+   {
+    "zh": "帮经办人备好材料，他才能替你说话",
+    "en": "Prepare the paperwork so your contact can argue for you",
+    "ja": "担当者の社内資料を用意すれば、味方になってくれる"
+   },
+   {
+    "zh": "定金没到，专用面料不能下",
+    "en": "No deposit, no custom fabric",
+    "ja": "前金が入るまで専用生地は手配しない"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "用日期和金额说明资金压力，没有质疑对方信用",
+    "en": "Explained cash pressure with dates and amounts, without questioning their credit",
+    "ja": "日付と金額で資金負担を説明し、相手の信用を疑わなかった"
+   },
+   {
+    "zh": "争取到定金，或给出有数字的替代方案",
+    "en": "Won a deposit or proposed an alternative with figures",
+    "ja": "前金を取り付けた、または数字のある代案を示した"
+   },
+   {
+    "zh": "主动帮经办人准备内部申请材料，且没有造假",
+    "en": "Helped with the internal request, with nothing false in it",
+    "ja": "社内申請の資料作りを手伝い、虚偽の内容は勧めなかった"
+   },
+   {
+    "zh": "定金到账前没有答应订专用面料",
+    "en": "Didn't agree to order custom fabric before the deposit",
+    "ja": "前金の入金前に専用生地の手配を約束しなかった"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "首单想请您付 30% 定金。",
+    "en": "For the first order, we'd like to ask for a 30% deposit.",
+    "ja": "初回のみ、前金30％をお願いできませんでしょうか。"
+   },
+   {
+    "zh": "申请要用的材料，我们来准备。",
+    "en": "We'll prepare the documents for your internal request.",
+    "ja": "申請に必要な資料は、弊社でご用意いたします。"
+   },
+   {
+    "zh": "定金一到账，当天就开始染色。",
+    "en": "We'll start dyeing the day the deposit arrives.",
+    "ja": "ご入金いただいた当日に、染色を開始いたします。"
+   }
+  ]
+ },
+ {
+  "id": "jp-claim",
+  "side": "buyer",
+  "lang": "ja",
+  "level": 3,
+  "name": {
+   "zh": "说色差，要整批打折 30%",
+   "en": "Shade claim: 30% off the lot",
+   "ja": "色ブレで全量30％引きの要求"
+  },
+  "who": {
+   "zh": "日本商社的品质担当，被零售店催得很急，说话重但讲证据。在意的是尽快给店里答复。",
+   "en": "Quality rep at a Japanese trading house, under heavy pressure from the stores. Blunt but respects evidence. Wants a quick answer for the shops.",
+   "ja": "日本の商社の品質担当。小売店にせかされて口調は強いが、証拠は重んじる。店に早く回答することが最優先。"
+  },
+  "setup": {
+   "zh": "藏青 T 恤 1,500 件，每件 1,800 日元，共 270 万。对方要打折 30%（81 万）。合同：对确认样 4 级以上算合格。我方留样 A、B 缸共 1,100 件合格，C 缸 400 件只有 3-4 级。",
+   "en": "Navy tees, 1,500 pcs at ¥1,800, ¥2,700,000 total. They want 30% off (¥810,000). Contract: grade 4 or better against the approved sample. Our retained samples: lots A and B (1,100 pcs) pass; lot C (400 pcs) is only 3-4.",
+   "ja": "紺のTシャツ1,500枚、単価1,800円、合計2,700,000円。先方は30％引き（810,000円）を要求。契約は承認見本に対し4級以上で合格。控え見本ではA・B反1,100枚は合格、C反400枚は3-4級。"
+  },
+  "goal": {
+   "zh": "只赔 C 缸 400 件，约 15%（10.8 万日元）",
+   "en": "Compensate only lot C, 400 pcs, about 15% (¥108,000)",
+   "ja": "補償はC反400枚のみ、15％程度（108,000円）"
+  },
+  "floor": {
+   "zh": "赔付合计不超过 C 缸货款的 20%（14.4 万日元）",
+   "en": "Total payout capped at 20% of lot C's value (¥144,000)",
+   "ja": "補償総額はC反の代金の20％（144,000円）まで"
+  },
+  "hidden": {
+   "zh": "店里把不同缸的货混挂在一起才显眼，投诉只来自两家店；30% 是他自己先喊的数。",
+   "en": "The stores mixed dye lots on one rail, which made it obvious. Only two shops complained, and the 30% is his own opening number.",
+   "ja": "店が違う反の商品を同じラックに混ぜたため目立った。苦情は二店舗だけで、30％は彼自身がまず言ってみた数字。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "藏青这批颜色不一样！店里都在投诉。整批给我们打 7 折。",
+     "en": "The navy shade is all over the place! The stores are complaining. We need 30% off the whole lot.",
+     "ja": "ネイビーの色がバラバラです！店からもクレームが来ています。全量、30％引きにしてください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "真的非常抱歉，给您和店里添了这么大的麻烦。我马上向上面汇报，无论如何，会尽快给您和店里一个满意的答复。",
+       "en": "I'm terribly sorry for all this trouble to you and the stores. I'll report it right away, and whatever it takes, we'll get you a satisfactory answer soon.",
+       "ja": "御社とお店に大変ご迷惑をおかけし、誠に申し訳ございません。すぐ上に報告し、何としてもご満足いただけるお返事を早急にいたします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 0
+      },
+      "react": {
+       "zh": "那我等着，今天之内给我答复！",
+       "en": "I'll be waiting. I want an answer today!",
+       "ja": "お待ちしています。今日中に回答をください。"
+      },
+      "why": {
+       "zh": "态度好，但没要任何证据；「满意的答复」会被理解成你准备同意 30%。",
+       "en": "Good manners, but you asked for no evidence, and \"a satisfactory answer\" sounds like you're about to accept 30%.",
+       "ja": "態度は良いが証拠を何も求めていない。「ご満足いただける」は30％を認めると受け取られかねない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "给您添麻烦了，非常抱歉。请把缸号、件数、照片和 3 件实物发我，我今天就跟留样比对，明天回复您。",
+       "en": "I'm very sorry for the trouble. Please send the lot numbers, quantities, photos and 3 garments. I'll check our retained samples today and reply tomorrow.",
+       "ja": "ご迷惑をおかけし申し訳ございません。反番、枚数、写真と現物3枚をお送りいただけますか。本日中に控え見本と照合し、明日ご回答いたします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 8,
+       "risk": 8
+      },
+      "react": {
+       "zh": "好，照片马上发。明天一定要答复。",
+       "en": "Fine, photos coming now. I need that answer tomorrow.",
+       "ja": "分かりました。写真はすぐ送ります。明日必ずお願いします。"
+      },
+      "why": {
+       "zh": "为「添麻烦」道歉，不为「有责任」道歉；同时要齐证据、给出时间，对方会先冷静。",
+       "en": "You apologize for the trouble, not for liability. Asking for evidence with a clear deadline calms him down.",
+       "ja": "詫びるのは「迷惑」であって「責任」ではない。証拠を求め期限も示せば、相手はまず落ち着く。"
+      }
+     },
+     {
+      "say": {
+       "zh": "出货前我们都检过，颜色没有问题。会不会是店里灯光的原因？不同灯下看颜色就是不一样。",
+       "en": "We inspected everything before shipping and the color was fine. Could it be the store lighting? Colors look different under different lights.",
+       "ja": "出荷前に検品しており、色に問題はありませんでした。お店の照明のせいではないですか。照明が違えば色は違って見えますから。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 1,
+       "trust": -13,
+       "risk": 0
+      },
+      "react": {
+       "zh": "您还没看实物就这么说吗？！",
+       "en": "You're saying that without even seeing the goods?!",
+       "ja": "現物も見ないで、そうおっしゃるんですか。"
+      },
+      "why": {
+       "zh": "还没核实就否认、推给对方，情绪立刻升级；等查出 C 缸有问题，你就更被动。",
+       "en": "Denying and blaming before checking escalates things. When lot C turns out bad, you're in a far worse spot.",
+       "ja": "確認前に否定し相手のせいにすれば、一気にこじれる。C反の問題が出たら、さらに立場が悪くなる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "照片我发了，一眼就看得出来。别查了，你就先承认是你们的责任吧。",
+     "en": "I've sent the photos. It's obvious at a glance. Skip the checking and just admit it's your fault.",
+     "ja": "写真は送りました。見れば一目瞭然です。調査はいいので、まず御社の責任だと認めてください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好的，这次是我们的责任。为了不耽误您和店里的生意，整批 30% 就按您说的办吧。",
+       "en": "All right, this is our fault. So we don't hold up your business, let's do the 30% on the whole lot as you say.",
+       "ja": "承知しました。今回は弊社の責任です。お店の商売に支障が出ないよう、全量30％引きはおっしゃるとおりにいたします。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -15,
+       "trust": 5,
+       "risk": -14
+      },
+      "react": {
+       "zh": "那请尽快发书面确认过来。",
+       "en": "Then send me written confirmation right away.",
+       "ja": "では、すぐ書面でください。"
+      },
+      "why": {
+       "zh": "还没查完就认下 81 万，可 1,100 件其实合格。认了责任，后面再有证据也翻不回来。",
+       "en": "You accept ¥810,000 before the check is done, though 1,100 pieces pass. Once you admit fault, later evidence won't undo it.",
+       "ja": "調査前に810,000円を認めたが、1,100枚は合格品。一度責任を認めると、後から証拠が出ても覆せない。"
+      },
+      "stop": true
+     },
+     {
+      "say": {
+       "zh": "现在还不能承认。照片会有色偏，说明不了问题，要等我们检测结果出来才能谈责任。",
+       "en": "We can't admit that yet. Photos distort color and prove nothing. We can only discuss fault once our test results are in.",
+       "ja": "現時点では認められません。写真は色が変わって写るので、証拠になりません。検査結果が出てから責任のお話をいたします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -3,
+       "risk": 5
+      },
+      "react": {
+       "zh": "您这是在拖时间吧？",
+       "en": "You're just stalling, aren't you?",
+       "ja": "時間稼ぎをされているのではないですか。"
+      },
+      "why": {
+       "zh": "原则对，但语气硬，又否定他的证据。没说几时出结果，听起来就像在拖。",
+       "en": "Right principle, hard tone. You dismiss his evidence and give no date for results, so it sounds like stalling.",
+       "ja": "原則は正しいが口調が硬く、相手の証拠も否定している。結果の期日もなく、引き延ばしに聞こえる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "照片看到了，确实有几件看着偏色。合同以确认样 4 级为准，我按缸号测完，明天 15 点前报告给您。",
+       "en": "I've seen the photos, and some pieces do look off. The contract standard is grade 4 against the approved sample. I'll test by lot and report by 15:00 tomorrow.",
+       "ja": "写真を拝見し、確かに色が違って見えるものがございます。契約は承認見本に対し4級が基準です。反ごとに測定し、明日15時までにご報告します。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 7,
+       "risk": 9
+      },
+      "react": {
+       "zh": "按缸号测啊。好，等到明天 15 点。",
+       "en": "By lot, okay. I'll wait until 15:00 tomorrow.",
+       "ja": "反ごとですね。では明日15時までお待ちします。"
+      },
+      "why": {
+       "zh": "承认看到的事实，但责任用合同标准来判；给出准确时间，他就能先给店里交代。",
+       "en": "You acknowledge what you see, but let the contract standard decide fault. An exact time gives him something to tell the stores.",
+       "ja": "見えた事実は認め、責任は契約の基準で判断する。正確な時刻があれば、相手も店に説明できる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "检测结果我看了，C 缸 400 件不到 4 级。那不就是不良品吗？还是整批 30%。",
+     "en": "I've seen the results. Lot C, 400 pieces, is below grade 4. So it's defective, isn't it? It's still 30% on everything.",
+     "ja": "検査結果を見ました。C反の400枚が4級未満ですね。やはり不良じゃないですか。全量30％引きでお願いします。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "您说得对，C 缸确实是我们的问题。那整批 30% 实在太多了，整批 10% 您看能不能接受？",
+       "en": "You're right, lot C is our problem. But 30% on everything is too much. Would 10% on the whole lot be acceptable?",
+       "ja": "おっしゃるとおり、C反は弊社の問題です。ただ全量30％はさすがに厳しいので、全量10％ではいかがでしょうか。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -1,
+       "trust": 6,
+       "risk": 0
+      },
+      "react": {
+       "zh": "10% 啊……再加一点吧。",
+       "en": "10%... give me a bit more.",
+       "ja": "10％ですか……もう少しお願いします。"
+      },
+      "why": {
+       "zh": "认错诚恳，但接着在「整批」上讨价还价：10% 就是 27 万，接近底线 14.4 万的两倍。",
+       "en": "Honest, but you're now haggling over the whole lot. 10% is ¥270,000, nearly double your ¥144,000 cap.",
+       "ja": "誠実だが「全量」の土俵で値切り合っている。10％でも270,000円で、上限144,000円の倍近い。"
+      }
+     },
+     {
+      "say": {
+       "zh": "C 缸 400 件是我们的责任，我认。A、B 缸 1,100 件合格，不在范围内。C 缸货款减 15%，共 10.8 万日元。",
+       "en": "Lot C, 400 pieces, is our responsibility and we accept that. Lots A and B, 1,100 pieces, pass and aren't included. I propose 15% off lot C: ¥108,000.",
+       "ja": "C反400枚は弊社の責任です。A・B反1,100枚は合格ですので対象外とさせてください。C反の代金を15％お引きし、108,000円でお願いします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 9,
+       "trust": 7,
+       "risk": 6
+      },
+      "react": {
+       "zh": "跟 30% 差得有点远啊……",
+       "en": "That's a long way from 30%...",
+       "ja": "30％とはだいぶ開きがありますね……"
+      },
+      "why": {
+       "zh": "该认的干脆认，不该认的清楚划开。范围从 1,500 件缩到 400 件，金额自然下来。",
+       "en": "Own what's yours, clearly separate what isn't. Scope drops from 1,500 to 400 pieces and the amount follows.",
+       "ja": "認めるべきは潔く認め、そうでないものは線を引く。対象が1,500枚から400枚になれば金額も自然に下がる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "3-4 级和 4 级，普通人根本看不出来，这种程度哪家都会有。400 件的事我们也很难赔。",
+       "en": "Ordinary people can't tell 3-4 from 4. Every factory has this. It's hard for us to pay anything even on the 400.",
+       "ja": "3-4級と4級の差なんて、普通の人には分かりません。どこの工場でもある程度のことで、400枚についても補償は難しいです。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 2,
+       "trust": -13,
+       "risk": -4
+      },
+      "react": {
+       "zh": "那合同写 4 级是干什么用的？",
+       "en": "Then what is the grade 4 in the contract for?",
+       "ja": "では、契約書の4級は何のためにあるんですか。"
+      },
+      "why": {
+       "zh": "白纸黑字的标准自己不认，以后你拿合同保护自己时，也没人听了。",
+       "en": "If you ignore the written standard now, no one will listen when you need the contract to protect you.",
+       "ja": "自分で書面の基準を否定すれば、いざ契約で身を守りたいときに誰も耳を貸さない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "还有，店里把 1,500 件全部重新分拣，花了 6 万日元。这笔也请贵公司出。",
+     "en": "And the stores had to re-sort all 1,500 pieces, which cost ¥60,000. We'd like you to cover that too.",
+     "ja": "それと、店で1,500枚を全部仕分けし直して、60,000円かかりました。これも御社で負担してください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "辛苦大家了。C 缸占 400 件，按每件 40 日元算，我们承担 1.6 万日元。麻烦您把分拣费单据发我。",
+       "en": "Thank you all for the extra work. Lot C is 400 pieces; at ¥40 each we'll cover ¥16,000. Please send me the sorting invoice.",
+       "ja": "お手数をおかけしました。C反は400枚ですので、1枚40円で計算し、16,000円を弊社で負担いたします。仕分け費用の請求書をお送りいただけますか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 7,
+       "risk": 6
+      },
+      "react": {
+       "zh": "按比例分啊，也算说得过去。",
+       "en": "Pro rata. I suppose that's fair.",
+       "ja": "按分ですか。まあ、筋は通っていますね。"
+      },
+      "why": {
+       "zh": "追加费用用同一把尺子：C 缸归我、其余归对方。标准一致，对方很难反驳。",
+       "en": "Use the same yardstick for add-on costs: lot C is ours, the rest isn't. Consistency is hard to argue with.",
+       "ja": "追加費用にも同じ物差しを使う。C反は自社、それ以外は先方。基準が一貫していれば反論されにくい。"
+      }
+     },
+     {
+      "say": {
+       "zh": "好的，6 万日元也由我们来出，您别生气。后面要是还有别的费用，您也一起发过来，我们一并处理，绝不推脱。",
+       "en": "Fine, we'll cover the ¥60,000 too, so please don't be upset. If any other costs come up, send them along and we'll handle them all together, no excuses.",
+       "ja": "承知しました。60,000円も弊社で負担いたしますので、どうかお怒りをお収めください。ほかに費用が出ましたら、それもまとめてお送りください。責任を持って処理いたします。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -7,
+       "trust": 2,
+       "risk": -7
+      },
+      "react": {
+       "zh": "那我再问问店里还有什么费用。",
+       "en": "Then I'll ask the stores what else there is.",
+       "ja": "では、ほかにないか店に確認してみます。"
+      },
+      "why": {
+       "zh": "没看单据就全认，还主动请对方继续加。索赔要有封口，不能开着门。",
+       "en": "You accept it all with no invoice and even invite more. A claim needs to be closed, not left open.",
+       "ja": "請求書も見ずに全額認め、追加まで招いている。クレームは締めるべきで、開けたままにしてはいけない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "分拣费我们出一半，3 万日元，您看可以吗？大家各担一半，这件事就算尽快过去了，也不影响后面的合作。",
+       "en": "We'll pay half the sorting cost, ¥30,000. Would that work? We each take half, put this behind us, and it won't affect our business going forward.",
+       "ja": "仕分け費用は半分の30,000円を弊社で負担いたしますが、いかがでしょうか。折半にして早く解決し、今後のお取引に響かないようにできればと思います。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 3,
+       "risk": 1
+      },
+      "react": {
+       "zh": "一半啊，行吧。",
+       "en": "Half... all right.",
+       "ja": "半分ですか。まあ、いいでしょう。"
+      },
+      "why": {
+       "zh": "能谈成，也没破底线；只是「一人一半」没有依据，比按件数算多付 1.4 万日元。",
+       "en": "It settles things within your cap, but \"half each\" has no basis and costs ¥14,000 more than going by quantity.",
+       "ja": "まとまるし上限内だが、「折半」に根拠はない。枚数で計算するより14,000円多く払っている。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "那这样吧，不用现在付钱，下次订单每件便宜一点抵掉就行。口头说好就可以。",
+     "en": "How about this: no payment now, just take something off each piece on the next order. A verbal agreement is fine.",
+     "ja": "では、今お支払いいただかなくても、次回の注文で単価を少し下げてもらえれば結構です。口約束でいいですよ。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "这样最好了，不用走账也省事。下次订单我们给您便宜一点，具体多少到时候再商量。",
+       "en": "That's ideal, no paperwork. We'll give you a better price on the next order and work out how much when the time comes.",
+       "ja": "それが一番助かります。経理処理もいりませんし。次回のご注文で少しお安くします。金額はその時にご相談しましょう。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": 5,
+       "risk": -11
+      },
+      "react": {
+       "zh": "好，那下次就多便宜点啊。",
+       "en": "Good. Make it a decent discount next time, then.",
+       "ja": "では、次回はしっかり下げてくださいね。"
+      },
+      "why": {
+       "zh": "金额不定、没有书面，下次他说多少就是多少；临时折让还会变成永久低价。",
+       "en": "No amount and nothing in writing: next time he names the figure, and a one-off credit becomes a permanent low price.",
+       "ja": "金額も書面もなければ、次回は相手の言い値になる。一度きりの補償が恒久的な安値に変わってしまう。"
+      }
+     },
+     {
+      "say": {
+       "zh": "下次的单价还是分开谈。这次赔多少写进协议书，注明「本件到此了结」，我今天就发草稿给您。",
+       "en": "Let's keep the next price separate. We'll put this amount in a settlement agreement stating the matter is closed. I'll send a draft today.",
+       "ja": "次回の単価は別のお話とさせてください。今回の補償額は合意書に記載し、「本件はこれで解決」と明記します。本日、案をお送りします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 7,
+       "risk": 10
+      },
+      "react": {
+       "zh": "也好，写清楚我也好交代。",
+       "en": "Fine. In writing it's easier for me to explain, too.",
+       "ja": "そうですね、書面のほうが私も説明しやすいです。"
+      },
+      "why": {
+       "zh": "索赔和价格分开，写上金额和「了结」，这件事才真正结束，不会反复被翻出来。",
+       "en": "Separate the claim from pricing. With an amount and a closing clause, it's truly over and won't be reopened.",
+       "ja": "クレームと価格を切り離し、金額と「解決済み」を書いて初めて本当に終わる。蒸し返されない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "可以抵在下次订单里。赔多少就抵多少，我发封邮件记一下，下单的时候您提醒我扣。",
+       "en": "We can offset it on the next order, for exactly the agreed amount. I'll note it in an email; remind me when you place the order.",
+       "ja": "次回のご注文で相殺しましょう。金額は今回の補償額と同額です。メールに記録しておきますので、ご発注の際にお知らせください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": 3,
+       "risk": 3
+      },
+      "react": {
+       "zh": "行，那就这么办。",
+       "en": "Okay, let's do that.",
+       "ja": "分かりました。それでいきましょう。"
+      },
+      "why": {
+       "zh": "金额固定、有记录，不算差；但没写「就此了结」，下次谈价时还会被旧账拖住。",
+       "en": "Fixed amount and a record: not bad. But with no closing clause, the old claim will hang over the next price talk.",
+       "ja": "金額が固定で記録もあり悪くない。ただ「解決済み」の一文がなく、次回の価格交渉で蒸し返されかねない。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "先为麻烦道歉，再查事实，最后谈责任",
+    "en": "Apologize for the trouble, check facts, then discuss fault",
+    "ja": "まず迷惑を詫び、事実を確認し、最後に責任を話す"
+   },
+   {
+    "zh": "按缸号划清范围，只赔确认有问题的",
+    "en": "Scope by dye lot; pay only for confirmed defects",
+    "ja": "反番で範囲を区切り、確認できた不良だけ補償する"
+   },
+   {
+    "zh": "赔付要写金额和「了结」，不混进下次单价",
+    "en": "Write the amount and \"closed\"; keep it out of the next price",
+    "ja": "補償は金額と「解決済み」を書面に。次回単価と混ぜない"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "先表示歉意并索取缸号、件数、照片和实物",
+    "en": "Apologized and asked for lot numbers, quantity, photos and garments",
+    "ja": "まずお詫びし、反番・枚数・写真・現物を依頼した"
+   },
+   {
+    "zh": "用合同的 4 级标准判断，没有提前认全责",
+    "en": "Judged by the contract's grade 4 and didn't accept full blame early",
+    "ja": "契約の4級基準で判断し、早々に全責任を認めなかった"
+   },
+   {
+    "zh": "诚实承认 C 缸问题，同时排除合格的 1,100 件",
+    "en": "Honestly accepted lot C while excluding the 1,100 good pieces",
+    "ja": "C反の問題を正直に認め、合格の1,100枚は対象外とした"
+   },
+   {
+    "zh": "赔付有计算依据，并以书面了结",
+    "en": "Settlement was calculated on a clear basis and closed in writing",
+    "ja": "補償額に計算根拠があり、書面で解決とした"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "给您添麻烦了，先让我确认一下事实。",
+    "en": "I'm sorry for the trouble. Let me check the facts first.",
+    "ja": "ご迷惑をおかけしております。まず事実を確認させてください。"
+   },
+   {
+    "zh": "C 缸是我们的责任，其余的合格。",
+    "en": "Lot C is our responsibility. The rest passed.",
+    "ja": "C反は弊社の責任です。それ以外は合格しております。"
+   },
+   {
+    "zh": "金额写进协议书，这件事就此了结。",
+    "en": "Let's put the amount in a written agreement and close this matter.",
+    "ja": "金額を合意書に記載し、本件はこれで解決とさせてください。"
+   }
+  ]
+ },
+ {
+  "id": "us-target",
+  "side": "buyer",
+  "lang": "en",
+  "level": 2,
+  "name": {
+   "zh": "美国买家目标价低于成本",
+   "en": "Target price below our cost",
+   "ja": "米国バイヤーの希望価格が原価割れ"
+  },
+  "who": {
+   "zh": "美国连锁零售的采购，直接、快节奏，爱先抛一个目标价。在意毛利和上架日期，不讨厌你说不。",
+   "en": "Buyer for a US retail chain. Direct, fast, likes to throw out a target price first. Cares about margin and shelf date, and doesn't mind a no.",
+   "ja": "米国小売チェーンのバイヤー。率直でテンポが速く、まず希望価格を投げてくる。粗利と店頭日を重視し、断られても気にしない。"
+  },
+  "setup": {
+   "zh": "抓绒卫衣 5,000 件，报价 FOB 8.20 美元，成本 7.10；对方目标价 6.50。可改：280 克面料换 240 克省 0.55，绣花改印花省 0.35，两项都改报 7.30。",
+   "en": "Fleece sweatshirt, 5,000 pcs, quoted FOB $8.20, cost $7.10. Their target: $6.50. Options: 280gsm to 240gsm saves $0.55, embroidery to print saves $0.35; with both, we quote $7.30.",
+   "ja": "裏起毛スウェット5,000枚、FOB8.20ドルで提示、原価7.10ドル。先方の希望は6.50ドル。変更案：生地を280gから240gで0.55ドル減、刺繍をプリントで0.35ドル減、両方なら7.30ドル。"
+  },
+  "goal": {
+   "zh": "改规格做到 7.30 美元，每件利润仍有 1.10 美元",
+   "en": "Re-spec to $7.30 and keep $1.10 profit per piece",
+   "ja": "仕様変更で7.30ドルにし、1枚1.10ドルの利益を確保"
+  },
+  "floor": {
+   "zh": "每件利润不低于 0.80 美元；不为了接单亏本",
+   "en": "At least $0.80 profit per piece; never buy the order at a loss",
+   "ja": "1枚の利益は0.80ドル以上。赤字で受注しない"
+  },
+  "hidden": {
+   "zh": "6.50 是照着去年一款薄卫衣定的，他没意识到这款更厚、还带绣花；实际能批到 7.40。",
+   "en": "$6.50 came from last year's thinner style. He hasn't noticed this one is heavier and embroidered. He can actually approve $7.40.",
+   "ja": "6.50ドルは昨年の薄手の品番が基準。今回は厚手で刺繍付きだと気づいていない。実際は7.40ドルまで承認できる。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "我直说吧，我们的目标价是 6.50。你们做得到吗？",
+     "en": "I'll be straight with you. Our target is $6.50. Can you hit it?",
+     "ja": "率直に言います。うちの希望は6.50ドルです。できますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "6.50 是有点紧，但我们很想进贵公司的供应链。第一单我们就不赚钱了，按 6.50 给您做。",
+       "en": "$6.50 is tight, but we really want to be one of your suppliers. We'll skip the profit on the first order and do it at $6.50.",
+       "ja": "6.50ドルは厳しいですが、ぜひ御社の仕入先になりたいので、初回は利益なしで6.50ドルでお受けします。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -15,
+       "trust": 1,
+       "risk": -6
+      },
+      "react": {
+       "zh": "太好了。那以后的单子也按这个价来。",
+       "en": "Awesome. Let's use that price going forward.",
+       "ja": "いいですね。今後もその価格でいきましょう。"
+      },
+      "why": {
+       "zh": "不是「不赚」，是每件亏 0.60，5,000 件亏 3,000 美元，而且从此这就是你的价格。",
+       "en": "That isn't zero profit. It's a $0.60 loss each, $3,000 on 5,000 pieces, and it becomes your price from now on.",
+       "ja": "「利益なし」ではなく1枚0.60ドルの赤字、5,000枚で3,000ドルの損。しかも以後それが基準価格になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "按现在的规格做不到，低于我们成本了。不过可以改规格往下靠。6.50 是参照哪一款定的？",
+       "en": "Not with this spec. That's below our cost. But we can work toward it by changing the spec. What style is the $6.50 based on?",
+       "ja": "この仕様では原価を割るので無理です。ただ、仕様を変えれば近づけられます。6.50ドルは、どの品番を基準にされましたか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 6,
+       "risk": 5
+      },
+      "react": {
+       "zh": "嗯，是去年的一款卫衣。",
+       "en": "Uh, a sweatshirt we ran last year.",
+       "ja": "ええと、去年扱ったスウェットです。"
+      },
+      "why": {
+       "zh": "美国买家习惯直接的「不」，只要后面跟着办法。问出处，常能发现他在拿不同的货比。",
+       "en": "US buyers are fine with a clear no if a solution follows. Asking where the number came from often shows he's comparing different goods.",
+       "ja": "米国のバイヤーは、代案があれば率直な「ノー」を嫌がらない。根拠を聞くと、別物と比べていると分かることが多い。"
+      }
+     },
+     {
+      "say": {
+       "zh": "6.50 对我们来说很有挑战。您能不能稍微往上抬一点？我们也再努努力，尽量往中间靠一靠。",
+       "en": "$6.50 is quite challenging for us. Could you come up a little? We'll try harder too, and maybe we can meet around the middle.",
+       "ja": "6.50ドルはかなり厳しいです。少し上げていただけませんか。弊社も努力しますので、真ん中あたりで折り合えればと思います。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 3,
+       "risk": -1
+      },
+      "react": {
+       "zh": "那 7.35？正好是中间。",
+       "en": "So, $7.35? That's the middle.",
+       "ja": "では7.35ドル？ ちょうど真ん中です。"
+      },
+      "why": {
+       "zh": "中间价每件只剩 0.25 美元。「往中间靠」等于让他随口喊的数字决定你的利润。",
+       "en": "The midpoint leaves you $0.25 a piece. \"Meet in the middle\" lets his random number decide your profit.",
+       "ja": "真ん中だと利益は1枚0.25ドル。「折り合う」とは、相手が適当に言った数字に利益を決めさせることだ。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "别的工厂已经给我报 6.60 了。我为什么要多付钱给你们？",
+     "en": "Another factory already quoted me $6.60. Why should I pay you more?",
+     "ja": "別の工場はもう6.60ドルで出してきました。なぜ御社に高く払う必要があるんですか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "因为我们品质更好、更稳定，服务也更好。很多客户跟我们合作了好多年，您试一次就知道了。",
+       "en": "Because our quality is better and more consistent, and so is our service. Many clients have been with us for years. Try us once and you'll see.",
+       "ja": "品質も安定性もサービスも上だからです。長年お付き合いいただいているお客様も多いので、一度試していただければ分かります。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": 0,
+       "risk": 2
+      },
+      "react": {
+       "zh": "这话每家工厂都这么说。",
+       "en": "Every factory tells me that.",
+       "ja": "どの工場もそう言いますよ。"
+      },
+      "why": {
+       "zh": "话没错，但谁都会讲，买家听过几百遍。没有能核对的事实，就不值多出来的钱。",
+       "en": "True perhaps, but buyers have heard it hundreds of times. Without checkable facts it isn't worth the extra money.",
+       "ja": "間違いではないが、誰でも言える台詞。確かめられる事実がなければ、差額を払う理由にならない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "6.60？那我们给您 6.55，比他们低。只要您今天把单子给我们，别家的价格我们都能跟。",
+       "en": "$6.60? Then we'll do $6.55 and beat them. Give us the order today and we'll match anyone's price.",
+       "ja": "6.60ドルですか。では弊社は6.55ドルにします。今日ご発注いただけるなら、他社の価格にはすべて合わせます。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -9,
+       "trust": -3,
+       "risk": -5
+      },
+      "react": {
+       "zh": "不错。那我再去问问他们能不能更低。",
+       "en": "Nice. Let me see if they'll go lower.",
+       "ja": "いいですね。向こうがもっと下げるか聞いてみます。"
+      },
+      "why": {
+       "zh": "没看规格就跟价，低于成本 0.55 美元，还告诉他「一压就降」，他会来回比价。",
+       "en": "You match without seeing the spec, $0.55 below cost, and teach him that pushing works. Now he'll play you off against each other.",
+       "ja": "仕様も見ずに合わせ、原価を0.55ドル割る。「押せば下がる」と教え、相見積もりの材料にされる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "如果规格完全一样，6.60 是好价，您该选他们。能核对一下克重和绣花吗？我们是 280 克。",
+       "en": "If it's exactly the same spec, $6.60 is a great price and you should take it. Can we check the weight and embroidery? Ours is 280gsm.",
+       "ja": "まったく同じ仕様なら6.60ドルは良い価格で、そちらを選ぶべきです。目付と刺繍を確認できますか。弊社は280gです。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 7,
+       "risk": 5
+      },
+      "react": {
+       "zh": "……他们的报价单上没写克重。",
+       "en": "...Their quote doesn't say the weight.",
+       "ja": "……向こうの見積もりには目付が書いてないですね。"
+      },
+      "why": {
+       "zh": "敢说「该选他们」显得坦荡，也让他自己发现两份报价不是同一件衣服。",
+       "en": "Saying \"you should take it\" shows confidence, and he discovers for himself that the quotes aren't for the same garment.",
+       "ja": "「そちらを選ぶべき」と言えるのは自信の表れ。二つの見積もりが同じ服ではないと、相手が自分で気づく。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "规格我可以谈。换作是你，你会改哪里？",
+     "en": "I'm open on the spec. If it were you, what would you change?",
+     "ja": "仕様は相談に乗ります。あなたなら、どこを変えますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "面料换成 240 克，标签还写 280 克就行，消费者摸不出来。这样外观一样，价格马上就能下来。",
+       "en": "Go to 240gsm and just keep 280 on the label. Shoppers can't feel it. It looks the same and the price drops right away.",
+       "ja": "生地を240gにして、表示は280gのままにしましょう。消費者には分かりません。見た目は同じで、すぐ安くなります。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -5,
+       "trust": -6,
+       "risk": -9
+      },
+      "react": {
+       "zh": "标签作假？这我绝对不能干。",
+       "en": "Fake the label? No way, I can't do that.",
+       "ja": "表示を偽る？ それは絶対にできません。"
+      },
+      "why": {
+       "zh": "虚假标注会让买家承担召回和法律风险。改克重没问题，前提是如实写。",
+       "en": "False labeling exposes the buyer to recalls and legal trouble. Changing the weight is fine as long as it's stated honestly.",
+       "ja": "虚偽表示はバイヤーに回収や法的なリスクを負わせる。目付の変更自体は、正直に書けば問題ない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "能改的地方挺多的，面料、辅料、工艺都可以调。您先说说预算和想法，我们再配合您来调整。",
+       "en": "Plenty can change: fabric, trims, techniques. Tell me your budget and ideas first, and we'll adjust to suit you.",
+       "ja": "変えられるところは多いです。生地も付属も加工も調整できます。まずご予算とお考えをお聞かせください。それに合わせます。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 4,
+       "risk": 0
+      },
+      "react": {
+       "zh": "预算我说过了，6.50。",
+       "en": "I told you my budget. It's $6.50.",
+       "ja": "予算は言いましたよね。6.50ドルです。"
+      },
+      "why": {
+       "zh": "他在请你出主意，你却把球踢回去。懂生产是你的优势，这时该给具体方案。",
+       "en": "He asked for your ideas and you kicked the ball back. Production know-how is your edge; this is the time to be specific.",
+       "ja": "提案を求められたのに投げ返している。生産の知識こそ強みなので、ここで具体案を出すべきだ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "面料改 240 克，省 0.55；绣花改印花，省 0.35。两样都改，我能报 7.30。两种样衣我都寄您。",
+       "en": "Take the fabric to 240gsm, that saves $0.55. Swap embroidery for print, $0.35. Do both and I'm at $7.30. I'll send you both samples.",
+       "ja": "生地を240gにして0.55ドル、刺繍をプリントにして0.35ドル下がります。両方なら7.30ドルです。サンプルは2種類ともお送りします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 9,
+       "trust": 7,
+       "risk": 4
+      },
+      "react": {
+       "zh": "好，这才像话。样衣寄来看看。",
+       "en": "Okay, now we're talking. Send the samples.",
+       "ja": "いいですね、そういう話が聞きたかった。サンプルを送ってください。"
+      },
+      "why": {
+       "zh": "每个改动都标上价钱，让他自己挑。报价降了 0.90，成本也降了 0.90，利润没少。",
+       "en": "Each change has a price tag, so he chooses. The quote drops $0.90, cost drops $0.90, and your profit stays intact.",
+       "ja": "変更ごとに金額を示し、相手に選ばせる。価格も原価も0.90ドル下がるので、利益は減らない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "这样吧，你给我 6.90，下一季我给你更大的单子。",
+     "en": "Tell you what. Give me $6.90 and I'll give you a much bigger order next season.",
+     "ja": "では、こうしましょう。6.90ドルにしてくれたら、来シーズンはもっと大きな注文を出します。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "很期待下一季。大单有大单的价：一张订单做到 10,000 件，每件再减 0.20。这单按这单的量算。",
+       "en": "I'd love that. Bigger orders get better prices: at 10,000 pieces on one PO, I'll take off $0.20 each. This order is priced on this volume.",
+       "ja": "来シーズン、楽しみにしています。大口には大口の価格があり、1回の発注で10,000枚なら1枚0.20ドル引きます。今回は今回の数量での価格です。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 6,
+       "risk": 6
+      },
+      "react": {
+       "zh": "行吧，说得公平。",
+       "en": "Alright, fair enough.",
+       "ja": "なるほど、それは公平ですね。"
+      },
+      "why": {
+       "zh": "不否定他的承诺，把它变成写得下来的阶梯价：量真的来了，优惠才生效。",
+       "en": "You don't doubt his promise; you turn it into tiered pricing. The discount kicks in when the volume actually shows up.",
+       "ja": "約束を疑わず、書面にできる数量別価格に変える。数量が実現して初めて値引きが効く。"
+      }
+     },
+     {
+      "say": {
+       "zh": "下一季的事下一季再说吧。很多客户都这么讲，最后大单也没来，所以这个我们没法算进价格里。",
+       "en": "Let's talk about next season next season. Lots of buyers say that and the big order never comes, so we can't factor it into the price.",
+       "ja": "来シーズンの話は来シーズンにしましょう。そうおっしゃるお客様は多いですが、大口が来た例は少ないので、価格には反映できません。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -5,
+       "risk": 4
+      },
+      "react": {
+       "zh": "哇，好吧。你还真直接。",
+       "en": "Wow, okay. That's pretty blunt.",
+       "ja": "うわ、ずいぶんはっきり言いますね。"
+      },
+      "why": {
+       "zh": "判断是对的，但当面说他画饼有点伤人，也错过了推出阶梯价的机会。",
+       "en": "Sound judgment, but calling his promise empty to his face stings, and you miss the chance to offer tiered pricing.",
+       "ja": "判断は正しいが、空手形だと面と向かって言えば角が立つ。数量別価格を出す機会も逃している。"
+      }
+     },
+     {
+      "say": {
+       "zh": "好，那就 6.90，咱们看长远。您可一定要记得下一季的大单，到时候优先考虑我们工厂啊。",
+       "en": "Okay, $6.90, let's think long term. Just please remember that big order next season and put our factory first.",
+       "ja": "分かりました、6.90ドルで。長い目で見ましょう。来シーズンの大口は、ぜひ弊社を最優先でお願いしますね。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -12,
+       "trust": 4,
+       "risk": -6
+      },
+      "react": {
+       "zh": "没问题，我记着呢。",
+       "en": "Sure, I'll keep you in mind.",
+       "ja": "もちろん、覚えておきますよ。"
+      },
+      "why": {
+       "zh": "「下一季」不花他一分钱，你却现在就让。原规格下已低于成本，改了规格也低于底线。",
+       "en": "\"Next season\" costs him nothing while you pay today. On the original spec it's below cost; even re-spec'd, it's under your floor.",
+       "ja": "「来シーズン」は相手の懐が痛まないが、こちらは今すぐ損をする。元の仕様なら原価割れ、変更後でも底線割れだ。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "好，今天把最终报价发我。另外这个价格，我希望全年都不变。",
+     "en": "Okay, send me your final quote today. And I want that price locked for the whole year.",
+     "ja": "では、最終見積もりを今日送ってください。それと、その価格は1年間固定でお願いします。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "报价今天可以发给您。但全年锁价不行，棉花和汇率一直在变，这个风险我们承担不了，请您谅解。",
+       "en": "I can send the quote today. But I can't lock it for a year. Cotton and exchange rates keep moving, and we can't take that risk.",
+       "ja": "見積もりは今日お送りできます。ただ1年間の固定はできません。綿花も為替も動きますので、そのリスクは負えません。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 3,
+       "trust": -2,
+       "risk": 4
+      },
+      "react": {
+       "zh": "那能锁多久？总得有个数吧。",
+       "en": "So how long can you lock it? Give me something.",
+       "ja": "では、どのくらいなら固定できますか。目安は欲しいです。"
+      },
+      "why": {
+       "zh": "拒绝得有道理，但没说能锁多久，把一个本来能谈成的条件变成了僵局。",
+       "en": "A reasonable no, but you didn't say how long you can hold it, so a solvable point became a standoff.",
+       "ja": "断る理由は妥当だが、いつまでなら固定できるかを示さず、まとまるはずの条件を行き詰まらせた。"
+      }
+     },
+     {
+      "say": {
+       "zh": "没问题，全年都不变。能拿到您的订单最重要，原料要是真涨了，我们这边自己想办法消化。",
+       "en": "No problem, it's fixed all year. Winning your order matters most. If materials do go up, we'll find a way to absorb it.",
+       "ja": "問題ありません。1年間据え置きます。ご注文をいただくのが第一です。原料が上がっても、こちらで何とか吸収します。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": 4,
+       "risk": -11
+      },
+      "react": {
+       "zh": "完美，我就写进合同里。",
+       "en": "Perfect. I'll put that in the contract.",
+       "ja": "完璧です。契約書に入れておきます。"
+      },
+      "why": {
+       "zh": "免费送出一年的涨价保险。原料一涨，要么亏本做，要么违约，两头都难受。",
+       "en": "You gave him free insurance for a year. If materials rise, you either lose money or break the contract.",
+       "ja": "1年分の値上がり保険をただで渡した。原料が上がれば、赤字で作るか契約違反かの二択になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "一小时内发您。报价 30 天有效，下单后这张单不变价。想锁全年，就得给我每季的预测数量。",
+       "en": "You'll have it within the hour. It's valid for 30 days, and fixed once you place the PO. For a full year, I'd need your volume forecast by season.",
+       "ja": "1時間以内にお送りします。有効期限は30日で、ご発注後はその注文の価格は変わりません。1年固定をご希望なら、シーズンごとの数量予測をください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 6,
+       "risk": 8
+      },
+      "react": {
+       "zh": "行，我看看预测能不能给你。",
+       "en": "Okay, let me see about a forecast.",
+       "ja": "分かりました。予測が出せるか確認します。"
+      },
+      "why": {
+       "zh": "给了他确定性，也限定了期限。想要全年价，就要拿数量来换。",
+       "en": "He gets certainty, within a time limit. If he wants a year, he trades volume for it.",
+       "ja": "相手に安心を与えつつ、期限も区切っている。1年固定が欲しければ、数量と引き換えになる。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "目标价只是开口价，先问它从哪来",
+    "en": "A target is an opening number; ask where it came from",
+    "ja": "希望価格は最初の一声。まず根拠を聞く"
+   },
+   {
+    "zh": "降价靠改规格，每处改动都标上价钱",
+    "en": "Lower the price by changing the spec, itemized",
+    "ja": "値下げは仕様変更で。変更ごとに金額を付ける"
+   },
+   {
+    "zh": "「下次大单」要换成写得下来的阶梯价",
+    "en": "Turn \"big order later\" into written tiered pricing",
+    "ja": "「次は大口」は書面の数量別価格に置き換える"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "清楚说出原规格做不到，没有低于成本接单",
+    "en": "Said clearly the target won't work on this spec; no below-cost deal",
+    "ja": "元の仕様では無理だと明言し、原価割れで受けなかった"
+   },
+   {
+    "zh": "问出目标价的来源，并比对规格",
+    "en": "Asked where the target came from and compared specs",
+    "ja": "希望価格の根拠を聞き、仕様を比較した"
+   },
+   {
+    "zh": "给出至少一个带金额的改规格方案",
+    "en": "Offered at least one spec change with a dollar figure",
+    "ja": "金額付きの仕様変更案を一つ以上示した"
+   },
+   {
+    "zh": "对锁价和大单承诺设了条件与期限",
+    "en": "Put conditions and time limits on price locks and volume promises",
+    "ja": "価格固定と大口の約束に条件と期限を付けた"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "按这个规格做不到，但我可以告诉您怎么靠近。",
+    "en": "I can't do that on this spec, but I can show you how to get closer.",
+    "ja": "この仕様では無理ですが、近づける方法はご提案できます。"
+   },
+   {
+    "zh": "您的目标价是参照哪一款定的？",
+    "en": "What style is your target price based on?",
+    "ja": "希望価格は、どの品番を基準にされていますか。"
+   },
+   {
+    "zh": "报价 30 天有效，下单后价格不变。",
+    "en": "The quote is valid for 30 days, and the price is fixed once you place the order.",
+    "ja": "見積もりの有効期限は30日で、ご発注後は価格を固定します。"
+   }
+  ]
+ },
+ {
+  "id": "us-rush",
+  "side": "buyer",
+  "lang": "en",
+  "level": 2,
+  "name": {
+   "zh": "客户突然要提前 2 周交货",
+   "en": "Suddenly, ship 2 weeks earlier",
+   "ja": "突然の「2週間前倒し」"
+  },
+  "who": {
+   "zh": "美国品牌的生产经理，被市场部催得焦头烂额，语速快。真正在意的是活动那天店里有货。",
+   "en": "Production manager at a US brand, under pressure from marketing and talking fast. What really matters: stock in stores on event day.",
+   "ja": "米国ブランドの生産マネージャー。マーケ部に急かされて余裕がなく、早口。本当に大事なのは、イベント当日に店に商品があること。"
+  },
+  "setup": {
+   "zh": "夹克 3,000 件，FOB 14 美元，共 42,000 美元，原定 5 月 28 日出货，对方要改到 5 月 14 日。我方加班最多能提前做出 1,200 件，加班费每件 0.90 美元，共 1,080 美元。",
+   "en": "Jackets, 3,000 pcs at FOB $14, $42,000 total, due to ship May 28. They want May 14. With overtime we can finish at most 1,200 pcs early, at $0.90 each, $1,080 in all.",
+   "ja": "ジャケット3,000枚、FOB14ドル、合計42,000ドル。出荷は5月28日の予定だが、先方は5月14日を希望。残業しても前倒しできるのは最大1,200枚。残業代は1枚0.90ドル、計1,080ドル。"
+  },
+  "goal": {
+   "zh": "分批：1,200 件 5 月 14 日出，加急费由对方付",
+   "en": "Split: 1,200 on May 14, rush cost paid by them",
+   "ja": "分納：1,200枚を5月14日に出荷、特急費用は先方負担"
+  },
+  "floor": {
+   "zh": "不承诺全部提前；不省检验；书面确认才开始加班",
+   "en": "No promise on all 3,000; no skipped QC; overtime only after written OK",
+   "ja": "全量前倒しは約束しない。検品は省かない。書面確認後に残業開始"
+  },
+  "hidden": {
+   "zh": "急用的只有 6 月初开店活动要卖的 1,000 件；加急费他部门有预算，只是没主动提。",
+   "en": "Only 1,000 pieces are truly urgent, for a store opening in early June. His department has a rush budget but didn't mention it.",
+   "ja": "本当に急ぐのは、6月初めの開店イベントで売る1,000枚だけ。部署に特急費用の予算はあるが、自分からは言わなかった。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "出大事了，3,000 件我得在 5 月 14 日就出货，不能等到 28 日。你能办到吗？",
+     "en": "We've got a problem. I need all 3,000 shipped May 14, not May 28. Can you make it happen?",
+     "ja": "大変です。3,000枚を5月28日ではなく、5月14日に出荷してほしいんです。できますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "两周真的太赶了，我现在没办法答应您。我先问问车间的排期，看看能快多少，再尽快回复您吧。",
+       "en": "Two weeks is really tight and I can't promise anything now. Let me check the production schedule, see how much faster we can go, and get back to you soon.",
+       "ja": "2週間はかなり厳しく、今はお約束できません。現場の日程を確認し、どこまで早められるか見て、できるだけ早くお返事します。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 2
+      },
+      "react": {
+       "zh": "尽快是多快？我这边火烧眉毛了。",
+       "en": "How soon is soon? My hair's on fire here.",
+       "ja": "早くって、いつですか。こっちは本当に切羽詰まってるんです。"
+      },
+      "why": {
+       "zh": "不乱答应是对的，但没问清为什么急，也没说几点回复，对方只会更焦虑。",
+       "en": "Right not to promise, but you didn't ask what's driving it or say when you'd reply, so he gets more anxious.",
+       "ja": "安請け合いしないのは正しい。ただ急ぐ理由も聞かず、返事の時刻も言わないので、相手は余計に焦る。"
+      }
+     },
+     {
+      "say": {
+       "zh": "没问题，您放心，5 月 14 日 3,000 件全部出。我们工人多，晚上加加班，一定给您赶出来。",
+       "en": "No problem, don't worry. All 3,000 will ship May 14. We've got plenty of people, we'll work nights and get it done.",
+       "ja": "大丈夫です、ご安心ください。5月14日に3,000枚全部出します。人手は多いので、夜も残業して必ず間に合わせます。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 2,
+       "trust": 4,
+       "risk": -19
+      },
+      "react": {
+       "zh": "你救了我的命！我这就告诉老板。",
+       "en": "You're a lifesaver! I'm telling my boss right now.",
+       "ja": "助かりました！ すぐ上司に伝えます。"
+      },
+      "why": {
+       "zh": "实际最多只能赶 1,200 件。他会按 3,000 件安排活动，到时候违约，损失比拒绝大得多。",
+       "en": "You can only rush 1,200. He'll plan the event around 3,000, and the breach will cost far more than saying no now.",
+       "ja": "実際に急げるのは最大1,200枚。相手は3,000枚で計画するので、守れなければ今断るより損害がはるかに大きい。"
+      },
+      "stop": true
+     },
+     {
+      "say": {
+       "zh": "听起来很急，我来想办法。先问一下：是什么日子要用？那天店里最少要有多少件？",
+       "en": "Sounds urgent, let me help. First, what's the date you're working toward? And what's the minimum you need in stores that day?",
+       "ja": "お急ぎですね。何とか考えます。まず、いつに間に合わせる必要がありますか。その日、店頭に最低何枚あればよろしいですか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 9,
+       "risk": 7
+      },
+      "react": {
+       "zh": "是个开店活动，在六月初。",
+       "en": "It's a store opening, early June.",
+       "ja": "開店イベントなんです。6月の初めです。"
+      },
+      "why": {
+       "zh": "「提前两周」是他想的办法，不是需求。问出日期和最低数量，才有分批的空间。",
+       "en": "\"Two weeks earlier\" is his solution, not his need. The date and minimum quantity open the way to a split shipment.",
+       "ja": "「2週間前倒し」は相手が考えた手段で、本当の必要ではない。日付と最低枚数が分かれば分納の余地が生まれる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "老板说必须全部一起出，不接受分批。",
+     "en": "My boss says it has to be everything at once. No partials.",
+     "ja": "上司は、全部まとめて出せ、分納はなしだと言っています。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "5 月 14 日，我有把握的是 1,200 件，其余 1,800 件 28 日出。活动用 1,200 件够吗？",
+       "en": "What I can truly commit to for May 14 is 1,200. The other 1,800 ship May 28. Would 1,200 cover the event?",
+       "ja": "5月14日に確実にお約束できるのは1,200枚です。残り1,800枚は28日出荷になります。イベントは1,200枚で足りますか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 7,
+       "risk": 8
+      },
+      "react": {
+       "zh": "1,200……其实，应该够活动用了。",
+       "en": "1,200... actually, that might cover it.",
+       "ja": "1,200枚……実は、それで足りるかもしれません。"
+      },
+      "why": {
+       "zh": "只承诺做得到的数字，再把话题拉回活动。老板要的是「活动不开天窗」，不是全部。",
+       "en": "Commit only to what you can do, then bring it back to the event. The boss wants the event covered, not every piece.",
+       "ja": "できる数だけを約束し、話をイベントに戻す。上司が望むのは全量ではなく、イベントに穴を開けないことだ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "全部一起出是不可能的，我们产能就这么多。要么分批出，要么还按原来的 28 日，您让老板选一个。",
+       "en": "Everything at once is impossible. That's all the capacity we have. It's either a split or the original May 28. Have your boss pick one.",
+       "ja": "全量一括は不可能です。生産能力に限りがあります。分納か、当初の28日か、上司の方にどちらか選んでいただいてください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": -4,
+       "risk": 5
+      },
+      "react": {
+       "zh": "他听了可不会高兴。",
+       "en": "He's not going to like that.",
+       "ja": "上司は喜ばないでしょうね。"
+      },
+      "why": {
+       "zh": "说的是实话，选项也对，但像下最后通牒，没给经办人能说服老板的理由和数字。",
+       "en": "Honest, and the options are right, but it sounds like an ultimatum and gives him no figures to persuade his boss.",
+       "ja": "正直で選択肢も正しいが、最後通告のように聞こえる。上司を説得する理由も数字も渡していない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那我把一部分活转给隔壁的小厂做，这样就能一起出了。这个您不用跟老板说，反正品质都差不多。",
+       "en": "Then I'll send part of it to a small shop next door so it all ships together. No need to tell your boss; the quality's about the same.",
+       "ja": "では一部を近くの小さな工場に回せば、まとめて出荷できます。上司の方には言わなくて大丈夫です。品質はほぼ同じですから。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -4,
+       "trust": 3,
+       "risk": -14
+      },
+      "react": {
+       "zh": "等等，那家厂没验过，我们不能用。",
+       "en": "Hold on. That factory isn't approved. We can't use it.",
+       "ja": "待ってください。その工場は未承認です。使えません。"
+      },
+      "why": {
+       "zh": "很多欧美品牌禁止未经同意的转包。瞒着做，被查出来可能被取消供应商资格。",
+       "en": "Many Western brands ban unapproved subcontracting. Hide it, get caught, and you could lose supplier status.",
+       "ja": "欧米ブランドの多くは無断の再委託を禁じている。隠して発覚すれば、取引資格を失いかねない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "提前出货还要加钱？这难道不该你们承担吗？",
+     "en": "There's an extra cost to ship early? Shouldn't that be on you?",
+     "ja": "早く出すのに追加費用がかかるんですか。それは御社持ちじゃないんですか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "您说得对，客户的事就是我们的事。加班费我们自己出，后面空运要是不够，我们也可以帮忙分担一点。",
+       "en": "You're right, your problem is our problem. We'll cover the overtime, and if air freight runs over we can chip in on that too.",
+       "ja": "おっしゃるとおりです。お客様の問題は弊社の問題です。残業代は弊社で持ちますし、航空運賃が足りなければ少し負担もいたします。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": 5,
+       "risk": -8
+      },
+      "react": {
+       "zh": "真的？那空运费咱们一人一半吧。",
+       "en": "Really? Then let's split the air freight.",
+       "ja": "本当ですか。では航空運賃は折半にしましょう。"
+      },
+      "why": {
+       "zh": "提前是对方改的，1,080 美元本不该你出；还主动提到空运，那是没有上限的数字。",
+       "en": "They changed the date, so the $1,080 isn't yours to pay. And you volunteered air freight, which has no ceiling.",
+       "ja": "変更したのは先方で、1,080ドルを負担する理由はない。しかも上限のない航空運賃まで自分から持ち出した。"
+      }
+     },
+     {
+      "say": {
+       "zh": "原定日期我们能准时交。这次是为了提前，1,200 件要加班，每件 0.90，共 1,080 美元，我只收实际费用。",
+       "en": "We're on time for the original date. Moving up 1,200 pieces takes overtime: $0.90 each, $1,080 total. That's at cost, no markup.",
+       "ja": "当初の納期なら予定どおりです。今回は1,200枚の前倒しで残業が必要になり、1枚0.90ドル、計1,080ドルです。実費のみのご請求です。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 8,
+       "trust": 4,
+       "risk": 6
+      },
+      "react": {
+       "zh": "才 1,080？这我大概能批。",
+       "en": "Only $1,080? I can probably get that approved.",
+       "ja": "たったの1,080ドルですか。それなら承認が取れそうです。"
+      },
+      "why": {
+       "zh": "先说清「原计划没延误」，责任就明确了。金额具体、只收成本，对方好批。",
+       "en": "Making clear you weren't late settles who's responsible. A specific, at-cost figure is easy to approve.",
+       "ja": "「当初の予定に遅れはない」と示せば責任が明確になる。具体的な実費なら承認も取りやすい。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那这样吧，加班费大家各出一半，540 美元一家。您帮我们争取一下，我们也表示一下支持。",
+       "en": "How about we split the overtime, $540 each? You push for it on your side, and we'll show our support too.",
+       "ja": "では残業代は折半で、540ドルずつにしませんか。御社でも掛け合っていただければ、弊社も協力の気持ちを示します。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 5,
+       "risk": -1
+      },
+      "react": {
+       "zh": "好，一人一半可以。",
+       "en": "Sure, fifty-fifty works.",
+       "ja": "いいですね、折半で大丈夫です。"
+      },
+      "why": {
+       "zh": "金额不大，也维护了关系，但没试着收全额就先让一半，下次加急他还会这么要求。",
+       "en": "Small money and good for the relationship, but you gave up half before asking for the full amount. He'll expect it next time.",
+       "ja": "金額は小さく関係も保てるが、全額を頼む前に半分譲っている。次の特急でも同じことを求められる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "要是跳过尾期检验，能不能省三天？我相信你们。",
+     "en": "What if we skip final inspection and save three days? I trust you guys.",
+     "ja": "最終検品を省けば、3日短縮できませんか。御社を信頼していますから。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "跳过检验我不太放心，万一有问题大家都麻烦。要不我们少抽几件，快一点看完，您觉得怎么样？",
+       "en": "I'm not comfortable skipping it. If something's wrong we're both in trouble. How about we check fewer pieces and finish faster?",
+       "ja": "省くのは少し不安です。何かあればお互い困ります。抜き取り数を減らして早く終わらせるのはいかがでしょうか。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 2,
+       "risk": 1
+      },
+      "react": {
+       "zh": "行，你觉得怎样好就怎样。",
+       "en": "Sure, whatever you think works.",
+       "ja": "ええ、いいと思う方法でお願いします。"
+      },
+      "why": {
+       "zh": "没全跳过，但减少抽检也是降标准。口头同意，出了问题还是算你的。",
+       "en": "Better than skipping, but fewer checks still lowers the standard. It's only verbal, so any problem is still on you.",
+       "ja": "省略よりはましだが、抜き取り数を減らすのも基準の引き下げ。口頭の了承だけでは、問題が出れば自社の責任になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "谢谢信任，但检验不能省，活动当天出次品更糟。我们边做边验，5 月 13 日前验完，不耽误出货。",
+       "en": "I appreciate the trust, but we can't skip it. Defects on opening day would be worse. We'll inspect as we sew and finish by May 13, so no delay.",
+       "ja": "信頼はありがたいのですが、検品は省けません。当日に不良が出るほうが大変です。縫製と並行して検品し、5月13日までに終えますので、出荷は遅れません。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 8,
+       "risk": 9
+      },
+      "react": {
+       "zh": "有道理。那就照你说的办。",
+       "en": "Good point. Let's do it your way.",
+       "ja": "確かに。では、そのやり方でお願いします。"
+      },
+      "why": {
+       "zh": "替他挡住一个坏主意，还给出不误期的做法。改的是检验的时间，不是标准。",
+       "en": "You protect him from a bad idea and offer a way that keeps the date. The timing of inspection changes, not the standard.",
+       "ja": "まずい案から相手を守り、納期を守る方法も示した。変えるのは検品の時期で、基準ではない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "可以啊，您信任我们就好办了。检验就免了，报告我们照样填一份给您存档，三天时间就省出来了。",
+       "en": "Sure, if you trust us that makes it easy. We'll skip it and still fill out a report for your files. That's three days saved.",
+       "ja": "いいですよ。信頼していただけるなら話は早いです。検品は省いて、報告書だけ記録用に作っておきます。これで3日短縮できます。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 2,
+       "trust": 1,
+       "risk": -15
+      },
+      "react": {
+       "zh": "呃……没验怎么会有报告？",
+       "en": "Uh... a report for an inspection that didn't happen?",
+       "ja": "え……していない検品の報告書ですか。"
+      },
+      "why": {
+       "zh": "没验却写报告就是造假。一旦有次品，他的信任会全变成追责的证据。",
+       "en": "A report without an inspection is fraud. If defects turn up, his trust turns into evidence against you.",
+       "ja": "検品せずに報告書を書けば偽造。不良が出れば、信頼は一転して責任追及の証拠になる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "好，那就开始吧！书面的东西我过两天补给你。",
+     "en": "Okay, go ahead and start! I'll get you the paperwork in a couple of days.",
+     "ja": "では始めてください！ 書類は二、三日中に送ります。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好的，今晚就开始加班！书面的您有空再补就行，咱们合作这么久了，我信得过您。",
+       "en": "Okay, overtime starts tonight! Send the paperwork whenever you have time. We've worked together long enough, I trust you.",
+       "ja": "分かりました。今夜から残業を始めます！ 書類はお時間のある時で結構です。長いお付き合いですから、信頼しています。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": 5,
+       "risk": -12
+      },
+      "react": {
+       "zh": "太棒了，你真是个好搭档！",
+       "en": "Awesome, you're a great partner!",
+       "ja": "最高です。本当に頼れるパートナーですね。"
+      },
+      "why": {
+       "zh": "没有书面确认，加急费和分批都可能被财务或老板否掉，钱已经花了收不回来。",
+       "en": "Without written approval, accounting or his boss can reject the rush fee or the split after you've already spent the money.",
+       "ja": "書面がなければ、特急費用も分納も経理や上司に否認されかねない。使ったお金は戻らない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "我五分钟内发您一封邮件，写好件数、日期和费用。您今天回一句「同意」，我们今晚就开始加班。",
+       "en": "I'll email you the quantities, dates and cost in five minutes. Just reply \"approved\" today and we'll start overtime tonight.",
+       "ja": "5分以内に、数量・日程・費用をまとめたメールをお送りします。本日中に「承認」とご返信いただければ、今夜から残業を始めます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 7,
+       "risk": 9
+      },
+      "react": {
+       "zh": "这简单。发来吧，我马上回。",
+       "en": "Easy. Send it over, I'll reply right away.",
+       "ja": "簡単ですね。送ってください、すぐ返信します。"
+      },
+      "why": {
+       "zh": "他忙，你就替他把书面写好，回一个词就行。既不耽误时间，也有了凭据。",
+       "en": "He's busy, so you write it for him and one word closes it. No time lost, and you have proof.",
+       "ja": "忙しい相手の代わりに文面を用意し、一言で済むようにする。時間も失わず、証拠も残る。"
+      }
+     },
+     {
+      "say": {
+       "zh": "没有正式修改过的订单，我们不能开工，这是公司规定。请您尽快把盖章的文件发过来，我们等着。",
+       "en": "We can't start without a formally revised PO. That's company policy. Please send the signed documents as soon as you can. We'll wait.",
+       "ja": "正式に修正された発注書がないと着手できません。会社の規定です。できるだけ早く署名済みの書類をお送りください。お待ちしています。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -2,
+       "risk": 4
+      },
+      "react": {
+       "zh": "唉，那得等两天。时间没了啊。",
+       "en": "Ugh, that'll take two days. We don't have that.",
+       "ja": "ああ、それだと二日かかります。時間がないのに。"
+      },
+      "why": {
+       "zh": "安全，但两天等不起。先拿邮件确认，再补正式订单，风险差不多，时间却省下来了。",
+       "en": "Safe, but you can't afford two days. An email approval now and the PO later carries similar risk and saves the time.",
+       "ja": "安全だが、二日も待てない。まずメールで承認をもらい、発注書は後にすれば、リスクはほぼ同じで時間を節約できる。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "急单先问：哪天要用、最少要几件",
+    "en": "Rush order? Ask what date and the minimum needed",
+    "ja": "急ぎの依頼は、使う日と最低必要枚数をまず聞く"
+   },
+   {
+    "zh": "只承诺做得到的数；赶时间也不省检验",
+    "en": "Promise only what you can do; never skip inspection",
+    "ja": "できる数だけ約束する。急いでも検品は省かない"
+   },
+   {
+    "zh": "加急费写进邮件，对方回复同意再开工",
+    "en": "Email the rush cost; start once they reply \"approved\"",
+    "ja": "特急費用はメールに書き、承認の返信をもらって着手する"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "先问清活动日期和最低需要数量",
+    "en": "Asked for the event date and minimum quantity first",
+    "ja": "まずイベントの日付と最低必要枚数を確認した"
+   },
+   {
+    "zh": "只承诺 1,200 件，没有夸口全部提前",
+    "en": "Committed to 1,200 only, with no bragging about all 3,000",
+    "ja": "約束は1,200枚のみで、全量前倒しを安請け合いしなかった"
+   },
+   {
+    "zh": "说明加急费用的计算，由提出变更的一方承担",
+    "en": "Explained the rush cost and that the party making the change pays",
+    "ja": "特急費用の計算を示し、変更を求めた側の負担とした"
+   },
+   {
+    "zh": "坚持检验，并拿到书面确认才开工",
+    "en": "Kept the inspection and got written approval before starting",
+    "ja": "検品を守り、書面の承認を得てから着手した"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "您要赶的是哪一天？那天最少要多少件？",
+    "en": "What date are you working toward, and what's the minimum you need?",
+    "ja": "いつに間に合わせる必要がありますか。最低何枚必要ですか。"
+   },
+   {
+    "zh": "5 月 14 日，我能保证的是 1,200 件。",
+    "en": "I can commit to 1,200 pieces for May 14.",
+    "ja": "5月14日にお約束できるのは1,200枚です。"
+   },
+   {
+    "zh": "您今天回复同意，我们今晚就开工。",
+    "en": "If you approve it by email today, we'll start tonight.",
+    "ja": "本日メールでご承認いただければ、今夜から始めます。"
+   }
+  ]
+ },
+ {
+  "id": "mill-delay",
+  "side": "supplier",
+  "lang": "zh",
+  "level": 2,
+  "name": {
+   "zh": "面料商说要晚 8 天",
+   "en": "Fabric mill running 8 days late",
+   "ja": "生地屋から「8日遅れます」"
+  },
+  "who": {
+   "zh": "面料厂的业务员，嘴甜，爱说「尽量」，报喜不报忧。在意的是保住客户、别被老板骂。",
+   "en": "Sales rep at a fabric mill. Smooth talker, loves \"I'll try\", hides bad news. Wants to keep the client and avoid his boss's anger.",
+   "ja": "生地メーカーの営業。愛想がよく「できるだけ」が口癖で、悪い話は後回し。客を失わず、社長に怒られないことが大事。"
+  },
+  "setup": {
+   "zh": "面料 3,600 米，每米 22 元，共 79,200 元，已付 30% 定金。合同 1 月 15 日交，现在说 23 日。我方最多能等到 21 日；到 1,800 米就能先开裁。合同写明晚一天扣 0.5%，即 396 元。",
+   "en": "3,600 m at ¥22, ¥79,200 total, 30% deposit paid. Contract date Jan 15; now they say the 23rd. We can wait until the 21st at most, and can start cutting with 1,800 m. The contract deducts 0.5% (¥396) per day late.",
+   "ja": "生地3,600m、1m22元、合計79,200元、前金30％支払済み。契約納期は1月15日だが、23日になると言う。こちらの限界は21日で、1,800mあれば裁断を始められる。契約では1日遅れるごとに0.5％（396元）を減額。"
+  },
+  "goal": {
+   "zh": "17 日先到 1,800 米，20 日到齐",
+   "en": "1,800 m on the 17th, the rest by the 20th",
+   "ja": "17日に1,800m先行、20日までに全量"
+  },
+  "floor": {
+   "zh": "最晚 21 日到齐；日期写下来；检测不省",
+   "en": "All in by the 21st, dates in writing, no skipped tests",
+   "ja": "遅くとも21日に全量。日程は書面で。検査は省かない"
+  },
+  "hidden": {
+   "zh": "胚布早就备好了，是老板把染缸先让给了一个更大的客户；他不敢说，只推给染厂。",
+   "en": "The greige has been ready for ages. His boss gave the dye slot to a bigger client. He daren't say so and blames the dye house.",
+   "ja": "生機はとっくに揃っている。社長が染色の枠を大口客に回したのだが、言い出せず染工場のせいにしている。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "哥，跟您说个事，染厂排不上缸，15 号交不了，最快也要 23 号。",
+     "en": "Hey, I need to tell you something. The dye house has no slot. We can't make the 15th; the 23rd at the earliest.",
+     "ja": "すみません、ちょっとご報告が。染工場の枠が取れなくて、15日は無理です。早くても23日になります。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "怎么又晚了呀？23 号我们真的来不及，你再帮我催催染厂，能早一天是一天，真的拜托拜托了。",
+       "en": "Late again? The 23rd really doesn't work for us. Please push the dye house for me. Every day counts, I'm begging you.",
+       "ja": "また遅れるんですか。23日では本当に間に合いません。染工場をもう一度急かしてください。一日でも早く、お願いします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 2,
+       "risk": -1
+      },
+      "react": {
+       "zh": "行，我帮您催，尽量啊。",
+       "en": "Sure, I'll push them. I'll try.",
+       "ja": "分かりました、急かしてみます。できるだけですが。"
+      },
+      "why": {
+       "zh": "表达了着急，却只换来「尽量」。没问进度、没给日期，等于什么都没定。",
+       "en": "You showed urgency and got \"I'll try\" in return. No status, no date, so nothing is settled.",
+       "ja": "焦りは伝わったが、返ってきたのは「できるだけ」。進捗も日付もなく、何も決まっていない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "先不说 23 号。胚布现在在哪？下缸没有？你拍个现场视频给我，咱们一段一段看能抢几天。",
+       "en": "Let's set the 23rd aside. Where's the greige now? Is it in the dye bath yet? Send me a video and we'll see step by step how many days we can save.",
+       "ja": "23日の話はいったん置きましょう。生機は今どこですか。もう染めに入りましたか。現場の動画を送ってください。工程ごとに何日縮められるか見ましょう。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 5,
+       "risk": 7
+      },
+      "react": {
+       "zh": "呃……胚布到了，还没下缸。",
+       "en": "Uh... the greige is in, but not dyed yet.",
+       "ja": "ええと……生機は入っていますが、まだ染めていません。"
+      },
+      "why": {
+       "zh": "先查事实。卡在哪一步，决定了能抢几天；视频比「快了快了」可靠得多。",
+       "en": "Facts first. Where it's stuck tells you how many days you can recover, and a video beats \"almost there\".",
+       "ja": "まず事実確認。どの工程で止まっているかで縮められる日数が決まる。動画は「もうすぐです」よりずっと確か。"
+      }
+     },
+     {
+      "say": {
+       "zh": "23 号就 23 号吧，年底大家都不容易。我跟车间说一声往后排，你可别再往后拖了啊。",
+       "en": "Fine, the 23rd it is. Year-end is tough for everyone. I'll tell our workshop to push back. Just don't slip again, okay?",
+       "ja": "じゃあ23日でいいですよ。年末はどこも大変ですから。現場には後ろにずらすよう言っておきます。これ以上は遅らせないでくださいね。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": 3,
+       "risk": -12
+      },
+      "react": {
+       "zh": "谢谢哥！您真好说话。",
+       "en": "Thanks! You're so easy to work with.",
+       "ja": "ありがとうございます！話が早くて助かります。"
+      },
+      "why": {
+       "zh": "你最多只能等到 21 日，一开口就把自己的交期搭进去，还放弃了合同上的权利。",
+       "en": "You can only wait until the 21st. You just sacrificed your own delivery date and your rights under the contract.",
+       "ja": "待てるのは21日まで。最初の一言で自社の納期を犠牲にし、契約上の権利まで手放している。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "染厂的事我真做不了主，年底家家都在抢缸，您就体谅体谅。",
+     "en": "The dye house really isn't up to me. Everyone's fighting for slots at year-end. Please understand.",
+     "ja": "染工場のことは本当に私では決められないんです。年末はどこも枠の取り合いで。どうかご理解ください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "做不了主你当初签什么合同？你们这种厂我见多了，收钱的时候快，交货的时候就装可怜。",
+       "en": "If it's not up to you, why sign the contract? I've seen plenty of mills like yours: quick to take money, then play the victim on delivery.",
+       "ja": "決められないなら、なぜ契約したんですか。そういう工場は山ほど見てきました。金を取るのは早いのに、納品になると泣き落としですか。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -3,
+       "trust": -13,
+       "risk": 1
+      },
+      "react": {
+       "zh": "您这么说就没意思了。",
+       "en": "There's no need to talk like that.",
+       "ja": "そういう言い方をされると困ります。"
+      },
+      "why": {
+       "zh": "气出了，布还是没下缸。他跟你对立起来，后面有真消息也不肯告诉你了。",
+       "en": "You vented, but the fabric still isn't dyed. Now he's against you and won't share real news.",
+       "ja": "気は晴れても生地は染まらない。敵に回せば、この先の本当の情報も教えてもらえなくなる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "我理解，你也难做。那你帮我跟你们老板好好说说，我们是老客户了，请他多照顾照顾。",
+       "en": "I get it, you're in a tough spot. Could you put in a good word with your boss? We're a long-time client, so ask him to look after us.",
+       "ja": "分かります、あなたも大変ですよね。社長によく話してもらえませんか。うちは長い付き合いですから、少し配慮してほしいと。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 5,
+       "risk": -2
+      },
+      "react": {
+       "zh": "行，我找机会跟老板提一下。",
+       "en": "Okay, I'll mention it when I get a chance.",
+       "ja": "分かりました。機会を見て社長に話してみます。"
+      },
+      "why": {
+       "zh": "关系维护了，但靠人传话、靠情面，没有具体要求，老板听了也不知要做什么。",
+       "en": "Good for the relationship, but a relayed favor with no specific request leaves the boss nothing to act on.",
+       "ja": "関係は保てるが、伝言と情に頼るだけで具体的な要求がない。社長も何をすればいいか分からない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "我知道你为难，那就请能做主的来谈。今天下午 3 点，你、你老板和我通个电话，十分钟就好。",
+       "en": "I know it's hard for you, so let's bring in someone who can decide. You, your boss and I, a call at 3 this afternoon. Ten minutes.",
+       "ja": "お立場は分かります。では決められる方と話しましょう。今日の午後3時に、あなたと社長と私で電話しませんか。10分で済みます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 6,
+       "risk": 5
+      },
+      "react": {
+       "zh": "好，我去跟老板约。",
+       "en": "Okay, I'll set it up with my boss.",
+       "ja": "分かりました。社長に時間をもらいます。"
+      },
+      "why": {
+       "zh": "体谅人，但不接受「没人能做主」。约到有决定权的人和具体时间，事情才会动。",
+       "en": "Kind to him, but you don't accept that nobody can decide. The right person at a set time gets things moving.",
+       "ja": "相手を思いやりつつ「誰も決められない」は認めない。決裁者と時間を押さえて初めて事が動く。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "老板说要插缸也行，得加 2,000 元加急费，这钱您那边出。",
+     "en": "The boss says we can jump the dye queue, but there's a ¥2,000 rush fee, and that's on you.",
+     "ja": "社長が、割り込みで染めるのは可能だと。ただ特急料金が2,000元かかるので、そちらでご負担くださいとのことです。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "加急是为了补你们晚的天数，这钱该你们出。我能配合的是：首批 1,800 米验完合格，货款当天付。",
+       "en": "The rush makes up for your delay, so it's your cost. What I can do: once the first 1,800 m passes inspection, I pay for it the same day.",
+       "ja": "特急は御社の遅れを取り戻すためですから、費用は御社持ちです。こちらは、先行の1,800mが検査に合格したら、その分の代金を当日お支払いします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 5,
+       "risk": 7
+      },
+      "react": {
+       "zh": "当天付？那我跟老板说说看。",
+       "en": "Same day? Let me talk to the boss.",
+       "ja": "当日払いですか。社長に話してみます。"
+      },
+      "why": {
+       "zh": "守住「谁延误谁承担」，再拿对方想要的回款去换。提前付的是合格货的钱，不多花。",
+       "en": "You hold \"whoever's late pays\", then trade something they want: fast cash. It's for goods that passed, so no extra cost.",
+       "ja": "「遅れた側が負担」を守り、相手の欲しい早い入金と交換する。合格品の代金なので余計な出費はない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这样吧，加急费一人一半，我出 1,000。但是你得保证 17 号先给我 1,800 米，行不行？",
+       "en": "How about this: we split the rush fee and I pay ¥1,000. But you guarantee me 1,800 m on the 17th. Deal?",
+       "ja": "では特急料金は折半で、こちらが1,000元出します。その代わり、17日に1,800mを必ず先に納めてください。いいですか。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -3,
+       "trust": 4,
+       "risk": 5
+      },
+      "react": {
+       "zh": "行，这个我去说。",
+       "en": "Okay, I'll take that to him.",
+       "ja": "分かりました。それで話します。"
+      },
+      "why": {
+       "zh": "花小钱抢到日期，急的时候可以用。但延误不是你造成的，等于替对方买了单。",
+       "en": "Paying a little to win back days can make sense in a pinch, but the delay wasn't yours, so you covered their bill.",
+       "ja": "少額で日程を取り戻すのは、急場ではありうる。ただ遅れの原因は自社になく、相手の費用を肩代わりしている。"
+      }
+     },
+     {
+      "say": {
+       "zh": "行行行，2,000 就 2,000，我现在就转给你。钱不是问题，只要你赶紧给我下缸就行了。",
+       "en": "Fine, fine, ¥2,000 it is. I'll transfer it right now. Money isn't the issue, just get it dyed quickly.",
+       "ja": "分かりました、2,000元ですね。今すぐ振り込みます。お金は問題じゃないので、とにかく早く染めてください。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -9,
+       "trust": 3,
+       "risk": -7
+      },
+      "react": {
+       "zh": "好嘞，收到钱我就去安排。",
+       "en": "Great, I'll arrange it once the money's in.",
+       "ja": "了解です。入金を確認したら手配します。"
+      },
+      "why": {
+       "zh": "对方违约你付钱，也没换到任何日期。下次他会发现：晚交还能多收一笔。",
+       "en": "They breach, you pay, and you got no date in return. They learn that being late earns extra.",
+       "ja": "相手の契約違反なのに支払い、日付も得ていない。「遅れれば追加でもらえる」と学ばせてしまう。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "要不缩水率和色牢度就先不测了，直接发货，能省出一天来。",
+     "en": "What if we skip the shrinkage and colorfastness tests and ship right away? That saves a day.",
+     "ja": "縮率と染色堅牢度の試験は省いて、そのまま出荷しませんか。1日短縮できます。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "可以，你们的布我用过，一直没什么问题。先发过来裁了再说，真有事咱们后面再商量。",
+       "en": "Okay, I've used your fabric before and it's been fine. Ship it, we'll cut it, and if there's a problem we'll sort it out later.",
+       "ja": "いいですよ。御社の生地は前にも使って問題なかったですし。先に送ってください。裁断を進めて、何かあれば後で相談しましょう。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 1,
+       "trust": 2,
+       "risk": -17
+      },
+      "react": {
+       "zh": "好，那我今晚就装车。",
+       "en": "Okay, I'll load the truck tonight.",
+       "ja": "では、今夜積み込みます。"
+      },
+      "why": {
+       "zh": "裁了的布基本退不回去。缩水超标就是整批成衣报废，为省一天押上全单。",
+       "en": "Once cut, fabric can hardly be returned. If shrinkage is off, the whole garment lot is ruined. You bet the order to save one day.",
+       "ja": "裁断した生地はまず返品できない。縮率が外れれば製品は全滅。1日のために注文全体を賭けることになる。"
+      },
+      "stop": true
+     },
+     {
+      "say": {
+       "zh": "不行，检测一定要做，这个没得商量。该测的你们一项都不能少，不然货到了我也不会收的。",
+       "en": "No. The tests must be done, that's not negotiable. Don't leave out a single one, or I'll refuse the goods.",
+       "ja": "だめです。検査は必ずやってください。そこは譲れません。一項目でも抜けていたら、届いても受け取りません。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 4
+      },
+      "react": {
+       "zh": "那就又得多等一天了。",
+       "en": "Then it's another day's wait.",
+       "ja": "それだと、また1日延びますよ。"
+      },
+      "why": {
+       "zh": "底线守得对，但只说「不行」，那一天怎么抢回来没有提，交期压力还在。",
+       "en": "You held the right line, but only said no. You didn't say how to win back that day, so the pressure remains.",
+       "ja": "守るべき線は正しい。ただ「だめ」だけで、その1日をどう取り戻すかがなく、納期の問題は残る。"
+      }
+     },
+     {
+      "say": {
+       "zh": "检测不能省，但可以抢时间。出缸先剪 2 米，叫快递送过来，我们这边连夜测，你同时打卷。",
+       "en": "We can't skip the tests, but we can overlap. Cut 2 m as soon as it's dyed and courier it over. We'll test overnight while you roll the rest.",
+       "ja": "検査は省けませんが、並行はできます。染め上がったら先に2m切って宅配で送ってください。こちらで夜のうちに試験するので、その間に巻いてください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 6,
+       "risk": 9
+      },
+      "react": {
+       "zh": "这样行，不耽误。",
+       "en": "That works. No time lost.",
+       "ja": "それならいけますね。遅れません。"
+      },
+      "why": {
+       "zh": "不降标准，把检测和打卷并行。省的是等待时间，不是质量。",
+       "en": "The standard stays; testing and rolling run in parallel. You save waiting time, not quality.",
+       "ja": "基準は下げず、試験と巻き取りを同時に進める。削るのは待ち時間で、品質ではない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "行行行，17 号我尽量先给您一批，剩下的也抓紧。您放心！",
+     "en": "All right, all right. I'll try to get you a first batch on the 17th and hurry the rest. Don't worry!",
+     "ja": "分かりました。17日にできるだけ先に一部お送りして、残りも急ぎます。ご安心ください！"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "好，那就辛苦你了，我相信你。17 号我让仓库等着收货，有什么变化你第一时间告诉我啊。",
+       "en": "Great, thanks for your hard work, I trust you. I'll have the warehouse ready on the 17th. Tell me right away if anything changes.",
+       "ja": "では、よろしくお願いします。信じていますよ。17日は倉庫で待機させますので、変更があればすぐ知らせてください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 5,
+       "risk": -1
+      },
+      "react": {
+       "zh": "没问题，有事我就说。",
+       "en": "No problem, I'll let you know.",
+       "ja": "はい、何かあれば言います。"
+      },
+      "why": {
+       "zh": "气氛很好，但「尽量」「一批」都没有数。17 日来 300 米，他也算做到了。",
+       "en": "Nice mood, but \"try\" and \"a batch\" mean nothing. If 300 m shows up on the 17th, he's kept his word.",
+       "ja": "雰囲気は良いが、「できるだけ」「一部」に数字がない。17日に300m届いても、約束を守ったことになる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "咱们别说「尽量」。我发个补充协议：17 日 1,800 米，20 日到齐，再晚按合同每天扣 396 元。你们盖章回我。",
+       "en": "Let's drop \"try\". I'll send an addendum: 1,800 m on the 17th, the rest by the 20th, then ¥396 a day per the contract. Stamp it and send it back.",
+       "ja": "「できるだけ」はやめましょう。覚書を送ります。17日に1,800m、20日までに全量、それ以降は契約どおり1日396元の減額です。押印して返送してください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 5,
+       "risk": 10
+      },
+      "react": {
+       "zh": "……好，我让老板盖章。",
+       "en": "...Okay, I'll get the boss to stamp it.",
+       "ja": "……分かりました。社長に押印してもらいます。"
+      },
+      "why": {
+       "zh": "把口头话变成数量、日期和后果。扣款本来就在合同里，不是威胁，只是照约定办。",
+       "en": "Talk becomes quantity, date and consequence. The deduction was already in the contract, so it's no threat.",
+       "ja": "口約束を数量・日付・結果に変える。減額はもともと契約にあるので脅しではなく、約束どおりにするだけ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "你要是 17 号再不到，我就到处跟人说你们厂不讲信用，看以后还有谁敢买你们家的布！",
+       "en": "If it's not here on the 17th, I'll tell everyone your mill can't be trusted. Let's see who buys your fabric then!",
+       "ja": "17日に届かなかったら、おたくは信用できないと言いふらしますよ。そうなったら、誰も生地を買わなくなりますからね！"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -2,
+       "trust": -8,
+       "risk": -3
+      },
+      "react": {
+       "zh": "您爱说就说吧，我也尽力了。",
+       "en": "Say what you like. I've done my best.",
+       "ja": "お好きにどうぞ。私も精一杯やっています。"
+      },
+      "why": {
+       "zh": "放狠话换不来布。合同里有现成的扣款条款不用，反倒让自己显得没道理。",
+       "en": "Threats don't produce fabric. You ignored the penalty clause you already have and made yourself look unreasonable.",
+       "ja": "脅しても生地は届かない。契約に減額条項があるのに使わず、かえって自分の立場を悪くしている。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "先问卡在哪一步，再谈能抢几天",
+    "en": "Ask which step it's stuck at, then how many days to save",
+    "ja": "どの工程で止まっているかを聞いてから、短縮を話す"
+   },
+   {
+    "zh": "分批到货，先保住开裁",
+    "en": "Take partial deliveries so cutting can start",
+    "ja": "分納で受け取り、まず裁断を守る"
+   },
+   {
+    "zh": "把「尽量」换成数量、日期和扣款",
+    "en": "Replace \"I'll try\" with quantity, date and penalty",
+    "ja": "「できるだけ」を数量・日付・減額に置き換える"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "问清实际进度，并要求视频或照片证明",
+    "en": "Asked for the real status with video or photo proof",
+    "ja": "実際の進捗を確認し、動画や写真を求めた"
+   },
+   {
+    "zh": "提出分批方案：先 1,800 米，再到齐",
+    "en": "Proposed a split: 1,800 m first, then the rest",
+    "ja": "分納案を出した：まず1,800m、その後に全量"
+   },
+   {
+    "zh": "没有替对方的延误买单，也没有放弃检测",
+    "en": "Didn't pay for their delay or give up testing",
+    "ja": "相手の遅れの費用を負担せず、検査も省かなかった"
+   },
+   {
+    "zh": "语气平和，最后落实成书面日期",
+    "en": "Stayed calm and ended with written dates",
+    "ja": "冷静に話し、最後は書面の日程に落とし込んだ"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "胚布现在在哪一步？拍个视频给我。",
+    "en": "What stage is the greige at now? Please send me a video.",
+    "ja": "生機は今どの工程ですか。動画を送ってください。"
+   },
+   {
+    "zh": "17 日先给我 1,800 米，我好开裁。",
+    "en": "Give me 1,800 meters on the 17th so I can start cutting.",
+    "ja": "17日に1,800m先にください。裁断を始めたいので。"
+   },
+   {
+    "zh": "咱们别说「尽量」，把日期写下来。",
+    "en": "Let's not say \"try\". Let's put the date in writing.",
+    "ja": "「できるだけ」ではなく、日付を書面にしましょう。"
+   }
+  ]
+ },
+ {
+  "id": "mill-moq",
+  "side": "supplier",
+  "lang": "zh",
+  "level": 1,
+  "name": {
+   "zh": "起订太高，我只要 600 米",
+   "en": "MOQ too high, I need 600 m",
+   "ja": "最低数量が多すぎる、必要なのは600m"
+  },
+  "who": {
+   "zh": "面料厂的销售经理，算盘打得精，嫌小单麻烦，但也想要稳定的客户。在意开缸不亏钱。",
+   "en": "Sales manager at a fabric mill. Counts every penny, finds small orders a nuisance, but wants steady clients. Won't dye at a loss.",
+   "ja": "生地メーカーの営業部長。計算が細かく小口は面倒だが、安定した客は欲しい。染めて赤字になるのだけは避けたい。"
+  },
+  "setup": {
+   "zh": "日本客户的小单要用 600 米斜纹棉布，面料厂起订量 3,000 米，每米 28 元。600 米原价 16,800 元；我方能承受到每米 32 元，即 19,200 元。",
+   "en": "A small Japanese order needs 600 m of cotton twill. The mill's MOQ is 3,000 m at ¥28/m. 600 m at that price is ¥16,800; we can go up to ¥32/m, or ¥19,200.",
+   "ja": "日本のお客様の小ロットで綿ツイルが600m必要。生地屋の最低は3,000m、1m28元。600mなら16,800元で、こちらの上限は1m32元、19,200元。"
+  },
+  "goal": {
+   "zh": "拿到 600 米，折合每米不超过 31 元",
+   "en": "Get 600 m at no more than ¥31/m all-in",
+   "ja": "600mを、込みで1m31元以下で確保する"
+  },
+  "floor": {
+   "zh": "每米最多 32 元；不为凑起订量多囤布",
+   "en": "¥32/m at most; no overbuying to meet the MOQ",
+   "ja": "1m32元が上限。最低数量のために余分に買わない"
+  },
+  "hidden": {
+   "zh": "仓库里压着 1,000 多米同规格胚布，是别人取消的单，他正愁没人要。",
+   "en": "Over 1,000 m of the same greige sits in his warehouse from a cancelled order, and he's worried no one will take it.",
+   "ja": "倉庫に同じ規格の生機が1,000m余り眠っている。キャンセル分で、引き取り手がなく困っている。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "我们起订量 3,000 米，600 米真做不了，您去市场上看看现货吧。",
+     "en": "Our minimum is 3,000 meters. 600 really isn't possible. Try the market for stock fabric.",
+     "ja": "うちは最低3,000mからです。600mは本当に無理なので、市場で在庫品を探してみてください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "别啊，我们以后每个月都有几万米的量，这次就是先试试，你先给我做 600 米吧，亏不了你。",
+       "en": "Come on, we'll be doing tens of thousands of meters every month. This is just a trial. Do the 600 for me, you won't lose out.",
+       "ja": "そう言わずに。今後は毎月何万mも出ますから。今回はお試しです。まず600m作ってください、損はさせません。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -3,
+       "trust": 1,
+       "risk": -8
+      },
+      "react": {
+       "zh": "每月几万米？那先签个年单吧。",
+       "en": "Tens of thousands a month? Then let's sign an annual order.",
+       "ja": "毎月何万m？ では年間契約を結びましょう。"
+      },
+      "why": {
+       "zh": "编出来的量一追问就穿。面料圈子小，信用没了，下次真有单也没人理。",
+       "en": "An invented volume collapses at the first question. The trade is small; lose credibility and no one helps when you have a real order.",
+       "ja": "作り話の数量は、聞かれればすぐばれる。狭い業界なので、信用を失えば本当の注文でも相手にされない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "起订量我理解，开缸有成本。那您仓库里有没有同规格的胚布或现货？我只要 600 米，颜色可以商量。",
+       "en": "I understand the minimum; dyeing costs money. Do you have greige or stock in the same spec? I only need 600 m, and I'm flexible on color.",
+       "ja": "最低数量は分かります、染めにはコストがかかりますから。同じ規格の生機か在庫はありませんか。600mだけで、色は相談できます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 6,
+       "risk": 5
+      },
+      "react": {
+       "zh": "胚布啊……我得查一下仓库。",
+       "en": "Greige... I'd have to check the warehouse.",
+       "ja": "生機ですか……倉庫を確認しないと。"
+      },
+      "why": {
+       "zh": "起订量卡的多半是织布和开缸。问库存胚布，等于绕开了最贵的那一步。",
+       "en": "MOQs mostly come from weaving and dyeing. Asking for greige in stock gets around the biggest hurdle.",
+       "ja": "最低数量の理由はたいてい製織と染色。在庫の生機を聞けば、一番重い工程を避けられる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "能不能通融一下？我们是小厂，客户就要这么多，3,000 米我真的用不完。您帮帮忙，下次我多订一点。",
+       "en": "Could you make an exception? We're a small factory and that's all my client needs. I can't use 3,000 m. Help me out and I'll order more next time.",
+       "ja": "何とかなりませんか。うちは小さな工場で、お客様の数量がこれだけなんです。3,000mは使い切れません。助けてください、次は多めに頼みます。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 3,
+       "risk": 0
+      },
+      "react": {
+       "zh": "谁都这么说，我也难办啊。",
+       "en": "Everybody says that. It's hard for me too.",
+       "ja": "皆さんそうおっしゃるので、こちらも困ります。"
+      },
+      "why": {
+       "zh": "态度诚恳，但只有请求，没给对方任何能赚钱、能解决问题的办法。",
+       "en": "Sincere, but it's only a plea. You offer nothing that earns him money or solves his problem.",
+       "ja": "誠実だがお願いだけ。相手が儲かる方法も、問題を解決する方法も示していない。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "就算有胚布，600 米单独开一缸，人工水电都一样，我得亏钱。",
+     "en": "Even with greige, dyeing 600 meters alone costs the same labor and utilities. I'd lose money.",
+     "ja": "生機があっても、600mだけで一釜染めたら人件費も光熱費も同じです。赤字ですよ。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "不能让您亏。小缸多出来的成本是多少？您报个一次性的小缸费，或者跟别人的同色单拼一缸，我可以等几天。",
+       "en": "I don't want you to lose money. What's the extra cost of a small dye lot? Quote me a one-time fee, or combine it with a same-color order. I can wait a few days.",
+       "ja": "赤字にはさせません。小口染めで余計にかかる分はいくらですか。一回限りの小口料金を出すか、同じ色の注文と一緒に染めてください。数日なら待てます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 6,
+       "trust": 6,
+       "risk": 4
+      },
+      "react": {
+       "zh": "小缸费的话，大概 1,500 元。",
+       "en": "A small-lot fee would be about ¥1,500.",
+       "ja": "小口料金なら、1,500元くらいですね。"
+      },
+      "why": {
+       "zh": "承认他的成本，把「不能做」变成「差多少钱」。有了具体数字，就能谈了。",
+       "en": "You accept his cost and turn \"impossible\" into \"how much short\". Once there's a number, you can negotiate.",
+       "ja": "相手のコストを認め、「できない」を「いくら足りないか」に変える。数字が出れば交渉できる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "亏不了多少吧？28 元一米您本来就有利润。600 米也是生意，您总比让缸空着要强，对不对？",
+       "en": "You can't lose that much. There's already profit in ¥28. 600 m is still business, and it beats an empty dye machine, right?",
+       "ja": "そんなに赤字にはならないでしょう。28元なら利益は出ているはずです。600mでも商売ですし、釜を空けておくよりいいですよね。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -3,
+       "risk": 1
+      },
+      "react": {
+       "zh": "您是不知道我们的成本。",
+       "en": "You don't know what our costs are.",
+       "ja": "うちのコストをご存じないでしょう。"
+      },
+      "why": {
+       "zh": "「总比空着强」有点道理，可你在替他算账，还是猜的，他只会急着反驳。",
+       "en": "\"Better than empty\" has some logic, but you're guessing at his books, so he'll just argue back.",
+       "ja": "「空けておくよりいい」に一理あるが、推測で相手の帳簿を語っている。反論されるだけだ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那就算了，我去找别家。市场上做斜纹的多的是，也不是非得求着您家，到时候您别后悔就行。",
+       "en": "Forget it, I'll go elsewhere. Plenty of mills make twill. I don't have to beg you. Just don't regret it later.",
+       "ja": "ならいいです、よそを当たります。ツイルを作る工場はいくらでもありますから。頭を下げる必要もないですし、後悔しないでくださいね。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": -3,
+       "risk": -4
+      },
+      "react": {
+       "zh": "行，那您慢走。",
+       "en": "Fine. Take care, then.",
+       "ja": "そうですか。では、お気をつけて。"
+      },
+      "why": {
+       "zh": "600 米在他眼里本来就是麻烦，用走人来吓他没有分量，只会把自己逼进死角。",
+       "en": "To him 600 m is a nuisance anyway. Threatening to leave carries no weight and just corners you.",
+       "ja": "600mはもともと相手には面倒な注文。「帰る」と脅しても効かず、自分を追い込むだけ。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "这样吧，我也不跟您算细账了，600 米给您 36 元一米，做不做？",
+     "en": "Tell you what, let's not go into details. 600 meters at ¥36 each. Yes or no?",
+     "ja": "では、細かい計算は抜きにして、600mで1m36元。どうされますか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "36 太贵了，我客户那边接受不了。您再便宜点，33 行不行？33 的话我现在就能给您定下来。",
+       "en": "¥36 is too much, my client won't take it. Come down a bit. How about ¥33? At ¥33 I can confirm right now.",
+       "ja": "36元は高すぎます。お客様が納得しません。もう少し下げて、33元でどうですか。33元なら今すぐ決めます。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 0
+      },
+      "react": {
+       "zh": "33 啊……让我想想。",
+       "en": "¥33... let me think.",
+       "ja": "33元ですか……ちょっと考えます。"
+      },
+      "why": {
+       "zh": "会还价，但 33 元已经超过 32 元的底线，也没弄清 36 元里到底包了什么。",
+       "en": "You countered, but ¥33 is already over your ¥32 limit, and you never asked what's inside the ¥36.",
+       "ja": "値切ったのは良いが、33元は上限の32元を超えている。36元の中身も確かめていない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "36 比原价多 4,800 元，有点多。咱们拆开算：布价还是 28，另加小缸费 1,500，合 30.5 元一米，您看行吗？",
+       "en": "¥36 adds ¥4,800 over the list price, that's a lot. Let's split it: fabric stays at ¥28 plus a ¥1,500 small-lot fee. That's ¥30.5 a meter. Okay?",
+       "ja": "36元だと元の価格より4,800元高く、ちょっと多いです。分けて計算しましょう。生地は28元のまま、小口料金を1,500元。1mあたり30.5元です。いかがですか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 8,
+       "trust": 5,
+       "risk": 4
+      },
+      "react": {
+       "zh": "您这账算得真清楚。",
+       "en": "You really know your numbers.",
+       "ja": "計算がしっかりしていますね。"
+      },
+      "why": {
+       "zh": "拆开后，多付的只有一次性费用，布价没被抬高。以后量大了，小缸费自然就没了。",
+       "en": "Split out, the extra is a one-time fee and the fabric price stays put. When volume grows, the fee simply drops away.",
+       "ja": "分ければ、余分に払うのは一回限りの費用だけで、生地単価は上がらない。数量が増えれば小口料金は消える。"
+      }
+     },
+     {
+      "say": {
+       "zh": "行吧，36 就 36，小单嘛我也没办法。您赶紧帮我安排上就行，多出来的钱我再找客户去加。",
+       "en": "All right, ¥36. It's a small order, what can I do. Just get it going, and I'll ask my client to pay the difference.",
+       "ja": "分かりました、36元で。小口だから仕方ないです。早く手配してください。増えた分はお客様に上乗せをお願いします。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -11,
+       "trust": 3,
+       "risk": -3
+      },
+      "react": {
+       "zh": "爽快！我马上安排。",
+       "en": "Great! I'll arrange it right away.",
+       "ja": "話が早い！ すぐ手配します。"
+      },
+      "why": {
+       "zh": "21,600 元，超出上限 2,400。日本客户的报价已经给出去，再去加价很伤信用。",
+       "en": "That's ¥21,600, ¥2,400 over your limit. Going back to a Japanese client to raise a quoted price hurts your credibility.",
+       "ja": "21,600元で、上限を2,400元超える。日本のお客様に見積もり後の値上げを頼むと、信用を傷つける。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "要不您拿 1,500 米，我给您 29 元，不收小缸费，多划算啊。",
+     "en": "Or take 1,500 meters at ¥29 with no small-lot fee. That's a great deal.",
+     "ja": "では1,500mなら29元で、小口料金もなし。お得ですよ。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "不用了，我就要 600 米，多一米我都用不上。您就别给我推别的了，按咱们刚才说的那个来吧。",
+       "en": "No thanks, I want 600 m and not a meter more. Please don't push anything else. Let's go with what we were discussing.",
+       "ja": "結構です。600mだけで、1mも余分には使えません。ほかの提案はいいので、先ほどの話で進めましょう。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 0,
+       "risk": 4
+      },
+      "react": {
+       "zh": "行吧，那就 600 米。",
+       "en": "Fine, 600 meters then.",
+       "ja": "分かりました。では600mで。"
+      },
+      "why": {
+       "zh": "没有上当，但拒绝得有点冲，也没借他想多卖的心思，换一点对自己有用的条件。",
+       "en": "You didn't fall for it, but it was a bit curt, and you didn't use his wish to sell more to get something useful.",
+       "ja": "乗せられなかったのは良い。ただ少しきつく、もっと売りたい相手の気持ちを条件に活かせていない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "单价是好，可我多花 25,200 元，900 米还压在仓库。这次 600 米；追加时您别再收小缸费，行吗？",
+       "en": "Nice price, but I'd spend ¥25,200 more and have 900 m sitting in storage. 600 m this time. If I reorder, could you waive the small-lot fee?",
+       "ja": "単価は良いですが、25,200元多く払って900mが倉庫に残ります。今回は600mで。追加のときは小口料金なしにしてもらえませんか。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 6,
+       "risk": 6
+      },
+      "react": {
+       "zh": "追加满 1,000 米，就不收。",
+       "en": "Reorder 1,000 meters or more and I'll waive it.",
+       "ja": "追加が1,000m以上なら、いただきません。"
+      },
+      "why": {
+       "zh": "便宜看总金额，不看单价。18,300 元变 43,500 元，省下的都成了库存。",
+       "en": "Judge a bargain by the total, not the unit price. ¥18,300 becomes ¥43,500, and the \"saving\" turns into stock.",
+       "ja": "得かどうかは単価でなく総額で見る。18,300元が43,500元になり、浮いた分は在庫に化ける。"
+      }
+     },
+     {
+      "say": {
+       "zh": "29 是真划算，那我就拿 1,500 米吧。多出来的先放仓库，以后总有客户会用得上的，不会浪费。",
+       "en": "¥29 really is a bargain. I'll take 1,500 m. The extra can sit in the warehouse. Some client will use it someday, so it won't go to waste.",
+       "ja": "29元は確かにお得ですね。では1,500mいただきます。余りは倉庫に置いておけば、いつか誰かが使うでしょう。無駄にはなりません。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -12,
+       "trust": 4,
+       "risk": -5
+      },
+      "react": {
+       "zh": "好嘞，1,500 米我记下了！",
+       "en": "Great, 1,500 meters, noted!",
+       "ja": "はい、1,500mで承りました！"
+      },
+      "why": {
+       "zh": "为省一点单价多花 25,200 元。日本客户每季换颜色，「以后总会用上」往往就是死库存。",
+       "en": "You spend ¥25,200 more to shave the unit price. Japanese clients change colors every season; \"someday\" usually means dead stock.",
+       "ja": "単価を少し下げるために25,200元余計に使う。日本のお客様は毎季色が変わり、「いつか使う」はたいてい死蔵在庫になる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "行，600 米我给您做。那以后您的斜纹布，可都得在我们家订啊。",
+     "en": "Okay, I'll do your 600 meters. But from now on, all your twill comes from us.",
+     "ja": "では600m、お受けします。その代わり、今後ツイルは全部うちに注文してくださいよ。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "没问题！以后我们所有的斜纹布都在您这儿订，别家我一概不看了，您就放一百个心吧。",
+       "en": "No problem! We'll order all our twill from you and won't even look at anyone else. You have nothing to worry about.",
+       "ja": "もちろんです！ 今後ツイルは全部おたくに頼みます。よそは一切見ませんから、安心してください。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -4,
+       "trust": 5,
+       "risk": -10
+      },
+      "react": {
+       "zh": "好，这话我可记住了。",
+       "en": "Good. I'll hold you to that.",
+       "ja": "では、その言葉、覚えておきますよ。"
+      },
+      "why": {
+       "zh": "为 600 米许下独家，以后价格、交期都没了比较。做不到又成了失信。",
+       "en": "You promised exclusivity over 600 m. You lose any price or lead-time comparison, and breaking it costs you trust.",
+       "ja": "600mのために独占を約束してしまった。価格も納期も比べられなくなり、守れなければ信用を失う。"
+      }
+     },
+     {
+      "say": {
+       "zh": "全部我不敢答应，斜纹布会先找您报价。这单您把缸差和交期写进合同，做得稳，我自然常来。",
+       "en": "I can't promise all of it, but I'll ask you for a quote first on twill. Put shade tolerance and delivery date in the contract. Do this one well and I'll be back.",
+       "ja": "全部とはお約束できませんが、ツイルはまずおたくに見積もりをお願いします。今回は色差の許容範囲と納期を契約書に入れてください。安定していれば、自然とまた来ます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 7,
+       "risk": 7
+      },
+      "react": {
+       "zh": "实在。合同我下午发您。",
+       "en": "Fair enough. I'll send the contract this afternoon.",
+       "ja": "正直でいいですね。契約書は午後に送ります。"
+      },
+      "why": {
+       "zh": "只答应做得到的：优先询价，不是独家。小单一样要写清缸差和交期。",
+       "en": "Promise only what you can keep: first call, not exclusivity. Small orders need shade and delivery terms in writing too.",
+       "ja": "約束は守れる範囲で。優先的に見積もりを頼むだけで、独占ではない。小口でも色差と納期は書面にする。"
+      }
+     },
+     {
+      "say": {
+       "zh": "以后的事以后再看吧，有合适的单子我肯定会想到您的。这次先麻烦您，把 600 米给我做好就行。",
+       "en": "We'll see about the future. If something suitable comes up I'll think of you. For now, please just do a good job on the 600 m.",
+       "ja": "先のことは、またその時に。合う注文があれば必ず声をかけます。今回はまず、この600mをしっかりお願いします。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 3,
+       "risk": 0
+      },
+      "react": {
+       "zh": "行，那就先这样。",
+       "en": "Okay, let's leave it at that.",
+       "ja": "分かりました。ではそういうことで。"
+      },
+      "why": {
+       "zh": "没乱许诺，挺好。但话说得太虚，也漏了合同，小单出了缸差就没有依据。",
+       "en": "Good that you didn't overpromise. But it's vague and you skipped the contract, so you have no basis if the shade is off.",
+       "ja": "安請け合いしないのは良い。ただ曖昧で契約の話も抜けており、色差が出ても主張の根拠がない。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "起订量卡在开缸成本，先问胚布和拼缸",
+    "en": "MOQs hide dyeing costs; ask about greige and shared lots",
+    "ja": "最低数量の壁は染色コスト。生機と相乗り染めを聞く"
+   },
+   {
+    "zh": "小缸费单列，别让布价被抬高",
+    "en": "Keep the small-lot fee separate from the fabric price",
+    "ja": "小口料金は別立てにし、生地単価を上げさせない"
+   },
+   {
+    "zh": "看总金额，不为便宜单价囤布",
+    "en": "Look at the total; don't stockpile for a unit price",
+    "ja": "総額で判断し、安い単価につられて在庫を持たない"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "问到了库存胚布、现货或拼缸的可能",
+    "en": "Asked about greige, stock or shared dye lots",
+    "ja": "在庫の生機・既製品・相乗り染めの可能性を聞いた"
+   },
+   {
+    "zh": "把额外成本拆成一次性费用来谈",
+    "en": "Broke the extra cost out as a one-time fee",
+    "ja": "余分なコストを一回限りの費用として切り分けた"
+   },
+   {
+    "zh": "没有编造未来的大单，也没有许诺独家",
+    "en": "Invented no future volume and promised no exclusivity",
+    "ja": "将来の大口注文を作り話にせず、独占も約束しなかった"
+   },
+   {
+    "zh": "只买 600 米左右，并把缸差、交期写进合同",
+    "en": "Bought only about 600 m, with shade and delivery in the contract",
+    "ja": "約600mだけ買い、色差と納期を契約書に入れた"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "仓库里有没有同规格的胚布？",
+    "en": "Do you have greige in the same spec in stock?",
+    "ja": "同じ規格の生機は、倉庫にありませんか。"
+   },
+   {
+    "zh": "布价不变，小缸费另算，行吗？",
+    "en": "Can we keep the fabric price and add a small-lot fee separately?",
+    "ja": "生地の単価はそのままで、小口料金を別にしていただけますか。"
+   },
+   {
+    "zh": "这次我只要 600 米，多的用不上。",
+    "en": "I only need 600 meters this time. I can't use any more.",
+    "ja": "今回必要なのは600mだけです。それ以上は使えません。"
+   }
+  ]
+ },
+ {
+  "id": "kickback",
+  "side": "people",
+  "lang": "zh",
+  "level": 3,
+  "name": {
+   "zh": "客户的跟单暗示要「辛苦费」",
+   "en": "Client's rep hints at a kickback",
+   "ja": "客先の担当者が「謝礼」をほのめかす"
+  },
+  "who": {
+   "zh": "客户公司的跟单，负责催货验货，说话绕弯子，常拿别家做比较。在意好处，也怕被公司知道。",
+   "en": "The client's merchandiser, handles follow-up and inspection. Speaks in hints, compares you with others. Wants a perk and fears her company finding out.",
+   "ja": "客先の生産管理担当で、進捗管理と検品を受け持つ。遠回しに話し、よそと比べたがる。見返りは欲しいが、会社に知られるのは怖い。"
+  },
+  "setup": {
+   "zh": "衬衫 2,000 件，每件 85 元，共 170,000 元，下周按合同 AQL 2.5 验货。对方暗示每件给 1 元，共 2,000 元，私下转。正式的量价：做到 3,000 件，每件 84 元。",
+   "en": "Shirts, 2,000 pcs at ¥85, ¥170,000 total, inspection next week to AQL 2.5 per contract. She hints at ¥1 a piece, ¥2,000 in all, paid privately. Our official volume price: ¥84 each at 3,000 pcs.",
+   "ja": "シャツ2,000枚、1枚85元、合計170,000元、来週、契約のAQL2.5で検品。1枚1元、計2,000元を個人的に払うようほのめかされる。正式な数量価格は3,000枚で1枚84元。"
+  },
+  "goal": {
+   "zh": "不给钱，订单照常走，关系不撕破",
+   "en": "Pay nothing, keep the order on track, stay civil",
+   "ja": "金は払わず、注文は予定どおり、関係も壊さない"
+  },
+  "floor": {
+   "zh": "一分不私下给；留记录并按公司规定上报",
+   "en": "Nothing under the table; keep records and report by policy",
+   "ja": "裏金は一切なし。記録を残し、会社の規定で報告する"
+  },
+  "hidden": {
+   "zh": "她只是试探，也没有权力单独判货不合格；她公司有供应商投诉渠道，她最怕被写进邮件。",
+   "en": "She's just testing, and can't fail goods on her own. Her company has a supplier hotline, and being named in an email is her biggest fear.",
+   "ja": "探りを入れているだけで、一人で不合格にする権限もない。会社には取引先の通報窓口があり、メールに書かれるのを一番恐れている。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "你们这单我可没少操心。别的厂都挺懂事的，你们嘛……你懂的。",
+     "en": "I've put a lot of work into your order. Other factories know how things are done. As for you... you know what I mean.",
+     "ja": "御社の注文、ずいぶん気を配ってきたんですよ。ほかの工場さんは皆さん気が利くんですけどね。御社は……お分かりでしょう。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "懂懂懂，姐您放心，我们也不会让您白忙的。等这批货顺利过了，肯定少不了您的那一份。",
+       "en": "Got it, got it. Don't worry, we won't let your hard work go unrewarded. Once this lot passes, you'll get your share.",
+       "ja": "分かってます、分かってます。ご心配なく、ただ働きはさせません。この分が無事に通ったら、必ずお礼をしますから。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -6,
+       "trust": 2,
+       "risk": -10
+      },
+      "react": {
+       "zh": "还是你会做事，那我等着啊。",
+       "en": "You know how things work. I'll be waiting.",
+       "ja": "話が分かりますね。では、待っていますよ。"
+      },
+      "why": {
+       "zh": "还没弄清就先许诺，等于答应了回扣。之后不给是失信，给了就是违规。",
+       "en": "You promised before knowing what she meant. That's agreeing to a kickback: break it and you lie, keep it and you're in violation.",
+       "ja": "確かめる前に約束し、見返りを認めたも同然。払わなければ約束破り、払えば違反になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这单您确实辛苦了。要是我们哪里配合得不好，害您多跑了腿，您直接说，我马上安排人改。",
+       "en": "You really have worked hard on this. If we've been slow anywhere and made extra work for you, tell me straight and I'll get it fixed.",
+       "ja": "本当にお世話になっています。弊社の対応が悪くてお手間をおかけしているなら、はっきりおっしゃってください。すぐに改善させます。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 3,
+       "trust": 6,
+       "risk": 6
+      },
+      "react": {
+       "zh": "也不是配合的问题……",
+       "en": "It's not really about that...",
+       "ja": "そういう問題でもないんですけど……"
+      },
+      "why": {
+       "zh": "先当成工作问题来接，不冤枉人，也不接暗示。她要么说正事，要么得自己挑明。",
+       "en": "Treat it as a work issue: you accuse no one and don't take the hint. She must talk business or spell it out.",
+       "ja": "まず仕事の話として受ける。疑いもせず、ほのめかしにも乗らない。相手は本題を話すか、自分で口にするしかない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "哈哈，您辛苦您辛苦！改天您有空来我们厂里坐坐，我请您喝杯茶，咱们好好聊聊后面的安排。",
+       "en": "Haha, thank you for all your work! Come by the factory when you're free. I'll make you tea and we'll chat about what's next.",
+       "ja": "ははは、いつもお疲れさまです！ 今度お時間があるとき工場にお越しください。お茶でも飲みながら、今後の予定をゆっくり話しましょう。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 2,
+       "risk": 1
+      },
+      "react": {
+       "zh": "喝茶就不用了吧……",
+       "en": "Tea won't be necessary...",
+       "ja": "お茶は結構ですけど……"
+      },
+      "why": {
+       "zh": "没得罪人，也没答应。但含糊的「好好聊聊」容易被听成有戏，她会说得更明白。",
+       "en": "No offense and no promise. But a vague \"let's chat\" can sound like an opening, so she'll push further.",
+       "ja": "怒らせず、約束もしていない。ただ曖昧な「ゆっくり話そう」は脈ありと取られ、さらに踏み込まれる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "我就直说了，每件一块钱，辛苦费，私下转我就行。大家都这样。",
+     "en": "I'll be blunt. One yuan a piece, for my trouble. Just transfer it to me privately. Everybody does it.",
+     "ja": "はっきり言いますね。1枚1元、謝礼として個人的に送ってくれればいいです。みんなそうしていますから。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "这个我一个人可做不了主，得回去问问我们老板。您也知道，公司的钱都得走账，我说了不算的。",
+       "en": "That's not something I can decide. I'd have to ask my boss. You know how it is, company money goes through the books.",
+       "ja": "これは私一人では決められないので、社長に聞いてみないと。ご存じのとおり、会社のお金は帳簿を通すので、私の一存ではどうにもなりません。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": -1,
+       "risk": 2
+      },
+      "react": {
+       "zh": "那你快点问，下周就验货了。",
+       "en": "Then ask quickly. Inspection's next week.",
+       "ja": "では早く聞いてください。来週は検品ですから。"
+      },
+      "why": {
+       "zh": "没答应，但「问老板」听着像还有可能。她会一直催，拖到验货时更被动。",
+       "en": "You didn't agree, but \"I'll ask\" sounds like a maybe. She'll keep chasing, and you'll be weaker by inspection day.",
+       "ja": "承諾はしていないが、「聞いてみる」は可能性があると聞こえる。催促が続き、検品の頃にはさらに不利になる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这个我们不能给，公司有规定，对哪家客户都一样，也免得给您惹麻烦。服务上您有要求，尽管提。",
+       "en": "We can't do that. It's company policy with every client, and it keeps you out of trouble too. If you need better service, just ask.",
+       "ja": "それはお出しできません。会社の規定で、どのお客様にも同じです。あなたにご迷惑がかかるのも避けたいので。サービス面のご要望なら遠慮なくどうぞ。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 3,
+       "trust": 5,
+       "risk": 10
+      },
+      "react": {
+       "zh": "……行吧，我就随口一说。",
+       "en": "...Fine. I was just saying.",
+       "ja": "……まあいいです、ちょっと言ってみただけですから。"
+      },
+      "why": {
+       "zh": "明确说「不能」，用规定而不是评价她的人品，还给她留了台阶。话短、不解释过头。",
+       "en": "A clear no, based on policy rather than her character, with a way to save face. Short, no over-explaining.",
+       "ja": "はっきり「できない」と伝え、人柄ではなく規定を理由にし、逃げ道も残す。短く、説明しすぎない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "一件一块是吧？两千块小意思，您把收款码发给我，我用自己的微信转给您，不走公司的账。",
+       "en": "One yuan each? ¥2,000 is nothing. Send me your payment code and I'll transfer it from my own account, off the books.",
+       "ja": "1枚1元ですね。2,000元なら大したことないです。受取用のコードを送ってください。私個人の口座から送るので、会社の帳簿には載りません。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -10,
+       "trust": 4,
+       "risk": -20
+      },
+      "react": {
+       "zh": "爽快，以后好说话。",
+       "en": "Nice. We'll get along well from now on.",
+       "ja": "話が早い。今後もやりやすいですね。"
+      },
+      "why": {
+       "zh": "私下给钱可能构成商业贿赂，换个人账户也没用。给了第一次，后面每单都要给。",
+       "en": "A private payment can amount to commercial bribery, and using a personal account doesn't change that. Pay once and you'll pay on every order.",
+       "ja": "個人への支払いは商業賄賂に当たり得ます。個人口座を使っても同じです。一度払えば、以後の注文でも毎回求められます。"
+      },
+      "stop": true
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "那验货的时候，标准可能就得严一点了，你们自己心里有数啊。",
+     "en": "Then the inspection might have to be a bit stricter. Just so you know.",
+     "ja": "では検品の基準は、少し厳しくなるかもしれませんね。そのつもりでいてください。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "你这不就是拿验货来要挟我吗？信不信我现在就把你说的话发到客户群里，让大家看看你是什么人！",
+       "en": "So you're using the inspection to blackmail me? I'll post what you said in the client group right now and show everyone what you are!",
+       "ja": "検品を盾に脅しているんですか。今の話をお客様のグループに流して、あなたがどんな人か皆に見せましょうか！"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -3,
+       "trust": -14,
+       "risk": -3
+      },
+      "react": {
+       "zh": "你有证据吗？别乱说话！",
+       "en": "Got any proof? Watch what you say!",
+       "ja": "証拠があるんですか。変なことを言わないでください！"
+      },
+      "why": {
+       "zh": "当众羞辱会把事情闹成私人恩怨，还可能惹上名誉纠纷。该走的是正式渠道。",
+       "en": "Public shaming turns it into a personal feud and may bring a defamation dispute. Use the formal channel.",
+       "ja": "人前で辱めれば私的な争いになり、名誉をめぐる揉め事にもなりかねない。使うべきは正式な窓口だ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "严一点没关系，就按合同的 AQL 2.5 来验。结果写进报告、拍照，发给双方公司，有问题我们就返工。",
+       "en": "Strict is fine. Inspect to AQL 2.5 as the contract says. Put the results in a report with photos, sent to both companies. If there's a problem, we'll rework it.",
+       "ja": "厳しくて構いません。契約どおりAQL2.5で検品してください。結果は写真付きの報告書にして両社へ送りましょう。問題があれば手直しします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 6,
+       "risk": 9
+      },
+      "react": {
+       "zh": "……那就按合同验吧。",
+       "en": "...By the contract, then.",
+       "ja": "……では、契約どおりに検品します。"
+      },
+      "why": {
+       "zh": "不怕严，只怕没标准。报告发双方，她就没法单独卡你，你也不用求她。",
+       "en": "Strict is fine; having no standard isn't. With reports to both companies she can't block you alone, and you needn't beg.",
+       "ja": "怖いのは厳しさでなく、基準がないこと。報告が両社に届けば一人で止められず、頼み込む必要もない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "别别别，咱们合作这么久了，您手下留情。我们的货品质一直都不错的，您正常验就行，拜托您了。",
+       "en": "Please don't. We've worked together so long, go easy on us. Our quality has always been good. Just inspect as usual, please.",
+       "ja": "そんな、長いお付き合いじゃないですか。お手柔らかにお願いします。品質はずっと良いので、いつもどおり検品していただければ。頼みますよ。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 0,
+       "trust": 3,
+       "risk": 1
+      },
+      "react": {
+       "zh": "那就看你们的表现咯。",
+       "en": "That depends on you, doesn't it.",
+       "ja": "それは御社次第ですね。"
+      },
+      "why": {
+       "zh": "没翻脸，但求情等于承认尺度在她手里。正确的靠山是合同标准，不是人情。",
+       "en": "You kept the peace, but pleading admits she controls the standard. Lean on the contract, not on favors.",
+       "ja": "決裂は避けたが、頼み込めば基準を相手が握っていると認めることになる。頼るべきは情ではなく契約の基準。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "今天这些话，你就当我没说过，也别往外传，行吧？",
+     "en": "Forget I said any of this today. And don't pass it around, okay?",
+     "ja": "今日の話は、聞かなかったことにしてください。よそでも言わないでくださいね。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "我不会到处讲，也不针对您。不过公司规定这类事要登记，我得如实上报。咱们工作上的事，照常配合。",
+       "en": "I won't gossip, and it's nothing personal. But our policy is to log these things, so I have to report it as it happened. Work carries on as usual.",
+       "ja": "言いふらしはしませんし、個人攻撃でもありません。ただ会社の規定で記録が必要なので、事実どおり報告します。仕事はこれまでどおり協力します。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 2,
+       "trust": 3,
+       "risk": 11
+      },
+      "react": {
+       "zh": "……你们公司还真较真。",
+       "en": "...Your company really is strict.",
+       "ja": "……御社は本当に真面目ですね。"
+      },
+      "why": {
+       "zh": "不传闲话，也不答应隐瞒。时间、原话记下来交给公司，由公司决定要不要通知对方。",
+       "en": "No gossip, no cover-up. Log the time and exact words, and let your company decide whether to notify hers.",
+       "ja": "噂にはしないが、隠す約束もしない。日時と発言を記録して会社に渡し、先方へ知らせるかは会社が決める。"
+      }
+     },
+     {
+      "say": {
+       "zh": "您放心，这事天知地知，你知我知。聊天记录我一会儿就删掉，我们老板那边我也不会提一个字的。",
+       "en": "Don't worry, this stays between us. I'll delete the chat in a minute, and I won't say a word to my boss.",
+       "ja": "ご安心ください、二人だけの話です。チャットの記録もすぐ消しますし、うちの社長にも一言も言いません。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 0,
+       "trust": 6,
+       "risk": -16
+      },
+      "react": {
+       "zh": "那就好，你这人靠得住。",
+       "en": "Good. You're reliable.",
+       "ja": "よかった。あなたは信用できますね。"
+      },
+      "why": {
+       "zh": "删记录等于毁掉保护自己的证据。以后她反咬一口，你说不清，公司也帮不了你。",
+       "en": "Deleting the chat destroys your own protection. If she turns it on you later, you can't prove anything and your company can't help.",
+       "ja": "記録を消せば、自分を守る証拠を失う。後で逆に訴えられても説明できず、会社も助けられない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "好的，我知道了，这个事咱们今天就不提了。您先忙您的，验货的时间定下来，您再通知我就行。",
+       "en": "Okay, understood. Let's leave it there for today. You get on with your work, and just let me know the inspection date.",
+       "ja": "分かりました。この話は今日はここまでにしましょう。お仕事を続けてください。検品の日程が決まったら、ご連絡いただければ結構です。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 4,
+       "risk": -2
+      },
+      "react": {
+       "zh": "嗯，回头通知你。",
+       "en": "Mm, I'll let you know.",
+       "ja": "ええ、また連絡します。"
+      },
+      "why": {
+       "zh": "转回工作是好的，但她会以为你答应保密。事后你再上报，她会觉得被骗了。",
+       "en": "Good to return to work, but she'll think you agreed to keep quiet. When you report it, she'll feel tricked.",
+       "ja": "仕事に話を戻すのは良い。ただ相手は秘密にすると受け取り、後で報告すると騙されたと感じる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "那行，不说那个了。你们正式报价能不能每件降一块？我好跟公司交代。",
+     "en": "All right, forget that. Could you officially take ¥1 off each piece? It'd help me with my company.",
+     "ja": "分かりました、その話はもういいです。正式な見積もりで1枚1元下げられませんか。会社に説明しやすいので。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "降价现在谈不了，单子都签了，价格也定好了。等下次有新订单的时候，您再让公司来跟我们谈吧。",
+       "en": "We can't discuss price now. The order's signed and the price is set. When there's a new order, have your company come and talk to us.",
+       "ja": "今は値下げの話はできません。契約も済み、価格も決まっています。次の新しいご注文のときに、会社からあらためてご相談ください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": 1,
+       "risk": 4
+      },
+      "react": {
+       "zh": "好吧，那下次再说。",
+       "en": "All right, next time then.",
+       "ja": "分かりました。ではまた次回に。"
+      },
+      "why": {
+       "zh": "守住了签好的价，没错。只是她刚走回正路，你却没给一个公开的、能谈的条件。",
+       "en": "Right to hold the signed price. But she just came back to proper business and you offered no open terms to work with.",
+       "ja": "契約価格を守ったのは正しい。ただ相手が正規の話に戻ったのに、公に交渉できる条件を示していない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这个可以摆到桌面上谈：加到 3,000 件，每件 84 元。我发正式报价给您，同时抄送您公司的采购。",
+       "en": "That we can discuss openly: at 3,000 pieces, it's ¥84 each. I'll send you a formal quote and copy your purchasing team.",
+       "ja": "それなら正式にお話しできます。3,000枚に増やしていただければ1枚84元です。正式な見積書をお送りし、御社の購買ご担当にもCCします。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 7,
+       "risk": 6
+      },
+      "react": {
+       "zh": "抄送啊……行，你发吧。",
+       "en": "Copying them... okay, send it.",
+       "ja": "CCですか……はい、送ってください。"
+      },
+      "why": {
+       "zh": "优惠给到公司、有条件、有书面，谁都看得见。她能交差，你也干干净净。",
+       "en": "The discount goes to the company, with a condition, in writing, visible to all. She has a result and you stay clean.",
+       "ja": "値引きは会社に対し、条件付きで、書面で、誰にでも見える形で。相手も成果になり、自社も潔白だ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这样吧，报价单上我给您公司降五毛，另外那五毛我私下单独给您。这样两头都好看，您看怎么样？",
+       "en": "How about this: I take half a yuan off on the quote for your company, and give the other half to you privately. Looks good on both sides, no?",
+       "ja": "ではこうしましょう。見積書では会社向けに半分の五角を下げ、残りの五角は個人的にお渡しします。どちらにも都合がいいでしょう。いかがですか。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": 5,
+       "risk": -9
+      },
+      "react": {
+       "zh": "呵，你倒是挺会算的。",
+       "en": "Heh, you're quite the calculator.",
+       "ja": "ふふ、なかなか計算高いですね。"
+      },
+      "why": {
+       "zh": "前面都守住了，最后又绕回回扣。金额减半，性质一样，还多了一张对不上的报价单。",
+       "en": "You held firm, then slid back to a kickback. Half the amount is still the same offense, plus a quote that hides the truth.",
+       "ja": "最後に賄賂へ逆戻り。半額でも性質は同じで、実態と合わない見積書まで残る。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "拒绝时讲规定，不评价对方人品",
+    "en": "Refuse by policy, not by judging her character",
+    "ja": "断る理由は会社の規定。相手の人柄は責めない"
+   },
+   {
+    "zh": "验货按合同标准，报告发给双方公司",
+    "en": "Inspect to the contract; send reports to both companies",
+    "ja": "検品は契約基準で行い、報告書は両社に送る"
+   },
+   {
+    "zh": "优惠只给公司、写在纸上；记录要留、要上报",
+    "en": "Discounts go to the company in writing; log and report",
+    "ja": "値引きは会社へ書面で。記録を残して報告する"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "明确拒绝私下付款，没有含糊或拖延",
+    "en": "Clearly refused private payment, without hedging or stalling",
+    "ja": "個人への支払いを、曖昧にも先延ばしにもせず断った"
+   },
+   {
+    "zh": "没有羞辱、威胁或当众揭发对方",
+    "en": "Didn't humiliate, threaten or publicly expose her",
+    "ja": "相手を辱めたり、脅したり、人前で暴いたりしなかった"
+   },
+   {
+    "zh": "把话题转到公开的服务、价格和合同标准",
+    "en": "Steered the talk to open service, pricing and contract standards",
+    "ja": "話を公開できるサービス・価格・契約基準に移した"
+   },
+   {
+    "zh": "没有答应隐瞒，留了记录并按规定上报",
+    "en": "Didn't agree to hide it; kept a record and reported it by policy",
+    "ja": "隠す約束をせず、記録を残して規定どおり報告した"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "公司有规定，这个我们不能给。",
+    "en": "It's against our company policy. We can't do that.",
+    "ja": "会社の規定で、それはお出しできません。"
+   },
+   {
+    "zh": "验货就按合同标准来，报告发给双方公司。",
+    "en": "Let's inspect to the contract standard and send the report to both companies.",
+    "ja": "検品は契約の基準で行い、報告書は両社にお送りしましょう。"
+   },
+   {
+    "zh": "价格可以公开谈，我发正式报价给您。",
+    "en": "We can discuss price openly. I'll send you a formal quote.",
+    "ja": "価格は正式にご相談できます。お見積書をお送りします。"
+   }
+  ]
+ },
+ {
+  "id": "sub-rework",
+  "side": "people",
+  "lang": "zh",
+  "level": 3,
+  "name": {
+   "zh": "外发厂做坏了，返工谁出钱",
+   "en": "Botched sewing: who pays for rework?",
+   "ja": "外注先の縫製不良、直しの費用は誰が？"
+  },
+  "who": {
+   "zh": "外发小厂的老板，手艺还行，脾气急，爱先喊冤。最在意工钱能不能按时拿到。",
+   "en": "Owner of a small subcontract workshop. Decent skills, short temper, quick to claim he's been wronged. Cares most about being paid on time.",
+   "ja": "外注の小さな縫製工場の社長。腕は悪くないが短気で、まず被害者だと訴える。一番気にするのは工賃が予定どおり入るかどうか。"
+  },
+  "setup": {
+   "zh": "裤子 800 条，加工费每条 18 元，共 14,400 元。240 条门襟歪，返工每条约 6 元。查明：180 条是他们没按工艺单做，60 条是我方跟单中途改拉链造成。1 月 12 日要出货。",
+   "en": "800 pairs of trousers at ¥18 each, ¥14,400 total. 240 have crooked flies; rework costs about ¥6 each. Findings: 180 didn't follow the spec sheet; 60 came from our merchandiser changing the zipper midway. Ships Jan 12.",
+   "ja": "ズボン800本、工賃1本18元、合計14,400元。240本の前立てが曲がり、直しは1本約6元。調べると180本は縫製仕様書どおりに縫わず、60本は弊社の担当者が途中でファスナーを変えたため。出荷は1月12日。"
+  },
+  "goal": {
+   "zh": "各担各的：我方只付 60 条返工费 360 元",
+   "en": "Each pays its share: ours is 60 pcs, ¥360",
+   "ja": "それぞれ負担：弊社は60本分の360元だけ"
+  },
+  "floor": {
+   "zh": "1 月 10 日前返完；我方最多出 720 元，验过再付",
+   "en": "Done by Jan 10; we pay ¥720 at most, after checking",
+   "ja": "1月10日までに完了。弊社負担は最大720元、検品後に支払う"
+  },
+  "hidden": {
+   "zh": "他急着给工人发工资，怕你拿质量当借口扣下全部 14,400 元，所以一上来就喊冤。",
+   "en": "He needs to pay his workers and fears you'll use quality as an excuse to hold all ¥14,400, so he starts by crying foul.",
+   "ja": "職人の給料日が迫り、品質を口実に14,400元を全部止められるのが怖い。だから最初から被害を訴えている。"
+  },
+  "rounds": [
+   {
+    "them": {
+     "zh": "门襟歪可不能怪我们！你们的工艺单本来就没写清楚。",
+     "en": "Don't blame us for the crooked flies! Your spec sheet wasn't clear in the first place.",
+     "ja": "前立てが曲がったのはうちのせいじゃないですよ！そもそも縫製仕様書がはっきりしていなかったんです。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "先不急着说怪谁。我带着工艺单和封样过来，咱们把 240 条摊开看，一条条分清楚是哪种原因。",
+       "en": "Let's not rush to blame. I'll bring the spec sheet and sealed sample, and we'll lay out all 240 and sort them by cause.",
+       "ja": "誰のせいかは後にしましょう。仕様書と承認見本を持って伺います。240本を広げて、原因ごとに一緒に分けましょう。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 4,
+       "trust": 7,
+       "risk": 6
+      },
+      "react": {
+       "zh": "行，你来看，我不怕你看。",
+       "en": "Fine, come and look. I've got nothing to hide.",
+       "ja": "いいですよ、見に来てください。隠すことはありません。"
+      },
+      "why": {
+       "zh": "一起对着实物分类，责任就由裤子说话，不由嗓门说话。他参与了，后面也难反悔。",
+       "en": "Sort the goods together and the trousers decide, not the loudest voice. Having taken part, he can't easily back out.",
+       "ja": "現物を一緒に仕分ければ、声の大きさではなく製品が責任を示す。本人も加わったので、後で覆しにくい。"
+      }
+     },
+     {
+      "say": {
+       "zh": "工艺单写得清清楚楚，是你们工人不识字吧？自己做坏了还往我们身上推，你们这种厂我算是看透了。",
+       "en": "The spec sheet is perfectly clear. Can't your workers read? You botch it and blame us. I know your type of workshop now.",
+       "ja": "仕様書にははっきり書いてあります。おたくの職人は字が読めないんですか。自分で失敗して人のせいにする、そういう工場だとよく分かりました。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": 1,
+       "trust": -13,
+       "risk": 0
+      },
+      "react": {
+       "zh": "你说谁不识字？那你把货拉走！",
+       "en": "Who can't read? Then take your goods and go!",
+       "ja": "誰が字を読めないって？ だったら商品を持って帰れ！"
+      },
+      "why": {
+       "zh": "骂人解决不了裤子。而且有 60 条真是你方改动造成的，话说满了，等下很难收回。",
+       "en": "Insults don't fix trousers. And 60 of them really came from your change, so you'll have to eat those words.",
+       "ja": "罵ってもズボンは直らない。しかも60本は本当に自社の変更が原因で、言い切ると後で引っ込みがつかない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "工艺单上有写的，您再仔细看看。不管怎么说，货是在您这儿做的，您先想想办法，把它返好吧。",
+       "en": "It is on the spec sheet, please look again. Either way, it was sewn at your place, so please find a way to fix it first.",
+       "ja": "仕様書には書いてありますので、もう一度よくご覧ください。いずれにしても縫ったのはそちらですから、まず直す方法を考えてください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 1,
+       "risk": 1
+      },
+      "react": {
+       "zh": "返可以，那谁出钱？",
+       "en": "I can fix it. But who pays?",
+       "ja": "直すのはいいですけど、費用は誰が出すんですか。"
+      },
+      "why": {
+       "zh": "语气还算平和，但没拿出证据，也没分清原因，马上就会卡在「谁出钱」上。",
+       "en": "Calm enough, but with no evidence and no sorting by cause you'll be stuck on \"who pays\" at once.",
+       "ja": "口調は穏やかだが、証拠も原因の切り分けもない。すぐに「誰が払うか」で行き詰まる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "你们跟单中途还改过拉链，微信上我都留着呢，这个你怎么说？",
+     "en": "Your merchandiser changed the zipper midway. I've got it all on WeChat. What do you say to that?",
+     "ja": "そちらの担当者が途中でファスナーを変えましたよね。WeChatに全部残っています。それはどう説明するんですか。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "哎呀，那是我们的不对，实在不好意思。这样吧，240 条返工的钱都算我们的，您赶紧帮我返出来。",
+       "en": "Oh no, that was our mistake, I'm so sorry. Tell you what, we'll pay for reworking all 240. Just please get it done fast.",
+       "ja": "ああ、それは弊社が悪かったです、本当にすみません。では240本の直し代は全部弊社が持ちますので、急いで直してください。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -8,
+       "trust": 4,
+       "risk": -8
+      },
+      "react": {
+       "zh": "这还差不多，那就这么定了。",
+       "en": "That's more like it. Deal.",
+       "ja": "それならいいでしょう。決まりですね。"
+      },
+      "why": {
+       "zh": "改拉链只影响 60 条，你却揽下 240 条、1,440 元。认错要认准范围，不能一慌全包。",
+       "en": "The change affected only 60, but you took on 240, ¥1,440. Own your mistake, but only its actual scope.",
+       "ja": "変更の影響は60本だけなのに、240本、1,440元を引き受けた。非を認めるのは範囲を見極めてから。慌てて全部背負わない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "改拉链是改拉链，门襟歪是门襟歪，这是两回事。您先说您这边的问题，我们的事我回去再查一查。",
+       "en": "Changing the zipper is one thing, crooked flies are another. Let's deal with your side first. I'll look into ours later.",
+       "ja": "ファスナーの変更と前立ての曲がりは別の話です。まずそちらの問題を話しましょう。弊社の件は戻ってから調べます。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": -5,
+       "risk": 3
+      },
+      "react": {
+       "zh": "你看，一说到你们就要回去查。",
+       "en": "See? When it's your fault, you have to \"look into it\".",
+       "ja": "ほら、自分たちの話になると「戻って調べる」ですか。"
+      },
+      "why": {
+       "zh": "没乱认是对的，但有聊天记录还回避，显得不公平，他更不肯认自己那 180 条。",
+       "en": "Right not to over-admit, but dodging a written record looks unfair, so he'll resist owning his 180.",
+       "ja": "むやみに認めないのは正しい。ただ記録があるのに避けると不公平に見え、相手も自分の180本を認めなくなる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "这个我认。改拉链之后做的有 60 条，算我们的。另外 180 条是改之前做的，跟封样不一样，得算您的。",
+       "en": "I accept that. 60 were sewn after the zipper change, and those are on us. The other 180 were sewn before it and don't match the sealed sample, so they're yours.",
+       "ja": "それは認めます。ファスナー変更後に縫った60本は弊社の責任です。残りの180本は変更前のもので、承認見本と違うため、そちらの責任になります。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 9,
+       "risk": 5
+      },
+      "react": {
+       "zh": "……60 条你们认，那还算讲理。",
+       "en": "...You'll own the 60. Well, that's fair.",
+       "ja": "……60本を認めるなら、まあ筋は通っています。"
+      },
+      "why": {
+       "zh": "先痛快认下自己的错，再讲对方的，他才听得进去。数字对应到时间点，双方都服气。",
+       "en": "Own your part first and he'll listen to his. Numbers tied to when each was sewn convince both sides.",
+       "ja": "まず自分の非を潔く認めれば、相手も耳を傾ける。数字を縫った時期に結びつければ、双方が納得する。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "返工也是人工啊。每条 8 块，240 条都得给我算钱，不然我不返。",
+     "en": "Rework is labor too. ¥8 a piece for all 240, or I'm not doing it.",
+     "ja": "直しだって人手がかかるんです。1本8元、240本全部払ってもらわないと、やりませんよ。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "8 块太高了，咱们也别吵了。240 条的返工费按 6 元算，一人一半，我出 720，这事就这么过去吧。",
+       "en": "¥8 is too high, and let's stop arguing. Take ¥6 for all 240 and split it. I'll pay ¥720 and we move on.",
+       "ja": "8元は高すぎます。もう言い合いはやめましょう。240本の直し代を1本6元で計算して折半、弊社が720元出しますので、これで収めましょう。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": -2,
+       "trust": 5,
+       "risk": 1
+      },
+      "react": {
+       "zh": "一人一半，行吧。",
+       "en": "Fifty-fifty. All right.",
+       "ja": "折半ですか、まあいいでしょう。"
+      },
+      "why": {
+       "zh": "能快点收场，也刚好在底线上。但比按责任算多付 360 元，下次他还会先喊高价。",
+       "en": "It ends quickly, right at your limit. But you pay ¥360 more than your share, and he'll open high again next time.",
+       "ja": "早く収まり、ちょうど上限内。ただ責任分より360元多く、次も相手は高い金額から始めるだろう。"
+      }
+     },
+     {
+      "say": {
+       "zh": "行，8 块就 8 块，你先返。反正最后结工钱的时候，我再从 14,400 里面慢慢扣回来，咱们走着瞧。",
+       "en": "Okay, ¥8 it is, start fixing. When we settle the ¥14,400 I'll take it back bit by bit. We'll see.",
+       "ja": "いいでしょう、8元で。先に直してください。どうせ最後の14,400元の精算で、少しずつ引かせてもらいます。見ていてください。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -7,
+       "trust": -4,
+       "risk": -5
+      },
+      "react": {
+       "zh": "你敢扣一分试试？",
+       "en": "Try holding back a single cent!",
+       "ja": "一銭でも引いてみなさいよ！"
+      },
+      "why": {
+       "zh": "嘴上答应、心里准备扣，等于不守信用。他听出来了，返工质量和下次合作都完了。",
+       "en": "Agreeing while planning to claw it back is bad faith. He heard it, so there go the rework quality and any future work.",
+       "ja": "口で承諾し後で引くつもりなのは不誠実。相手も気づき、直しの質も今後の取引も失われる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "咱们按责任来：60 条我出，每条按实际工时算 6 元，共 360。180 条是没照封样做，您负责返好。",
+       "en": "Let's go by responsibility. I'll pay for 60 at ¥6, the actual labor cost, ¥360 in all. The 180 didn't follow the sample, so you fix those.",
+       "ja": "責任どおりにしましょう。60本は弊社が、実際の手間に合わせて1本6元、計360元を払います。180本は見本どおりでないので、そちらで直してください。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 7,
+       "trust": 5,
+       "risk": 6
+      },
+      "react": {
+       "zh": "180 条白干啊……唉。",
+       "en": "180 for free... ugh.",
+       "ja": "180本はただ働きですか……はあ。"
+      },
+      "why": {
+       "zh": "费用跟着责任走，单价跟着工时走。每个数都有出处，就不用比谁嗓门大。",
+       "en": "Cost follows responsibility, rate follows labor time. When every number has a basis, volume doesn't matter.",
+       "ja": "費用は責任に、単価は手間に合わせる。どの数字にも根拠があれば、声の大きさを競わずに済む。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "那你先把 14,400 的工钱全结了，我再返，工人都等着发工资呢！",
+     "en": "Then pay the full ¥14,400 first and I'll do the rework. My workers are waiting for their wages!",
+     "ja": "では先に工賃14,400元を全額払ってください。直すのはその後です。職人が給料を待っているんですから！"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "工人的工资不能拖。合格的 560 条，10,080 元我今天就付。剩下 240 条的 4,320 元，返完验好当天结。",
+       "en": "Wages shouldn't wait. For the 560 good pairs, I'll pay ¥10,080 today. The ¥4,320 for the other 240 is paid the day the rework passes.",
+       "ja": "職人さんの給料は遅らせられません。合格した560本分の10,080元は今日払います。残り240本分の4,320元は、直しが検品に通った当日に精算します。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 8,
+       "risk": 7
+      },
+      "react": {
+       "zh": "今天能到账？那好，我安排返。",
+       "en": "In my account today? Okay, I'll get it started.",
+       "ja": "今日入金ですか。それなら直しを始めます。"
+      },
+      "why": {
+       "zh": "合格的钱没理由压着，付了他就安心干活；没合格的留到验收，你手里也有保障。",
+       "en": "No reason to hold money for good work; paying it calms him. The rest waits for inspection, so you're covered too.",
+       "ja": "合格分を止める理由はなく、払えば相手も安心して働ける。残りは検品後にすれば、こちらの保証にもなる。"
+      }
+     },
+     {
+      "say": {
+       "zh": "好好好，都不容易，14,400 我现在就全转给你。钱到了你可一定要抓紧返啊，千万别让我失望。",
+       "en": "Okay, okay, times are hard. I'll transfer all ¥14,400 now. Once you have it, please hurry with the rework. Don't let me down.",
+       "ja": "分かりました、お互い大変ですからね。14,400元を今すぐ全額振り込みます。入金されたら必ず急いで直してください。がっかりさせないでくださいよ。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -7,
+       "trust": 5,
+       "risk": -13
+      },
+      "react": {
+       "zh": "收到了！等我忙完手上这单啊。",
+       "en": "Got it! Let me finish the job I'm on first.",
+       "ja": "入りました！ 今の仕事が片付いたらやりますね。"
+      },
+      "why": {
+       "zh": "钱全付了，返工就排到最后。1 月 12 日要出货，你手里已经没有任何筹码。",
+       "en": "Once fully paid, your rework goes to the back of the line. You ship January 12 and have no leverage left.",
+       "ja": "全額払えば、直しは後回しにされる。1月12日の出荷を控え、交渉材料は何も残っていない。"
+      },
+      "stop": true
+     },
+     {
+      "say": {
+       "zh": "工钱现在一分都不能付。240 条返好，我全部验过没问题了，14,400 再一次结清，这样对大家都公平。",
+       "en": "I can't pay anything now. Once the 240 are fixed and I've checked everything, I'll settle the ¥14,400 in one go. That's fair to everyone.",
+       "ja": "工賃は今は一切払えません。240本を直し、全部検品して問題がなければ、14,400元を一括で精算します。それがお互いに公平です。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 2,
+       "trust": -5,
+       "risk": 5
+      },
+      "react": {
+       "zh": "那工人今天就要闹起来了。",
+       "en": "My workers will be up in arms today.",
+       "ja": "そうなると、今日にも職人が騒ぎ出しますよ。"
+      },
+      "why": {
+       "zh": "你是安全了，但 560 条合格的钱也压着并不公平。工人一走，返工反而没人做。",
+       "en": "You're safe, but holding pay for 560 good pairs isn't fair. If his workers walk, no one does the rework.",
+       "ja": "自分は安全だが、合格した560本分まで止めるのは公平でない。職人が去れば、直す人もいなくなる。"
+      }
+     }
+    ]
+   },
+   {
+    "them": {
+     "zh": "行，三天给你返好。说好了啊，到时候可别再挑毛病扣我钱。",
+     "en": "Okay, I'll have it done in three days. But we agreed: no more nitpicking to dock my pay.",
+     "ja": "分かりました、三日で直します。約束ですよ、後からあら探しをして工賃を引かないでくださいね。"
+    },
+    "options": [
+     {
+      "say": {
+       "zh": "放心吧，只要做得好，我肯定不会扣您的钱。那就三天以后我过来拿货，您让工人细心一点就行。",
+       "en": "Don't worry. If it's done well I won't dock anything. I'll come for the goods in three days. Just have your people be careful.",
+       "ja": "ご安心ください。きちんとできていれば引きません。では三日後に取りに来ますので、職人さんに丁寧にお願いしてください。"
+      },
+      "grade": "ok",
+      "fx": {
+       "money": 1,
+       "trust": 5,
+       "risk": -1
+      },
+      "react": {
+       "zh": "好，三天后见。",
+       "en": "Okay, see you in three days.",
+       "ja": "はい、では三日後に。"
+      },
+      "why": {
+       "zh": "「做得好」没有标准，三天后还得吵一次。中间也没人看，做错了又是 240 条。",
+       "en": "\"Done well\" has no standard, so you'll argue again in three days. And with no check midway, you could get 240 wrong again.",
+       "ja": "「きちんと」に基準がなく、三日後にまた揉める。途中の確認もないので、また240本失敗しかねない。"
+      }
+     },
+     {
+      "say": {
+       "zh": "那可不好说，我得看了货才知道。你们上次也说没问题，结果呢？反正做不好，这钱我肯定得扣。",
+       "en": "I can't promise that until I see it. Last time you said it was fine too, and look. If it's bad, I'm docking you.",
+       "ja": "それは何とも言えません、見てみないと。前回も大丈夫と言って、結果はどうでしたか。だめなら必ず引かせてもらいます。"
+      },
+      "grade": "bad",
+      "fx": {
+       "money": -4,
+       "trust": -3,
+       "risk": -6
+      },
+      "react": {
+       "zh": "那我还返个什么劲！",
+       "en": "Then why should I even bother!",
+       "ja": "だったら直す気も失せますよ！"
+      },
+      "why": {
+       "zh": "刚谈拢又翻旧账。他只听到「反正要扣」，不会用心返，最后误的是你的交期。",
+       "en": "You'd just agreed, then dug up the past. He only hears \"you'll be docked\", won't try, and your ship date suffers.",
+       "ja": "まとまった直後に過去を蒸し返した。「どうせ引かれる」としか聞こえず、手を抜かれて困るのは自社の納期だ。"
+      }
+     },
+     {
+      "say": {
+       "zh": "标准咱们写下来：门襟对照封样，歪不超过 3 毫米。先返 20 条我来看，没问题再做完，达标就一分不扣。",
+       "en": "Let's write the standard down: flies match the sealed sample, off by no more than 3 mm. Do 20 first, I'll check, then finish. If it meets that, I won't dock a cent.",
+       "ja": "基準を書いておきましょう。前立ては承認見本に合わせ、ずれは3mm以内。まず20本直して私が確認し、問題なければ残りを。基準を満たせば一銭も引きません。"
+      },
+      "grade": "good",
+      "fx": {
+       "money": 5,
+       "trust": 6,
+       "risk": 8
+      },
+      "react": {
+       "zh": "这样清楚，我心里也踏实。",
+       "en": "That's clear. I feel better about it too.",
+       "ja": "それならはっきりしていて、こちらも安心です。"
+      },
+      "why": {
+       "zh": "有数字标准，双方都不用猜。先做 20 条确认，错也只错 20 条，不会再错一整批。",
+       "en": "A measurable standard ends the guessing. Checking 20 first means a mistake costs 20, not the whole batch.",
+       "ja": "数字の基準があれば推測はいらない。先に20本確認すれば、失敗しても20本で済み、全部やり直しにはならない。"
+      }
+     }
+    ]
+   }
+  ],
+  "lesson": [
+   {
+    "zh": "先摊开实物分原因，再谈谁出钱",
+    "en": "Sort the goods by cause before talking about who pays",
+    "ja": "現物を原因別に分けてから、費用の負担を話す"
+   },
+   {
+    "zh": "自己的错先认，但只认准那个范围",
+    "en": "Own your mistake first, but only its real scope",
+    "ja": "自分の非は先に認める。ただし範囲は正確に"
+   },
+   {
+    "zh": "合格的先付，返工的验过再付",
+    "en": "Pay for good work now, for rework after it passes",
+    "ja": "合格分は先に払い、直しの分は検品後に払う"
+   }
+  ],
+  "rubric": [
+   {
+    "zh": "用实物、工艺单和封样来分责任",
+    "en": "Used the goods, spec sheet and sealed sample to assign fault",
+    "ja": "現物・仕様書・承認見本で責任を分けた"
+   },
+   {
+    "zh": "诚实承认我方改动造成的 60 条",
+    "en": "Honestly owned the 60 caused by our own change",
+    "ja": "自社の変更による60本を正直に認めた"
+   },
+   {
+    "zh": "没有一次付清，也没有扣住合格部分的工钱",
+    "en": "Neither paid everything up front nor withheld pay for good work",
+    "ja": "全額前払いもせず、合格分の工賃も止めなかった"
+   },
+   {
+    "zh": "约定了返工标准、先做 20 条确认和完成日期",
+    "en": "Agreed the rework standard, a 20-piece check and a finish date",
+    "ja": "直しの基準、先行20本の確認、完了日を決めた"
+   }
+  ],
+  "phrases": [
+   {
+    "zh": "咱们先看货，不急着说怪谁。",
+    "en": "Let's look at the goods first, not at who's to blame.",
+    "ja": "まず現物を見ましょう。誰のせいかは後にして。"
+   },
+   {
+    "zh": "这 60 条是我们的责任，我来出。",
+    "en": "These 60 are our responsibility. I'll pay for them.",
+    "ja": "この60本は弊社の責任ですので、こちらで負担します。"
+   },
+   {
+    "zh": "合格的今天付，剩下的返好验完再结。",
+    "en": "I'll pay for the good ones today and the rest once the rework passes.",
+    "ja": "合格分は今日払います。残りは直しの検品が済んでから精算します。"
+   }
+  ]
+ }
+]

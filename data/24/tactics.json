@@ -1,0 +1,957 @@
+[
+ {
+  "id": "low-anchor",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "锚定低价",
+   "en": "The lowball anchor",
+   "ja": "低い金額の先出し"
+  },
+  "looks": {
+   "zh": "「我们预算是一件 12 块，你们能做吧？」（你算下来成本就要 18 块）",
+   "en": "\"Our budget is 12 yuan a piece. You can do that, right?\" (Your cost alone is 18.)",
+   "ja": "「予算は1枚12元なんですが、できますよね？」（こちらの原価は18元）"
+  },
+  "means": {
+   "zh": "先扔一个很低的数，让后面的讨论都围着它转。它可能是真预算，也可能只是试探。",
+   "en": "He drops a very low number so everything after circles around it. It may be a real budget, or just a test.",
+   "ja": "先に低い数字を出し、以後の話をその周辺に引き寄せる狙い。本当の予算の場合も、探りの場合もある。"
+  },
+  "do": [
+   {
+    "zh": "先不还价，问这个数是怎么来的：哪种面料、多少件、含不含辅料和运费。",
+    "en": "Don't counter yet. Ask what the number is based on: fabric, quantity, trims and freight included or not.",
+    "ja": "すぐに金額で返さず、根拠を聞く。生地、数量、副資材や運賃を含むかどうか。"
+   },
+   {
+    "zh": "拿出自己的报价和它包含的内容，把话题拉回你的数字。",
+    "en": "Put your own quote and what it includes on the table, and talk from your number.",
+    "ja": "自社の見積と含まれる内容を示し、こちらの数字を基準に話を戻す。"
+   },
+   {
+    "zh": "他预算真的只有这么多，就改规格：换面料、减工序、加数量，再重新报。",
+    "en": "If the budget is real, change the spec: different fabric, fewer operations, more pieces. Then requote.",
+    "ja": "予算が本当なら仕様を変える。生地変更、工程削減、数量増で再見積する。"
+   }
+  ],
+  "say": {
+   "zh": "这个价做不了您现在的规格。您先告诉我哪几点不能动，我按预算重新配一版。",
+   "en": "We can't make this spec at that price. Tell me what can't change, and I'll build a version to your budget.",
+   "ja": "今の仕様ではその価格は難しいです。譲れない点を教えていただければ、ご予算に合わせた案を作り直します。"
+  },
+  "dont": {
+   "zh": "在他的数字上一点点往上加：12 变 13、13 变 14，最后还是亏。",
+   "en": "Creeping up from his number, 12 to 13 to 14, and still ending below cost.",
+   "ja": "相手の数字に12元、13元、14元と少しずつ足していき、結局赤字で受けてしまう。"
+  },
+  "trade": {
+   "zh": "价格要降，就换更简单的规格、更大的数量或更宽的交期。",
+   "en": "For a lower price, get a simpler spec, more pieces or a longer lead time.",
+   "ja": "価格を下げるなら、仕様の簡素化、数量増、または納期の余裕と引き換えにする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "cheaper-elsewhere",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "「别家更便宜」",
+   "en": "\"Others are cheaper\"",
+   "ja": "「他社の方が安い」"
+  },
+  "looks": {
+   "zh": "「别的工厂报的比你们低 15%，你们怎么这么贵？」",
+   "en": "\"Another factory quoted 15% less. Why are you so expensive?\"",
+   "ja": "「他の工場さんは15%安かったですよ。御社はなぜ高いんですか？」"
+  },
+  "means": {
+   "zh": "可能真有低价，但规格未必一样；也可能只是想看你会不会马上降。还在跟你谈，说明你有他要的东西。",
+   "en": "The lower quote may be real but for a different spec, or he may be testing you. He is still talking, so you have something he wants.",
+   "ja": "本当に安い見積があっても条件が違うことが多い。値下げの探りの場合もある。話が続くのは、当社に魅力があるから。"
+  },
+  "do": [
+   {
+    "zh": "不否认、不贬低对方工厂，先谢谢他直说。",
+    "en": "Don't deny it or run the other factory down. Thank him for being direct.",
+    "ja": "否定も他社批判もせず、率直に教えてくれたことに礼を言う。"
+   },
+   {
+    "zh": "一项一项对条件：面料克重、数量、检品标准、交期、贸易条款、打样费。",
+    "en": "Compare line by line: fabric weight, quantity, inspection standard, lead time, trade term, sampling fee.",
+    "ja": "条件を一つずつ比べる。生地の目付、数量、検品基準、納期、貿易条件、サンプル代。"
+   },
+   {
+    "zh": "条件不同，就说清差价买到了什么；条件相同又做不到，就坦白说做不到。",
+    "en": "If terms differ, say what the gap buys. If they are identical and you can't match it, say so.",
+    "ja": "条件が違えば差額の中身を説明する。同条件で合わせられないなら、正直にそう伝える。"
+   }
+  ],
+  "say": {
+   "zh": "可能是规格不一样。您方便把条件告诉我吗？不用给厂名，我按同样条件给您比一遍。",
+   "en": "The specs may differ. Could you share the terms, no factory name needed? I'll compare like for like.",
+   "ja": "条件が違うかもしれません。工場名は結構ですので、条件だけ教えていただけますか。同条件で比較します。"
+  },
+  "dont": {
+   "zh": "当场就降 15%，等于承认原来的报价有水分。",
+   "en": "Dropping 15% on the spot, which tells him the first quote was padded.",
+   "ja": "その場で15%下げること。最初の見積が水増しだったと認めるのと同じ。"
+  },
+  "trade": {
+   "zh": "同条件下要让一点，就换定下数量和下单日期。",
+   "en": "If you give a little on equal terms, get a confirmed quantity and order date.",
+   "ja": "同条件で少し譲るなら、数量と発注日の確定を条件にする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "no-authority",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "「老板不同意」",
+   "en": "\"My boss says no\"",
+   "ja": "「上が首を縦に振らない」"
+  },
+  "looks": {
+   "zh": "「我个人觉得没问题，可是老板不同意，您再降一点我好去说。」",
+   "en": "\"I'm fine with it, but my boss won't approve. Come down a bit and I'll try again.\"",
+   "ja": "「私はいいと思うんですが、上が納得しなくて。もう少し下がれば話しやすいんですが。」"
+  },
+  "means": {
+   "zh": "跟你谈的人定不了，或者拿不在场的人当挡箭牌：你让了，他却没承诺任何事。",
+   "en": "He can't decide, or he hides behind someone absent. You give ground, he commits to nothing.",
+   "ja": "担当者に決定権がないか、不在の上司を盾にしている。こちらだけ譲り、相手は何も約束していない。"
+  },
+  "do": [
+   {
+    "zh": "问清楚谁来定、看重什么、什么时候定。",
+    "en": "Ask who decides, what they care about and when they decide.",
+    "ja": "誰が、何を重視して、いつ決めるのかを確認する。"
+   },
+   {
+    "zh": "帮他准备一页给老板看的说明：价格、品质、交期、风险。",
+    "en": "Give him one page to show the boss: price, quality, lead time, risks.",
+    "ja": "上司に見せる1枚資料を用意する。価格、品質、納期、リスク。"
+   },
+   {
+    "zh": "要让步就写成有条件的：老板确认这一条，我才让那一条。",
+    "en": "Make any concession conditional: it applies only once the boss confirms.",
+    "ja": "譲歩は条件付きにする。上司の承認が取れた時点で有効とする。"
+   },
+   {
+    "zh": "金额大或来回两次还没结果，就提议三方一起开个短会。",
+    "en": "If it's a big order or has bounced twice, suggest a short call with the boss.",
+    "ja": "金額が大きい、または2往復しても決まらない場合は、上司を交えた短い会議を提案する。"
+   }
+  ],
+  "say": {
+   "zh": "明白。您老板最在意哪一点？方便的话我们三方开个 15 分钟的会，我直接说明。",
+   "en": "Understood. What matters most to your boss? If it helps, let's do a 15-minute call and I'll explain it myself.",
+   "ja": "承知しました。ご上司が一番気にされている点は何でしょうか。よろしければ15分ほど、私から直接ご説明します。"
+  },
+  "dont": {
+   "zh": "为了「帮他好交代」先降一次，过两天他老板又不同意了。",
+   "en": "Cutting the price \"to help him out\", then hearing two days later that the boss still says no.",
+   "ja": "「担当者のため」に先に値下げし、数日後にまた「上がだめだと言っている」と言われる。"
+  },
+  "trade": {
+   "zh": "要让价，就换老板当天书面确认或直接下单。",
+   "en": "If you concede, get the boss's written OK that day, or the order itself.",
+   "ja": "譲るなら、ご上司の当日中の書面承認か正式発注と引き換えにする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "good-cop",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "好人坏人",
+   "en": "Good cop, bad cop",
+   "ja": "なだめ役と強硬役"
+  },
+  "looks": {
+   "zh": "一个拍桌子：「这价没法谈！」另一个打圆场：「别急，你再让 5%，我帮你劝他。」",
+   "en": "One snaps, \"This price is a joke!\" The other soothes, \"Give me 5% more and I'll talk him round.\"",
+   "ja": "一人が「この価格では話にならない」と怒り、もう一人が「あと5%下げてくれれば私が説得しますよ」となだめる。"
+  },
+  "means": {
+   "zh": "两个人是同一边的。凶的制造压力，好的负责收你的让步，你容易出于感激多给。",
+   "en": "They are on the same side. One applies pressure, the other collects your concession while you feel grateful.",
+   "ja": "二人は同じ側の人間。一人が圧力をかけ、もう一人が譲歩を引き出す。感謝の気持ちで余計に譲りやすい。"
+  },
+  "do": [
+   {
+    "zh": "心里把两个人当成一个人，只看他们合起来要什么。",
+    "en": "Treat them as one person. Look only at what they want together.",
+    "ja": "二人を一人の相手とみなし、全体として何を求めているかだけを見る。"
+   },
+   {
+    "zh": "不跟凶的吵，也不急着谢好的，把话题放回规格、数量、价格。",
+    "en": "Don't argue with the tough one or rush to thank the nice one. Go back to spec, quantity and price.",
+    "ja": "強硬役と争わず、なだめ役にも急いで礼をせず、仕様・数量・価格の話に戻す。"
+   },
+   {
+    "zh": "请他们内部先统一，再给一个共同的条件。",
+    "en": "Ask them to agree among themselves and bring one joint position.",
+    "ja": "先方の中で意見をまとめ、一つの条件として出してもらう。"
+   }
+  ],
+  "say": {
+   "zh": "两位的意见我都听到了。麻烦您们先商量出一个统一的条件，我再认真答复。",
+   "en": "I've heard you both. Please agree on one set of terms between you, and I'll give you a proper answer.",
+   "ja": "お二人のご意見は承りました。御社としての条件を一つにまとめていただければ、きちんとお答えします。"
+  },
+  "dont": {
+   "zh": "把「好人」当自己人，把底价和难处都告诉他。",
+   "en": "Treating the nice one as an ally and telling him your floor price.",
+   "ja": "なだめ役を味方だと思い込み、最低ラインや社内事情まで話してしまう。"
+  },
+  "trade": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "salami",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "切香肠",
+   "en": "Salami slicing",
+   "ja": "小出しの追加要求"
+  },
+  "looks": {
+   "zh": "「对了，再帮我们加个吊牌吧。」「顺便独立包装也包了吧，小事。」",
+   "en": "\"Oh, and add a hangtag.\" \"And throw in individual polybags. It's nothing, right?\"",
+   "ja": "「あ、下げ札も付けてもらえますか」「ついでに個別包装もお願いします。大したことないですよね」"
+  },
+  "means": {
+   "zh": "价格谈完了，再一片一片加要求。每一项都小到不好意思拒绝，加起来利润就没了。",
+   "en": "The price is settled, then extras arrive one slice at a time. Each is too small to refuse; together they eat the profit.",
+   "ja": "価格が決まった後で少しずつ追加してくる。一つ一つは断りにくいが、合計すると利益が消える。"
+  },
+  "do": [
+   {
+    "zh": "每一项都不当场答应，先记进清单，写上单价和多出来的天数。",
+    "en": "Don't agree on the spot. List each item with its unit cost and extra days.",
+    "ja": "その場で承諾せず、一覧に書き、単価と追加日数を付ける。"
+   },
+   {
+    "zh": "问一句「还有别的吗」，一次收齐再谈。",
+    "en": "Ask \"Anything else?\" and collect everything before you discuss it.",
+    "ja": "「他にもございますか」と聞き、全部そろえてから話す。"
+   },
+   {
+    "zh": "整张清单一起重新报价，请他确认后再做。",
+    "en": "Requote the whole list together and start only after he confirms.",
+    "ja": "一覧全体で再見積し、確認をもらってから着手する。"
+   }
+  ],
+  "say": {
+   "zh": "可以做。我把新增的几项列在一起，写上费用和天数，您确认后我们就安排。",
+   "en": "We can do that. I'll list all the extras with cost and days, and we'll start once you confirm.",
+   "ja": "対応可能です。追加分を費用と日数を添えて一覧にしますので、ご確認いただき次第、手配いたします。"
+  },
+  "dont": {
+   "zh": "前几次都说「没事，送您」，第五次才开口要钱，对方反而觉得你变了。",
+   "en": "Saying \"no charge\" four times and asking for money on the fifth. Now you look like the one who changed.",
+   "ja": "最初の数回を「サービスです」と受け、5回目に急に費用を求めて不信感を持たれる。"
+  },
+  "trade": {
+   "zh": "送一项可以，但写明本单一次，并换定下全部规格不再改。",
+   "en": "Give one item free, marked as this order only, in return for freezing the spec.",
+   "ja": "1点だけ無償にするなら「今回限り」と明記し、仕様の最終確定と引き換えにする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "last-minute-flip",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "临签约翻价",
+   "en": "The last-minute flip",
+   "ja": "契約直前の蒸し返し"
+  },
+  "looks": {
+   "zh": "「合同我看了，都没问题。就是单价再降 3%，我今天就签。」",
+   "en": "\"The contract is fine. Just take another 3% off and I'll sign today.\"",
+   "ja": "「契約書は問題ありません。あと3%だけ下げてもらえれば、今日サインします」"
+  },
+  "means": {
+   "zh": "他知道你已经花了时间，也以为单子到手了，这时最怕丢，最容易松口。",
+   "en": "He knows you've invested time and feel the order is yours. This is when you fear losing it most.",
+   "ja": "こちらが時間をかけ、受注した気になっていることを知っている。失うのが一番怖い時を狙っている。"
+  },
+  "do": [
+   {
+    "zh": "先停一下，问清是什么变了：成本、数量还是他内部的预算。",
+    "en": "Pause. Ask what has changed: costs, quantity or his internal budget.",
+    "ja": "一度止まり、何が変わったのかを聞く。原価か、数量か、社内予算か。"
+   },
+   {
+    "zh": "没有变化，就平静地重申谈好的条件。",
+    "en": "If nothing has changed, calmly restate the agreed terms.",
+    "ja": "変化がなければ、合意済みの条件を落ち着いて繰り返す。"
+   },
+   {
+    "zh": "真要改价，就把别的条件一起重新打开，不只改价格一条。",
+    "en": "If price reopens, everything reopens: quantity, payment and lead time too.",
+    "ja": "価格を見直すなら、数量・支払・納期も含めて全体を見直す。"
+   }
+  ],
+  "say": {
+   "zh": "这个价是按谈好的数量和付款定的。要改价，我们就把数量和付款一起重新谈。",
+   "en": "That price was set on the agreed quantity and payment. If it changes, we reopen those as well.",
+   "ja": "この価格は合意した数量とお支払条件が前提です。価格を変えるなら、数量と支払も併せて見直させてください。"
+  },
+  "dont": {
+   "zh": "怕丢单，马上说「行行行」。下次签约前他还会再来一次。",
+   "en": "Saying \"fine, fine\" out of fear. He will do it again before the next signing.",
+   "ja": "失注を恐れてすぐ承諾すること。次回も契約直前に同じことをされる。"
+  },
+  "trade": {
+   "zh": "让 3%，就换提高定金比例或增加数量，并写进同一份合同。",
+   "en": "For 3%, get a larger deposit or more pieces, written into the same contract.",
+   "ja": "3%譲るなら、前金比率の引き上げか数量増と引き換えにし、同じ契約書に明記する。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "big-order-later",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "先小单后大单",
+   "en": "\"Big orders later\"",
+   "ja": "「次は大口で」"
+  },
+  "looks": {
+   "zh": "「这次先做 100 件，按 5000 件的价给我。卖得好，后面都是大单。」",
+   "en": "\"Do 100 pieces now at your 5,000-piece price. If it sells, the big orders are yours.\"",
+   "ja": "「今回は100枚ですが、5000枚の単価でお願いします。売れたら次は大口で出しますから」"
+  },
+  "means": {
+   "zh": "大单现在还不存在。他可能真心这么想，但风险全在你这边，没有任何约定。",
+   "en": "The big order doesn't exist yet. He may mean it, but you carry all the risk and nothing is agreed.",
+   "ja": "大口注文はまだ存在しない。本心かもしれないが、約束はなく、リスクはすべてこちら側にある。"
+  },
+  "do": [
+   {
+    "zh": "欢迎小单，按小单成本报价，说清贵在哪里：裁剪、换线、面料起订。",
+    "en": "Welcome the small order at its real cost. Explain why: cutting, line changeover, fabric minimums.",
+    "ja": "小ロットは歓迎し、実際の原価で見積もる。裁断、ライン替え、生地のミニマムなど理由も説明する。"
+   },
+   {
+    "zh": "同时给阶梯价：100 件、500 件、5000 件各多少钱。",
+    "en": "Offer tiered prices for 100, 500 and 5,000 pieces.",
+    "ja": "100枚、500枚、5000枚の数量別単価を同時に提示する。"
+   },
+   {
+    "zh": "把优惠放到大单上：约定期内累计达到数量，差价在后面的单里抵。",
+    "en": "Put the discount on the big order: hit an agreed total in time and the difference is credited later.",
+    "ja": "値引きは大口側に付ける。期間内に累計数量へ達したら、差額を次回以降の注文で充当する。"
+   }
+  ],
+  "say": {
+   "zh": "100 件我们愿意做，按 100 件的价。后面累计到量，我把差价在大单里抵给您，写进合同。",
+   "en": "Happy to do 100 at the 100-piece price. Reach the volume and I'll credit the difference, in writing.",
+   "ja": "100枚は100枚の単価で喜んでお受けします。累計数量に達したら差額を次の注文で充当し、契約書にも明記します。"
+  },
+  "dont": {
+   "zh": "按大单价做了小单，下次他说「上次就是这个价」。",
+   "en": "Doing the small order at the big-order price. Next time he says, \"That's what you charged before.\"",
+   "ja": "小ロットを大口単価で受け、次回「前回はこの価格でしたよね」と言われる。"
+  },
+  "trade": {
+   "zh": "优惠换书面的累计数量和期限，没达到就不抵。",
+   "en": "Trade the credit for a written volume and deadline. No volume, no credit.",
+   "ja": "優遇は、累計数量と期限の書面合意と引き換え。未達なら充当なし。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "silence",
+  "side": [
+   "buyer",
+   "supplier",
+   "people"
+  ],
+  "name": {
+   "zh": "沉默",
+   "en": "The silence",
+   "ja": "沈黙"
+  },
+  "looks": {
+   "zh": "你报完价，他不说话，只看着报价单。或者邮件三天没回。",
+   "en": "You give the price. He says nothing and stares at the sheet. Or three days pass with no email.",
+   "ja": "価格を伝えた後、黙って見積書を見ている。またはメールの返事が3日間来ない。"
+  },
+  "means": {
+   "zh": "可能在施压，等你自己心慌降价；也可能只是在算账、在翻译或要问同事。日本客户沉默常常只是在想。",
+   "en": "It may be pressure, waiting for you to crack. Or he's calculating, translating or checking. With Japanese buyers it is often just thinking.",
+   "ja": "圧力の場合もあれば、計算や社内確認の場合もある。日本のお客様なら、単に考えているだけのことも多い。"
+  },
+  "do": [
+   {
+    "zh": "报完价就停，心里数到十，不补充、不解释、不降价。",
+    "en": "State the price and stop. Count to ten. Don't add, explain or discount.",
+    "ja": "価格を言ったら止まる。心の中で10数え、補足も言い訳も値下げもしない。"
+   },
+   {
+    "zh": "还是没声音，就问一个开放的问题，问他的想法，不问「是不是贵了」。",
+    "en": "Still quiet? Ask an open question about his view, not \"Is it too expensive?\"",
+    "ja": "まだ黙っていたら、相手の考えを開かれた質問で聞く。「高いですか」とは聞かない。"
+   },
+   {
+    "zh": "邮件没回，就在约好的日子跟进一次，带一点新信息，比如样品进度。",
+    "en": "For email, follow up once on the agreed day with something new, such as sample progress.",
+    "ja": "メールなら、約束の日に一度だけ、サンプルの進捗など新しい情報を添えて連絡する。"
+   }
+  ],
+  "say": {
+   "zh": "您慢慢看，不急。看完想先聊哪一部分？",
+   "en": "Take your time. Which part would you like to talk through first?",
+   "ja": "どうぞごゆっくりご覧ください。どの点から先にお話ししましょうか。"
+  },
+  "dont": {
+   "zh": "受不了安静，自己开口：「要不我再便宜一点？」",
+   "en": "Breaking the quiet yourself with \"Or I could go a bit lower?\"",
+   "ja": "沈黙に耐えられず、自分から「もう少し安くしましょうか」と言ってしまう。"
+  },
+  "trade": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "deadline-pressure",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "限时施压",
+   "en": "The ticking clock",
+   "ja": "期限で急かす"
+  },
+  "looks": {
+   "zh": "「今天下班前不定，这单我就给别人了。」「这个价只到今天。」",
+   "en": "\"Confirm by end of day or it goes to someone else.\" \"This price is good today only.\"",
+   "ja": "「今日中に決まらなければ他社に回します」「この価格は今日までです」"
+  },
+  "means": {
+   "zh": "让你没时间算成本、没时间问人。有的期限是真的，比如船期；有的只是说说。",
+   "en": "It leaves you no time to cost it or ask anyone. Some deadlines are real, like a vessel cut-off. Others are just talk.",
+   "ja": "原価計算や相談の時間を奪う狙い。船の締切のような本当の期限もあれば、口だけのものもある。"
+  },
+  "do": [
+   {
+    "zh": "问期限是怎么来的：船期、上架日，还是内部开会。",
+    "en": "Ask where the deadline comes from: a vessel, a launch date or an internal meeting.",
+    "ja": "期限の理由を聞く。船積み、店頭投入日、それとも社内会議か。"
+   },
+   {
+    "zh": "期限是真的，就先定今天能定的，比如面料和数量，其余写明何时答复。",
+    "en": "If it's real, fix what you can today, such as fabric and quantity, and say when the rest will follow.",
+    "ja": "本当の期限なら、生地や数量など今日決められることだけ決め、残りは回答日時を伝える。"
+   },
+   {
+    "zh": "没算完成本就不答应，给一个自己守得住的答复时间。",
+    "en": "Never agree before you've done the costing. Give an answer time you can keep.",
+    "ja": "原価計算が終わるまで承諾しない。守れる回答時刻を示す。"
+   }
+  ],
+  "say": {
+   "zh": "我想给您一个算得准、做得到的答复。明天上午 10 点前回您，来得及吗？",
+   "en": "I want to give you a number we can really deliver. Can I answer by 10 tomorrow morning?",
+   "ja": "確実にお約束できる回答をしたいので、明日の午前10時までお時間をいただけますか。"
+  },
+  "dont": {
+   "zh": "慌着先答应再回去算；或者自己也编一个假期限去压他。",
+   "en": "Agreeing in a panic and costing later, or inventing a fake deadline of your own.",
+   "ja": "慌てて承諾してから計算すること。または、こちらも嘘の期限で対抗すること。"
+  },
+  "trade": {
+   "zh": "他要今天定，就换他今天书面下单、当天付定金。",
+   "en": "If he needs it today, get a written order and the deposit today.",
+   "ja": "今日中の決定を求められたら、当日の正式発注と前金の入金を条件にする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "kento-shimasu",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "「検討します」",
+   "en": "\"Kentō shimasu\"",
+   "ja": "「検討します」「難しいですね」"
+  },
+  "looks": {
+   "zh": "「検討します。」「ちょっと難しいですね……」（我们研究一下。/ 有点难啊……）",
+   "en": "\"Kentō shimasu\" (we'll consider it). \"Chotto muzukashii desu ne...\" (that's a little difficult...)",
+   "ja": "「検討します」「ちょっと難しいですね……」"
+  },
+  "means": {
+   "zh": "「難しい」多半是委婉的不行。「検討します」可能真研究，也可能是客气拒绝，要看有没有日期和具体问题。",
+   "en": "\"Difficult\" usually means a polite no. \"We'll consider it\" can be real or a soft no. Look for a date and concrete questions.",
+   "ja": "「難しい」は婉曲な断りのことが多い。「検討します」は本気の場合も断りの場合もあり、期日や具体的な質問の有無で見分ける。"
+  },
+  "do": [
+   {
+    "zh": "别当成「快成了」，也别当场追问「到底行不行」。",
+    "en": "Don't hear it as nearly yes, and don't press for a yes or no on the spot.",
+    "ja": "「ほぼ決まり」と受け取らず、その場で可否を迫らない。"
+   },
+   {
+    "zh": "听到「難しい」，问哪一点难：价格、交期、数量还是品质。",
+    "en": "On \"difficult\", ask which part: price, lead time, quantity or quality.",
+    "ja": "「難しい」と言われたら、価格・納期・数量・品質のどこが難しいかを聞く。"
+   },
+   {
+    "zh": "听到「検討します」，问还缺什么资料、大概哪天方便再联系。",
+    "en": "On \"we'll consider it\", ask what information is missing and when to check back.",
+    "ja": "「検討します」には、不足資料と、次に連絡してよい時期を伺う。"
+   },
+   {
+    "zh": "到日子跟进一次。没有回音就先放下，下一季带新样再联系。",
+    "en": "Follow up once on that day. If nothing comes, let it rest and return next season with new samples.",
+    "ja": "その日に一度連絡し、返事がなければいったん引き、次シーズンに新しいサンプルで再度ご案内する。"
+   }
+  ],
+  "say": {
+   "zh": "谢谢您考虑。价格、交期、数量里，哪一点最让您为难？我们可以调整方案。",
+   "en": "Thank you for considering it. Which is hardest for you: price, timing or quantity? We can adjust.",
+   "ja": "ご検討ありがとうございます。価格・納期・数量のうち、特に難しい点はどちらでしょうか。調整案をお出しします。"
+  },
+  "dont": {
+   "zh": "以为快成了，先把面料买了、产线留了。",
+   "en": "Taking it as nearly done, then buying fabric and holding a line.",
+   "ja": "決まったものと思い込み、先に生地を手配し、ラインを空けてしまう。"
+  },
+  "trade": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "mochikaeri",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "「持ち帰ります」",
+   "en": "\"Mochikaerimasu\"",
+   "ja": "「持ち帰ります」と稟議"
+  },
+  "looks": {
+   "zh": "「一度持ち帰って、社内で確認します。」（我带回去，公司内部确认一下。）",
+   "en": "\"Ichido mochikaette, shanai de kakunin shimasu.\" (I'll take this back and check internally.)",
+   "ja": "「一度持ち帰って、社内で確認いたします」"
+  },
+  "means": {
+   "zh": "多半不是推脱。不少日本公司要走稟議，由几个部门依次批，当场的人定不了。急也没用，资料齐才快。",
+   "en": "Usually not an excuse. Many Japanese firms use ringi, where departments approve in turn. Complete papers speed it up; pushing doesn't.",
+   "ja": "多くは言い逃れではない。稟議で複数部署の承認が要る会社が多く、その場では決められない。急かすより資料をそろえる方が早い。"
+  },
+  "do": [
+   {
+    "zh": "问清内部要看什么、大约多久、哪天方便听结果。",
+    "en": "Ask what they need to see internally, how long it takes and when you may hear.",
+    "ja": "社内で必要な資料、おおよその期間、結果を伺える日を確認する。"
+   },
+   {
+    "zh": "当天发一份日文一页纸：价格、数量、交期、品质保证、报价有效期。",
+    "en": "Send a one-page Japanese summary that day: price, quantity, lead time, quality assurance, quote validity.",
+    "ja": "当日中に日本語の1枚資料を送る。価格、数量、納期、品質保証、見積の有効期限。"
+   },
+   {
+    "zh": "倒推交期，告诉他最晚哪天定才赶得上。这个日期必须是真的。",
+    "en": "Work back from delivery and tell him the latest decision date. It must be a real one.",
+    "ja": "納期から逆算し、いつまでに決まれば間に合うかを伝える。必ず本当の日付にする。"
+   }
+  ],
+  "say": {
+   "zh": "好的。内部审批需要的资料我今天整理好发您。大概哪天能知道结果？",
+   "en": "Of course. I'll send what you need for internal approval today. Around when might you know?",
+   "ja": "承知しました。社内稟議に必要な資料は本日中にお送りします。結果はいつ頃伺えますでしょうか。"
+  },
+  "dont": {
+   "zh": "以为他嫌贵，会后马上发邮件主动降价。",
+   "en": "Assuming he found it expensive and emailing a lower price right after the meeting.",
+   "ja": "高いと思われたと早合点し、会議後すぐに値下げのメールを送ってしまう。"
+  },
+  "trade": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "final-offer",
+  "side": [
+   "buyer",
+   "supplier"
+  ],
+  "name": {
+   "zh": "一口价拿走",
+   "en": "Take it or leave it",
+   "ja": "「これが最終条件」"
+  },
+  "looks": {
+   "zh": "「一口价，一件 45 块，行就行，不行就算了。」（你报的是 50 块）",
+   "en": "\"45 yuan a piece, final. Take it or leave it.\" (You quoted 50.)",
+   "ja": "「1枚45元、これが最終です。無理なら結構です」（こちらの見積は50元）"
+  },
+  "means": {
+   "zh": "可能真是上限，也可能是想跳过讨论。只把价格锁死了，其他条件往往还能谈。",
+   "en": "It may be his real ceiling, or a way to skip discussion. Only the price is locked; other terms are often still open.",
+   "ja": "本当の上限の場合も、議論を省きたいだけの場合もある。固定されたのは価格だけで、他の条件は動かせることが多い。"
+  },
+  "do": [
+   {
+    "zh": "不顶回去，也不马上答应，先算 45 块你还剩多少。",
+    "en": "Don't push back or accept at once. Work out what 45 leaves you.",
+    "ja": "反発も即答もせず、45元で利益がいくら残るかをまず計算する。"
+   },
+   {
+    "zh": "价格按他的，换别的条件：数量、付款、交期、包装、面料。",
+    "en": "Take his price and move the other terms: quantity, payment, lead time, packing, fabric.",
+    "ja": "価格は相手に合わせ、数量・支払・納期・包装・生地など他の条件を動かす。"
+   },
+   {
+    "zh": "低于底线就客气地停，把门留着。",
+    "en": "Below your floor, stop politely and leave the door open.",
+    "ja": "最低ラインを下回るなら丁寧に断り、次の機会を残す。"
+   }
+  ],
+  "say": {
+   "zh": "45 块可以谈，条件是数量加到 1000 件、面料用我们的现货。不行的话，这次只能先放下。",
+   "en": "45 can work at 1,000 pieces using our stock fabric. If not, we'll have to pass this time.",
+   "ja": "45元なら、1000枚で生地は当社の在庫品という条件で可能です。難しければ、今回は見送らせてください。"
+  },
+  "dont": {
+   "zh": "赌气说「那算了」，或者明知亏本也接。",
+   "en": "Walking off in a huff, or taking it knowing you'll lose money.",
+   "ja": "感情的に「では結構です」と切ること。または赤字と知りながら受けること。"
+  },
+  "trade": {
+   "zh": "价格给他，换数量、现货面料或更早付款。",
+   "en": "Give the price; get volume, stock fabric or earlier payment.",
+   "ja": "価格を譲る代わりに、数量、在庫生地の使用、または早期支払をもらう。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "open-book",
+  "side": [
+   "buyer"
+  ],
+  "name": {
+   "zh": "要求拆成本明细",
+   "en": "The open-book request",
+   "ja": "オープンブックの要求"
+  },
+  "looks": {
+   "zh": "「请把面料、辅料、工费、利润全部拆开给我看，我们好做内部说明。」",
+   "en": "\"Please break out fabric, trims, labour and margin so we can explain it internally.\"",
+   "ja": "「社内説明用に、生地・副資材・工賃・利益の内訳をすべて出していただけますか」"
+  },
+  "means": {
+   "zh": "可能真是内部要求，也可能是想逐项砍：先砍工费，再砍利润，每一刀都有依据。",
+   "en": "It may be a genuine internal rule. Or he'll cut line by line: labour first, then margin, each with a reason.",
+   "ja": "社内規定の場合もあれば、工賃、次に利益と、項目ごとに削るための材料にする場合もある。"
+  },
+  "do": [
+   {
+    "zh": "先问用途：是对内说明，还是想降成本，要细到哪一层。",
+    "en": "Ask the purpose: internal explanation or cost reduction, and how much detail is needed.",
+    "ja": "目的を聞く。社内説明用か、コスト削減用か、どこまでの詳細が必要か。"
+   },
+   {
+    "zh": "给大类就够：面料、辅料、加工、检品包装、管理费和利润合成一项。",
+    "en": "Give broad groups: fabric, trims, making, inspection and packing, and overhead plus margin as one line.",
+    "ja": "大項目で出す。生地、副資材、縫製加工、検品・包装、そして管理費と利益は合算で1項目。"
+   },
+   {
+    "zh": "不愿给的直接说不公开，不要编数字。",
+    "en": "If you won't share something, say so. Don't make numbers up.",
+    "ja": "出せない項目は「非開示」とはっきり伝える。数字を作らない。"
+   },
+   {
+    "zh": "把话题引到一起降成本：换面料、减工序、提高排料利用率。",
+    "en": "Turn it into joint cost reduction: other fabric, fewer operations, better marker efficiency.",
+    "ja": "共同の原価低減に話を向ける。生地変更、工程削減、マーカー効率の改善。"
+   }
+  ],
+  "say": {
+   "zh": "大类明细可以给您，供应商单价和我们的利润不公开。想降成本，我们一起看面料和工序。",
+   "en": "I can share the main groups, but not supplier prices or our margin. To cut cost, let's review fabric and operations.",
+   "ja": "大項目の内訳はお出しできますが、仕入単価と利益は非開示です。原価を下げるなら、生地と工程を一緒に見直しましょう。"
+  },
+  "dont": {
+   "zh": "交一份假明细：工费写高、利润写低。被对出来，信任就没了。",
+   "en": "Handing over a fake breakdown with inflated labour and a tiny margin. Once caught, trust is gone.",
+   "ja": "工賃を高く、利益を低く書いた偽の内訳を出すこと。発覚すれば信用を失う。"
+  },
+  "trade": {
+   "zh": "给更细的明细，就换保密约定和年度数量计划。",
+   "en": "For more detail, get a confidentiality agreement and an annual volume plan.",
+   "ja": "より詳しい内訳を出すなら、秘密保持契約と年間数量計画を条件にする。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "verbal-promise",
+  "side": [
+   "buyer",
+   "supplier",
+   "people"
+  ],
+  "name": {
+   "zh": "口头答应不写",
+   "en": "\"No need to write it\"",
+   "ja": "口約束で済ませる"
+  },
+  "looks": {
+   "zh": "「放心，我说了算，不用写那么细，大家都是朋友。」",
+   "en": "\"Trust me, my word is enough. No need for all that paperwork, we're friends.\"",
+   "ja": "「大丈夫、私が保証します。そこまで細かく書かなくても、お互い信頼関係がありますから」"
+  },
+  "means": {
+   "zh": "可能真是好意，但人会忘、会换岗，两边记的也常不一样。出事时你拿不出证据。",
+   "en": "He may mean well, but people forget and change jobs, and memories differ. When trouble comes you have no proof.",
+   "ja": "善意かもしれないが、人は忘れ、担当も替わり、記憶も食い違う。問題が起きた時に証拠がない。"
+  },
+  "do": [
+   {
+    "zh": "当天自己发一封确认邮件：价格、数量、日期、谁负责什么。",
+    "en": "Send a confirmation email yourself the same day: price, quantity, dates, who does what.",
+    "ja": "当日中に自分から確認メールを送る。価格、数量、日付、役割分担。"
+   },
+   {
+    "zh": "请他回一句「确认无误」，微信或 LINE 里说的也整理进邮件。",
+    "en": "Ask him to reply \"Confirmed\". Move anything agreed on WeChat or LINE into the email.",
+    "ja": "「相違ありません」と一言返信をもらう。WeChatやLINEでの合意もメールにまとめる。"
+   },
+   {
+    "zh": "钱、规格、交期、责任这四样，没有书面确认就不开工。",
+    "en": "No written confirmation of money, spec, date and liability, no start.",
+    "ja": "金額・仕様・納期・責任の4点は、書面の確認がなければ着手しない。"
+   }
+  ],
+  "say": {
+   "zh": "我当然信您。我怕自己记错，今天发一份要点给您，您回一句「确认」就行。",
+   "en": "I do trust you. I just don't want to get it wrong, so I'll email the key points. A quick \"confirmed\" is enough.",
+   "ja": "もちろん信頼しております。私の聞き違いを防ぐため要点をメールしますので、「確認しました」と一言ご返信ください。"
+  },
+  "dont": {
+   "zh": "不好意思提，心里想着「应该没事」就开工了。",
+   "en": "Feeling awkward about asking, hoping it'll be fine, and starting work.",
+   "ja": "言い出しにくいまま「たぶん大丈夫」と思い、作業を始めてしまう。"
+  },
+  "trade": null,
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "kickback",
+  "side": [
+   "buyer",
+   "supplier",
+   "people"
+  ],
+  "name": {
+   "zh": "暗示回扣",
+   "en": "The kickback hint",
+   "ja": "リベートのほのめかし"
+  },
+  "looks": {
+   "zh": "「单子给谁做，其实我说了算。你们……懂的吧？辛苦费别家都有。」",
+   "en": "\"I decide who gets this order. You know what I mean? Other factories show their appreciation.\"",
+   "ja": "「どこに出すかは私次第なんですよ。分かりますよね？他社さんは気持ちを出してくれています」"
+  },
+  "means": {
+   "zh": "他在替自己要钱，不是替公司。给了，单子和把柄都在他手里，你和公司都有法律风险。",
+   "en": "He's asking for himself, not his company. Pay, and he holds both the order and your secret. You and your firm face legal risk.",
+   "ja": "会社ではなく個人への金銭要求。払えば注文も弱みも握られ、自分も会社も法的リスクを負う。"
+  },
+  "do": [
+   {
+    "zh": "不给，也不说「以后再说」。不当众揭穿、不骂人，把话题转到公开的价格和服务。",
+    "en": "Don't pay, and don't say \"maybe later\". Don't shame him either. Turn to your open price and service.",
+    "ja": "払わず、「また今度」とも言わない。人前で責めたりもせず、公開できる価格とサービスの話に移す。"
+   },
+   {
+    "zh": "当天记下时间、地点、原话，保留聊天记录，报告自己公司的负责人。",
+    "en": "That day, note the time, place and exact words, keep the messages, and tell your own management.",
+    "ja": "当日中に日時・場所・発言を記録し、メッセージも保存して、自社の責任者に報告する。"
+   },
+   {
+    "zh": "再有第二次，由公司出面，走对方公司的合规或举报渠道，必要时先问律师。",
+    "en": "If it happens again, have your company use his firm's compliance channel, after legal advice if needed.",
+    "ja": "再度あれば、会社として先方のコンプライアンス窓口に連絡する。必要なら先に弁護士に相談する。"
+   },
+   {
+    "zh": "真要优惠，就写成合同和发票上的折扣，付给他公司，双方如实入账。",
+    "en": "If you want to give a benefit, make it a discount to his company, on the contract and invoice, and booked by both sides.",
+    "ja": "優遇するなら、契約書と請求書に明記した値引きとして先方の会社に対して行い、双方が正しく帳簿に記載する。"
+   }
+  ],
+  "say": {
+   "zh": "我们公司规定不能给个人费用。能给的优惠我写进报价单，直接给贵公司。",
+   "en": "Company rules don't allow personal payments. Any discount goes on the quote, straight to your company.",
+   "ja": "当社の規定で、個人の方へのお支払いはできません。可能な値引きは見積書に明記し、御社にご提供します。"
+  },
+  "dont": {
+   "zh": "改成红包、购物卡或「咨询费」，以为换个名字就没事。",
+   "en": "Switching to a red envelope, gift card or \"consulting fee\" and thinking a new label makes it fine.",
+   "ja": "ご祝儀、商品券、「コンサル料」などに名目を変えれば問題ないと思うこと。"
+  },
+  "trade": null,
+  "sources": [
+   {
+    "title": "中华人民共和国反不正当竞争法（2025修订）_北京监管局",
+    "url": "https://www.csrc.gov.cn/beijing/c105536/c7582544/content.shtml",
+    "note": {
+     "zh": "已对照原文。第八条：不得贿赂交易相对方的工作人员等来谋取交易机会或竞争优势，收受一方同样违法；明示的折扣和给中间人的佣金可以，但要如实入账；员工行贿一般算公司行为（除非公司能证明与它无关）。第二十四条：罚款 10 万至 100 万元，情节严重的 100 万至 500 万元，并可吊销营业执照；负责的个人可罚 100 万元以下。2025-10-15 起施行。",
+     "en": "Checked against the text. Art. 8: no bribing the other party's staff and others to win business; taking bribes is also illegal; open discounts and commissions to intermediaries are allowed if truthfully booked; a bribe by staff generally counts as the company's act. Art. 24: fines of RMB 100,000 to 1 million, or 1 to 5 million in serious cases with possible licence revocation; responsible individuals up to RMB 1 million. In force from 2025-10-15.",
+     "ja": "条文と照合済み。第8条：取引機会や競争優位を得るため相手方の従業員等に贈賄してはならず、収受側も違法。明示した値引きと仲介者への手数料は、正しく記帳すれば可。従業員の贈賄は原則として会社の行為とみなす。第24条：10万〜100万元の罰金、情状が重い場合は100万〜500万元で営業許可取消もあり得る。責任者個人は100万元以下。2025年10月15日施行。"
+    }
+   },
+   {
+    "title": "中华人民共和国刑法 · 国家税务总局政策法规库",
+    "url": "https://fgk.chinatax.gov.cn/zcfgk/c100009/c5212248/content.html",
+    "note": {
+     "zh": "已对照原文。第一百六十三条：公司人员利用职务收钱、收回扣归自己，数额较大的，三年以下有期徒刑或拘役，并处罚金，数额更大更重。第一百六十四条：为谋取不正当利益给公司人员财物，数额较大的，三年以下有期徒刑或拘役，并处罚金；数额巨大的三到十年。单位犯罪罚单位，也罚负责人；被追诉前主动交待的可以减轻或免除处罚。",
+     "en": "Checked against the text. Art. 163: company staff who use their position to take money or keep kickbacks face, for a relatively large amount, up to three years in prison or short-term detention plus a fine, and more for larger sums. Art. 164: giving property to company staff for improper benefit carries the same for a relatively large amount, and three to ten years for a huge one. Companies are fined and the people responsible are punished too; confessing before prosecution may reduce or waive the penalty.",
+     "ja": "条文と照合済み。第163条：会社の従業員が職務を利用して金銭やリベートを受け取り自分のものにした場合、数額較大で3年以下の有期懲役または拘役と罰金、金額が大きいほど重い。第164条：不正な利益を得るため従業員に財物を渡した場合、数額較大で3年以下の有期懲役または拘役と罰金、数額巨大で3年以上10年以下。会社には罰金、責任者も処罰。訴追前に自ら申告すれば減軽・免除もあり得る。"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "多少钱算「数额较大」没核对官方司法解释原文。",
+    "en": "The threshold for a \"relatively large\" amount was not checked against the official judicial interpretation.",
+    "ja": "「数額較大」の基準額は、公式の司法解釈の原文では未確認。"
+   },
+   {
+    "zh": "日本、美国对民间商业贿赂怎么规定，这次没有核实。遇到时请问当地律师。",
+    "en": "How Japan and the US treat private commercial bribery was not checked. Ask a local lawyer if it comes up.",
+    "ja": "日本・米国における民間の商業賄賂の規制は今回未確認。該当する場合は現地の弁護士に相談すること。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "material-up",
+  "side": [
+   "supplier"
+  ],
+  "name": {
+   "zh": "「原料涨价了」",
+   "en": "\"Materials went up\"",
+   "ja": "「原料が上がった」"
+  },
+  "looks": {
+   "zh": "「棉纱涨了，布价要加 8%，今天不定明天还要涨。」",
+   "en": "\"Cotton yarn is up, so the fabric is 8% more. Order today or it goes up again tomorrow.\"",
+   "ja": "「綿糸が上がったので生地は8%値上げです。今日決めないと明日また上がりますよ」"
+  },
+  "means": {
+   "zh": "可能真涨了，但原料只占布价的一部分，原料涨多少，布价不该照样涨多少。有时是趁机加价。",
+   "en": "It may be true, but yarn is only part of the fabric price, so the fabric shouldn't rise by the same rate. Sometimes it's just padding.",
+   "ja": "本当の場合もあるが、原料は生地値の一部なので、同じ率で上がるはずはない。便乗値上げのこともある。"
+  },
+  "do": [
+   {
+    "zh": "问三件事：哪种原料、从哪天的多少涨到多少、占布价几成。",
+    "en": "Ask three things: which material, from what price to what price since when, and its share of the fabric price.",
+    "ja": "3点を聞く。どの原料か、いつ、いくらからいくらへ上がったか、生地値に占める割合は何割か。"
+   },
+   {
+    "zh": "自己算一遍：原料占布价五成、涨 10%，布价大约只该涨 5%（举例）。",
+    "en": "Do the sum: if yarn is half the fabric price and rises 10%, fabric should rise about 5% (example).",
+    "ja": "自分で計算する。原料が生地値の5割で10%上がれば、生地値の上昇は約5%（計算例）。"
+   },
+   {
+    "zh": "查公开的纱线、棉花行情，再问一两家同规格的价格。",
+    "en": "Check public yarn and cotton prices, and ask one or two other mills for the same spec.",
+    "ja": "公開されている糸・綿花の相場を確認し、同規格で1、2社に価格を聞く。"
+   },
+   {
+    "zh": "已经签了的单按合同价走；新单再谈新价，并写明有效期。",
+    "en": "Orders already signed stay at the contract price. Discuss new prices for new orders, with a validity date.",
+    "ja": "契約済みの分は契約価格のまま。新規分は新価格を協議し、有効期限を明記する。"
+   }
+  ],
+  "say": {
+   "zh": "涨价我理解。麻烦发一下涨价前后的纱价和占比，算得清的部分我们认。已签的单按原价。",
+   "en": "I understand. Please send yarn prices before and after, and its share. We'll accept what adds up. Signed orders stay as agreed.",
+   "ja": "値上げの事情は分かります。前後の糸値と構成比をお送りください。根拠のある分は受け入れます。契約済みの分は元の価格でお願いします。"
+  },
+  "dont": {
+   "zh": "一听涨价就慌着多囤布；或者一口咬定人家骗你，把关系闹僵。",
+   "en": "Panic-buying fabric, or calling him a liar and souring the relationship.",
+   "ja": "慌てて生地を買いだめすること。または嘘だと決めつけて関係を悪くすること。"
+  },
+  "trade": {
+   "zh": "接受合理的涨幅，换锁价期、优先排产，或原料回落时同步降价。",
+   "en": "Accept a fair rise in return for a price lock, priority production, or a cut when materials fall.",
+   "ja": "妥当な値上げを認める代わりに、価格据置期間、優先生産、または原料下落時の値下げを約束してもらう。"
+  },
+  "sources": [],
+  "verified": false,
+  "unverified": [],
+  "checked": "2026-12-31"
+ }
+]

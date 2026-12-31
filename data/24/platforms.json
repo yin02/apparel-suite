@@ -1,0 +1,1103 @@
+[
+ {
+  "id": "upwork",
+  "name": {
+   "zh": "Upwork 自由职业平台",
+   "en": "Upwork",
+   "ja": "Upwork（アップワーク）"
+  },
+  "region": "global",
+  "url": "https://www.upwork.com/",
+  "one": {
+   "zh": "找英文沟通的 3D 设计、翻译、剪辑，全球都有人。",
+   "en": "3D designers, translators and editors worldwide who work in English.",
+   "ja": "英語でやり取りする3Dデザイナー・翻訳者・動画編集者を世界中から探せる。"
+  },
+  "fee": {
+   "v": {
+    "zh": "摘要写：Basic 方案服务费 5%，另收每份合同 0.99–14.99 美元开约费；另一官方页写 3%–5%。原页没打开，下单前看结算页。",
+    "en": "Summaries say: 5% service fee on Basic plus a $0.99–$14.99 contract initiation fee; another official page says 3%–5%. Pages not opened, so check at checkout.",
+    "ja": "検索要約では、Basicプランは手数料5％、別途1契約につき0.99～14.99ドルの契約開始手数料。別の公式ページは3～5％と記載。原文は未確認のため、支払い画面で要確認。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "固定价合同先把一期款存进平台，验收后再放；时薪合同按记录的工时扣款。争议期限和细则没核实，签约前看官方帮助。",
+   "en": "On fixed-price jobs you fund a milestone first and release it after approval; hourly jobs bill logged time. Dispute deadlines were not verified; read the help pages first.",
+   "ja": "固定報酬は先にマイルストーン分を預け、検収後に支払う。時間単価は記録された稼働時間で請求。異議申立ての期限などは未確認のため、契約前に公式ヘルプを確認する。"
+  },
+  "how": [
+   {
+    "zh": "注册雇主账号，用英文写清交付物和期限。",
+    "en": "Open a client account and post the deliverables and deadline in English.",
+    "ja": "クライアント登録をし、納品物と納期を英語で書いて募集する。"
+   },
+   {
+    "zh": "看作品和历史评价，挑 3 人各聊一轮。",
+    "en": "Check portfolios and past reviews, then talk to three people.",
+    "ja": "作品と過去の評価を見て、3名とやり取りする。"
+   },
+   {
+    "zh": "先签一个小额固定价合同，存入一期款。",
+    "en": "Start with one small fixed-price contract and fund the first milestone.",
+    "ja": "まず少額の固定報酬で契約し、最初のマイルストーン分を預ける。"
+   },
+   {
+    "zh": "对照验收标准检查，合格再放款、写评价。",
+    "en": "Check the work against your criteria, then release payment and leave a review.",
+    "ja": "検収基準に照らして確認し、合格後に支払いと評価を行う。"
+   }
+  ],
+  "limit": {
+   "zh": "界面和沟通以英文为主。中国公司能否用本地卡付款、能否开到可入账的票据，没查到。",
+   "en": "The site runs mainly in English. Whether a Chinese company can pay by local card or get a usable invoice was not found.",
+   "ja": "画面・連絡は主に英語。中国企業が自国のカードで払えるか、経理処理できる請求書が出るかは確認できず。"
+  },
+  "tips": [
+   {
+    "zh": "职位写窄一点：写「CLO 做一件连帽卫衣」，别写「找设计师」。",
+    "en": "Post a narrow job: \"one hoodie in CLO\", not \"designer wanted\".",
+    "ja": "募集は絞って書く。「デザイナー募集」ではなく「CLOでパーカー1型」。"
+   },
+   {
+    "zh": "对方要求私下转账就停，离开平台等于没有保障。",
+    "en": "Stop if they ask for payment off the site; you lose all protection.",
+    "ja": "サイト外での送金を求められたら中止する。保護が一切なくなる。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Upwork Pricing: Plans and Fees for Clients",
+    "url": "https://www.upwork.com/pricing/client",
+    "note": {
+     "zh": "仅见搜索摘要，原页打不开（被拦截）",
+     "en": "Search summary only; the page itself was blocked",
+     "ja": "検索要約のみ。原文ページは閲覧できず（ブロック）"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "手续费数字、开约费、托管细则都没看到原文。",
+    "en": "Fee rates, initiation fee and escrow rules were not seen in the original.",
+    "ja": "手数料率・契約開始手数料・預託の細則は原文未確認。"
+   },
+   {
+    "zh": "中国公司的付款方式和发票没核实。",
+    "en": "Payment methods and invoices for Chinese companies not verified.",
+    "ja": "中国企業の支払い方法と請求書は未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "fiverr",
+  "name": {
+   "zh": "Fiverr 服务商城",
+   "en": "Fiverr",
+   "ja": "Fiverr（ファイバー）"
+  },
+  "region": "global",
+  "url": "https://www.fiverr.com/",
+  "one": {
+   "zh": "买现成的小服务：剪一条视频、做一个 3D 款、修图。",
+   "en": "Buy small ready-made services: one video edit, one 3D style, retouching.",
+   "ja": "動画1本の編集、3D1型、レタッチなど、小さな定型サービスを買う。"
+  },
+  "fee": {
+   "v": {
+    "zh": "摘要写：买家服务费 5.5%，订单不满 200 美元再加 3.50 美元。原页没打开，以结算页为准。",
+    "en": "Summary says: 5.5% buyer service fee, plus $3.50 on orders under $200. Page not opened; trust the checkout screen.",
+    "ja": "検索要約では、購入者手数料5.5％、200ドル未満の注文は3.50ドル加算。原文は未確認のため、支払い画面を優先する。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "下单时先付给平台，交付后买家确认或要求修改。自动确认的天数和退款条件没核实，收到文件当天就检查。",
+   "en": "You pay the platform at order; after delivery you accept or ask for revisions. Auto-accept timing and refund terms not verified, so check files the same day.",
+   "ja": "注文時に運営へ支払い、納品後に承認か修正依頼をする。自動承認までの日数と返金条件は未確認。届いた当日に確認すること。"
+  },
+  "how": [
+   {
+    "zh": "搜服务，看样品、修改次数、交期写了什么。",
+    "en": "Search services; read the samples, revision count and delivery time.",
+    "ja": "サービスを検索し、作例・修正回数・納期の記載を確認する。"
+   },
+   {
+    "zh": "下单前先发消息，把要求和参考图讲清。",
+    "en": "Message the seller first with your needs and reference images.",
+    "ja": "注文前にメッセージで要件と参考画像を伝える。"
+   },
+   {
+    "zh": "需求特殊就请对方出定制报价，再付款。",
+    "en": "For special needs, ask for a custom offer before paying.",
+    "ja": "特別な要件はカスタムオファーを出してもらってから支払う。"
+   },
+   {
+    "zh": "收到后逐项检查，用掉约定的修改再确认。",
+    "en": "Check item by item and use the agreed revisions before accepting.",
+    "ja": "納品後に一つずつ確認し、必要な修正を済ませてから承認する。"
+   }
+  ],
+  "limit": {
+   "zh": "主要用英文沟通。中国公司的付款卡种、发票能否入账没查到。",
+   "en": "Mostly English. Accepted cards and usable invoices for Chinese companies were not found.",
+   "ja": "連絡は主に英語。中国企業が使えるカードや、経理処理できる請求書については確認できず。"
+  },
+  "tips": [
+   {
+    "zh": "小单也有附加费，把两三件小活并成一单更划算。",
+    "en": "Small orders may carry an extra fee, so combine two or three small jobs.",
+    "ja": "少額注文は加算料がかかる可能性があるため、小さな作業は2～3件まとめる。"
+   },
+   {
+    "zh": "买之前问清源文件和商用授权含不含。",
+    "en": "Ask first whether source files and commercial use are included.",
+    "ja": "元データと商用利用が含まれるか、購入前に確認する。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Paying for orders, extras, or custom offers",
+    "url": "https://help.fiverr.com/hc/en-us/articles/360050216133-Paying-for-orders-extras-or-custom-offers",
+    "note": {
+     "zh": "仅见搜索摘要，原页打不开（被拦截）",
+     "en": "Search summary only; the page itself was blocked",
+     "ja": "検索要約のみ。原文ページは閲覧できず（ブロック）"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "服务费和小额附加费没看到原文，不同年份的数字也不一样。",
+    "en": "Service and small-order fees not seen in the original; figures differ by year.",
+    "ja": "手数料と少額加算は原文未確認。年によって数字も異なる。"
+   },
+   {
+    "zh": "自动确认天数、退款条件没核实。",
+    "en": "Auto-accept days and refund terms not verified.",
+    "ja": "自動承認の日数と返金条件は未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "lancers",
+  "name": {
+   "zh": "Lancers 日本众包平台",
+   "en": "Lancers",
+   "ja": "ランサーズ"
+  },
+  "region": "jp",
+  "url": "https://www.lancers.jp/",
+  "one": {
+   "zh": "找日本人做日文校对、文案、修图和小型调研。",
+   "en": "Japanese freelancers for proofreading, copy, retouching and small research jobs.",
+   "ja": "日本語校正・コピー・画像加工・小規模な調査を日本人に頼む。"
+  },
+  "fee": {
+   "v": {
+    "zh": "雇主付契约金额的 5%（含税 5.5%）。接单人 2026-12-01 起从 15% 涨到 18%（含税 19.8%），报价可能跟着涨。",
+    "en": "Clients pay 5% of the contract amount (5.5% with tax). Workers' fee rose from 15% to 18% (19.8% with tax) on 2026-12-01, so quotes may rise.",
+    "ja": "発注者は契約金額の5％（税込5.5％）。受注者側は2026年12月1日から15％→18％（税込19.8％）に上がり、見積もりが上がる可能性がある。"
+   },
+   "verified": true
+  },
+  "protect": {
+   "zh": "项目制在开工前「仮払い」给平台，验收后放款；时薪制没有仮払い，第一次合作别选。纠纷处理细则没核实。",
+   "en": "On project jobs you prepay the platform before work starts. Hourly jobs have no prepayment, so avoid them the first time. Dispute rules not verified.",
+   "ja": "プロジェクト方式は仕事の開始前に仮払いする。時間報酬には仮払いがないため、初回は避ける。トラブル対応の細則は未確認。"
+  },
+  "how": [
+   {
+    "zh": "用日文发布需求，写清交付物、期限、预算。",
+    "en": "Post the job in Japanese with deliverables, deadline and budget.",
+    "ja": "納品物・納期・予算を日本語で明記して依頼を出す。"
+   },
+   {
+    "zh": "比较提案，看实绩和回复快慢，选一个人。",
+    "en": "Compare proposals, track record and reply speed; pick one.",
+    "ja": "提案・実績・返信の速さを比べて1名を選ぶ。"
+   },
+   {
+    "zh": "签约后先仮払い，再让对方开工。",
+    "en": "After agreeing, make the prepayment before work starts.",
+    "ja": "契約後に仮払いを済ませてから着手してもらう。"
+   },
+   {
+    "zh": "检查成品，合格后确认付款，写评价。",
+    "en": "Check the work, confirm payment and leave a review.",
+    "ja": "納品物を確認し、合格後に支払いを確定して評価する。"
+   }
+  ],
+  "limit": {
+   "zh": "公告提到有海外用户，但中国公司能否注册、付款方式、身份确认要求没查到。需求和沟通要用日文。",
+   "en": "The notice mentions users overseas, but registration, payment and ID rules for Chinese companies were not found. Work is in Japanese.",
+   "ja": "告知に海外からの利用への言及はあるが、中国企業の登録可否・支払い方法・本人確認の要件は確認できず。募集と連絡は日本語。"
+  },
+  "tips": [
+   {
+    "zh": "预算要加上 5.5%：10 万日元的活，手续费 5,500 日元。",
+    "en": "Add 5.5% to your budget: a JPY 100,000 job carries a JPY 5,500 fee.",
+    "ja": "予算に5.5％を加える。10万円の仕事なら手数料は5,500円。"
+   },
+   {
+    "zh": "需求文先用 AI 写日文，再请接单人指出看不懂的地方。",
+    "en": "Draft the Japanese brief with AI, then ask the worker what is unclear.",
+    "ja": "依頼文はAIで下書きし、分かりにくい点を受注者に指摘してもらう。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "【予告】2026年12月1日より、ランサーのシステム手数料を改定します",
+    "url": "https://info.lancers.jp/34843",
+    "note": {
+     "zh": "12-31 打开原文：双方手续费和仮払い时点",
+     "en": "Opened 12-31: fees for both sides and prepayment timing",
+     "ja": "12-31原文確認：双方の手数料と仮払いの時点"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "利用规约没打开，验收期限和纠纷流程没核实。",
+    "en": "Terms of use not opened; acceptance period and dispute process not verified.",
+    "ja": "利用規約は閲覧できず、検収期限とトラブル対応の流れは未確認。"
+   },
+   {
+    "zh": "中国公司的注册和付款没核实。",
+    "en": "Registration and payment for Chinese companies not verified.",
+    "ja": "中国企業の登録・支払いは未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "crowdworks",
+  "name": {
+   "zh": "CrowdWorks 日本众包平台",
+   "en": "CrowdWorks",
+   "ja": "クラウドワークス"
+  },
+  "region": "jp",
+  "url": "https://crowdworks.jp/",
+  "one": {
+   "zh": "找日本人做日文文案、数据录入、剪辑和简单设计。",
+   "en": "Japanese workers for copy, data entry, video editing and simple design.",
+   "ja": "日本語の文章作成・データ入力・動画編集・簡単なデザインを頼む。"
+  },
+  "fee": {
+   "v": {
+    "zh": "规约里的系统使用费由接单人付（10 万日元以下部分 20%）。雇主付付费选项费和自己的汇款手续费。",
+    "en": "Under the terms the worker pays the system fee (20% on the part up to JPY 100,000). Clients pay for paid options and their own bank transfer fee.",
+    "ja": "規約上、システム利用料は受注者が負担（10万円以下の部分は20％）。発注者は有料オプション料と自社の振込手数料を負担する。"
+   },
+   "verified": true
+  },
+  "protect": {
+   "zh": "固定报酬要在开工前一天前仮払い，验收合格的通知到平台后才付给对方。双方同意解约可退款，汇款费由雇主出。",
+   "en": "Fixed-fee jobs are prepaid by the day before work starts and paid out after you report acceptance. If both agree to cancel, you are refunded less the transfer fee.",
+   "ja": "固定報酬は作業開始日の前日までに仮払いし、検収合格の通知後に支払われる。双方合意の解除なら返金され、振込手数料は発注者負担。"
+  },
+  "how": [
+   {
+    "zh": "注册后选「项目制・固定报酬」，写清成果物。",
+    "en": "Register, choose a fixed-fee project and define the deliverables.",
+    "ja": "登録後、プロジェクト形式の固定報酬を選び、成果物を明記する。"
+   },
+   {
+    "zh": "看应征者实绩，在站内消息里确认条件。",
+    "en": "Review applicants and confirm terms in the site's messages.",
+    "ja": "応募者の実績を見て、サイト内メッセージで条件を確認する。"
+   },
+   {
+    "zh": "签约后先仮払い，完成前不让对方开工。",
+    "en": "Prepay after signing; do not let work start before that.",
+    "ja": "契約後に仮払いし、完了するまで着手させない。"
+   },
+   {
+    "zh": "一周内检查并通知结果；无故不通知就算合格。",
+    "en": "Check and report within one week; silence without good reason counts as a pass.",
+    "ja": "1週間以内に検収し、合否を通知する。正当な理由なく放置すると合格とみなされる。"
+   }
+  ],
+  "limit": {
+   "zh": "注册条件里没看到国籍或所在地限制，但退款只能打到日本国内的银行账户。没有日本账户的公司先问客服。",
+   "en": "The registration terms show no nationality or location limit, but refunds go only to bank accounts in Japan. Ask support first if you have none.",
+   "ja": "登録条件に国籍・所在地の制限は見当たらないが、返金先は日本国内の口座に限られる。口座がない場合は事前に問い合わせる。"
+  },
+  "tips": [
+   {
+    "zh": "比稿慎用：中途取消要付保证金的 20%–50%，应征的人越多越贵。",
+    "en": "Be careful with contests: cancelling costs 20%–50% of the deposit, more as entries grow.",
+    "ja": "コンペは慎重に。途中で取り消すと保証料の20～50％がかかり、提案者が多いほど高い。"
+   },
+   {
+    "zh": "规约禁止雇主和接单人直接收付报酬，别私下转账。",
+    "en": "The terms ban paying workers directly, so never settle off the site.",
+    "ja": "規約で報酬の直接授受は禁止。サイト外で支払わない。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "クラウドワークス利用規約",
+    "url": "https://crowdworks.jp/pages/agreement",
+    "note": {
+     "zh": "12-31 打开原文：第 4、9、14、15、17 条",
+     "en": "Opened 12-31: Articles 4, 9, 14, 15 and 17",
+     "ja": "12-31原文確認：第4・9・14・15・17条"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "中国公司实际注册、海外信用卡能不能过没核实。",
+    "en": "Actual sign-up by a Chinese company and overseas cards not tested.",
+    "ja": "中国企業の実際の登録可否、海外発行カードの利用可否は未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "coconala",
+  "name": {
+   "zh": "coconala 日本技能商城",
+   "en": "coconala",
+   "ja": "ココナラ"
+  },
+  "region": "jp",
+  "url": "https://coconala.com/",
+  "one": {
+   "zh": "买日本个人的现成服务：日文润色、修图、电话咨询。",
+   "en": "Ready-made services from individuals in Japan: Japanese polishing, retouching, phone advice.",
+   "ja": "日本語の添削、画像加工、電話相談など、個人が出品するサービスを買う。"
+  },
+  "fee": {
+   "v": {
+    "zh": "买家要付手续费，按「公司规定的费率」算；规约里没写具体百分比，费率没查到。",
+    "en": "Buyers pay a fee at \"the rate set by the company\"; the terms do not state the percentage and we did not find it.",
+    "ja": "購入者も手数料を負担するが、規約には「当社が定める手数料率」とあるのみ。具体的な率は確認できず。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "平台代卖家收款。交付后可以要求修改；规定期限内不确认也不提修改，就自动算合格。平台不是合同当事人。",
+   "en": "The platform collects payment for the seller. You can request fixes after delivery; stay silent past the set period and it counts as accepted. It is not a contract party.",
+   "ja": "運営が出品者に代わり代金を受け取る。納品後は修正依頼が可能だが、所定期間内に連絡しないと合格とみなされる。運営は契約の当事者ではない。"
+  },
+  "how": [
+   {
+    "zh": "搜服务，先发消息确认能不能做。",
+    "en": "Search services and message the seller to confirm they can do it.",
+    "ja": "サービスを検索し、対応できるかメッセージで確認する。"
+   },
+   {
+    "zh": "走购买手续，合同成立，开出对话房间。",
+    "en": "Complete the purchase; the contract forms and a talk room opens.",
+    "ja": "購入手続きをすると契約が成立し、トークルームが開く。"
+   },
+   {
+    "zh": "在房间里交资料、提问题、留记录。",
+    "en": "Send files and questions in the talk room so there is a record.",
+    "ja": "トークルームで資料の受け渡しと質問を行い、記録を残す。"
+   },
+   {
+    "zh": "收到后马上检查，要改就提，没问题再确认。",
+    "en": "Check at once; request fixes or confirm delivery.",
+    "ja": "納品後すぐに確認し、修正を依頼するか納品完了を通知する。"
+   }
+  ],
+  "limit": {
+   "zh": "沟通用日文。规约里没找到只限日本国内的条文，但中国公司的注册和付款方式没核实。",
+   "en": "Work is in Japanese. We found no Japan-only clause in the terms, but sign-up and payment for Chinese companies are not verified.",
+   "ja": "連絡は日本語。規約に日本国内限定の条文は見当たらないが、中国企業の登録と支払い方法は未確認。"
+  },
+  "tips": [
+   {
+    "zh": "收货当天就在日历上记下检查日，免得过期自动合格。",
+    "en": "Set a check date the day it arrives, so it is not accepted by default.",
+    "ja": "納品当日に確認日を予定に入れ、自動で合格になるのを防ぐ。"
+   },
+   {
+    "zh": "规约对绕开平台的交易定了违约金，别私下续单。",
+    "en": "The terms set a penalty for dealing off the site, so keep repeat orders on it.",
+    "ja": "規約にはサイト外取引の違約金の定めがある。継続依頼もサイト内で行う。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "ココナラ 利用規約",
+    "url": "https://coconala.com/pages/terms_user",
+    "note": {
+     "zh": "12-31 打开原文：第 9、10、11、13、17 条",
+     "en": "Opened 12-31: Articles 9, 10, 11, 13 and 17",
+     "ja": "12-31原文確認：第9・10・11・13・17条"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "买家手续费的百分比没查到。",
+    "en": "Buyer fee percentage not found.",
+    "ja": "購入者手数料の率は確認できず。"
+   },
+   {
+    "zh": "自动算合格是几天，规约没写。",
+    "en": "The terms do not say how many days until automatic acceptance.",
+    "ja": "合格とみなされるまでの日数は規約に記載なし。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "proz",
+  "name": {
+   "zh": "ProZ 翻译人才网站",
+   "en": "ProZ.com",
+   "ja": "ProZ.com（プロズ）"
+  },
+  "region": "global",
+  "url": "https://www.proz.com/",
+  "one": {
+   "zh": "专门找笔译、口译，能按语言对和专业领域筛人。",
+   "en": "Translators and interpreters, searchable by language pair and field.",
+   "ja": "翻訳者・通訳者の専門サイト。言語ペアと専門分野で探せる。"
+  },
+  "fee": {
+   "v": {
+    "zh": "摘要写：发布工作免费、不抽成；InstantJobs 例外，要预付并抽佣。原页没打开。",
+    "en": "Summary says: posting is free with no commission; InstantJobs is the exception, prepaid with a commission. Page not opened.",
+    "ja": "検索要約では、募集掲載は無料で仲介手数料なし。InstantJobsのみ前払いで手数料あり。原文は未確認。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "摘要写：付款条件双方自己谈，网站不介入，等于没有托管。所以先小单试译，再分期付。",
+   "en": "Summary says payment is agreed directly and the site stays out, so there is no escrow. Start with a small paid test, then pay in stages.",
+   "ja": "検索要約では、支払条件は当事者間で決め、サイトは関与しない。預託がないため、少額の有料試訳から始めて分割で払う。"
+  },
+  "how": [
+   {
+    "zh": "发布工作：中译日、服装规格书、字数、期限。",
+    "en": "Post the job: Chinese to Japanese, garment specs, word count, deadline.",
+    "ja": "募集を掲載：中国語→日本語、縫製仕様書、文字数、納期。"
+   },
+   {
+    "zh": "看母语、服装类经验，挑 2–3 人。",
+    "en": "Check native language and apparel experience; shortlist two or three.",
+    "ja": "母語とアパレル分野の経験を見て2～3名に絞る。"
+   },
+   {
+    "zh": "同一段文字做付费试译，横着比。",
+    "en": "Give each the same paid test passage and compare.",
+    "ja": "同じ文章で有料の試訳を依頼し、比較する。"
+   },
+   {
+    "zh": "书面约定单价、付款日、保密，再交正式稿。",
+    "en": "Agree rate, payment date and confidentiality in writing, then send the real text.",
+    "ja": "単価・支払日・秘密保持を書面で決めてから本番原稿を渡す。"
+   }
+  ],
+  "limit": {
+   "zh": "界面以英文为主；付款由双方直接谈，跨境汇款费要先说好谁出。中国公司注册有没有限制没查到。",
+   "en": "Mainly English. You pay directly, so agree who bears transfer fees. Limits on Chinese companies were not found.",
+   "ja": "画面は主に英語。直接払いのため、海外送金手数料の負担者を先に決める。中国企業への登録制限は確認できず。"
+  },
+  "tips": [
+   {
+    "zh": "中译日请找日语母语的人译，或加一位日语母语校对。",
+    "en": "For Chinese to Japanese, use a native Japanese translator or add a native proofreader.",
+    "ja": "中国語→日本語は日本語母語の翻訳者に頼むか、母語話者の校正を付ける。"
+   },
+   {
+    "zh": "把术语表一起给，「身幅」「着丈」就不会每次译法不同。",
+    "en": "Send a glossary so terms like chest width and body length stay consistent.",
+    "ja": "用語集を渡し、「身幅」「着丈」などの訳を統一する。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "Jobs FAQ - ProZ.com",
+    "url": "https://www.proz.com/faq/jobs.html",
+    "note": {
+     "zh": "仅见搜索摘要，原页打不开（被拦截）",
+     "en": "Search summary only; the page itself was blocked",
+     "ja": "検索要約のみ。原文ページは閲覧できず（ブロック）"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "免费发布、不抽成、不介入付款都只看到摘要。",
+    "en": "Free posting, no commission and no role in payment were seen only in a summary.",
+    "ja": "掲載無料・手数料なし・支払い不関与はいずれも要約のみ。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "zbj",
+  "name": {
+   "zh": "猪八戒网",
+   "en": "ZBJ.com (Zhubajie)",
+   "ja": "猪八戒網（ZBJ.com）"
+  },
+  "region": "cn",
+  "url": "https://www.zbj.com/",
+  "one": {
+   "zh": "用中文找国内设计、修图、剪辑、3D 建模的服务商。",
+   "en": "Chinese-speaking providers for design, retouching, editing and 3D work.",
+   "ja": "中国国内のデザイン・画像加工・動画編集・3D制作業者を中国語で探す。"
+  },
+  "fee": {
+   "v": {
+    "zh": "雇主要不要另付手续费没查到。服务商按成交额付 0.6%–20% 技术服务费（比稿、计件 20%），会算进报价。",
+    "en": "Whether clients pay a separate fee was not found. Providers pay a 0.6%–20% service fee on the deal (20% for contests and piece work), which ends up in their quote.",
+    "ja": "発注側に別途手数料があるかは未確認。受注側は成約額の0.6〜20%（コンペ・件数制は20%）を払うため、見積に含まれます。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "钱先托管在平台。交易中和完成后 90 天内可申请平台介入。注意：服务商发起验收后，你 7 天不操作就自动通过付款。",
+   "en": "Money is held by the platform. You can ask it to step in during the deal and for 90 days after. Careful: if you do nothing for 7 days after the provider requests acceptance, it is accepted and paid automatically.",
+   "ja": "代金はプラットフォームが預かり、取引中と完了後90日以内は介入を申請できます。注意：受注側の検収依頼から7日間何もしないと自動で合格・支払いになります。"
+  },
+  "how": [
+   {
+    "zh": "发需求或直接找店铺，写清交付物和格式。",
+    "en": "Post a request or pick a shop; state deliverables and formats.",
+    "ja": "依頼を出すか店舗を選び、納品物と形式を明記する。"
+   },
+   {
+    "zh": "要 2–3 家分项报价，问清修改次数。",
+    "en": "Get two or three itemised quotes and ask about revisions.",
+    "ja": "2～3社から項目別の見積もりを取り、修正回数を確認する。"
+   },
+   {
+    "zh": "在平台签约、托管赏金，再开工。",
+    "en": "Sign on the site and deposit the money before work starts.",
+    "ja": "サイト内で契約し、代金を預けてから着手してもらう。"
+   },
+   {
+    "zh": "分阶段验收，不合格写清原因要求修改。",
+    "en": "Accept in stages; if it fails, state why and ask for fixes.",
+    "ja": "段階ごとに検収し、不合格なら理由を明記して修正を求める。"
+   }
+  ],
+  "limit": {
+   "zh": "国内平台，中文沟通，中国公司用起来最顺。发票由谁开、开什么税目，下单前问清。",
+   "en": "A Chinese site in Chinese, the easiest for a company in China. Ask who issues the invoice before ordering.",
+   "ja": "中国国内のサイトで連絡も中国語。中国企業には最も使いやすい。発票の発行者と項目は注文前に確認する。"
+  },
+  "tips": [
+   {
+    "zh": "成交前先看同类作品的源文件截图，不只看效果图。",
+    "en": "Ask for screenshots of source files, not only finished images.",
+    "ja": "完成画像だけでなく、元データの画面も見せてもらう。"
+   },
+   {
+    "zh": "赏金分两三期托管，别一次放完。",
+    "en": "Split the money into two or three stages; do not release it all at once.",
+    "ja": "代金は2～3回に分け、一度に全額を支払わない。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "猪八戒平台交易规则（20250102版）",
+    "url": "https://rule.zbj.com/ruleshow-0?categoryId=278&pid=716",
+    "note": {
+     "zh": "12-31 打开原文：验收第四条、服务商收款第八条",
+     "en": "Opened 31 Dec: acceptance (Art. 4) and payout (Art. 8)",
+     "ja": "12-31 原文確認：検収第4条・受取第8条"
+    }
+   },
+   {
+    "title": "猪八戒平台纠纷处理规则（20241001版）",
+    "url": "https://rule.zbj.com/ruleshow-0?categoryId=278&pid=280",
+    "note": {
+     "zh": "12-31 打开原文：第五条，90 个自然日内可申请介入",
+     "en": "Opened 31 Dec: Art. 5, 90 calendar days to request help",
+     "ja": "12-31 原文確認：第5条、90日以内に介入申請可"
+    }
+   },
+   {
+    "title": "猪八戒平台服务商入驻协议（20250627版）",
+    "url": "https://rule.zbj.com/ruleshow-0?pid=273",
+    "note": {
+     "zh": "12-31 打开原文：技术服务费 0.6%–20%",
+     "en": "Opened 31 Dec: service fee 0.6%–20%",
+     "ja": "12-31 原文確認：技術サービス料0.6〜20%"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "雇主手续费没查到；下单页有没有别的费用没核实。",
+    "en": "Client-side fees were not found; other charges at checkout were not checked.",
+    "ja": "発注側の手数料は見つからず、注文画面の追加費用も未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "boss",
+  "name": {
+   "zh": "BOSS直聘",
+   "en": "BOSS Zhipin",
+   "ja": "BOSS直聘（中国の求人アプリ）"
+  },
+  "region": "cn",
+  "url": "https://www.zhipin.com/",
+  "one": {
+   "zh": "招本地跟单、打版师、单证员，长期兼职或全职都合适。",
+   "en": "Local merchandisers, pattern makers and document clerks, part-time or full-time.",
+   "ja": "現地の生産管理・パタンナー・貿易事務を、長期の兼業または正社員で採用する。"
+  },
+  "fee": {
+   "v": {
+    "zh": "没查到。发布职位有没有免费额度、道具多少钱，以 App 内显示为准。",
+    "en": "Not found. Check inside the app for free posting quotas and paid extras.",
+    "ja": "確認できず。無料掲載枠や有料オプションの料金はアプリ内の表示で確認する。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "这是招聘平台，按一般做法工资由公司直接付给人，不走托管。规则没核实；靠书面协议和按期结算保护双方。",
+   "en": "It is a hiring site; pay normally goes straight from company to worker with no escrow. Rules not verified; rely on a written agreement and regular pay.",
+   "ja": "求人サイトのため、報酬は通常、会社が本人に直接支払い、預託はない。規則は未確認。書面の契約と期日どおりの支払いで双方を守る。"
+  },
+  "how": [
+   {
+    "zh": "用营业执照认证公司，发布真实职位和薪资范围。",
+    "en": "Verify the company with its licence and post a real job and pay range.",
+    "ja": "営業許可証で企業認証をし、実際の職務と給与の範囲を掲載する。"
+   },
+   {
+    "zh": "在线聊，先问做过哪些品类、哪国客户。",
+    "en": "Chat first about product types and customer countries handled.",
+    "ja": "チャットで担当した品種と取引先の国を確認する。"
+   },
+   {
+    "zh": "请来工厂做半天付费试工。",
+    "en": "Invite them for a paid half-day trial at the factory.",
+    "ja": "工場で半日の有給トライアルをしてもらう。"
+   },
+   {
+    "zh": "签书面协议，写清工资、结算日、保密。",
+    "en": "Sign a written agreement on pay, pay date and confidentiality.",
+    "ja": "報酬・支払日・秘密保持を明記した書面で契約する。"
+   }
+  ],
+  "limit": {
+   "zh": "国内平台，中文沟通。公司认证要什么材料没核实；兼职是劳务还是劳动关系，先问当地人社部门。",
+   "en": "A Chinese site in Chinese. Verification documents not checked; ask the local labour office how part-time work is classed.",
+   "ja": "中国国内のサイトで中国語対応。企業認証の必要書類は未確認。兼業が雇用に当たるかは現地の労働当局に確認する。"
+  },
+  "tips": [
+   {
+    "zh": "职位写清「对日订单、能看日文规格书」，省掉一半无效沟通。",
+    "en": "State \"Japan orders, can read Japanese specs\" to cut unsuitable applicants.",
+    "ja": "「日本向け、日本語の仕様書が読める」と明記し、合わない応募を減らす。"
+   },
+   {
+    "zh": "别向求职者收押金或培训费，也别扣身份证。",
+    "en": "Never charge applicants deposits or training fees, or keep their ID cards.",
+    "ja": "応募者から保証金や研修費を取らず、身分証も預からない。"
+   }
+  ],
+  "sources": [],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "这次没查到官方规则页，费用、认证、投诉流程都没核实。",
+    "en": "No official rule page was found; fees, verification and complaints are all unverified.",
+    "ja": "公式の規則ページが見つからず、料金・認証・苦情の流れはすべて未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "inspection",
+  "name": {
+   "zh": "验货机构查询（CNAS 认可名录）",
+   "en": "Inspection body lookup (CNAS)",
+   "ja": "検査機関の検索（CNAS認定）"
+  },
+  "region": "cn",
+  "url": "https://www.cnas.org.cn/",
+  "one": {
+   "zh": "找第三方验货前，先查机构有没有国家认可资格。",
+   "en": "Before hiring an inspector, check whether the body is nationally accredited.",
+   "ja": "第三者検品を頼む前に、国の認定を受けた機関かどうかを調べる。"
+  },
+  "fee": {
+   "v": {
+    "zh": "网站上公开的名录可以看，查询收不收费没查到。验货费由各机构自己报。",
+    "en": "The directory is on the public site; any lookup charge was not found. Inspection fees are quoted by each body.",
+    "ja": "名簿は公開サイトに案内がある。検索料の有無は確認できず。検品料金は各機関の見積もりによる。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "CNAS 只管认可，不替你保管钱、也不调解验货合同。付款和漏检责任要写进你和机构的合同。",
+   "en": "CNAS only accredits; it does not hold your money or settle your contract. Put payment and missed-defect liability in your contract with the body.",
+   "ja": "CNASは認定を行う機関で、代金の保管や契約の仲裁の窓口ではない。支払条件と見落とし時の責任は検品会社との契約に書く。"
+  },
+  "how": [
+   {
+    "zh": "打开官网「认可业务」，进「检验机构」一栏。",
+    "en": "On the site, open the accreditation section and go to inspection bodies.",
+    "ja": "公式サイトの認定業務から「検査機関」の欄を開く。"
+   },
+   {
+    "zh": "输入机构全称，看状态和认可范围有没有服装纺织。",
+    "en": "Search the full name; check status and whether textiles are in scope.",
+    "ja": "正式名称で検索し、状態と、認定範囲に繊維・衣料が含まれるかを見る。"
+   },
+   {
+    "zh": "请 2–3 家按同一份验货要求报价。",
+    "en": "Ask two or three bodies to quote on the same requirements.",
+    "ja": "同じ検品条件で2～3社に見積もりを依頼する。"
+   },
+   {
+    "zh": "先验一小批，看报告再定长期合作。",
+    "en": "Try one small lot and judge the report before a long-term deal.",
+    "ja": "まず小ロットで試し、報告書を見てから継続を決める。"
+   }
+  ],
+  "limit": {
+   "zh": "中文网站，国内公司可以直接看。日本客户常会指定检品公司，先问客户认哪家。",
+   "en": "The site is in Chinese and open to view. Japanese buyers often name their own inspection company, so ask first.",
+   "ja": "中国語サイトで誰でも閲覧できる。日本の取引先は検品会社を指定することが多いため、先に確認する。"
+  },
+  "tips": [
+   {
+    "zh": "没有认可不等于不合格，认可也不等于适合你，要看范围。",
+    "en": "No accreditation does not mean bad, and accreditation does not mean suitable; read the scope.",
+    "ja": "認定がなくても不適格とは限らず、認定があっても自社に合うとは限らない。範囲を見る。"
+   },
+   {
+    "zh": "公告栏会登暂停和注销，签约前看一眼。",
+    "en": "Suspensions and withdrawals are posted in the notices; check before signing.",
+    "ja": "認定の停止・抹消は公告欄に載る。契約前に確認する。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "中国合格评定国家认可委员会",
+    "url": "https://www.cnas.org.cn/",
+    "note": {
+     "zh": "12-31 打开首页：有检验机构栏目（1302 家，截至 12-10）和暂停、注销公告",
+     "en": "Opened homepage 12-31: inspection body section (1,302 as of 12-10) and suspension notices",
+     "ja": "12-31トップページ確認：検査機関の欄（12-10時点で1302）と停止・抹消の公告"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "名录内页没逐页点开，搜索步骤以网站实际界面为准。",
+    "en": "Inner directory pages not opened; follow the live site for exact steps.",
+    "ja": "名簿の内部ページは未閲覧。検索手順は実際の画面に従う。"
+   },
+   {
+    "zh": "各机构服装验货的价格没核实。",
+    "en": "Garment inspection prices not verified.",
+    "ja": "各機関の衣料品検品料金は未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "tac",
+  "name": {
+   "zh": "中国翻译协会",
+   "en": "Translators Association of China",
+   "ja": "中国翻訳協会"
+  },
+  "region": "cn",
+  "url": "http://www.tac-online.org.cn/",
+  "one": {
+   "zh": "查译员或翻译公司说的「协会会员」是不是真的。",
+   "en": "Check whether a translator's or agency's claimed membership is real.",
+   "ja": "翻訳者や翻訳会社が名乗る「協会会員」が本当かどうかを調べる。"
+  },
+  "fee": {
+   "v": {
+    "zh": "没查到「会员查证」是否收费。翻译费由译员或公司自己报。",
+    "en": "Whether the member check costs anything was not found. Translators quote their own fees.",
+    "ja": "会員照会が有料かどうかは確認できず。翻訳料は翻訳者・会社が各自見積もる。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "协会网站是查证入口，不是交易平台，没看到代管付款的服务。钱和纠纷按你和译员的合同走。",
+   "en": "The site is for checking, not trading; we saw no payment holding. Money and disputes follow your own contract.",
+   "ja": "照会の窓口であり取引サイトではない。代金を預かるサービスは見当たらず、支払いと紛争は当事者間の契約による。"
+  },
+  "how": [
+   {
+    "zh": "让对方提供会员证号或资格证书编号。",
+    "en": "Ask for the membership or certificate number.",
+    "ja": "会員番号または資格証の番号を提示してもらう。"
+   },
+   {
+    "zh": "在首页「会员专区」点「会员查证」核对。",
+    "en": "On the homepage, open the member area and use the member check.",
+    "ja": "トップページの会員エリアから「会員照会」で照合する。"
+   },
+   {
+    "zh": "发一页服装规格书做付费试译。",
+    "en": "Commission one page of garment specs as a paid test.",
+    "ja": "縫製仕様書1ページを有料の試訳として依頼する。"
+   },
+   {
+    "zh": "书面约定单价、保密和付款日。",
+    "en": "Agree rate, confidentiality and pay date in writing.",
+    "ja": "単価・秘密保持・支払日を書面で決める。"
+   }
+  ],
+  "limit": {
+   "zh": "中文网站，国内公司能直接打开。它只查会员身份，不等于能搜到所有译员。",
+   "en": "A Chinese site that opens directly. It checks membership; it does not list every translator.",
+   "ja": "中国語サイトで、そのまま閲覧できる。確認できるのは会員資格であり、全翻訳者を検索できるわけではない。"
+  },
+  "tips": [
+   {
+    "zh": "会员身份不等于懂服装，试译里一定放「缩水」「对条」这类词。",
+    "en": "Membership does not mean garment knowledge; put terms like shrinkage and stripe matching in the test.",
+    "ja": "会員でも衣料に詳しいとは限らない。試訳に「縮率」「柄合わせ」などを入れる。"
+   },
+   {
+    "zh": "口译要问做过几次工厂或展会现场，不只看证书。",
+    "en": "For interpreters, ask about factory and trade show work, not just certificates.",
+    "ja": "通訳は資格だけでなく、工場や展示会の現場経験を確認する。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "中国翻译协会",
+    "url": "http://www.tac-online.org.cn/",
+    "note": {
+     "zh": "12-31 打开首页：有会员办法、申请会员、会员查证栏目",
+     "en": "Opened homepage 12-31: membership rules, application and member check sections",
+     "ja": "12-31トップページ確認：会員規程・入会申請・会員照会の欄あり"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "会员查证页面没点进去，能查到哪些信息没核实。",
+    "en": "The member check page was not opened; what it shows is not verified.",
+    "ja": "会員照会ページは未閲覧。表示される情報は未確認。"
+   },
+   {
+    "zh": "有没有公开的译者名录没查到。",
+    "en": "No public list of translators was found.",
+    "ja": "公開の翻訳者名簿があるかは確認できず。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "jetro",
+  "name": {
+   "zh": "JETRO e-Venue 商机匹配",
+   "en": "JETRO e-Venue",
+   "ja": "ジェトロ e-Venue"
+  },
+  "region": "jp",
+  "url": "https://www.jetro.go.jp/services/e-venue.html",
+  "one": {
+   "zh": "在日本官方机构的网站上发布案件，找日本代理或买家。",
+   "en": "Post an offer on a Japanese public agency's site to find agents or buyers.",
+   "ja": "日本の公的機関のサイトに案件を載せ、代理店や買い手を探す。"
+  },
+  "fee": {
+   "v": {
+    "zh": "登记、浏览、联系全部免费（官方页面写明）。",
+    "en": "Registration, browsing and contact are all free, per the official page.",
+    "ja": "登録・閲覧・コンタクトはすべて無料（公式ページに明記）。"
+   },
+   "verified": true
+  },
+  "protect": {
+   "zh": "它只负责展示和联系，介绍页没提到代管付款。代理费和货款按你和对方的合同走，先核实公司再谈钱。",
+   "en": "It handles listings and contact; the page mentions no payment holding. Fees follow your own contract, so vet the company first.",
+   "ja": "掲載と連絡の場であり、案内ページに代金預かりの記載はない。手数料や代金は当事者間の契約による。先に信用確認を行う。"
+  },
+  "how": [
+   {
+    "zh": "先登记「ジェトロお客様情報」，再补 e-Venue 资料。",
+    "en": "Register your JETRO customer profile, then add the e-Venue details.",
+    "ja": "「ジェトロお客様情報」を登録し、e-Venueに必要な情報を追加する。"
+   },
+   {
+    "zh": "登录后申请发布一条「想卖」或「想买」案件。",
+    "en": "Log in and submit a \"sell\" or \"buy\" listing.",
+    "ja": "ログインして「売りたい」「買いたい」などの案件登録を申請する。"
+   },
+   {
+    "zh": "JETRO 看过内容后上线。",
+    "en": "The listing goes live after JETRO reviews it.",
+    "ja": "ジェトロの内容確認後に掲載される。"
+   },
+   {
+    "zh": "用站内聊天联系对方，约视频会。",
+    "en": "Contact others by chat and set up a video call.",
+    "ja": "チャット機能で相手に連絡し、オンライン面談を設定する。"
+   }
+  ],
+  "limit": {
+   "zh": "海外用户能登记案件，日文英文都能看。中国公司有没有额外限制没查到。",
+   "en": "Overseas users can post, and listings show in Japanese and English. Extra limits on Chinese companies were not found.",
+   "ja": "海外ユーザーも案件を登録でき、日本語と英語で閲覧できる。中国企業への追加制限は確認できず。"
+  },
+  "tips": [
+   {
+    "zh": "案件标题写具体：「女装针织，50 件起，找日本销售代理」。",
+    "en": "Use a specific title: \"Women's knitwear, MOQ 50, seeking sales agent in Japan\".",
+    "ja": "件名は具体的に。「レディースニット、50枚から、日本の販売代理店を募集」。"
+   },
+   {
+    "zh": "网站是官方的，不等于对方被担保，照样查公司。",
+    "en": "The site is official but does not vouch for users; still check the company.",
+    "ja": "公的サイトでも掲載企業を保証するものではない。必ず信用確認をする。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "JETRO e-Venue 国際ビジネスマッチングサイト",
+    "url": "https://www.jetro.go.jp/services/e-venue.html",
+    "note": {
+     "zh": "12-31 打开原文：在运行，免费，写明登记步骤",
+     "en": "Opened 12-31: running, free, with registration steps",
+     "ja": "12-31原文確認：運営中、無料、登録手順の記載あり"
+    }
+   }
+  ],
+  "verified": true,
+  "unverified": [
+   {
+    "zh": "JETRO 有没有给海外工厂介绍日本代理或专家的一对一服务，这次没查到。",
+    "en": "Whether JETRO offers overseas factories one-to-one introductions to agents or experts was not found.",
+    "ja": "海外工場に日本の代理店や専門家を個別紹介するサービスの有無は確認できず。"
+   },
+   {
+    "zh": "上面有多少服装案件没核实。",
+    "en": "The number of apparel listings was not checked.",
+    "ja": "衣料品案件の件数は未確認。"
+   }
+  ],
+  "checked": "2026-12-31"
+ },
+ {
+  "id": "nvocc",
+  "name": {
+   "zh": "货代资质查询（无船承运备案）",
+   "en": "Forwarder check (NVOCC filing)",
+   "ja": "フォワーダー資格の確認（NVOCC届出）"
+  },
+  "region": "cn",
+  "url": "https://mwtis.mot.gov.cn/",
+  "one": {
+   "zh": "订舱前查货代有没有无船承运业务备案。",
+   "en": "Before booking, check that the forwarder has an NVOCC filing.",
+   "ja": "船腹を予約する前に、業者がNVOCCの届出をしているか確認する。"
+  },
+  "fee": {
+   "v": {
+    "zh": "没查到查询是否收费。运费和报关费由货代报价。",
+    "en": "Whether lookup is charged was not found. Freight and customs fees are quoted by the forwarder.",
+    "ja": "検索料の有無は確認できず。運賃と通関料はフォワーダーの見積もりによる。"
+   },
+   "verified": false
+  },
+  "protect": {
+   "zh": "这是主管部门的信息系统，不保管运费，也不保证服务好坏。放货、延误、丢货责任要写进委托合同。",
+   "en": "It is a government information system; it holds no money and does not vouch for service. Put release, delay and loss terms in your contract.",
+   "ja": "所管官庁の情報システムであり、運賃の保管やサービスの保証はしない。貨物引渡し・遅延・紛失の責任は委託契約に書く。"
+  },
+  "how": [
+   {
+    "zh": "向货代要营业执照全称和提单样本。",
+    "en": "Ask the forwarder for its full licensed name and a sample bill of lading.",
+    "ja": "営業許可証の正式名称とB/Lの見本を提出してもらう。"
+   },
+   {
+    "zh": "在系统首页找「无船承运人备案信息」，按全称核对。",
+    "en": "On the system homepage, open NVOCC filing information and match the full name.",
+    "ja": "システムのトップページで「無船承運人備案情報」を開き、正式名称で照合する。"
+   },
+   {
+    "zh": "查不到就问清：他是自己签提单，还是代别人订舱。",
+    "en": "If it is not there, ask whether they issue their own bill or book for someone else.",
+    "ja": "見つからなければ、自社でB/Lを発行するのか、他社の代理で予約するのかを確認する。"
+   },
+   {
+    "zh": "要分项报价，再签委托合同、按票付款。",
+    "en": "Get an itemised quote, sign a service contract and pay per shipment.",
+    "ja": "項目別の見積もりを取り、委託契約を結んで1件ごとに支払う。"
+   }
+  ],
+  "limit": {
+   "zh": "中文系统，在国内用。我们这次从境外网络没连上，进不去就问省级交通运输厅。",
+   "en": "A Chinese system for use in China. We could not connect from abroad; if it fails, ask the provincial transport department.",
+   "ja": "中国語のシステム。今回は中国国外からの接続に失敗した。開けない場合は省の交通運輸庁に問い合わせる。"
+  },
+  "tips": [
+   {
+    "zh": "报价单和提单上的公司名要一致，不一致先问清再交货。",
+    "en": "The names on the quote and the bill of lading should match; ask before handing over goods.",
+    "ja": "見積書とB/Lの社名が一致するか確認し、違えば貨物を渡す前に理由を聞く。"
+   },
+   {
+    "zh": "有备案只说明登记过，还要问两家老客户怎么评价。",
+    "en": "A filing only shows it is registered; still ask two past customers.",
+    "ja": "届出は登録済みという意味にすぎない。既存客2社の評判も聞く。"
+   }
+  ],
+  "sources": [
+   {
+    "title": "水路运输建设综合管理信息系统",
+    "url": "https://mwtis.mot.gov.cn/",
+    "note": {
+     "zh": "仅见搜索摘要，这次网站没连上",
+     "en": "Search summary only; the site did not connect",
+     "ja": "検索要約のみ。今回はサイトに接続できず"
+    }
+   },
+   {
+    "title": "无船承运业务问答",
+    "url": "https://jtw.sh.gov.cn/zsk/20241203/cc8c9963664641ad96a764c0af0841e8.html",
+    "note": {
+     "zh": "仅见搜索摘要，没有打开原页",
+     "en": "Search summary only; page not opened",
+     "ja": "検索要約のみ。原文ページは未閲覧"
+    }
+   }
+  ],
+  "verified": false,
+  "unverified": [
+   {
+    "zh": "查询栏目的名称和位置只看到摘要。",
+    "en": "The lookup section's name and place were seen only in a summary.",
+    "ja": "検索欄の名称と場所は要約で見たのみ。"
+   },
+   {
+    "zh": "商务部的国际货代备案现在怎么查，没查到官方页面。",
+    "en": "No official page was found for checking the commerce ministry's forwarder filing today.",
+    "ja": "商務部の国際貨物運送代理業の届出を現在どう確認するかは、公式ページが見つからず。"
+   }
+  ],
+  "checked": "2026-12-31"
+ }
+]

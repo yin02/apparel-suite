@@ -1,0 +1,1629 @@
+[
+ {
+  "id": "ja-translator",
+  "name": {
+   "zh": "日语翻译（邮件・规格书）",
+   "en": "Japanese translator (emails, specs)",
+   "ja": "日本語翻訳者（メール・仕様書）"
+  },
+  "kana": "にほんごほんやくしゃ（めーる・しようしょ）",
+  "one": {
+   "zh": "把规格书、报价条件、重要邮件译成地道日文。文件会影响钱和做货时雇。",
+   "en": "Turns specs, quotes and key emails into natural Japanese. Hire when an error would cost money or spoil production.",
+   "ja": "仕様書・見積条件・重要メールを自然な日本語にする。誤訳が損失や製造ミスにつながる文書で依頼する。"
+  },
+  "alt": {
+   "zh": "日常邮件先用 AI 写，再让 AI 反译成中文核对，能顶大半。合同、索赔信、首单规格书再找人。",
+   "en": "Draft daily emails with AI and have it translate back to check; that covers most. Use a person for contracts, claims and first-order specs.",
+   "ja": "日常メールはAIで作り、中国語に訳し戻して確認すれば大半は足りる。契約書・クレーム文・初回仕様書は人に頼む。"
+  },
+  "keep": {
+   "zh": "数字、尺寸、公差、交期、币种要自己逐个对。",
+   "en": "Check every number, size, tolerance, date and currency yourself.",
+   "ja": "数字・寸法・許容差・納期・通貨は自分で一つずつ照合する。"
+  },
+  "price": {
+   "v": {
+    "zh": "200–500 元",
+    "en": "RMB 200–500",
+    "ja": "200～500元"
+   },
+   "unit": {
+    "zh": "每千中文字，含一次修改",
+    "en": "per 1,000 Chinese characters, one revision included",
+    "ja": "中国語1,000字あたり、修正1回込み"
+   },
+   "est": true
+  },
+  "where": [
+   "proz",
+   "tac",
+   "lancers"
+  ],
+  "brief": {
+   "zh": "招中译日译者，日语母语或有母语校对。内容：服装规格书和商务邮件，约〇〇字。交付：Word／Excel 双语对照，保留原格式，附术语表。期限：〇月〇日。预算：〇〇元，含一次修改。需要服装或纺织经验。请先报价，并接受一页付费试译。",
+   "en": "Seeking a Chinese-to-Japanese translator, native or with native proofreading. Garment specs and business emails, about 〇〇 characters. Deliver bilingual Word/Excel in the original layout plus a glossary by 〇〇. Budget 〇〇, one revision included. Apparel experience needed. Please quote; a one-page paid test comes first.",
+   "ja": "中国語→日本語の翻訳者を募集します。日本語母語の方、または母語話者の校正が付く方。内容は縫製仕様書とビジネスメール、約〇〇字。納品は原文の書式を保った対訳のWord／Excelと用語集。納期〇月〇日、予算〇〇円（修正1回込み）。アパレル分野の経験必須。初めに1ページの有料試訳をお願いします。"
+  },
+  "trial": {
+   "task": {
+    "zh": "译一页规格书加一封交期说明邮件，约 500 字，含 5 个服装术语。",
+    "en": "Translate one spec page and one delivery email, about 500 characters with five garment terms.",
+    "ja": "仕様書1ページと納期説明メール1通、約500字（衣料用語5語入り）を訳す。"
+   },
+   "time": {
+    "zh": "2 天",
+    "en": "2 days",
+    "ja": "2日"
+   },
+   "fee": {
+    "zh": "150–300 元（估算）",
+    "en": "RMB 150–300 (estimate)",
+    "ja": "150～300元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "accuracy",
+    "name": {
+     "zh": "数字和意思没错",
+     "en": "Numbers and meaning correct",
+     "ja": "数字と意味の正確さ"
+    },
+    "weight": 3
+   },
+   {
+    "id": "terms",
+    "name": {
+     "zh": "服装用语对",
+     "en": "Correct garment terms",
+     "ja": "衣料用語の適切さ"
+    },
+    "weight": 3
+   },
+   {
+    "id": "natural",
+    "name": {
+     "zh": "日文自然、敬语得体",
+     "en": "Natural, polite Japanese",
+     "ja": "自然な日本語と敬語"
+    },
+    "weight": 2
+   },
+   {
+    "id": "punctual",
+    "name": {
+     "zh": "准时、会主动提问",
+     "en": "On time, asks questions",
+     "ja": "納期順守と質問力"
+    },
+    "weight": 1
+   }
+  ],
+  "ask": [
+   {
+    "zh": "您译过服装规格书吗？方便发一段不涉密的样稿吗？",
+    "en": "Have you translated garment specs? Could you share a non-confidential sample?",
+    "ja": "縫製仕様書の翻訳経験はございますか。差し支えない範囲でサンプルを拝見できますか。"
+   },
+   {
+    "zh": "「身幅」和「胸围」您会怎么处理？",
+    "en": "How do you handle flat chest width versus chest circumference?",
+    "ja": "「身幅」と「胸囲」はどのように訳し分けますか。"
+   },
+   {
+    "zh": "原文有看不懂的地方，您一般怎么处理？",
+    "en": "What do you do when the source text is unclear?",
+    "ja": "原文に不明な点がある場合、どのように対応されますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "什么都不问，几分钟就交稿，多半是机翻没校。",
+    "en": "Delivers in minutes with no questions: likely unedited machine output.",
+    "ja": "質問もなく数分で納品する。未校正の機械翻訳の可能性が高い。"
+   },
+   {
+    "zh": "不肯做付费试译，也拿不出样稿。",
+    "en": "Refuses even a paid test and has no samples.",
+    "ja": "有料の試訳も断り、サンプルも出せない。"
+   },
+   {
+    "zh": "说「什么领域都精通」。",
+    "en": "Claims to be expert in every field.",
+    "ja": "「どんな分野でも専門」と言う。"
+   }
+  ],
+  "pay": {
+   "zh": "试译当天付。正式稿按件付，核对完 3 天内结；大稿先付 30%，走平台就用托管。",
+   "en": "Pay the test the same day. Pay each job within 3 days of checking; 30% upfront on large jobs, held by the platform if you use one.",
+   "ja": "試訳は当日払い。本番は1件ごとに確認後3日以内。大口は着手金30％。サイト経由なら仮払いを使う。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "译文和术语表付清后归我方，可以自由修改使用。",
+    "en": "Translations and glossary become ours on full payment, free to edit and use.",
+    "ja": "訳文と用語集の権利は全額支払い後に当社へ移り、自由に修正・使用できる。"
+   },
+   {
+    "zh": "误译免费改；原文改动另算。",
+    "en": "Errors are fixed free; changes to the source are charged.",
+    "ja": "誤訳は無償で修正し、原文の変更は別料金とする。"
+   },
+   {
+    "zh": "中途取消，按已译字数付款。",
+    "en": "If cancelled, pay for the characters already translated.",
+    "ja": "途中で取り消す場合は、翻訳済みの字数分を支払う。"
+   }
+  ]
+ },
+ {
+  "id": "interpreter",
+  "name": {
+   "zh": "口译（展会・视频会）",
+   "en": "Interpreter (fairs, video calls)",
+   "ja": "通訳者（展示会・オンライン商談）"
+  },
+  "kana": "つうやくしゃ（てんじかい・おんらいんしょうだん）",
+  "one": {
+   "zh": "展会、验厂、谈价时帮两边听懂。第一次见客户或谈索赔时该雇。",
+   "en": "Helps both sides understand at fairs, audits and price talks. Hire for a first meeting or a claim.",
+   "ja": "展示会・工場監査・価格交渉で双方の意思疎通を助ける。初対面やクレーム協議のときに依頼する。"
+  },
+  "alt": {
+   "zh": "普通进度会用翻译 App 加中日双语资料就够。会前把要点写成日文发给对方，能少一半误会。",
+   "en": "For routine updates a translation app plus bilingual notes is enough. Sending key points in Japanese beforehand avoids many mix-ups.",
+   "ja": "通常の進捗会議は翻訳アプリと日中併記の資料で足りる。要点を日本語で事前に送れば、行き違いがかなり減る。"
+  },
+  "keep": {
+   "zh": "价格、交期、赔偿由你自己拍板，译员不能替你答应。",
+   "en": "You decide price, dates and compensation; the interpreter never agrees for you.",
+   "ja": "価格・納期・補償は自分で決める。通訳者に代わりに承諾させない。"
+  },
+  "price": {
+   "v": {
+    "zh": "1,500–4,000 元",
+    "en": "RMB 1,500–4,000",
+    "ja": "1,500～4,000元"
+   },
+   "unit": {
+    "zh": "每天（8 小时），差旅另算",
+    "en": "per 8-hour day, travel extra",
+    "ja": "1日8時間、交通・宿泊費別"
+   },
+   "est": true
+  },
+  "where": [
+   "tac",
+   "proz",
+   "coconala"
+  ],
+  "brief": {
+   "zh": "招中日商务口译 1 名。场合：〇〇展会／视频会，〇月〇日〇时至〇时，地点〇〇。内容：服装样品介绍、报价、交期。会前三天给资料和术语表。要求：有服装或工厂口译经验。交付：现场交传，当天发一页中日双语要点。预算：〇〇元，差旅另计。",
+   "en": "Seeking one Chinese-Japanese business interpreter for 〇〇 (fair or video call), date 〇〇, time 〇〇, place 〇〇. Topics: garment samples, prices, delivery. Materials and glossary sent three days ahead. Garment or factory experience needed. Consecutive interpreting plus a one-page bilingual summary that day. Budget 〇〇, travel extra.",
+   "ja": "日中ビジネス通訳者を1名募集します。〇〇展示会／オンライン商談、〇月〇日〇時～〇時、場所〇〇。内容は衣料品サンプルの説明・見積もり・納期。資料と用語集は3日前にお渡しします。アパレルまたは工場での通訳経験必須。逐次通訳と、当日中の日中併記の要点メモ1ページをお願いします。予算〇〇円、交通費別途。"
+  },
+  "trial": {
+   "task": {
+    "zh": "30 分钟视频模拟：我扮工厂，他翻一段砍价和一段面料说明。",
+    "en": "A 30-minute video role play: a price talk and a fabric explanation.",
+    "ja": "30分のオンライン模擬商談。値下げ交渉と生地説明を通訳してもらう。"
+   },
+   "time": {
+    "zh": "1 天内约好，30 分钟",
+    "en": "30 minutes, booked within a day",
+    "ja": "1日以内に日程調整、30分"
+   },
+   "fee": {
+    "zh": "200–400 元（估算）",
+    "en": "RMB 200–400 (estimate)",
+    "ja": "200～400元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "accuracy",
+    "name": {
+     "zh": "数字、条件一个不漏",
+     "en": "No number or term missed",
+     "ja": "数字・条件の漏れがない"
+    },
+    "weight": 3
+   },
+   {
+    "id": "neutral",
+    "name": {
+     "zh": "原样转达，不加自己的话",
+     "en": "Relays without adding",
+     "ja": "私見を加えずに伝える"
+    },
+    "weight": 3
+   },
+   {
+    "id": "terms",
+    "name": {
+     "zh": "听得懂服装用语",
+     "en": "Knows garment terms",
+     "ja": "衣料用語の理解"
+    },
+    "weight": 2
+   },
+   {
+    "id": "manner",
+    "name": {
+     "zh": "守时、日本商务礼仪",
+     "en": "Punctual, good business manners",
+     "ja": "時間厳守とビジネスマナー"
+    },
+    "weight": 2
+   }
+  ],
+  "ask": [
+   {
+    "zh": "您做过服装厂或展会的口译吗？当时谈的是什么？",
+    "en": "Have you interpreted at a garment factory or fair? What was discussed?",
+    "ja": "縫製工場や展示会での通訳経験はございますか。どのような内容でしたか。"
+   },
+   {
+    "zh": "对方说「難しいですね」，您会怎么翻给我？",
+    "en": "If they say \"muzukashii desu ne\", how would you put it to me?",
+    "ja": "先方が「難しいですね」と言った場合、どのように伝えてくださいますか。"
+   },
+   {
+    "zh": "没听清数字时，您会怎么做？",
+    "en": "What do you do if you miss a number?",
+    "ja": "数字を聞き取れなかったときは、どうされますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "说「大概意思就是」，却跳过对方的条件。",
+    "en": "Says \"roughly they mean\" and skips conditions.",
+    "ja": "「だいたいこういう意味」と言い、条件を省く。"
+   },
+   {
+    "zh": "背着你和客户交换联系方式、想自己接单。",
+    "en": "Swaps contacts with your client to take the business.",
+    "ja": "無断で顧客と連絡先を交換し、自分で受注しようとする。"
+   },
+   {
+    "zh": "不要资料，也不问行业，直接说没问题。",
+    "en": "Says no problem without asking for materials or the topic.",
+    "ja": "資料も業界も確認せず「大丈夫です」と言う。"
+   }
+  ],
+  "pay": {
+   "zh": "定日子时付 30%，结束当天或 3 天内付清。加班按事先写好的小时价算。",
+   "en": "30% on booking, the rest that day or within 3 days. Overtime at the agreed hourly rate.",
+   "ja": "日程確定時に30％、残りは当日または3日以内に支払う。延長は事前に決めた時間単価で計算する。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "时间、地点、休息、超时单价、差旅谁付。",
+    "en": "Hours, place, breaks, overtime rate and who pays travel.",
+    "ja": "時間・場所・休憩・延長単価・交通費の負担者。"
+   },
+   {
+    "zh": "会议记录归我方；录音要先征得双方同意。",
+    "en": "Meeting notes belong to us; record only with both sides' consent.",
+    "ja": "議事メモの権利は当社に帰属。録音は双方の同意を得て行う。"
+   },
+   {
+    "zh": "取消：几天前免费、当天取消付多少。",
+    "en": "Cancellation: free until how many days before, and the same-day charge.",
+    "ja": "取消：何日前まで無料か、当日取消の料金はいくらか。"
+   }
+  ]
+ },
+ {
+  "id": "merchandiser",
+  "name": {
+   "zh": "兼职跟单",
+   "en": "Part-time merchandiser",
+   "ja": "生産管理（兼業）"
+  },
+  "kana": "せいさんかんり（けんぎょう）",
+  "one": {
+   "zh": "盯面料、样衣、产前、尾查的进度并留照片。同时 3 单以上顾不过来时雇。",
+   "en": "Tracks fabric, samples, pre-production and final checks with photos. Hire when three or more orders overlap.",
+   "ja": "生地・サンプル・産前・最終検査の進捗を追い、写真を残す。3件以上重なって手が回らないときに頼む。"
+  },
+  "alt": {
+   "zh": "先用一张进度表加每天固定时间拍照发群，3 单以内自己管得住。催货消息让 AI 写。",
+   "en": "A progress sheet and one fixed photo time a day can handle up to three orders. Let AI draft the reminders.",
+   "ja": "進捗表と毎日決まった時間の写真報告で、3件までは自分で管理できる。督促文はAIに書かせる。"
+  },
+  "keep": {
+   "zh": "产前样确认、改交期、扣款索赔，必须自己定。",
+   "en": "You decide pre-production approval, date changes and claims.",
+   "ja": "産前サンプルの承認、納期変更、減額・クレームは自分で決める。"
+  },
+  "price": {
+   "v": {
+    "zh": "200–500 元",
+    "en": "RMB 200–500",
+    "ja": "200～500元"
+   },
+   "unit": {
+    "zh": "每天，按到厂天数",
+    "en": "per day on site",
+    "ja": "1日あたり（工場に入った日数）"
+   },
+   "est": true
+  },
+  "where": [
+   "boss",
+   "zbj"
+  ],
+  "brief": {
+   "zh": "招兼职跟单，地点〇〇，每周〇天。负责〇〇款对日订单：面料到厂、裁剪、车缝、尾查。交付：每个到厂日 18 点前交进度表和现场照片，问题当天报。期限：〇月〇日至〇月〇日。报酬：〇〇元／天。要求：做过对日单，会看尺寸表。先付费试工半天。",
+   "en": "Part-time merchandiser in 〇〇, 〇〇 days a week, for 〇〇 styles going to Japan: fabric arrival, cutting, sewing, final check. Send a progress sheet and photos by 18:00 each day on site and report problems the same day. Period 〇〇. Pay 〇〇 per day. Japan-order experience and size-chart reading needed. Paid half-day trial first.",
+   "ja": "兼業の生産管理担当を募集します。勤務地〇〇、週〇日。日本向け〇〇型の生地入荷・裁断・縫製・最終検査を担当。訪問日は18時までに進捗表と現場写真を提出し、問題は当日中に報告。期間〇月〇日～〇月〇日、報酬1日〇〇元。日本向け経験とサイズ表の読解が必須。初めに半日の有給トライアルを行います。"
+  },
+  "trial": {
+   "task": {
+    "zh": "去一家外发厂半天，量 5 件尺寸、拍 10 张照片、写一页问题单。",
+    "en": "Half a day at a subcontractor: measure 5 garments, take 10 photos, write a one-page issue list.",
+    "ja": "外注工場で半日。5着を採寸し、写真10枚と1ページの問題一覧を作る。"
+   },
+   "time": {
+    "zh": "半天",
+    "en": "Half a day",
+    "ja": "半日"
+   },
+   "fee": {
+    "zh": "150–300 元（估算）",
+    "en": "RMB 150–300 (estimate)",
+    "ja": "150～300元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "honest",
+    "name": {
+     "zh": "坏消息报得早、报得实",
+     "en": "Reports bad news early and truthfully",
+     "ja": "悪い情報を早く正直に報告"
+    },
+    "weight": 3
+   },
+   {
+    "id": "measure",
+    "name": {
+     "zh": "尺寸量得准",
+     "en": "Measures accurately",
+     "ja": "採寸の正確さ"
+    },
+    "weight": 3
+   },
+   {
+    "id": "record",
+    "name": {
+     "zh": "照片和表格清楚",
+     "en": "Clear photos and sheets",
+     "ja": "写真と表の分かりやすさ"
+    },
+    "weight": 2
+   },
+   {
+    "id": "followup",
+    "name": {
+     "zh": "提出下一步怎么办",
+     "en": "Suggests next steps",
+     "ja": "次の対応を提案できる"
+    },
+    "weight": 2
+   }
+  ],
+  "ask": [
+   {
+    "zh": "上次交期要晚了，你是哪天发现、怎么处理的？",
+    "en": "Last time an order ran late, when did you notice and what did you do?",
+    "ja": "前回納期が遅れそうになったとき、いつ気づき、どう対応しましたか。"
+   },
+   {
+    "zh": "对日订单里，你最常查哪三个地方？",
+    "en": "Which three points do you check most on Japan orders?",
+    "ja": "日本向けの注文で、特に確認する3点は何ですか。"
+   },
+   {
+    "zh": "外发厂请你吃饭或送东西，你会怎么做？",
+    "en": "What would you do if a subcontractor offered you a meal or gift?",
+    "ja": "外注工場から食事や贈り物を勧められたら、どうしますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "报告永远是「没问题」，没有照片和数字。",
+    "en": "Reports always say \"fine\" with no photos or numbers.",
+    "ja": "報告がいつも「問題なし」で、写真も数字もない。"
+   },
+   {
+    "zh": "只推荐一家厂，又说不清理由。",
+    "en": "Pushes one factory without a clear reason.",
+    "ja": "特定の工場だけを理由なく勧める。"
+   },
+   {
+    "zh": "同时给你的直接竞争对手跟同类款，却不说。",
+    "en": "Hides that they handle similar styles for a direct rival.",
+    "ja": "競合他社の類似品も担当していることを隠す。"
+   }
+  ],
+  "pay": {
+   "zh": "按到厂天数每周或每半月结，交齐表和照片就付。不拿货款抵工资，车费按票报。",
+   "en": "Pay weekly or twice a month by days on site once sheets and photos are in. Reimburse travel by receipt.",
+   "ja": "訪問日数に応じ、週ごとまたは半月ごとに支払う。表と写真の提出が条件。交通費は領収書で精算する。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "工作天数、日报时间、哪些事必须先问我。",
+    "en": "Working days, daily report time and what needs my approval.",
+    "ja": "勤務日数、日報の時刻、事前承認が必要な事項。"
+   },
+   {
+    "zh": "不收外发厂和面料商的任何好处，收到要上报。",
+    "en": "Accept nothing from subcontractors or mills; report any offer.",
+    "ja": "外注先・生地業者から金品を受け取らず、申し出があれば報告する。"
+   },
+   {
+    "zh": "用工形式、意外受伤保障、提前几天通知结束。",
+    "en": "Type of engagement, injury cover and notice period.",
+    "ja": "契約形態、けがの補償、終了の予告日数。"
+   }
+  ]
+ },
+ {
+  "id": "photographer",
+  "name": {
+   "zh": "产品摄影",
+   "en": "Product photographer",
+   "ja": "商品カメラマン"
+  },
+  "kana": "しょうひんかめらまん",
+  "one": {
+   "zh": "拍白底图、细节、模特图。要上网店、做画册、发日本客户提案时雇。",
+   "en": "Shoots white-background, detail and model photos. Hire for a web shop, lookbook or proposal to Japan.",
+   "ja": "白背景・細部・モデル着用の写真を撮る。ネット販売、カタログ、日本向け提案の際に依頼する。"
+  },
+  "alt": {
+   "zh": "白底平铺和细节用手机加窗边自然光就能拍，AI 去背景。模特图和主图再请人。",
+   "en": "A phone by a window handles flat lays and details; AI removes backgrounds. Hire for model and hero shots.",
+   "ja": "平置きと細部はスマホと窓際の自然光で撮り、背景はAIで消せる。モデル着用とメイン画像は依頼する。"
+  },
+  "keep": {
+   "zh": "颜色要拿实物对着看，修图不能修掉真实瑕疵。",
+   "en": "Compare colour with the real garment; never retouch away real defects.",
+   "ja": "色は現物と見比べる。実際の欠点を画像加工で消させない。"
+  },
+  "price": {
+   "v": {
+    "zh": "50–300 元",
+    "en": "RMB 50–300",
+    "ja": "50～300元"
+   },
+   "unit": {
+    "zh": "每款 5 张成图，模特费另算",
+    "en": "per style, 5 finished images, model extra",
+    "ja": "1型につき完成画像5枚、モデル代別"
+   },
+   "est": true
+  },
+  "where": [
+   "zbj",
+   "coconala",
+   "lancers"
+  ],
+  "brief": {
+   "zh": "招服装摄影。〇〇款，每款 5 张：正面、背面、领口、面料、洗标。白底，长边 3000 像素以上，JPG 加源文件，颜色对实物。拍摄地〇〇，样衣由我方寄出并回收。期限：〇月〇日。预算：〇〇元，含一次修图。先付费试拍一款。",
+   "en": "Garment photographer wanted: 〇〇 styles, 5 images each (front, back, neckline, fabric, care label). White background, long side 3,000 px or more, JPG plus source files, colour matched to the garment. Location 〇〇; we ship and collect samples. Deadline 〇〇, budget 〇〇 with one retouch round. One paid test style first.",
+   "ja": "衣料品の撮影をお願いします。〇〇型、各5枚（正面・背面・襟元・生地・洗濯表示）。白背景、長辺3,000px以上、JPGと元データを納品、色は現物に合わせること。撮影地〇〇、サンプルは当社が発送・回収します。納期〇月〇日、予算〇〇円（修正1回込み）。初めに1型の有料テスト撮影をお願いします。"
+  },
+  "trial": {
+   "task": {
+    "zh": "拍一件深色和一件白色衣服，各 3 张，含面料细节。",
+    "en": "Shoot one dark and one white garment, 3 images each including fabric detail.",
+    "ja": "濃色と白の衣料を1着ずつ、生地の拡大を含めて各3枚撮影する。"
+   },
+   "time": {
+    "zh": "3 天",
+    "en": "3 days",
+    "ja": "3日"
+   },
+   "fee": {
+    "zh": "200–400 元（估算）",
+    "en": "RMB 200–400 (estimate)",
+    "ja": "200～400元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "color",
+    "name": {
+     "zh": "颜色接近实物",
+     "en": "Colour close to the real item",
+     "ja": "現物に近い色"
+    },
+    "weight": 3
+   },
+   {
+    "id": "detail",
+    "name": {
+     "zh": "面料和做工看得清",
+     "en": "Fabric and stitching clear",
+     "ja": "生地と縫製が鮮明"
+    },
+    "weight": 3
+   },
+   {
+    "id": "consistent",
+    "name": {
+     "zh": "每款角度、大小统一",
+     "en": "Consistent angle and size",
+     "ja": "角度・サイズの統一"
+    },
+    "weight": 2
+   },
+   {
+    "id": "files",
+    "name": {
+     "zh": "文件命名和尺寸对",
+     "en": "Correct file names and sizes",
+     "ja": "ファイル名と寸法の正確さ"
+    },
+    "weight": 1
+   }
+  ],
+  "ask": [
+   {
+    "zh": "能看看您拍的黑色和白色衣服原图吗？",
+    "en": "May I see unedited photos of black and white garments you shot?",
+    "ja": "黒と白の衣料を撮影した、加工前の写真を拝見できますか。"
+   },
+   {
+    "zh": "颜色您怎么校准？用色卡吗？",
+    "en": "How do you match colour? Do you use a colour card?",
+    "ja": "色合わせはどのようにされていますか。カラーチャートはお使いですか。"
+   },
+   {
+    "zh": "修图包含几次？源文件给不给？",
+    "en": "How many retouch rounds are included, and do we get source files?",
+    "ja": "画像修正は何回まで含まれますか。元データはいただけますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "作品风格忽高忽低，像是网上找来的图。",
+    "en": "Portfolio quality varies wildly, as if taken from the web.",
+    "ja": "作品の質にばらつきが大きく、他人の画像の疑いがある。"
+   },
+   {
+    "zh": "模特图说不清有没有肖像授权。",
+    "en": "Cannot explain the model's image release.",
+    "ja": "モデルの肖像使用許諾を説明できない。"
+   },
+   {
+    "zh": "要求全款先付，还不签寄样清单。",
+    "en": "Wants full payment first and will not sign for samples.",
+    "ja": "全額前払いを求め、サンプルの受領確認にも応じない。"
+   }
+  ],
+  "pay": {
+   "zh": "付 30% 定档期，选片后付 40%，源文件交齐付 30%。走平台就分阶段托管。",
+   "en": "30% to book, 40% after photo selection, 30% when source files arrive. Use staged escrow on platforms.",
+   "ja": "予約時30％、写真選定後40％、元データ納品時30％。サイト経由なら段階ごとに仮払いする。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "版权或使用范围：网店、画册、广告、给日本客户用。",
+    "en": "Copyright or usage: shop, lookbook, ads and use by Japanese clients.",
+    "ja": "著作権または使用範囲：ネット店舗・カタログ・広告・日本の取引先による使用。"
+   },
+   {
+    "zh": "模特肖像授权的地区和年限。",
+    "en": "Model release: regions and years.",
+    "ja": "モデルの肖像使用許諾の地域と期間。"
+   },
+   {
+    "zh": "修图次数、样衣损坏赔偿、改期和取消费。",
+    "en": "Retouch rounds, sample damage, rescheduling and cancellation fees.",
+    "ja": "修正回数、サンプル破損の補償、日程変更・取消料。"
+   }
+  ]
+ },
+ {
+  "id": "designer-3d",
+  "name": {
+   "zh": "3D 服装设计（CLO 等）",
+   "en": "3D garment designer (CLO etc.)",
+   "ja": "3Dアパレルデザイナー（CLOなど）"
+  },
+  "kana": "すりーでぃーあぱれるでざいなー（くろなど）",
+  "one": {
+   "zh": "用 3D 先给客户看版型和配色，少打一次样。远程客户改款多时雇。",
+   "en": "Shows fit and colours in 3D before sampling, saving a round. Hire when remote clients revise often.",
+   "ja": "3Dで形と配色を先に見せ、サンプル作成を減らす。遠方の顧客で修正が多いときに依頼する。"
+  },
+  "alt": {
+   "zh": "只看颜色和印花位置，用平面款式图或 AI 效果图就行。要看松量、垂感、版片才需要 3D。",
+   "en": "For colour and print placement, flat sketches or AI images will do. Use 3D for ease, drape and pattern pieces.",
+   "ja": "色や柄の位置だけなら平絵やAI画像で足りる。ゆとり・落ち感・パターンを見る場合に3Dを使う。"
+  },
+  "keep": {
+   "zh": "面料参数和尺寸表自己给，3D 好看不等于做得出来。",
+   "en": "Supply fabric data and sizes yourself; a good render is not proof it can be sewn.",
+   "ja": "生地の数値とサイズ表は自社で用意する。3Dの見栄えと縫製の可否は別。"
+  },
+  "price": {
+   "v": {
+    "zh": "400–2,000 元",
+    "en": "RMB 400–2,000",
+    "ja": "400～2,000元"
+   },
+   "unit": {
+    "zh": "每款，含 2 个配色、1 次修改",
+    "en": "per style, 2 colourways, 1 revision",
+    "ja": "1型につき2配色・修正1回込み"
+   },
+   "est": true
+  },
+  "where": [
+   "upwork",
+   "fiverr",
+   "zbj"
+  ],
+  "brief": {
+   "zh": "招 3D 服装设计师，软件 CLO 或同类。款式：〇〇，共〇〇款，每款 2 个配色。我方给尺寸表、面料克重厚度、参考图。交付：工程文件、版片 DXF、正背侧渲染图各 1 张。期限：〇月〇日。预算：〇〇元，含一次修改。先付费试做一款。",
+   "en": "3D garment designer wanted (CLO or similar). Style 〇〇, 〇〇 styles, 2 colourways each. We supply size chart, fabric weight and thickness, and references. Deliver project file, DXF patterns and front, back and side renders. Deadline 〇〇, budget 〇〇 with one revision. One paid test style first.",
+   "ja": "3Dアパレルデザイナーを募集します（CLOまたは同等ソフト）。〇〇を〇〇型、各2配色。サイズ表・生地の目付と厚み・参考画像は当社が用意します。納品物は作業データ、DXFパターン、正面・背面・側面の画像各1枚。納期〇月〇日、予算〇〇円（修正1回込み）。初めに1型の有料テストをお願いします。"
+  },
+  "trial": {
+   "task": {
+    "zh": "按我给的尺寸表做一件基础 T 恤，交工程文件和 3 张渲染图。",
+    "en": "Make a basic T-shirt from my size chart; deliver the project file and 3 renders.",
+    "ja": "支給するサイズ表で基本のTシャツを作り、作業データと画像3枚を納品する。"
+   },
+   "time": {
+    "zh": "3 天",
+    "en": "3 days",
+    "ja": "3日"
+   },
+   "fee": {
+    "zh": "300–600 元（估算）",
+    "en": "RMB 300–600 (estimate)",
+    "ja": "300～600元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "size",
+    "name": {
+     "zh": "版片尺寸和表一致",
+     "en": "Pattern matches the size chart",
+     "ja": "パターン寸法が表と一致"
+    },
+    "weight": 3
+   },
+   {
+    "id": "makeable",
+    "name": {
+     "zh": "工厂做得出来",
+     "en": "Factory can sew it",
+     "ja": "工場で縫製できる"
+    },
+    "weight": 3
+   },
+   {
+    "id": "fabric",
+    "name": {
+     "zh": "垂感像真面料",
+     "en": "Drape looks like the real fabric",
+     "ja": "生地の落ち感が現物に近い"
+    },
+    "weight": 2
+   },
+   {
+    "id": "files",
+    "name": {
+     "zh": "源文件完整能打开",
+     "en": "Source files complete and usable",
+     "ja": "元データが完全で開ける"
+    },
+    "weight": 2
+   }
+  ],
+  "ask": [
+   {
+    "zh": "您用什么软件和版本？能导出 DXF 版片吗？",
+    "en": "Which software and version do you use? Can you export DXF patterns?",
+    "ja": "使用ソフトとバージョンを教えてください。DXFでパターンを出力できますか。"
+   },
+   {
+    "zh": "您做的 3D 款有真的投产过吗？跟实物差在哪？",
+    "en": "Has any of your 3D styles gone into production? How did it differ from the real garment?",
+    "ja": "制作された3Dが実際に量産された例はありますか。現物との違いはどこでしたか。"
+   },
+   {
+    "zh": "需要我提供哪些面料数据？",
+    "en": "What fabric data do you need from me?",
+    "ja": "生地についてどのようなデータが必要ですか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "只发效果图，不肯给看版片。",
+    "en": "Shows renders only, never the patterns.",
+    "ja": "完成画像だけで、パターンを見せない。"
+   },
+   {
+    "zh": "不问面料克重和尺寸就报价。",
+    "en": "Quotes without asking fabric weight or sizes.",
+    "ja": "目付やサイズを確認せずに見積もる。"
+   },
+   {
+    "zh": "作品里有别家品牌没上市的款。",
+    "en": "Portfolio shows another brand's unreleased styles.",
+    "ja": "他ブランドの未発表品を作品として見せる。"
+   }
+  ],
+  "pay": {
+   "zh": "按款付：开工托管全款或先付 30%，看灰模确认版型后付 40%，源文件验收后付 30%。",
+   "en": "Per style: escrow in full, or 30% at start, 40% after fit approval, 30% once source files pass.",
+   "ja": "1型ごとに支払う。全額仮払い、または着手30％、形の確認後40％、元データ検収後30％。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "工程文件、版片、渲染图付清后归我方。",
+    "en": "Project files, patterns and renders are ours on full payment.",
+    "ja": "作業データ・パターン・画像の権利は全額支払い後に当社へ移る。"
+   },
+   {
+    "zh": "修改次数，什么算改款要加钱。",
+    "en": "Revision count and what counts as a new design.",
+    "ja": "修正回数と、追加料金になるデザイン変更の範囲。"
+   },
+   {
+    "zh": "素材和字体要有授权；取消时按完成阶段付。",
+    "en": "Licensed assets only; if cancelled, pay by stage completed.",
+    "ja": "素材・書体は使用許諾のあるものに限る。取消時は完了段階に応じて支払う。"
+   }
+  ]
+ },
+ {
+  "id": "pattern-maker",
+  "name": {
+   "zh": "打版放码师",
+   "en": "Pattern maker and grader",
+   "ja": "パタンナー（グレーディング込み）"
+  },
+  "kana": "ぱたんなー（ぐれーでぃんぐこみ）",
+  "one": {
+   "zh": "把设计图变成能裁的纸样，并推出各尺码。自家版师忙不过来或没做过该品类时雇。",
+   "en": "Turns designs into cuttable patterns and grades sizes. Hire when your own maker is full or new to the category.",
+   "ja": "デザインを裁断できる型紙にし、各サイズに展開する。社内で手が足りない、または未経験の品種のときに頼む。"
+  },
+  "alt": {
+   "zh": "老款改长短、加几厘米，用自家旧版改就行。AI 目前只能帮你列尺寸表，别拿它的版直接裁。",
+   "en": "For small changes, edit your own old pattern. AI can help list measurements, but do not cut from an AI pattern.",
+   "ja": "丈や幅の小さな変更は手持ちの型紙で足りる。AIは寸法表の整理に使い、AIの型紙でそのまま裁断しない。"
+  },
+  "keep": {
+   "zh": "缩率、日本尺寸公差、样衣试穿要自己确认。",
+   "en": "Confirm shrinkage, Japanese tolerances and fitting yourself.",
+   "ja": "縮率・日本向けの寸法許容差・試着は自分で確認する。"
+  },
+  "price": {
+   "v": {
+    "zh": "300–1,500 元",
+    "en": "RMB 300–1,500",
+    "ja": "300～1,500元"
+   },
+   "unit": {
+    "zh": "每款基码，放码另算",
+    "en": "per style, base size; grading extra",
+    "ja": "1型の基本サイズ、グレーディング別"
+   },
+   "est": true
+  },
+  "where": [
+   "boss",
+   "zbj",
+   "crowdworks"
+  ],
+  "brief": {
+   "zh": "招打版放码师。款式：〇〇，基码〇〇，放〇〇个码。我方给款式图、尺寸表、面料缩率。交付：DXF 版片、放码表、用料估算、缝份说明。期限：〇月〇日。预算：〇〇元，含样衣后修版一次。要求：做过对日订单同类款。先付费试打一款。",
+   "en": "Pattern maker and grader wanted. Style 〇〇, base size 〇〇, 〇〇 sizes. We supply sketch, size chart and shrinkage. Deliver DXF patterns, grading table, fabric estimate and seam allowance notes. Deadline 〇〇, budget 〇〇 with one fix after the sample. Similar Japan-order experience needed. One paid test first.",
+   "ja": "パタンナーを募集します。品種〇〇、基本サイズ〇〇、〇〇サイズ展開。デザイン画・サイズ表・縮率は当社が支給します。納品物はDXFパターン、グレーディング表、用尺の概算、縫い代の説明。納期〇月〇日、予算〇〇円（サンプル後の修正1回込み）。日本向け同種品の経験必須。初めに1型の有料テストをお願いします。"
+  },
+  "trial": {
+   "task": {
+    "zh": "按尺寸表打一款衬衫基码，我们裁一件样衣来验。",
+    "en": "Make a base-size shirt pattern; we sew one sample to check it.",
+    "ja": "サイズ表に沿ってシャツの基本型紙を作り、当社で1着縫って確認する。"
+   },
+   "time": {
+    "zh": "4 天",
+    "en": "4 days",
+    "ja": "4日"
+   },
+   "fee": {
+    "zh": "300–600 元（估算）",
+    "en": "RMB 300–600 (estimate)",
+    "ja": "300～600元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "fit",
+    "name": {
+     "zh": "样衣尺寸在公差内",
+     "en": "Sample within tolerance",
+     "ja": "サンプル寸法が許容差内"
+    },
+    "weight": 3
+   },
+   {
+    "id": "match",
+    "name": {
+     "zh": "缝边长度对得上、刀口齐",
+     "en": "Seams match, notches complete",
+     "ja": "縫い線の長さと合印が合う"
+    },
+    "weight": 3
+   },
+   {
+    "id": "grading",
+    "name": {
+     "zh": "各码跳档合理",
+     "en": "Sensible grading steps",
+     "ja": "サイズ間の寸法差が適切"
+    },
+    "weight": 2
+   },
+   {
+    "id": "yield",
+    "name": {
+     "zh": "考虑省料和好做",
+     "en": "Saves fabric, easy to sew",
+     "ja": "用尺と縫いやすさへの配慮"
+    },
+    "weight": 1
+   }
+  ],
+  "ask": [
+   {
+    "zh": "您做过日本客户的哪些品类？公差一般放多少？",
+    "en": "Which categories have you done for Japan, and what tolerances did you use?",
+    "ja": "日本向けではどの品種を担当されましたか。許容差はどの程度でしたか。"
+   },
+   {
+    "zh": "这块料横缩 3%、直缩 5%，您会怎么加？",
+    "en": "This fabric shrinks 3% across and 5% lengthwise. How would you allow for it?",
+    "ja": "この生地は横3％、縦5％縮みます。どのように補正されますか。"
+   },
+   {
+    "zh": "样衣做出来不对，修版算几次、怎么收费？",
+    "en": "If the sample is off, how many fixes are included and what do extras cost?",
+    "ja": "サンプルが合わない場合、修正は何回まで含まれ、追加料金はいくらですか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "不问缩率和面料弹力就开始打。",
+    "en": "Starts without asking about shrinkage or stretch.",
+    "ja": "縮率や伸縮性を確認せずに作り始める。"
+   },
+   {
+    "zh": "只给图片，不给 DXF 源文件。",
+    "en": "Gives images only, no DXF.",
+    "ja": "画像だけで、DXFの元データを渡さない。"
+   },
+   {
+    "zh": "拿别家的现成版来改，还当卖点说。",
+    "en": "Offers to rework another client's pattern as a selling point.",
+    "ja": "他社の型紙の流用を売りにする。"
+   }
+  ],
+  "pay": {
+   "zh": "开工付 30%，基码样衣通过付 50%，放码文件交齐付 20%。小单可以一次托管。",
+   "en": "30% at start, 50% when the base sample passes, 20% on graded files. Small jobs can be escrowed at once.",
+   "ja": "着手時30％、基本サイズのサンプル合格で50％、グレーディング納品で20％。少額なら一括で仮払いする。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "版片源文件付清后归我方，不得再卖给别人。",
+    "en": "Pattern files are ours on full payment and may not be resold.",
+    "ja": "型紙の元データの権利は全額支払い後に当社へ移り、転売を禁じる。"
+   },
+   {
+    "zh": "版错免费修几次；客户改款另收。",
+    "en": "How many free fixes for errors; client changes are charged.",
+    "ja": "型紙の誤りの無償修正回数。顧客都合の変更は別料金。"
+   },
+   {
+    "zh": "开裁前必须我方签字确认，取消按进度付。",
+    "en": "No cutting before our sign-off; cancellation paid by progress.",
+    "ja": "裁断前に当社の承認を必須とし、取消時は進捗に応じて支払う。"
+   }
+  ]
+ },
+ {
+  "id": "jp-agent",
+  "name": {
+   "zh": "日本销售代理・营业代行",
+   "en": "Sales agent in Japan",
+   "ja": "日本の販売代理・営業代行"
+  },
+  "kana": "にほんのはんばいだいり・えいぎょうだいこう",
+  "one": {
+   "zh": "在日本替你约客户、送样、跟进。资料和样品齐了、自己开发到瓶颈再雇。",
+   "en": "Books meetings, delivers samples and follows up in Japan. Hire once materials are ready and your own outreach stalls.",
+   "ja": "日本で商談設定・サンプル届け・追客を行う。資料と見本がそろい、自力の開拓が行き詰まったら頼む。"
+  },
+  "alt": {
+   "zh": "先自己做：日文公司介绍、e-Venue 发布、每周 10 封开发信。拿到 5 个回复再决定，也更会选人。",
+   "en": "First try it yourself: Japanese profile, an e-Venue listing, ten emails a week. Decide after five replies.",
+   "ja": "まず自力で。日本語の会社案内、e-Venueへの掲載、週10通の営業メール。返信が5件来てから判断する。"
+  },
+  "keep": {
+   "zh": "报价底线、合同、收款、客户名单必须在自己手里。",
+   "en": "Keep price limits, contracts, payment and the client list yourself.",
+   "ja": "価格の下限・契約・代金回収・顧客名簿は自社で管理する。"
+  },
+  "price": {
+   "v": {
+    "zh": "月费 5–20 万日元，成交另付 3%–10%",
+    "en": "JPY 50,000–200,000 a month plus 3%–10% on sales",
+    "ja": "月額5～20万円＋成約額の3～10％"
+   },
+   "unit": {
+    "zh": "每月固定费加提成",
+    "en": "monthly retainer plus commission",
+    "ja": "月額固定＋成功報酬"
+   },
+   "est": true
+  },
+  "where": [
+   "jetro",
+   "lancers",
+   "crowdworks"
+  ],
+  "brief": {
+   "zh": "中国〇〇服装工厂，诚招日本营业代行。品类〇〇，50 件起做。工作：每月联系〇〇家品牌或商社，约〇〇次商谈，每周交日文联系记录。我方提供目录、样品、报价范围。期限：先试〇个月。报酬：月〇〇日元加成交提成〇〇%。要求：有服装行业客户基础。",
+   "en": "Garment factory in 〇〇, China, seeks a sales agent in Japan. Category 〇〇, from 50 pieces. Contact 〇〇 brands or trading firms a month, book 〇〇 meetings and send a weekly contact log. We supply catalogue, samples and price range. Trial 〇〇 months. JPY 〇〇 a month plus 〇〇% commission. Apparel contacts required.",
+   "ja": "中国〇〇の縫製工場です。日本での営業代行をお願いできる方を募集します。品種〇〇、50枚から対応。月〇〇社のブランド・商社への連絡、〇〇件の商談設定、週1回の活動記録をお願いします。カタログ・サンプル・価格帯は当社が用意。試用期間〇か月、月額〇〇円＋成約額の〇〇％。アパレル業界の人脈がある方。"
+  },
+  "trial": {
+   "task": {
+    "zh": "一个月联系 20 家目标客户，交联系记录，约到 2 次视频商谈。",
+    "en": "In one month, contact 20 target clients, log each one and book 2 video meetings.",
+    "ja": "1か月で見込み客20社に連絡し、記録を提出、オンライン商談を2件設定する。"
+   },
+   "time": {
+    "zh": "1 个月",
+    "en": "1 month",
+    "ja": "1か月"
+   },
+   "fee": {
+    "zh": "3–8 万日元（估算）",
+    "en": "JPY 30,000–80,000 (estimate)",
+    "ja": "3～8万円（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "fit",
+    "name": {
+     "zh": "找的客户对得上我们",
+     "en": "Clients match our factory",
+     "ja": "自社に合う見込み客か"
+    },
+    "weight": 3
+   },
+   {
+    "id": "record",
+    "name": {
+     "zh": "联系记录真实、能核对",
+     "en": "Contact log is real and checkable",
+     "ja": "活動記録が事実で確認可能"
+    },
+    "weight": 3
+   },
+   {
+    "id": "meeting",
+    "name": {
+     "zh": "约到能拍板的人",
+     "en": "Reaches decision makers",
+     "ja": "決裁者との商談設定"
+    },
+    "weight": 2
+   },
+   {
+    "id": "reply",
+    "name": {
+     "zh": "回复快、转达准确",
+     "en": "Quick, accurate relay",
+     "ja": "返信の速さと正確な伝達"
+    },
+    "weight": 1
+   }
+  ],
+  "ask": [
+   {
+    "zh": "您最近一年向哪类服装客户介绍过工厂？",
+    "en": "What kind of apparel clients have you introduced factories to in the past year?",
+    "ja": "この1年で、どのようなアパレル企業に工場を紹介されましたか。"
+   },
+   {
+    "zh": "现在有没有代理同类的其他工厂？",
+    "en": "Do you currently represent other factories like ours?",
+    "ja": "現在、同業の他工場も担当されていますか。"
+   },
+   {
+    "zh": "客户要求降价时，您会先怎么回？",
+    "en": "When a client asks for a discount, what do you say first?",
+    "ja": "お客様から値下げを求められたら、まずどのように答えますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "保证一定拿到订单，要一年费用一次付清。",
+    "en": "Guarantees orders and wants a full year's fee upfront.",
+    "ja": "受注を保証し、1年分の一括前払いを求める。"
+   },
+   {
+    "zh": "不肯告诉你联系了哪些公司。",
+    "en": "Will not say which companies were contacted.",
+    "ja": "どの会社に連絡したかを明かさない。"
+   },
+   {
+    "zh": "要求客户把货款打到他的账户。",
+    "en": "Wants clients to pay into their own account.",
+    "ja": "代金を自分の口座に入金させようとする。"
+   }
+  ],
+  "pay": {
+   "zh": "月费按月付，交了记录再付；提成等客户货款到账后算。货款一定直接进公司账户。",
+   "en": "Pay the retainer monthly after the log arrives; commission only once the client has paid. Client money goes straight to your company account.",
+   "ja": "月額は活動記録の受領後に毎月払い、成功報酬は入金後に計算する。商品代金は必ず自社口座で受け取る。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "是不是独家、哪些客户和地区、期限多久。",
+    "en": "Exclusive or not, which clients and areas, how long.",
+    "ja": "独占の有無、対象の顧客・地域、契約期間。"
+   },
+   {
+    "zh": "提成按什么金额算、返单算几年、退货怎么扣。",
+    "en": "Commission base, how long repeats count and how returns are deducted.",
+    "ja": "成功報酬の計算基準、追加注文の対象期間、返品時の控除。"
+   },
+   {
+    "zh": "他没有权限降价或签约；解约提前几天，资料客户名单交回。",
+    "en": "No power to discount or sign; notice period, and return of materials and client list.",
+    "ja": "値引き・契約締結の権限はない。解約予告日数と、資料・顧客名簿の返却。"
+   }
+  ]
+ },
+ {
+  "id": "inspector",
+  "name": {
+   "zh": "第三方验货",
+   "en": "Third-party inspector",
+   "ja": "第三者検品"
+  },
+  "kana": "だいさんしゃけんぴん",
+  "one": {
+   "zh": "出货前按标准抽查，出一份客户认的报告。首单、外发、客户要求时雇。",
+   "en": "Checks goods to a standard before shipping and gives a report the client accepts. Use for first orders, subcontracted lots or on request.",
+   "ja": "出荷前に基準に沿って抜き取り検査し、報告書を出す。初回・外注品・顧客の要望時に利用する。"
+  },
+  "alt": {
+   "zh": "自己先按客户标准查一遍，尺寸和外观拍照存档。小单老客户用自检报告就行，前提是客户同意。",
+   "en": "Inspect to the client's standard first and keep photos. For small repeat orders your own report may do if the client agrees.",
+   "ja": "まず顧客基準で自主検査し、寸法と外観を写真で残す。小口の継続客は、了承があれば自主検査報告で足りる。"
+  },
+  "keep": {
+   "zh": "验货标准和不合格后怎么办，由你和客户先定好。",
+   "en": "Agree the standard and what follows a failure with your client first.",
+   "ja": "検査基準と不合格時の対応は、先に顧客と自社で決めておく。"
+  },
+  "price": {
+   "v": {
+    "zh": "800–2,500 元",
+    "en": "RMB 800–2,500",
+    "ja": "800～2,500元"
+   },
+   "unit": {
+    "zh": "每人每天，差旅另算",
+    "en": "per inspector per day, travel extra",
+    "ja": "検査員1名1日、交通費別"
+   },
+   "est": true
+  },
+  "where": [
+   "inspection",
+   "boss"
+  ],
+  "brief": {
+   "zh": "请报价：服装出货前验货。品类〇〇，〇〇款〇〇件，工厂在〇〇，日期〇月〇日。内容：数量、外观、尺寸、标签、包装、检针记录。标准按附件的客户要求和抽样方案。交付：24 小时内带照片的中日文报告。预算：〇〇元，请分列人工、差旅、复验费。",
+   "en": "Please quote for a pre-shipment garment inspection. Category 〇〇, 〇〇 styles, 〇〇 pieces, factory in 〇〇, date 〇〇. Check quantity, appearance, size, labels, packing and needle detection records to the attached standard and sampling plan. Photo report in Chinese and Japanese within 24 hours. Budget 〇〇; itemise labour, travel and re-inspection.",
+   "ja": "衣料品の出荷前検品のお見積もりをお願いします。品種〇〇、〇〇型〇〇枚、工場所在地〇〇、実施日〇月〇日。内容は数量・外観・寸法・表示・梱包・検針記録。基準は添付の顧客要求と抜き取り方式による。24時間以内に写真付きの中国語・日本語報告書を納品。予算〇〇円。人件費・交通費・再検品費を分けてご提示ください。"
+  },
+  "trial": {
+   "task": {
+    "zh": "验一小批约 200 件，和我们自检结果对比，看漏了什么。",
+    "en": "Inspect a small lot of about 200 pieces and compare with our own check.",
+    "ja": "約200枚の小ロットを検品し、自主検査の結果と比べて見落としを確認する。"
+   },
+   "time": {
+    "zh": "1 天，次日出报告",
+    "en": "1 day, report next day",
+    "ja": "1日、翌日に報告"
+   },
+   "fee": {
+    "zh": "800–1,500 元（估算）",
+    "en": "RMB 800–1,500 (estimate)",
+    "ja": "800～1,500元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "catch",
+    "name": {
+     "zh": "该抓的问题抓到",
+     "en": "Finds the real defects",
+     "ja": "不良を見逃さない"
+    },
+    "weight": 3
+   },
+   {
+    "id": "standard",
+    "name": {
+     "zh": "按标准判，不凭感觉",
+     "en": "Judges by the standard",
+     "ja": "感覚でなく基準で判定"
+    },
+    "weight": 3
+   },
+   {
+    "id": "report",
+    "name": {
+     "zh": "报告有照片、数量、位置",
+     "en": "Report shows photos, counts, positions",
+     "ja": "写真・数量・箇所が明確な報告"
+    },
+    "weight": 2
+   },
+   {
+    "id": "independent",
+    "name": {
+     "zh": "不受工厂影响",
+     "en": "Independent of the factory",
+     "ja": "工場からの独立性"
+    },
+    "weight": 2
+   }
+  ],
+  "ask": [
+   {
+    "zh": "贵机构的认可范围里包括服装或纺织品吗？",
+    "en": "Does your accreditation cover garments or textiles?",
+    "ja": "貴社の認定範囲に衣料品や繊維製品は含まれますか。"
+   },
+   {
+    "zh": "您按什么抽样方案？轻重缺陷怎么分？",
+    "en": "Which sampling plan do you use, and how do you class defects?",
+    "ja": "どの抜き取り方式をお使いですか。重欠点と軽欠点はどう区分しますか。"
+   },
+   {
+    "zh": "出货后发现漏检，贵方怎么处理？",
+    "en": "What happens if missed defects are found after shipment?",
+    "ja": "出荷後に見落としが分かった場合、どのように対応されますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "暗示加点钱就能「通过」。",
+    "en": "Hints that extra money buys a pass.",
+    "ja": "追加の支払いで「合格」にできるとほのめかす。"
+   },
+   {
+    "zh": "没到现场就能出报告。",
+    "en": "Can issue a report without visiting.",
+    "ja": "現場に来ずに報告書を出せると言う。"
+   },
+   {
+    "zh": "报告只写合格，没有抽样数和照片。",
+    "en": "Report says pass with no sample size or photos.",
+    "ja": "合格とだけ書かれ、抜き取り数も写真もない。"
+   }
+  ],
+  "pay": {
+   "zh": "按人天付，报告交齐后付款；首次可先付差旅。付款不能和「验货通过」挂钩。",
+   "en": "Pay per inspector-day once the report arrives; travel may be prepaid. Never tie payment to a pass result.",
+   "ja": "人日単位で、報告書の受領後に支払う。初回は交通費のみ前払いも可。支払いを「合格」の条件にしない。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "标准、抽样数、缺陷分类写成附件。",
+    "en": "Attach the standard, sample size and defect classes.",
+    "ja": "基準・抜き取り数・欠点区分を別紙として添付する。"
+   },
+   {
+    "zh": "报告归属和能不能直接发给客户。",
+    "en": "Who owns the report and whether it may go to the client.",
+    "ja": "報告書の権利と、顧客への直接送付の可否。"
+   },
+   {
+    "zh": "漏检责任上限、复验费谁出、改期取消费。",
+    "en": "Liability cap for misses, re-inspection cost, rescheduling and cancellation fees.",
+    "ja": "見落とし時の責任の上限、再検品費の負担、日程変更・取消料。"
+   }
+  ]
+ },
+ {
+  "id": "video-editor",
+  "name": {
+   "zh": "短视频剪辑",
+   "en": "Short video editor",
+   "ja": "ショート動画編集者"
+  },
+  "kana": "しょーとどうがへんしゅうしゃ",
+  "one": {
+   "zh": "把车间和样衣素材剪成 15–60 秒短片。每周要稳定发 3 条以上时雇。",
+   "en": "Cuts workshop and sample clips into 15–60 second videos. Hire when you post three or more a week.",
+   "ja": "工場やサンプルの素材を15～60秒の動画にする。週3本以上を安定して投稿するときに頼む。"
+  },
+  "alt": {
+   "zh": "手机剪辑软件加自动字幕，一条半小时能剪完。先自己发 10 条，看哪种有人问再外包。",
+   "en": "A phone editor with auto captions does one in about half an hour. Post ten yourself first and see which gets enquiries.",
+   "ja": "スマホの編集アプリと自動字幕で1本30分ほど。まず自分で10本投稿し、反応のある型が分かってから外注する。"
+  },
+  "keep": {
+   "zh": "拍什么、能不能露客户款式，自己定；日文字幕要复核。",
+   "en": "Decide what to film and whether client styles show; recheck Japanese captions.",
+   "ja": "撮影内容と顧客商品の写り込みは自分で判断する。日本語字幕は再確認する。"
+  },
+  "price": {
+   "v": {
+    "zh": "100–800 元",
+    "en": "RMB 100–800",
+    "ja": "100～800元"
+   },
+   "unit": {
+    "zh": "每条 60 秒以内，含字幕",
+    "en": "per video up to 60 seconds, with captions",
+    "ja": "60秒以内1本、字幕込み"
+   },
+   "est": true
+  },
+  "where": [
+   "fiverr",
+   "crowdworks",
+   "zbj"
+  ],
+  "brief": {
+   "zh": "招短视频剪辑，每周〇条，每条 15–60 秒，竖屏 1080×1920。素材和文案由我方提供。交付：MP4 成片、无字幕版、工程文件、封面图；字幕语言〇〇。前 3 秒要看到衣服或工艺。音乐须可商用。期限：收到素材后〇天。预算：每条〇〇元，含一次修改。",
+   "en": "Short video editor wanted: 〇〇 videos a week, 15–60 seconds, vertical 1080×1920. We supply footage and script. Deliver MP4, caption-free version, project file and cover; captions in 〇〇. Show the garment or craft in the first 3 seconds. Commercially licensed music only. Turnaround 〇〇 days, 〇〇 per video with one revision.",
+   "ja": "ショート動画の編集者を募集します。週〇本、各15～60秒、縦型1080×1920。素材と原稿は当社が用意。納品物はMP4、字幕なし版、編集データ、表紙画像。字幕は〇〇語。冒頭3秒で服か技術を見せ、音楽は商用利用できるものに限ります。素材受領後〇日で納品、1本〇〇円（修正1回込み）。"
+  },
+  "trial": {
+   "task": {
+    "zh": "同一份 3 分钟素材，剪一条 30 秒，带中日字幕。",
+    "en": "From the same 3 minutes of footage, cut one 30-second video with Chinese and Japanese captions.",
+    "ja": "共通の素材3分から、日中字幕付きの30秒動画を1本作る。"
+   },
+   "time": {
+    "zh": "2 天",
+    "en": "2 days",
+    "ja": "2日"
+   },
+   "fee": {
+    "zh": "100–300 元（估算）",
+    "en": "RMB 100–300 (estimate)",
+    "ja": "100～300元（目安）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "hook",
+    "name": {
+     "zh": "前 3 秒抓得住人",
+     "en": "First 3 seconds hold attention",
+     "ja": "冒頭3秒の引き"
+    },
+    "weight": 3
+   },
+   {
+    "id": "clear",
+    "name": {
+     "zh": "看得清衣服和工艺",
+     "en": "Garment and craft are clear",
+     "ja": "服と技術が見やすい"
+    },
+    "weight": 3
+   },
+   {
+    "id": "caption",
+    "name": {
+     "zh": "字幕没错字",
+     "en": "No caption errors",
+     "ja": "字幕の誤りがない"
+    },
+    "weight": 2
+   },
+   {
+    "id": "deliver",
+    "name": {
+     "zh": "准时，文件齐全",
+     "en": "On time with all files",
+     "ja": "納期順守とデータの完備"
+    },
+    "weight": 1
+   }
+  ],
+  "ask": [
+   {
+    "zh": "能看看您剪过的产品或工厂类短片吗？",
+    "en": "Could I see product or factory videos you have edited?",
+    "ja": "商品や工場を扱った動画の編集例を拝見できますか。"
+   },
+   {
+    "zh": "音乐和字体您从哪里拿授权？",
+    "en": "Where do you license music and fonts?",
+    "ja": "音楽と書体の使用許諾はどこで取得されていますか。"
+   },
+   {
+    "zh": "这段素材，您前三秒会放什么？",
+    "en": "With this footage, what would you put in the first three seconds?",
+    "ja": "この素材なら、冒頭3秒に何を入れますか。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "用热门歌曲，说「大家都这么用」。",
+    "en": "Uses hit songs because \"everyone does\".",
+    "ja": "流行曲を使い、「みんなやっている」と言う。"
+   },
+   {
+    "zh": "保证播放量或涨粉数。",
+    "en": "Guarantees views or followers.",
+    "ja": "再生数やフォロワー数を保証する。"
+   },
+   {
+    "zh": "不给工程文件，改一个字也要加钱。",
+    "en": "Withholds project files and charges for a one-word fix.",
+    "ja": "編集データを渡さず、1文字の修正にも課金する。"
+   }
+  ],
+  "pay": {
+   "zh": "前 3 条按条付，合格当天结。稳定后按月打包，月中月末各付一半。走平台就托管。",
+   "en": "Pay per video for the first three, on approval. Then a monthly package in two payments. Use escrow on platforms.",
+   "ja": "最初の3本は1本ごとに合格当日払い。安定したら月額制とし、月2回に分けて支払う。サイト経由なら仮払いを使う。"
+  },
+  "contract": [
+   {
+    "zh": "保密：未上市的款式、图纸、客户名不能外传，也不能放进作品集。",
+    "en": "Confidentiality: no sharing unreleased styles, drawings or client names, or using them in a portfolio.",
+    "ja": "秘密保持：未発表のデザイン・図面・取引先名を口外せず、実績として公開しない。"
+   },
+   {
+    "zh": "成片和工程文件归我方，能投广告、能翻译再剪。",
+    "en": "Videos and project files are ours, including for ads and re-edits.",
+    "ja": "完成動画と編集データの権利は当社に移り、広告利用や再編集も可能とする。"
+   },
+   {
+    "zh": "音乐、字体、素材的商用授权由谁负责。",
+    "en": "Who is responsible for commercial licences for music, fonts and clips.",
+    "ja": "音楽・書体・素材の商用許諾の責任者。"
+   },
+   {
+    "zh": "修改次数、交稿时间、停更提前几天说。",
+    "en": "Revision count, turnaround and notice to stop.",
+    "ja": "修正回数、納品日数、終了の予告日数。"
+   }
+  ]
+ },
+ {
+  "id": "forwarder",
+  "name": {
+   "zh": "货代・报关",
+   "en": "Freight forwarder and customs",
+   "ja": "フォワーダー・通関"
+  },
+  "kana": "ふぉわーだー・つうかん",
+  "one": {
+   "zh": "订舱、报关、送到日本仓库。第一次出口或客户要你负责运输时必须找。",
+   "en": "Books space, clears customs and delivers to Japan. Needed for a first export or when you handle shipping.",
+   "ja": "船腹予約・通関・日本の倉庫までの配送を担う。初めての輸出や、自社が輸送を負担する条件では必須。"
+  },
+  "alt": {
+   "zh": "样品和小包裹走国际快递就行。资料用 AI 列清单，但品名编码和申报由专业人员确认。",
+   "en": "Couriers handle samples and small parcels. AI can list documents, but have a professional confirm codes and declarations.",
+   "ja": "サンプルや小口は国際宅配便で足りる。書類一覧はAIで作れるが、品目番号と申告内容は専門家に確認する。"
+  },
+  "keep": {
+   "zh": "申报品名、成分、金额必须真实，要自己签字确认。",
+   "en": "Declared goods, composition and value must be true; you sign them off.",
+   "ja": "申告する品名・組成・金額は事実どおりとし、自分で確認して署名する。"
+  },
+  "price": {
+   "v": {
+    "zh": "200–600 元",
+    "en": "RMB 200–600",
+    "ja": "200～600元"
+   },
+   "unit": {
+    "zh": "每票报关费，运费按实另报",
+    "en": "per customs entry; freight quoted separately",
+    "ja": "通関1件あたり、運賃は別途見積もり"
+   },
+   "est": true
+  },
+  "where": [
+   "nvocc",
+   "boss"
+  ],
+  "brief": {
+   "zh": "请报价：服装出口日本。起运〇〇，目的〇〇，〇〇箱、〇〇立方米、〇〇公斤，备货完成〇月〇日，贸易条件〇〇。请分列：运费、报关、码头、文件、目的港费用、附加费。请写明船期、截关日、报价有效期，并附营业执照和备案信息。预算：〇〇元。",
+   "en": "Please quote: garments to Japan. From 〇〇 to 〇〇, 〇〇 cartons, 〇〇 cbm, 〇〇 kg, ready on 〇〇, trade term 〇〇. Itemise freight, customs, terminal, documents, destination charges and surcharges. State sailing date, cut-off and validity. Attach licence and filing details. Budget 〇〇.",
+   "ja": "日本向け衣料品の輸送お見積もりをお願いします。発地〇〇、着地〇〇、〇〇箱・〇〇m³・〇〇kg、出荷準備完了〇月〇日、取引条件〇〇。運賃・通関・港湾・書類・仕向地費用・割増料金を分けてご提示ください。出港日・締切日・見積有効期限を明記し、営業許可証と届出情報を添付願います。予算〇〇円。"
+  },
+  "trial": {
+   "task": {
+    "zh": "先走一票小货或拼箱，看报价和账单差多少、几天到。",
+    "en": "Ship one small or shared-container lot; compare quote with invoice and days in transit.",
+    "ja": "小口または混載で1件出し、見積もりと請求の差、所要日数を確認する。"
+   },
+   "time": {
+    "zh": "一票，约 1–3 周",
+    "en": "One shipment, about 1–3 weeks",
+    "ja": "1件、約1～3週間"
+   },
+   "fee": {
+    "zh": "按实际报价付，不另给试单费",
+    "en": "Pay the actual quote; no separate trial fee",
+    "ja": "実際の見積額を支払う（試用料は別途なし）"
+   }
+  },
+  "criteria": [
+   {
+    "id": "bill",
+    "name": {
+     "zh": "账单和报价一致",
+     "en": "Invoice matches quote",
+     "ja": "請求額が見積もりと一致"
+    },
+    "weight": 3
+   },
+   {
+    "id": "docs",
+    "name": {
+     "zh": "单证没错",
+     "en": "Documents error-free",
+     "ja": "書類の正確さ"
+    },
+    "weight": 3
+   },
+   {
+    "id": "notice",
+    "name": {
+     "zh": "延误提前通知",
+     "en": "Warns early of delays",
+     "ja": "遅延の事前連絡"
+    },
+    "weight": 2
+   },
+   {
+    "id": "license",
+    "name": {
+     "zh": "资质查得到",
+     "en": "Credentials can be verified",
+     "ja": "資格が確認できる"
+    },
+    "weight": 2
+   }
+  ],
+  "ask": [
+   {
+    "zh": "报价外还可能产生哪些费用？请写清楚。",
+    "en": "What charges might come on top of this quote? Please list them.",
+    "ja": "お見積もり以外に発生しうる費用を書面でご提示いただけますか。"
+   },
+   {
+    "zh": "提单是贵司签发，还是船公司签发？",
+    "en": "Is the bill of lading issued by you or by the carrier?",
+    "ja": "B/Lは貴社の発行でしょうか、それとも船会社の発行でしょうか。"
+   },
+   {
+    "zh": "被海关查验时，费用和流程是怎样的？",
+    "en": "If customs inspects the cargo, what are the cost and process?",
+    "ja": "税関検査になった場合の費用と流れを教えてください。"
+   }
+  ],
+  "red": [
+   {
+    "zh": "报价远低于别家，又不列目的港费用。",
+    "en": "Quote far below others with destination charges missing.",
+    "ja": "他社より極端に安く、仕向地費用の記載がない。"
+   },
+   {
+    "zh": "建议低报金额或写别的品名。",
+    "en": "Suggests under-declaring value or using another product name.",
+    "ja": "金額の過少申告や品名の偽りを勧める。"
+   },
+   {
+    "zh": "收款账户是个人，和公司名对不上。",
+    "en": "Payment goes to a personal account that does not match the company.",
+    "ja": "振込先が個人名義で、会社名と一致しない。"
+   }
+  ],
+  "pay": {
+   "zh": "按票付：核对账单和报价后，对公转账到同名账户。放单条件先写好；熟了再谈月结。",
+   "en": "Pay per shipment by transfer to the company's own account after checking the bill. Fix document release terms first; monthly terms later.",
+   "ja": "1件ごとに請求書と見積もりを照合し、同名義の法人口座へ振り込む。書類の引渡し条件を先に決め、月締めは信頼ができてから。"
+  },
+  "contract": [
+   {
+    "zh": "保密：客户名、价格、未上市款式的单证不得外传。",
+    "en": "Confidentiality: client names, prices and documents on unreleased styles stay private.",
+    "ja": "秘密保持：取引先名・価格・未発表品の書類を外部に漏らさない。"
+   },
+   {
+    "zh": "费用清单和有效期，没写的费用要先经我同意。",
+    "en": "Fee list and validity; unlisted charges need my prior approval.",
+    "ja": "費用一覧と有効期限。記載のない費用は事前承認を必要とする。"
+   },
+   {
+    "zh": "丢失、损坏、延误怎么赔，保险谁买。",
+    "en": "Liability for loss, damage and delay, and who buys insurance.",
+    "ja": "紛失・破損・遅延の補償と、保険の手配者。"
+   },
+   {
+    "zh": "没有我书面通知不得放货；取消和改船期的费用。",
+    "en": "No cargo release without my written notice; cancellation and rebooking costs.",
+    "ja": "当社の書面による指示なしに貨物を引き渡さない。取消・船便変更の費用。"
+   }
+  ]
+ }
+]
